@@ -453,3 +453,10 @@
 - yt-link: latest run 46096594390 (02:08Z) success, within 12h; 02:35Z backup dispatch not needed, not dispatched.
 - Run ids checked: social-post 46096372838, 46091343046, 46081505169; yt-link 46096594390, 46079336491.
 - Logging: social_put_file skipped (file 51 KB); appended locally and pushed to main via git.
+
+## 2026-11-28 19:37 UTC OK
+- All posts on time: 0 missed items in social_queue.json (246 items checked, none past-due without done/hold); all past-due TikTok backlog items have "scheduled".
+- Latest social-post runs in the 20-run listing: 46179375383 (19:06Z) and 46152127528 (13:56Z), both success; no failures. Only 2 social-post runs fell in that window, so the 4th-latest could not be checked.
+- YouTube: 11 pending comments; earliest "after" 2026-11-28T20:06Z (TGu4GdZ-ZbA), not yet overdue; yt-followup not triggered.
+- yt-link: latest run 46143809588 (12:16Z) success, no failures in listing; 02:35Z backup dispatch not applicable this run.
+- Run ids checked: social-post 46179375383, 46152127528; yt-link 46143809588; yt-followup 46141635258 (last).
