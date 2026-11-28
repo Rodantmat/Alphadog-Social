@@ -5200,13 +5200,28 @@
   "platform": "instagram_story",
   "file": "zion_p6_z6t1.mp4",
   "at": "2026-11-28T19:00:00Z",
-  "story_v2": "Zion Narrows: 10 to 14 hours, or 2 days | zion6"
+  "story_v2": "Zion Narrows: 10 to 14 hours, or 2 days | zion6",
+  "done": {
+   "media_id": "17982806762918603",
+   "story": true,
+   "at": "2026-11-28T19:09:05Z"
+  }
  },
  {
   "id": "z6t1_fb",
   "platform": "facebook_story",
   "file": "zion_p6_z6t1.mp4",
   "at": "2026-11-28T19:00:00Z",
-  "story_v2": "Zion Narrows: 10 to 14 hours, or 2 days | zion6"
+  "story_v2": "Zion Narrows: 10 to 14 hours, or 2 days | zion6",
+  "done": {
+   "video_id": "2351093282345978",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1788866418854890"
+   },
+   "story": true,
+   "at": "2026-11-28T19:09:05Z"
+  }
  }
 ]
