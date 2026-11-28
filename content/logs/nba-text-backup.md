@@ -56,3 +56,6 @@ No slate: nba_calendar.slate_games has 0 games for 2026-11-26 (PT), so no P3 wai
 
 ## 2026-11-27T22:20Z OK
 Slate 11 games; P3 run_key 2026-11-27 ended status cancelled (not success). Pipeline text step delivered: rodo (22:13:59Z, slips text) and friend (22:13:58Z) rows present in text_alert_log, pipeline, no fallback sent. Earlier, at 22:04Z, the pipeline logged an ALERT "AlphaDog ALERT: P3 failed, slips not ready" for rodo, which went out before the slips text. A jessi row (22:17Z) also logged, outside this check. Friend snapshot present. No fallback texts sent. Gmail not used (no send).
+
+## 2026-11-28T21:58Z FALLBACK
+Slate 5 games; P3 status success (run_key 2026-11-28, reached success at ~13:52 PT, then waited 3 min). Pipeline text step did NOT deliver today: no rodo or friend rows in text_alert_log for 2026-11-28 (only a jessi row at 00:02 PT, outside the rodo/friend scope). Slips exist (35 live). Gmail account confirmed as rodolfoaamattos@gmail.com via sent history. Fallback sent: rodo received the fallback "AlphaDog Slips are ready" text at ~13:57 PT. Friend snapshot present, so friend received the fallback link text at ~13:57 PT. Note: a same-text message sent at 00:02 PT today went to a number that is neither rodo nor friend, unverified. P3 text job log not inspected (run not among the 5 most recent workflow runs). Logging step succeeded.
