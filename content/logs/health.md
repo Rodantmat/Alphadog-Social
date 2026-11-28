@@ -127,3 +127,9 @@
 - YouTube 29 subs (flat), 20,718 views (+1,070 in 24 h, slowdown reversed), long-form 77.4 h of 8,000 (+1.8 h; +26.2 h in 7 d). RELATED_VIDEO 296 views/3,776 min. Median Short 98; 25-30 s re-cut "Taller than 11 ft 4 in" 1,026 views at ~21 h (10.5x) vs 0-5 for 44-47 s Shorts. IG median 199 (top 2,106), FB 152 flat, TikTok median 173 (top 8,396).
 - Details: content/metrics/health_2026-11-27.md. COMPASS rows I02, I11, I20, I24b, I29, I30, I32, I33, I35, I38, I39 updated; EDITING_RULES growth log appended.
 
+## 2026-11-28T23:00Z ALERT
+- Lead time: Stories 0 pending on IG and FB (z6t1 was the last, posted 11-28 19:00Z; 19th report, I24b/I38). IG/FB Reels last 12-03 20:00Z (4.9 d, under 5); TikTok last due 12-03 22:00Z (z6s1-z6s3 not yet in Buffer). Nothing for the Zion FILM (132 views, 24 % avg view) or after Part 6 (I29/I33, 14th report).
+- yt-link: 19:37Z cron skipped a 20th evening (I11); dispatched once ~22:53Z (run 46198911596, in progress at write time). Runs 02:22Z, 12:29Z OK.
+- 0 failed runs in last 30, 0 missed posts, no duplicates, 10 pending comments none overdue, no viewer comments. Spotify ES for the film still blocked (I32, 8th report).
+- YouTube 29 subs (flat), 20,919 views (+201 in 24 h, slowdown again, I39), long-form 78.8 h of 8,000 (+1.4 h; +23.8 h in 7 d). RELATED_VIDEO 300 views/3,853 min (12.8 min/view). Median Short 85; Part 4 Shorts weak (CCC camp 10, $30/month 5, switchbacks 36 at 2 h). IG median 199 (top 2,108, newest Reels 113-154, avg watch 3.7 s), FB 152 flat, TikTok median 176 (top 8,397). .git 221 MB (164 on 11-25).
+- Details: content/metrics/health_2026-11-28.md. COMPASS NOT rewritten (43 KB too large); tracker deltas are in the health report.
