@@ -5011,7 +5011,13 @@
   "at": "2026-11-29T20:00:00Z",
   "caption": "Zion National Park history: From 14 sheep to more than 500\n\nFourteen desert bighorn in 1978, more than five hundred by 2018. Here is how they live on the cliffs of Zion, and what worries biologists now.\n\nSend this to someone who has hiked Zion, or is planning to. Save it for your trip.\n\n▶ Full documentary on YouTube (link in the first comment): the Zion documentary by AlphaDog Studio\n\n#ZionNationalPark #NationalParkHistory #UtahHistory #HiddenHistory #Zion",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/30zzYRt_Mgk",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18118270676272754",
+   "permalink": "https://www.instagram.com/reel/DgVppatM08k/",
+   "posted": "2026-11-29T20:07:40+0000",
+   "at": "2026-11-29T20:07:13Z"
+  }
  },
  {
   "id": "z4s5_fb",
@@ -5019,7 +5025,40 @@
   "file": "zion_p4_z4s5.mp4",
   "at": "2026-11-29T20:00:00Z",
   "caption": "Zion National Park history: From 14 sheep to more than 500\n\nFourteen desert bighorn in 1978, more than five hundred by 2018. Here is how they live on the cliffs of Zion, and what worries biologists now.\n\nSend this to someone who has hiked Zion, or is planning to. Save it for your trip.\n\n▶ Full documentary on YouTube (link in the first comment): the Zion documentary by AlphaDog Studio\n\n#ZionNationalPark #NationalParkHistory #UtahHistory #HiddenHistory #Zion",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/30zzYRt_Mgk"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/30zzYRt_Mgk",
+  "done": {
+   "video_id": "1861454628206680",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1134127476052911"
+   },
+   "permalink": "https://www.facebook.com/reel/1861454628206680/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 28507626
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-11-29T20:07:51+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1861454628206680_1708623267941529"
+   },
+   "status_errors": null,
+   "at": "2026-11-29T20:07:13Z"
+  }
  },
  {
   "id": "z4t1_ig",
