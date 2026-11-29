@@ -133,3 +133,10 @@
 - 0 failed runs in last 30, 0 missed posts, no duplicates, 10 pending comments none overdue, no viewer comments. Spotify ES for the film still blocked (I32, 8th report).
 - YouTube 29 subs (flat), 20,919 views (+201 in 24 h, slowdown again, I39), long-form 78.8 h of 8,000 (+1.4 h; +23.8 h in 7 d). RELATED_VIDEO 300 views/3,853 min (12.8 min/view). Median Short 85; Part 4 Shorts weak (CCC camp 10, $30/month 5, switchbacks 36 at 2 h). IG median 199 (top 2,108, newest Reels 113-154, avg watch 3.7 s), FB 152 flat, TikTok median 176 (top 8,397). .git 221 MB (164 on 11-25).
 - Details: content/metrics/health_2026-11-28.md. COMPASS NOT rewritten (43 KB too large); tracker deltas are in the health report.
+
+## 2026-11-29T23:00Z ALERT
+- Lead time: Stories 0 pending on IG and FB (20th report, I24b/I38). IG/FB Reels last 12-03 20:00Z (4.9 d, under 5, 8 pending each); TikTok last due 12-03 22:00Z. Nothing for the Zion FILM (128 views, 24.9 % avg view) or after Part 6 (I29/I33, 15th report).
+- Failure fixed: social-post 20:06Z failed in "Save post log" (nothing to commit because a parallel run had already pushed the log); the post itself succeeded (z4s5 IG+FB done), nothing lost. Patched the workflow (f634ea9), verify on the next posting run. yt-link: 19:37Z cron skipped a 21st evening (I11); dispatched once.
+- 0 missed posts, no duplicates, 8 pending comments none overdue, no viewer comments (sweeps 12:38Z, 22:16Z OK). Spotify ES for the film still blocked (I32, 9th report).
+- YouTube 29 subs (flat), 21,717 views (+798 in 24 h; +5,725 in 7 d), long-form 81.9 h of 8,000 (+3.1 h; +23.0 h in 7 d). RELATED_VIDEO 310 views/3,995 min (12.9 min/view). Median Short 98; bighorn "vanished, then 14 came back" 957 views in ~22 h (9.8x, animal + number) but its same-topic twin "14 sheep to 500" only 32 at 3 h. IG median 194 (top 2,109, newest Reels 123-163, avg watch 3.8-7.1 s), FB 152 flat, TikTok median 179 (top 8,397). .git 221 MB, tree 228 MB.
+- Details: content/metrics/health_2026-11-29.md. COMPASS NOT rewritten (43 KB); tracker deltas (I02, I05/I29, I11, I18, I20, I24b/I38, I32, I33, I39, new I41) are in the health report.
