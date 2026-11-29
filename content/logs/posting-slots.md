@@ -499,3 +499,11 @@
 - Queue check: 246 items; 0 past-due items without done/hold after the run. Next due: z4s4 ig/fb reels 2026-11-29 01:00Z; z4s5, z5*, z6* not yet due.
 - No DUPLICATE BLOCKED lines; no errors. Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback step succeeded.
 - Run ids used: 46184582199.
+
+## 2026-11-29 02:10 UTC OK
+- Slot: 18:05 PT Stories (Fri Nov 28). Run 46214188297 (social-post, success; created 02:05:55Z, triggered with no inputs). "Anything due?" = no; Post step skipped.
+- Nothing posted: no queue item due this slot. Queue: 246 items, 18 undone, none past-due; no retries needed.
+- TikTok backlog -> Buffer: "nothing to feed" (no unscheduled items due within 4 days).
+- No DUPLICATE BLOCKED lines; no errors.
+- Next due: z4s5 ig/fb reels 2026-11-29 20:00Z (12:05 PT).
+- Run ids used: 46214188297.
