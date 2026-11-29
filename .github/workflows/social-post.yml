@@ -90,5 +90,5 @@ jobs:
           for i in 1 2 3 4 5 6; do
             git fetch -q origin main && git reset -q --hard origin/main && cp /tmp/mine.json content/social_queue.json; [ -f /tmp/tok.enc ] && cp /tmp/tok.enc content/tiktok_studio_token.enc
             python3 scripts/merge_queue_log.py   # re-applies our done/errors/hold onto the newest queue: a post is never forgotten
-            git add content/social_queue.json; [ -f content/tiktok_studio_token.enc ] && git add content/tiktok_studio_token.enc; git commit -qm "social: post log" && git push -q origin HEAD:main && exit 0
+            git add content/social_queue.json; [ -f content/tiktok_studio_token.enc ] && git add content/tiktok_studio_token.enc; if git diff --cached --quiet; then echo "post log already on origin/main (nothing new to record)"; exit 0; fi; git commit -qm "social: post log" && git push -q origin HEAD:main && exit 0
             sleep $((i*5)); done; exit 1
