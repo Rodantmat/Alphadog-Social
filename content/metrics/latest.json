@@ -1,42 +1,42 @@
 {
- "at": "2026-11-28T21:00:37Z",
+ "at": "2026-11-29T21:21:15Z",
  "youtube": {
   "channel": {
-   "viewCount": "20919",
+   "viewCount": "21717",
    "subscriberCount": "29",
    "hiddenSubscriberCount": false,
-   "videoCount": "76"
+   "videoCount": "78"
   },
   "videos": [
+   {
+    "id": "1AV0X6lkH34",
+    "title": "From 14 sheep to more than 500 #Shorts",
+    "published": "2026-11-29T20:00:16Z",
+    "privacy": "public",
+    "duration": "PT30S",
+    "views": 32,
+    "likes": 1,
+    "comments": 1
+   },
+   {
+    "id": "zcv2grwSUyw",
+    "title": "Zion's bighorn vanished. Then 14 came back #Shorts",
+    "published": "2026-11-29T01:00:19Z",
+    "privacy": "public",
+    "duration": "PT25S",
+    "views": 957,
+    "likes": 18,
+    "comments": 1
+   },
    {
     "id": "TGu4GdZ-ZbA",
     "title": "The switchbacks Zion's CCC crews built #Shorts",
     "published": "2026-11-28T20:00:02Z",
     "privacy": "public",
     "duration": "PT26S",
-    "views": 36,
-    "likes": 1,
+    "views": 225,
+    "likes": 3,
     "comments": 1
-   },
-   {
-    "id": "1AV0X6lkH34",
-    "title": "From 14 sheep to more than 500 #Shorts",
-    "published": "2026-11-28T07:57:11Z",
-    "privacy": "private",
-    "duration": "PT30S",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
-   },
-   {
-    "id": "zcv2grwSUyw",
-    "title": "Zion's bighorn vanished. Then 14 came back #Shorts",
-    "published": "2026-11-28T07:57:08Z",
-    "privacy": "private",
-    "duration": "PT25S",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
    },
    {
     "id": "LdC139z0nPY",
@@ -234,7 +234,7 @@
     "published": "2026-11-28T01:00:36Z",
     "privacy": "public",
     "duration": "PT27S",
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "comments": 1
    },
@@ -244,7 +244,7 @@
     "published": "2026-11-27T20:00:08Z",
     "privacy": "public",
     "duration": "PT27S",
-    "views": 10,
+    "views": 24,
     "likes": 0,
     "comments": 1
    },
@@ -284,7 +284,7 @@
     "published": "2026-11-27T01:00:36Z",
     "privacy": "public",
     "duration": "PT27S",
-    "views": 113,
+    "views": 125,
     "likes": 2,
     "comments": 1
    },
@@ -304,7 +304,7 @@
     "published": "2026-11-26T01:00:27Z",
     "privacy": "public",
     "duration": "PT26S",
-    "views": 1042,
+    "views": 1053,
     "likes": 2,
     "comments": 1
    },
@@ -504,7 +504,7 @@
     "published": "2026-11-23T20:00:33Z",
     "privacy": "public",
     "duration": "PT41S",
-    "views": 931,
+    "views": 930,
     "likes": 15,
     "comments": 3
    },
@@ -554,7 +554,7 @@
     "published": "2026-11-23T20:00:33Z",
     "privacy": "public",
     "duration": "PT41S",
-    "views": 931,
+    "views": 930,
     "likes": 15,
     "comments": 3
    },
@@ -604,7 +604,7 @@
     "published": "2026-11-21T00:56:05Z",
     "privacy": "public",
     "duration": "PT33M54S",
-    "views": 132,
+    "views": 142,
     "likes": 3,
     "comments": 0
    },
@@ -704,7 +704,7 @@
     "published": "2026-11-20T18:31:28Z",
     "privacy": "public",
     "duration": "PT10M37S",
-    "views": 28,
+    "views": 29,
     "likes": 2,
     "comments": 0
    },
@@ -714,7 +714,7 @@
     "published": "2026-11-20T18:00:31Z",
     "privacy": "public",
     "duration": "PT34S",
-    "views": 1062,
+    "views": 1063,
     "likes": 20,
     "comments": 1
    },
@@ -1044,7 +1044,7 @@
     "published": "2026-11-05T20:00:12Z",
     "privacy": "public",
     "duration": "PT34M55S",
-    "views": 164,
+    "views": 166,
     "likes": 2,
     "comments": 4
    },
@@ -1154,7 +1154,7 @@
     "published": "2026-11-01T18:00:20Z",
     "privacy": "public",
     "duration": "PT55S",
-    "views": 19,
+    "views": 20,
     "likes": 0,
     "comments": 1
    },
@@ -1354,7 +1354,7 @@
     "published": "2026-10-27T23:30:15Z",
     "privacy": "public",
     "duration": "PT31S",
-    "views": 20,
+    "views": 22,
     "likes": 0,
     "comments": 0
    },
@@ -1399,7 +1399,7 @@
     "comments": 1
    }
   ],
-  "scopes": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube",
+  "scopes": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/yt-analytics.readonly",
   "analytics_by_video": {
    "columns": [
     "video",
@@ -1459,14 +1459,25 @@
     ],
     [
      "BuIp2REquPw",
-     1058,
-     282,
+     1061,
+     283,
      23,
-     68.64,
+     68.48,
      20,
      1,
      2,
      1
+    ],
+    [
+     "0fT1Q3iBt-M",
+     1042,
+     182,
+     16,
+     62.84,
+     2,
+     1,
+     0,
+     0
     ],
     [
      "C8TXhVDX4TU",
@@ -1478,17 +1489,6 @@
      1,
      0,
      3
-    ],
-    [
-     "0fT1Q3iBt-M",
-     1023,
-     179,
-     16,
-     63.07000000000001,
-     2,
-     1,
-     0,
-     0
     ],
     [
      "0xmoyQ9hZsc",
@@ -1525,10 +1525,10 @@
     ],
     [
      "G3-diOgRqZ4",
-     931,
+     932,
      224,
      20,
-     49.85,
+     49.76,
      15,
      2,
      0,
@@ -1558,10 +1558,10 @@
     ],
     [
      "J_uFe3-xCVQ",
-     623,
-     205,
+     626,
+     206,
      28,
-     79.97,
+     79.96,
      7,
      1,
      0,
@@ -1678,6 +1678,17 @@
      0
     ],
     [
+     "XYvuD5a9tU8",
+     227,
+     25,
+     15,
+     61.980000000000004,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
      "QICPYzghiNc",
      188,
      43,
@@ -1695,7 +1706,7 @@
      18,
      59.050000000000004,
      2,
-     2,
+     3,
      0,
      0
     ],
@@ -1706,17 +1717,6 @@
      1308,
      62.480000000000004,
      2,
-     0,
-     0,
-     0
-    ],
-    [
-     "XYvuD5a9tU8",
-     163,
-     17,
-     14,
-     59.660000000000004,
-     1,
      0,
      0,
      0
@@ -1733,6 +1733,17 @@
      0
     ],
     [
+     "1KUANk1uGtU",
+     141,
+     439,
+     268,
+     34.25,
+     2,
+     1,
+     2,
+     1
+    ],
+    [
      "Hlr80lyDlwA",
      135,
      369,
@@ -1744,26 +1755,37 @@
      1
     ],
     [
-     "1KUANk1uGtU",
-     129,
-     389,
-     268,
-     34.21,
-     2,
-     1,
-     2,
+     "ugASzW14E9s",
+     128,
+     740,
+     506,
+     24.89,
+     3,
+     0,
+     3,
      1
     ],
     [
-     "ugASzW14E9s",
-     116,
-     637,
-     489,
-     24.06,
+     "5EbwZdHC9wg",
+     113,
+     12,
+     16,
+     59.91,
      2,
      0,
+     0,
+     0
+    ],
+    [
+     "YTQT_qQYGSQ",
+     108,
+     35,
+     31,
+     62,
      1,
-     1
+     1,
+     0,
+     0
     ],
     [
      "2Ge5FJpCz3c",
@@ -1775,17 +1797,6 @@
      0,
      0,
      1
-    ],
-    [
-     "YTQT_qQYGSQ",
-     107,
-     35,
-     31,
-     62,
-     1,
-     1,
-     0,
-     0
     ],
     [
      "cpWUzLRok5I",
@@ -1898,11 +1909,11 @@
      0
     ],
     [
-     "5EbwZdHC9wg",
-     44,
-     4,
-     10,
-     40.26,
+     "4X1O7pEr_FQ",
+     33,
+     7,
+     45,
+     146.69,
      1,
      0,
      0,
@@ -1920,22 +1931,11 @@
      0
     ],
     [
-     "4X1O7pEr_FQ",
-     32,
-     7,
-     45,
-     146.69,
-     1,
-     0,
-     0,
-     0
-    ],
-    [
      "30zzYRt_Mgk",
-     23,
-     110,
-     364,
-     57.25,
+     28,
+     147,
+     381,
+     59.870000000000005,
      2,
      0,
      0,
@@ -1954,7 +1954,7 @@
     ],
     [
      "P99Gu3GCZVw",
-     20,
+     21,
      15,
      99,
      14.360000000000001,
@@ -1987,7 +1987,7 @@
     ],
     [
      "wBQ0FKBps08",
-     18,
+     19,
      5,
      44,
      80.73,
@@ -2030,6 +2030,17 @@
      0
     ],
     [
+     "AzJRwVa9nt8",
+     12,
+     1,
+     14,
+     35.4,
+     1,
+     1,
+     0,
+     0
+    ],
+    [
      "bWSnXlwtW04",
      12,
      1,
@@ -2052,17 +2063,6 @@
      0
     ],
     [
-     "AzJRwVa9nt8",
-     11,
-     1,
-     14,
-     35.4,
-     1,
-     1,
-     0,
-     0
-    ],
-    [
      "bJgBuP716E8",
      11,
      4,
@@ -2079,6 +2079,17 @@
      1,
      16,
      35.8,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "Y3ztJLv8Igg",
+     9,
+     1,
+     12,
+     47.86,
      0,
      0,
      0,
@@ -2145,6 +2156,17 @@
      0,
      0,
      0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "3i2gQQ1wsXA",
+     3,
+     0,
+     5,
+     20.01,
      0,
      0,
      0,
@@ -2287,13 +2309,13 @@
   "traffic_sources": [
    [
     "NO_LINK_OTHER",
-    30,
-    288
+    31,
+    298
    ],
    [
     "SUBSCRIBER",
-    247,
-    174
+    264,
+    209
    ],
    [
     "YT_CHANNEL",
@@ -2302,17 +2324,17 @@
    ],
    [
     "YT_SEARCH",
-    525,
-    228
+    543,
+    233
    ],
    [
     "RELATED_VIDEO",
-    300,
-    3853
+    310,
+    3995
    ],
    [
     "YT_OTHER_PAGE",
-    136,
+    137,
     89
    ],
    [
@@ -2332,8 +2354,8 @@
    ],
    [
     "SHORTS",
-    19344,
-    4387
+    19505,
+    4408
    ],
    [
     "HASHTAGS",
@@ -2354,161 +2376,129 @@
   "reach_14d": {
    "reports": 14,
    "by_video": {
-    "0c8WvCxQWHY": {
-     "impressions": 4,
-     "ctr": 0.25
-    },
     "0xmoyQ9hZsc": {
-     "impressions": 25,
+     "impressions": 23,
      "ctr": 0.0
     },
     "1KUANk1uGtU": {
-     "impressions": 598,
-     "ctr": 0.0334
+     "impressions": 546,
+     "ctr": 0.0348
     },
-    "4X1O7pEr_FQ": {
-     "impressions": 40,
-     "ctr": 0.025
-    },
-    "C8TXhVDX4TU": {
-     "impressions": 100,
-     "ctr": 0.03
-    },
-    "G03Sxe_dD9k": {
-     "impressions": 50,
-     "ctr": 0.0
-    },
-    "GBtH7GfGO3o": {
+    "50XkGgJ5nNQ": {
      "impressions": 14,
      "ctr": 0.0
     },
+    "C8TXhVDX4TU": {
+     "impressions": 89,
+     "ctr": 0.0449
+    },
+    "G03Sxe_dD9k": {
+     "impressions": 42,
+     "ctr": 0.0
+    },
+    "GBtH7GfGO3o": {
+     "impressions": 9,
+     "ctr": 0.0
+    },
+    "HSrgGisF3Kw": {
+     "impressions": 13,
+     "ctr": 0.0
+    },
     "Hlr80lyDlwA": {
-     "impressions": 450,
-     "ctr": 0.06
+     "impressions": 451,
+     "ctr": 0.0754
     },
     "J_uFe3-xCVQ": {
-     "impressions": 38,
+     "impressions": 32,
      "ctr": 0.0
     },
     "LfoM0KAi8Yo": {
      "impressions": 36,
-     "ctr": 0.0278
-    },
-    "McdCi05pBzg": {
-     "impressions": 2,
-     "ctr": 0.0
-    },
-    "OaGTyy0wnak": {
-     "impressions": 31,
-     "ctr": 0.0
-    },
-    "P99Gu3GCZVw": {
-     "impressions": 55,
-     "ctr": 0.0
-    },
-    "QICPYzghiNc": {
-     "impressions": 2,
-     "ctr": 0.0
-    },
-    "TPB5_pBj50U": {
-     "impressions": 24,
-     "ctr": 0.0
-    },
-    "V1kQP7DZLs8": {
-     "impressions": 78,
-     "ctr": 0.0
-    },
-    "VrWOyOk0urw": {
-     "impressions": 1,
-     "ctr": 0.0
-    },
-    "YTQT_qQYGSQ": {
-     "impressions": 28,
-     "ctr": 0.0357
-    },
-    "aNnsMZQJ3p8": {
-     "impressions": 58,
-     "ctr": 0.0
-    },
-    "cpWUzLRok5I": {
-     "impressions": 176,
-     "ctr": 0.0
-    },
-    "jbZbPS173wc": {
-     "impressions": 45,
-     "ctr": 0.0222
-    },
-    "jfFx5yB_qFA": {
-     "impressions": 12,
-     "ctr": 0.1667
-    },
-    "l3Wsfo7k-Lo": {
-     "impressions": 40,
-     "ctr": 0.0
-    },
-    "nEf7KCM5Ors": {
-     "impressions": 835,
-     "ctr": 0.0132
-    },
-    "rxGpPtUx0h4": {
-     "impressions": 29,
-     "ctr": 0.0
-    },
-    "tLN9SN6m6rs": {
-     "impressions": 70,
-     "ctr": 0.0
-    },
-    "tb-0953M_T8": {
-     "impressions": 5,
-     "ctr": 0.0
-    },
-    "uTzcrqnoa4I": {
-     "impressions": 2,
-     "ctr": 0.0
-    },
-    "vfEdsxIDZZ0": {
-     "impressions": 24,
-     "ctr": 0.0
-    },
-    "wBQ0FKBps08": {
-     "impressions": 334,
-     "ctr": 0.018
-    },
-    "x1PAl5B-IeI": {
-     "impressions": 1,
-     "ctr": 0.0
-    },
-    "zscU0YPpl_Y": {
-     "impressions": 29,
-     "ctr": 0.0
-    },
-    "50XkGgJ5nNQ": {
-     "impressions": 15,
-     "ctr": 0.0
-    },
-    "HSrgGisF3Kw": {
-     "impressions": 14,
      "ctr": 0.0
     },
     "NtLVgTN1dKU": {
-     "impressions": 123,
+     "impressions": 134,
+     "ctr": 0.0
+    },
+    "OaGTyy0wnak": {
+     "impressions": 23,
+     "ctr": 0.0
+    },
+    "P99Gu3GCZVw": {
+     "impressions": 24,
      "ctr": 0.0
     },
     "T5BjlD54g9Y": {
-     "impressions": 20,
+     "impressions": 15,
+     "ctr": 0.0
+    },
+    "TPB5_pBj50U": {
+     "impressions": 7,
      "ctr": 0.0
     },
     "U2fo4PZtsoE": {
-     "impressions": 83,
+     "impressions": 74,
+     "ctr": 0.0
+    },
+    "V1kQP7DZLs8": {
+     "impressions": 66,
+     "ctr": 0.0
+    },
+    "YTQT_qQYGSQ": {
+     "impressions": 26,
+     "ctr": 0.0
+    },
+    "aNnsMZQJ3p8": {
+     "impressions": 63,
      "ctr": 0.0
     },
     "bWSnXlwtW04": {
-     "impressions": 39,
-     "ctr": 0.0769
+     "impressions": 38,
+     "ctr": 0.0789
+    },
+    "cpWUzLRok5I": {
+     "impressions": 142,
+     "ctr": 0.0
+    },
+    "jbZbPS173wc": {
+     "impressions": 32,
+     "ctr": 0.0
+    },
+    "jfFx5yB_qFA": {
+     "impressions": 6,
+     "ctr": 0.3333
+    },
+    "l3Wsfo7k-Lo": {
+     "impressions": 37,
+     "ctr": 0.0
+    },
+    "nEf7KCM5Ors": {
+     "impressions": 707,
+     "ctr": 0.0127
+    },
+    "rxGpPtUx0h4": {
+     "impressions": 25,
+     "ctr": 0.0
+    },
+    "tLN9SN6m6rs": {
+     "impressions": 48,
+     "ctr": 0.0
+    },
+    "wBQ0FKBps08": {
+     "impressions": 275,
+     "ctr": 0.0218
+    },
+    "zscU0YPpl_Y": {
+     "impressions": 30,
+     "ctr": 0.0
     },
     "30zzYRt_Mgk": {
-     "impressions": 1002,
-     "ctr": 0.025
+     "impressions": 1016,
+     "ctr": 0.0266
+    },
+    "4X1O7pEr_FQ": {
+     "impressions": 54,
+     "ctr": 0.0185
     },
     "6sIg9L_rgX4": {
      "impressions": 10,
@@ -2519,8 +2509,8 @@
      "ctr": 0.0
     },
     "BuIp2REquPw": {
-     "impressions": 288,
-     "ctr": 0.0139
+     "impressions": 305,
+     "ctr": 0.0164
     },
     "RWwPTGQF82o": {
      "impressions": 13,
@@ -2538,28 +2528,36 @@
      "impressions": 4,
      "ctr": 0.0
     },
+    "tb-0953M_T8": {
+     "impressions": 2,
+     "ctr": 0.0
+    },
     "ugASzW14E9s": {
-     "impressions": 5634,
-     "ctr": 0.0156
+     "impressions": 5734,
+     "ctr": 0.016
+    },
+    "vfEdsxIDZZ0": {
+     "impressions": 22,
+     "ctr": 0.0
     },
     "-vkXqMrSljM": {
-     "impressions": 6,
-     "ctr": 0.0
-    },
-    "GRAWb3Xymmw": {
-     "impressions": 31,
-     "ctr": 0.0
-    },
-    "SSC66rbZrHo": {
-     "impressions": 6,
-     "ctr": 0.0
-    },
-    "NNK2KmB2RIg": {
      "impressions": 9,
      "ctr": 0.0
     },
+    "GRAWb3Xymmw": {
+     "impressions": 33,
+     "ctr": 0.0
+    },
+    "SSC66rbZrHo": {
+     "impressions": 7,
+     "ctr": 0.0
+    },
+    "NNK2KmB2RIg": {
+     "impressions": 14,
+     "ctr": 0.0
+    },
     "SQcoms6EFOU": {
-     "impressions": 22,
+     "impressions": 29,
      "ctr": 0.0
     },
     "naMTvf4CXt0": {
@@ -2567,7 +2565,11 @@
      "ctr": 0.0
     },
     "G3-diOgRqZ4": {
-     "impressions": 45,
+     "impressions": 54,
+     "ctr": 0.0
+    },
+    "QICPYzghiNc": {
+     "impressions": 1,
      "ctr": 0.0
     },
     "UIScDxTtq3k": {
@@ -2583,27 +2585,39 @@
      "ctr": 0.0
     },
     "PeSqdBWNoz8": {
-     "impressions": 15,
+     "impressions": 26,
      "ctr": 0.0
     },
     "w7bg-vJ-qoc": {
-     "impressions": 9,
+     "impressions": 10,
      "ctr": 0.0
     },
     "0fT1Q3iBt-M": {
-     "impressions": 14,
+     "impressions": 47,
      "ctr": 0.0
     },
     "AzJRwVa9nt8": {
-     "impressions": 1,
+     "impressions": 3,
      "ctr": 0.0
     },
     "IgQF68CMycI": {
+     "impressions": 4,
+     "ctr": 0.0
+    },
+    "McdCi05pBzg": {
      "impressions": 2,
      "ctr": 0.0
     },
-    "5EbwZdHC9wg": {
+    "uTzcrqnoa4I": {
      "impressions": 2,
+     "ctr": 0.0
+    },
+    "0c8WvCxQWHY": {
+     "impressions": 1,
+     "ctr": 0.0
+    },
+    "5EbwZdHC9wg": {
+     "impressions": 9,
      "ctr": 0.0
     },
     "FtSXblbpc3U": {
@@ -2611,11 +2625,15 @@
      "ctr": 0.0
     },
     "XYvuD5a9tU8": {
-     "impressions": 4,
-     "ctr": 0.0
+     "impressions": 9,
+     "ctr": 0.2222
     },
     "bJgBuP716E8": {
      "impressions": 1,
+     "ctr": 0.0
+    },
+    "Y3ztJLv8Igg": {
+     "impressions": 22,
      "ctr": 0.0
     }
    }
@@ -2625,22 +2643,48 @@
   "profile": {
    "username": "alphadog.studio",
    "followers_count": 165,
-   "media_count": 107,
+   "media_count": 109,
    "id": "28926959546914399"
   },
   "media": [
+   {
+    "id": "18118270676272754",
+    "at": "2026-11-29T20:07:40+0000",
+    "caption": "Zion National Park history: From 14 sheep to more than 500\n\nFourteen desert bigh",
+    "likes": 0,
+    "comments": 1,
+    "views": 123,
+    "reach": 92,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1,
+    "ig_reels_avg_watch_time": 7106
+   },
+   {
+    "id": "18403483507206163",
+    "at": "2026-11-29T01:09:26+0000",
+    "caption": "Zion National Park history: Zion's bighorn vanished. Then 14 came back.\n\nDesert ",
+    "likes": 2,
+    "comments": 1,
+    "views": 163,
+    "reach": 146,
+    "saved": 2,
+    "shares": 0,
+    "total_interactions": 6,
+    "ig_reels_avg_watch_time": 5694
+   },
    {
     "id": "17908670577356769",
     "at": "2026-11-28T20:10:01+0000",
     "caption": "Zion National Park history: The switchbacks Zion's CCC crews built\n\nBelow the Zi",
     "likes": 1,
     "comments": 1,
-    "views": 113,
-    "reach": 81,
+    "views": 128,
+    "reach": 116,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 3665
+    "ig_reels_avg_watch_time": 3764
    },
    {
     "id": "18167243473498367",
@@ -2648,12 +2692,12 @@
     "caption": "Zion National Park history: $30 a month, and $25 went home\n\nThirty dollars a mon",
     "likes": 3,
     "comments": 1,
-    "views": 154,
-    "reach": 150,
+    "views": 157,
+    "reach": 153,
     "saved": 0,
     "shares": 0,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 4731
+    "ig_reels_avg_watch_time": 4655
    },
    {
     "id": "17911330281580160",
@@ -2661,12 +2705,12 @@
     "caption": "Zion National Park history: Reveille at six: a day in a CCC camp\n\nReveille at si",
     "likes": 2,
     "comments": 1,
-    "views": 125,
-    "reach": 113,
+    "views": 127,
+    "reach": 116,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 5919
+    "ig_reels_avg_watch_time": 5756
    },
    {
     "id": "17921970264542712",
@@ -2679,7 +2723,7 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 6509
+    "ig_reels_avg_watch_time": 6467
    },
    {
     "id": "18105024557067323",
@@ -2687,8 +2731,8 @@
     "caption": "Zion National Park history: The road to Bryce: 149 miles around\n\nZion Canyon is ",
     "likes": 1,
     "comments": 1,
-    "views": 145,
-    "reach": 131,
+    "views": 146,
+    "reach": 132,
     "saved": 1,
     "shares": 0,
     "total_interactions": 3,
@@ -2700,12 +2744,12 @@
     "caption": "Zion National Park history: Taller than 11 ft 4 in? This tunnel says no.\n\nZion's",
     "likes": 3,
     "comments": 1,
-    "views": 241,
-    "reach": 214,
+    "views": 242,
+    "reach": 215,
     "saved": 2,
     "shares": 0,
     "total_interactions": 7,
-    "ig_reels_avg_watch_time": 8368
+    "ig_reels_avg_watch_time": 8339
    },
    {
     "id": "18084272645361052",
@@ -2713,12 +2757,12 @@
     "caption": "Zion National Park history: 1904: nobody believed this painting was real\n\nIn the",
     "likes": 4,
     "comments": 1,
-    "views": 188,
-    "reach": 162,
+    "views": 190,
+    "reach": 164,
     "saved": 1,
     "shares": 0,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 9245
+    "ig_reels_avg_watch_time": 9399
    },
    {
     "id": "17920021770516608",
@@ -2817,12 +2861,12 @@
     "caption": "A lake that lasted seven hundred years, then filled itself in. When a mountainsi",
     "likes": 18,
     "comments": 1,
-    "views": 1896,
-    "reach": 1725,
+    "views": 1897,
+    "reach": 1726,
     "saved": 2,
     "shares": 1,
     "total_interactions": 25,
-    "ig_reels_avg_watch_time": 14783
+    "ig_reels_avg_watch_time": 14790
    },
    {
     "id": "17995762931901279",
@@ -2960,12 +3004,12 @@
     "caption": "In 2021 park crews hauled almost five tons of human waste off the toilets at Sco",
     "likes": 10,
     "comments": 1,
-    "views": 1969,
+    "views": 1971,
     "reach": 1709,
     "saved": 2,
     "shares": 1,
     "total_interactions": 14,
-    "ig_reels_avg_watch_time": 14483
+    "ig_reels_avg_watch_time": 14491
    },
    {
     "id": "17957673990290808",
@@ -2986,12 +3030,12 @@
     "caption": "At least seventeen people have died at Angels Landing in Zion. The last half mil",
     "likes": 31,
     "comments": 1,
-    "views": 2108,
-    "reach": 1890,
+    "views": 2109,
+    "reach": 1892,
     "saved": 7,
     "shares": 3,
     "total_interactions": 45,
-    "ig_reels_avg_watch_time": 12286
+    "ig_reels_avg_watch_time": 12281
    },
    {
     "id": "18093897830223298",
@@ -3252,32 +3296,6 @@
     "shares": 0,
     "total_interactions": 4,
     "ig_reels_avg_watch_time": 16186
-   },
-   {
-    "id": "18108217883204428",
-    "at": "2026-11-04T20:09:16+0000",
-    "caption": "About August 23, 1877, the Nez Perce entered Yellowstone near today's West Entra",
-    "likes": 9,
-    "comments": 1,
-    "views": 206,
-    "reach": 165,
-    "saved": 3,
-    "shares": 0,
-    "total_interactions": 13,
-    "ig_reels_avg_watch_time": 15320
-   },
-   {
-    "id": "18469227676137160",
-    "at": "2026-11-04T01:09:19+0000",
-    "caption": "In 1863 the United States cut the Nez Perce reservation by about ninety percent.",
-    "likes": 6,
-    "comments": 1,
-    "views": 137,
-    "reach": 117,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 7,
-    "ig_reels_avg_watch_time": 13030
    }
   ]
  },
@@ -3288,6 +3306,22 @@
    "id": "103210859154410"
   },
   "posts": [
+   {
+    "id": "103210859154410_1134127476052911",
+    "at": "2026-11-29T20:08:17+0000",
+    "text": "Zion National Park history: From 14 sheep to more than 500\n\nFourteen desert bigh",
+    "reactions": 0,
+    "comments": 1,
+    "shares": 0
+   },
+   {
+    "id": "103210859154410_1133245466141112",
+    "at": "2026-11-29T01:10:02+0000",
+    "text": "Zion National Park history: Zion's bighorn vanished. Then 14 came back.\n\nDesert ",
+    "reactions": 0,
+    "comments": 1,
+    "shares": 0
+   },
    {
     "id": "103210859154410_1133066122825713",
     "at": "2026-11-28T20:10:40+0000",
@@ -3671,25 +3705,27 @@
     "reactions": 0,
     "comments": 1,
     "shares": 0
-   },
-   {
-    "id": "103210859154410_1108105051988487",
-    "at": "2026-11-04T20:09:58+0000",
-    "text": "About August 23, 1877, the Nez Perce entered Yellowstone near today's West Entra",
-    "reactions": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   {
-    "id": "103210859154410_1107243035408022",
-    "at": "2026-11-04T01:10:02+0000",
-    "text": "In 1863 the United States cut the Nez Perce reservation by about ninety percent.",
-    "reactions": 0,
-    "comments": 1,
-    "shares": 0
    }
   ],
   "reels": [
+   {
+    "id": "1861454628206680",
+    "at": "2026-11-29T20:07:51+0000",
+    "text": "Zion National Park history: From 14 sheep to more than 500\n\nFourteen desert bigh",
+    "fb_reels_total_plays": 0,
+    "blue_reels_play_count": 0,
+    "post_video_avg_time_watched": 0,
+    "post_video_followers": 0
+   },
+   {
+    "id": "942352568831981",
+    "at": "2026-11-29T01:09:36+0000",
+    "text": "Zion National Park history: Zion's bighorn vanished. Then 14 came back.\n\nDesert ",
+    "fb_reels_total_plays": 0,
+    "blue_reels_play_count": 0,
+    "post_video_avg_time_watched": 0,
+    "post_video_followers": 0
+   },
    {
     "id": "29161763143446528",
     "at": "2026-11-28T20:10:11+0000",
@@ -4121,24 +4157,6 @@
     "blue_reels_play_count": 0,
     "post_video_avg_time_watched": 0,
     "post_video_followers": 0
-   },
-   {
-    "id": "1444981917119156",
-    "at": "2026-11-04T20:09:24+0000",
-    "text": "About August 23, 1877, the Nez Perce entered Yellowstone near today's West Entra",
-    "fb_reels_total_plays": 1,
-    "blue_reels_play_count": 1,
-    "post_video_avg_time_watched": 6530,
-    "post_video_followers": 0
-   },
-   {
-    "id": "1025222937270764",
-    "at": "2026-11-04T01:09:28+0000",
-    "text": "In 1863 the United States cut the Nez Perce reservation by about ninety percent.",
-    "fb_reels_total_plays": 2,
-    "blue_reels_play_count": 2,
-    "post_video_avg_time_watched": 2564,
-    "post_video_followers": 0
    }
   ]
  },
@@ -4146,12 +4164,32 @@
   "handle": "alphadogstudio",
   "videos": [
    {
+    "id": "7713453782826355982",
+    "at": "2026-11-29T05:00:32Z",
+    "title": "Zion National Park history: Zion's bighorn vanished. Then 14 came bac...",
+    "duration": 24,
+    "views": 171,
+    "likes": 7,
+    "comments": 0,
+    "shares": 0
+   },
+   {
+    "id": "7713345586228956430",
+    "at": "2026-11-28T22:00:23Z",
+    "title": "Zion National Park history: The switchbacks Zion's CCC crews built. S...",
+    "duration": 25,
+    "views": 224,
+    "likes": 10,
+    "comments": 0,
+    "shares": 0
+   },
+   {
     "id": "7713082865918971150",
     "at": "2026-11-28T05:01:09Z",
     "title": "Zion National Park history: $30 a month, and $25 went home. Save this...",
     "duration": 26,
-    "views": 190,
-    "likes": 7,
+    "views": 219,
+    "likes": 10,
     "comments": 0,
     "shares": 0
    },
@@ -4160,8 +4198,8 @@
     "at": "2026-11-27T22:01:52Z",
     "title": "Zion National Park history: Reveille at six: a day in a CCC camp. Sav...",
     "duration": 26,
-    "views": 195,
-    "likes": 8,
+    "views": 217,
+    "likes": 10,
     "comments": 0,
     "shares": 1
    },
@@ -4170,7 +4208,7 @@
     "at": "2026-11-27T03:01:18Z",
     "title": "Zion National Park history: July 4, 1930: a governor, a prayer and li...",
     "duration": 26,
-    "views": 216,
+    "views": 218,
     "likes": 6,
     "comments": 0,
     "shares": 0
@@ -4180,7 +4218,7 @@
     "at": "2026-11-27T00:02:47Z",
     "title": "Zion Canyon is a box canyon: the road went in and came out the same w...",
     "duration": 24,
-    "views": 260,
+    "views": 286,
     "likes": 8,
     "comments": 0,
     "shares": 0
@@ -4190,7 +4228,7 @@
     "at": "2026-11-26T03:00:15Z",
     "title": "Zion National Park history: Taller than 11 ft 4 in? This tunnel says ...",
     "duration": 25,
-    "views": 190,
+    "views": 191,
     "likes": 6,
     "comments": 0,
     "shares": 0
@@ -4200,7 +4238,7 @@
     "at": "2026-11-26T00:03:30Z",
     "title": "Zion National Park history: 1904: nobody believed this painting was r...",
     "duration": 39,
-    "views": 179,
+    "views": 181,
     "likes": 6,
     "comments": 0,
     "shares": 0
@@ -4210,7 +4248,7 @@
     "at": "2026-11-25T03:01:21Z",
     "title": "Zion National Park history: 8 ranchers. 1 petition. A national monume...",
     "duration": 47,
-    "views": 471,
+    "views": 478,
     "likes": 22,
     "comments": 1,
     "shares": 4
@@ -4280,8 +4318,8 @@
     "at": "2026-11-21T03:01:30Z",
     "title": "A lake that lasted seven hundred years, then filled itself in. When a...",
     "duration": 33,
-    "views": 737,
-    "likes": 8,
+    "views": 740,
+    "likes": 9,
     "comments": 0,
     "shares": 0
    },
@@ -4310,7 +4348,7 @@
     "at": "2026-11-20T00:04:06Z",
     "title": "A hundred and eight days. On January twenty-sixth, nineteen sixty-six...",
     "duration": 25,
-    "views": 115,
+    "views": 116,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -4330,7 +4368,7 @@
     "at": "2026-11-19T00:04:24Z",
     "title": "Two hundred and sixty-five thousand board feet of lumber, down a wire...",
     "duration": 23,
-    "views": 175,
+    "views": 176,
     "likes": 2,
     "comments": 0,
     "shares": 0
@@ -4410,8 +4448,8 @@
     "at": "2026-11-14T03:01:22Z",
     "title": "At least seventeen people have died at Angels Landing in Zion. The la...",
     "duration": 32,
-    "views": 431,
-    "likes": 6,
+    "views": 438,
+    "likes": 7,
     "comments": 0,
     "shares": 0
    },
@@ -4420,7 +4458,7 @@
     "at": "2026-11-14T00:02:44Z",
     "title": "On July 4, 2020, a dog died about an hour after playing in the Virgin...",
     "duration": 22,
-    "views": 115,
+    "views": 116,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -4430,7 +4468,7 @@
     "at": "2026-11-13T03:00:50Z",
     "title": "July 1993: three leaders and five teenage boys tried to descend Kolob...",
     "duration": 34,
-    "views": 108,
+    "views": 109,
     "likes": 2,
     "comments": 0,
     "shares": 0
@@ -4470,7 +4508,7 @@
     "at": "2026-11-12T00:04:12Z",
     "title": "On September 14, 2015, a storm over Zion National Park sent a flash f...",
     "duration": 23,
-    "views": 119,
+    "views": 121,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -4520,8 +4558,8 @@
     "at": "2026-11-09T03:01:03Z",
     "title": "The whole Nez Perce caravan crossed the Yellowstone River near Mud Vo...",
     "duration": 53,
-    "views": 151,
-    "likes": 3,
+    "views": 153,
+    "likes": 4,
     "comments": 1,
     "shares": 0
    },
@@ -4610,7 +4648,7 @@
     "at": "2026-11-04T18:05:56Z",
     "title": "About August 23, 1877, the Nez Perce entered Yellowstone near today's...",
     "duration": 45,
-    "views": 176,
+    "views": 177,
     "likes": 5,
     "comments": 0,
     "shares": 0
@@ -4620,7 +4658,7 @@
     "at": "2026-11-04T01:01:39Z",
     "title": "In 1863 the United States cut the Nez Perce reservation by about nine...",
     "duration": 44,
-    "views": 161,
+    "views": 164,
     "likes": 11,
     "comments": 0,
     "shares": 0
@@ -4724,28 +4762,8 @@
     "likes": 5,
     "comments": 0,
     "shares": 0
-   },
-   {
-    "id": "7702630581263240461",
-    "at": "2026-10-31T01:00:52Z",
-    "title": "A bacterium from a Yellowstone hot spring gave science the enzyme beh...",
-    "duration": 49,
-    "views": 73,
-    "likes": 0,
-    "comments": 0,
-    "shares": 0
-   },
-   {
-    "id": "7702591882076966158",
-    "at": "2026-10-30T22:30:36Z",
-    "title": "August 17, 1959. A magnitude 7.3 earthquake strikes just west of Yell...",
-    "duration": 53,
-    "views": 173,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0
    }
   ],
-  "listed": 82
+  "listed": 84
  }
 }
