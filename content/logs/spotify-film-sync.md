@@ -80,3 +80,15 @@
 - Tooling note: the bridge can read the footage branch only through the GitHub MCP tool (ref=refs/heads/footage). The repo bridge refused COMPASS.md rewrites in earlier runs, so this run updated it through a shallow git clone.
 - COMPASS I30: updated in this run (11-27).
 - Commit attribution: Co-Authored-By Claude Haiku 5.5 (per the session attribution reminder).
+
+## 2026-11-29
+- Checked: full films public on YouTube vs. Spotify. Yellowstone film nEf7KCM5Ors: on EN and ES since 11-17 (done). Zion film ugASzW14E9s: on EN since 11-21 (run 44937536102); ES still missing. Chiricahua LfoM0KAi8Yo (public since 2026-10-26): ES audio only, EN status unconfirmed, no video release folder. No new full film is public that is missing from Spotify.
+- Footage branch: yellowstone-release/zionfilm (GitHub API listing on ref footage, 2026-11-29): still NO film_es.m4a (files: chapters.txt, desc_long.txt, film_cuts.json, meta_0_long.json, thumb.jpg, zion_film.en/es/pt.srt, zion_film_final.mp4.part00-part13, .sha256). No zion-release/ or chiricahua-release/ folder.
+- Spotify duplicate check: not re-run, because nothing is being posted. Last check: spotify-stats 46051827219 (2026-11-27, success).
+- Posted: nothing. spotify-upload was not dispatched for EN or ES.
+- Run ids: none for posting. Read-only checks only. Recent Actions runs on main are all success (latest: social-post 46258220075 on 11-29 11:38Z, yt-link 46262731836 on 11-29 12:31Z).
+- Blockers:
+  1. ZION ES: OVERDUE, more than 3 days past the 2026-11-19 YouTube due date (public 2026-11-21). film_es.m4a is still missing from yellowstone-release/zionfilm. Needed: film_es.m4a in that folder, then the Spanish title/desc files, then spotify-upload lang=es (base=yellowstone-release, film=zionfilm, mode=publish). Owner notified by push.
+  2. CHIRICAHUA: no video release assets on the footage branch; EN Spotify status unconfirmed; ES audio only. Owner decision needed.
+- COMPASS I30/I32: not rewritten in this run. The bridge repo-read path timed out for a clone, and COMPASS.md is too large to rewrite safely through the bridge tool. The owner or next run should set I30 and I32 Last check to 11-29 and keep the ES blocker.
+- Commit attribution: Co-Authored-By Claude Sonnet 5.5 (per the scheduled prompt).
