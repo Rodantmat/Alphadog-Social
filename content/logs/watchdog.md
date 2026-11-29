@@ -15,3 +15,11 @@
 - yt-link: latest 46208222921 success (2026-11-29 00:49Z). This run is not the 18:35 PT backup slot, so no backup dispatch.
 - ALERT, self-inflicted: during this run the watchdog accidentally overwrote this file with placeholder text via social_put_file (commit e013bb6). The 63 prior entries are NOT in this file any more. They are intact in git at commit 59bbf07 (content/logs/watchdog.md, 52771 bytes). Restore: `git show 59bbf07:content/logs/watchdog.md`, then re-add the entries from there, keeping this one on top.
 - Run ids: social-post 46209555626; yt-link 46208222921; no dispatches made.
+
+## 2026-11-29 19:40 UTC OK
+- Posts: 0 missed. social_queue.json: 246 items checked, none past-due without done/hold. tiktok_backlog.json: every past-due item has "scheduled". Nothing triggered.
+- social-post: latest runs 46298982629 (19:06Z) and 46258220075 (11:38Z), both success. The 20-run listing shows no others; no failures.
+- YouTube: 9 pending comment files, earliest "after" 2026-11-29T20:06Z (still in the future). yt-followup not triggered.
+- yt-link: latest 46262731836 (2026-11-29 12:31Z) success, within 12 h. Not the 02:35Z backup slot, so no dispatch.
+- Log note: the 63 entries lost in the earlier overwrite (commit e013bb6) are still not restored here. Recovery source is commit 59bbf07. This run did not touch them.
+- Run ids: social-post 46298982629, 46258220075; yt-link 46262731836; no dispatches.
