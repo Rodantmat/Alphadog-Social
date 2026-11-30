@@ -56,3 +56,11 @@
 - yt-link: latest run 46438106586 (2026-11-30 14:21Z) conclusion failure in the "Link" step. Log: "status: login" (YouTube Studio session rejected; rolling copy from 2026-11-29 23:11 UTC). Session needs manual re-login to refresh YT_STUDIO_SESSION. No yt-link success in the last 12 h (last success 46320607993, 2026-11-29 22:57Z). Current time 19:36Z, not the 02:35Z backup slot, so no dispatch.
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Commit 59bbf07 is not in the local checkout, so this run could not restore them.
 - Run ids: social-post 46491471570, 46415213056, 46338850999, 46338755104; yt-link 46438106586 (failure); no dispatches.
+
+## 2026-11-30 20:32 UTC ALERT
+- Posts: 0 missed. social_queue.json: 246 items checked; every past-due item has a done record or hold. Nothing to post, nothing triggered. tiktok_backlog.json: every past-due item has "scheduled".
+- social-post: latest 3 runs 46502390485 (20:05Z), 46491471570 (19:05Z), 46415213056 (12:05Z) all success. No failures in the window.
+- YouTube: 7 pending comment files; earliest "after" 2026-11-30T20:06Z, under 30 min past. yt-followup not triggered this run.
+- yt-link: 46438106586 (2026-11-30 14:21Z) still the latest failure, in the "Link" step: "status: login" (YouTube Studio session rejected). Needs a manual re-login to refresh YT_STUDIO_SESSION. No yt-link success in the last 12 h (last success 46320607993, 2026-11-29 22:57Z). Current time is not the 02:35Z backup slot, so no dispatch.
+- Log note: the 63 entries lost in commit e013bb6 are still not restored. Commit 59bbf07 is not in the local checkout, so this run could not restore them.
+- Run ids: social-post 46502390485, 46491471570, 46415213056; yt-link 46438106586 (failure); no dispatches.
