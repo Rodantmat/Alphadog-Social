@@ -532,3 +532,11 @@
 - No DUPLICATE BLOCKED lines; no errors.
 - Next due: z5s2 ig/fb reels 2026-11-30 20:00Z (12:05 PT).
 - Run ids used: 46338755104, 46338850999.
+
+## 2026-11-30 20:12 UTC OK
+- Slot: 12:05 PT Reels (Mon Nov 30). Run 46502390485 (social-post, success; dispatched 20:05:54Z, triggered with no inputs).
+- Posted z5s2_ig https://www.instagram.com/reel/DgYOxpatCSH/ (IG media_id 18115496840087028) and z5s2_fb https://www.facebook.com/reel/1827069025222545/ (FB post_id 1135157392616586). No retries needed.
+- TikTok backlog -> Buffer: "nothing to feed" (no unscheduled items due within 4 days).
+- Queue check: 246 items; z5s2 ig/fb were the only past-due items without done/hold; both now done. z5s3 (2026-12-01 01:00Z) onward not yet due.
+- Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback step succeeded. No DUPLICATE BLOCKED lines.
+- Run ids used: 46502390485.
