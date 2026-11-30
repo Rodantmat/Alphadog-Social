@@ -39,3 +39,12 @@
 - yt-link: latest 46320607993 (2026-11-29 22:57Z) success, within 12 h. Current time is about 01:35Z (17:35 PT), not the 02:35Z backup slot, so no dispatch.
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Commit 59bbf07 is not in the local checkout, so this run could not restore them.
 - Run ids: social-post 46332816192, 46304562501, 46304378395; yt-link 46320607993; no dispatches.
+
+## 2026-11-30 02:37 UTC ALERT
+- Posts: 0 missed. social_queue.json: 246 items, every past-due item has a done record (posted, with permalink or media/video id). Nothing triggered.
+- tiktok_backlog.json: every past-due item has "scheduled". Nothing triggered.
+- social-post: latest 3 runs 46338850999 (02:06Z), 46338755104 (02:05Z), 46332816192 (01:06Z) all success. 4th-latest 46304562501 (2026-11-29 20:06Z) failure, re-checked this run: failing step "Save post log" (exit 1), error "nothing added to commit but untracked files present (use \"git add\" to track)" (media/ untracked). "Post" step succeeded, so no post was lost.
+- YouTube: 7 pending comment files, earliest "after" 2026-11-30T20:06Z (future). yt-followup not triggered.
+- yt-link: 46335968413 (2026-11-30 01:37Z) failure in the "Link" step. Log: "status: login" (YouTube Studio session rejected; rolling copy from 2026-11-29 23:11 UTC). Needs a manual re-login to refresh YT_STUDIO_SESSION. Latest success 46320607993 (2026-11-29 22:57Z) is within 12 h, so no backup dispatch at the 02:35Z slot.
+- Run ids: social-post 46338850999, 46338755104, 46332816192, 46304562501; yt-link 46335968413 (failure), 46320607993; no dispatches.
+- Log note: the 63 entries lost in commit e013bb6 are still not restored. Commit 59bbf07 is not in the local checkout, so this run could not restore them.
