@@ -92,3 +92,15 @@
   2. CHIRICAHUA: no video release assets on the footage branch; EN Spotify status unconfirmed; ES audio only. Owner decision needed.
 - COMPASS I30/I32: not rewritten in this run. The bridge repo-read path timed out for a clone, and COMPASS.md is too large to rewrite safely through the bridge tool. The owner or next run should set I30 and I32 Last check to 11-29 and keep the ES blocker.
 - Commit attribution: Co-Authored-By Claude Sonnet 5.5 (per the scheduled prompt).
+
+## 2026-11-30
+- Checked: full films public on YouTube (content/metrics/latest.json, 2026-11-29 21:21Z snapshot). Full films: Zion ugASzW14E9s (public 11-21), Yellowstone nEf7KCM5Ors (on EN and ES since 11-17), Chiricahua LfoM0KAi8Yo (public since 10-26). No new full film since the last run; the Shorts and Part episodes are excluded.
+- Footage branch, yellowstone-release/zionfilm (GitHub contents API, ref footage): still NO film_es.m4a (files: chapters.txt, desc_long.txt, film_cuts.json, meta_0_long.json, thumb.jpg, zion_film.en/es/pt.srt, zion_film_final.mp4.part00-part13, .sha256). No zion-release/ or chiricahua-release/ folder.
+- Spotify duplicate check: not re-run, because nothing is being posted (last check spotify-stats 46177598945, 11-28, success).
+- Posted: nothing. EN: Zion film already Published 11-21. ES: blocked, no film_es.m4a, so no Spanish title/desc files were written and spotify-upload was not dispatched.
+- Run ids: none for posting. Read-only checks only.
+- Blockers:
+  1. ZION ES (OVERDUE): public on YouTube 2026-11-21 against a 2026-11-19 due date, so it is more than 3 days overdue (about 11 days now). Needed: film_es.m4a in yellowstone-release/zionfilm; then content/zion/film_title_es.txt and film_desc_es.txt, then spotify-upload lang=es (base=yellowstone-release, film=zionfilm, mode=publish).
+  2. CHIRICAHUA (full film, public since 10-26): ES has audio only, EN unconfirmed, no video release folder on the footage branch. Owner decision needed.
+- COMPASS I30: updated 11-30 (the repo clone works from this session, so the row was edited directly).
+- Commit attribution: Co-Authored-By Claude Haiku 5.5 (per the session attribution reminder).
