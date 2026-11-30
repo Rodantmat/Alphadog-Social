@@ -140,3 +140,10 @@
 - 0 missed posts, no duplicates, 8 pending comments none overdue, no viewer comments (sweeps 12:38Z, 22:16Z OK). Spotify ES for the film still blocked (I32, 9th report).
 - YouTube 29 subs (flat), 21,717 views (+798 in 24 h; +5,725 in 7 d), long-form 81.9 h of 8,000 (+3.1 h; +23.0 h in 7 d). RELATED_VIDEO 310 views/3,995 min (12.9 min/view). Median Short 98; bighorn "vanished, then 14 came back" 957 views in ~22 h (9.8x, animal + number) but its same-topic twin "14 sheep to 500" only 32 at 3 h. IG median 194 (top 2,109, newest Reels 123-163, avg watch 3.8-7.1 s), FB 152 flat, TikTok median 179 (top 8,397). .git 221 MB, tree 228 MB.
 - Details: content/metrics/health_2026-11-29.md. COMPASS NOT rewritten (43 KB); tracker deltas (I02, I05/I29, I11, I18, I20, I24b/I38, I32, I33, I39, new I41) are in the health report.
+
+## 2026-11-30T23:05Z ALERT
+- yt-link is DOWN: Studio session expired ("studio status: login", exit 2) in run 46438106586 (14:21Z) and in my confirming dispatch 46531567311 (22:53Z); 19:37Z cron skipped a 22nd evening. OWNER must re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION; not retried further (I17, I11).
+- Lead time: IG/FB Reels last 12-03 20:00Z (~3.0 d, 6 pending each), TikTok last due 12-03 22:00Z (~3.0 d), Stories 0 pending (21st report). Nothing for the Zion FILM (155 views, 26 % avg view) or after Part 6 (I29/I33, 16th report).
+- No other failed runs, 0 missed posts, no duplicates, 7 pending comments none overdue, no viewer comments. social-post "Save post log" fix verified (I41 DONE). Spotify ES for the film still blocked (I32).
+- YouTube 31 subs (+3 in 7 d), 23,005 views (+1,288 in 24 h; +6,147 in 7 d), long-form 83.0 h (+1.1 h in 24 h; +15.0 h in 7 d) of 8,000. Median Short 98; bighorn 1,055 (10.8x) and its twin "14 sheep to 500" 637 (6.5x); Grafton 306 at 20 h. IG median 194 (newest 145-164, avg watch 5.7-7.9 s), FB 152 flat, TikTok median 188 (top 8,400). .git 221 MB.
+- Details: content/metrics/health_2026-11-30.md. COMPASS NOT rewritten (44 KB); tracker deltas (I02, I11, I17, I20, I24b, I29, I33, I39, I41) are in the health report.
