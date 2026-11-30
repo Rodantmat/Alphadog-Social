@@ -30,3 +30,13 @@
 - Applied: no queue or rule change; COMPASS rows I02, I05, I11, I14, I20, I23, I24b, I29, I33 updated, I34 added.
 - Next scripts: 6-10 Zion FILM Shorts/Reels with digit-first hooks, payoff in 3 s, beat at 12-15 s, end card + film link; one 45-50 s matched test cut.
 - Report: content/metrics/weekly_2026-11-23.md
+
+## 2026-11-30 21:40 UTC WEEKLY (ALERT)
+- ESCALATED: still no Shorts/Reels/Stories for the Zion FILM (155 views, 805 min, 26 % avg view) and nothing queued after ~12-03 (I29/I33, 16th report); Stories queue empty (I24b/I38, 21st report); yt-link cron skip needs owner-side task edit (I11); Zion film ES Spotify audio still missing (I32).
+- YouTube: 31 subs (28 a week ago, +3), 23,005 views (+6,147). Long-form 83.1 h (4,988 min; +15.1 h vs +36.9 h last week) = 2.1 % of 4,000. RELATED_VIDEO 316 views / 4,060 min (12.8 min/view).
+- YT Shorts top: lumber wire 1,152, lake 350 ft 1,145, lake 700 y 1,070; bottom $30 a month 6, 8 ranchers 0, 75 horses 0 (44-48 s). IG top: 5 tons 1,971, lake 1,897, slab 1,547; bottom 265k board feet 131, switchbacks 129, reveille 127. TikTok top: lake 740, 8 ranchers 481, slab 399; bottom 75 horses 8. FB 0-3 plays.
+- Worked: animal/object + number + recent fact still wins; no length effect 24-50 s but 44-48 s Shorts get 0-8 views (keep <= 30 s); IG median avg watch 8.1 s, newest Reels 3.8-7.9 s (new I42).
+- Slots: not enough data (YT 5/8/13, IG 14/14, TikTok 11/11, FB 14/14; need 30). No change applied.
+- Applied: none to queue/rules. COMPASS.md NOT rewritten (43 KB; direct gh write refused); tracker deltas and new I42 are listed in the weekly report for the next run to merge.
+- Next scripts: 6-10 film Shorts/Reels + 7 Stories, digit-first hook, payoff in 3 s, <= 30 s, no same-topic pair within a day, drop the "Zion National Park history:" caption prefix.
+- Report: content/metrics/weekly_2026-11-30.md
