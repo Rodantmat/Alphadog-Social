@@ -188,3 +188,12 @@
 - UD 11-28: P5 (shadow) 3 slips, 2.5u, -2.5u; H live 3 slips, -3u; T 1 slip +2.93u; C 1 slip -1u; P4 3 slips +1.94u. Season (profit col, stake>0): P5 124 slips, 117u, +20.47u (+17.5%); T 70 slips +21.2u; C 41 slips +13.12u; H 40 slips +34.7u; P4 124 slips +11.3u.
 - Strategies: no state/cap changes vs latest live_state_history.
 - Edge monitors: PP z 2.83 (look 30, UNDECIDED), UD z 1.95 (look 30, UNDECIDED), no ALARM.
+
+## 2026-11-30 13:57 UTC ACTION
+- Market term: review revert (carried). audit_market_coverage not run: github_trigger_workflow 403 (token lacks actions:write), 12th day running. Last verdict 11-18 NOT READY, 28 dates. Slate date 40 of the season. 11-29 window rungs 2,162, avg 2.44 books (non-zero).
+- Strategies: CHANGE vs 11-29 entry (yellow caps): A_core_3power, A_regular_5power, A_wrebounds_4flex, A_wsteals_5flex now RED, live_cap 0 (H7 red, RED_STICKY 1, CLEAN 0; updated 11-30 11:40 UTC). live_state_history latest date is 11-29 and already holds the same red rows, so no earlier-slate diff available. C_wstocks_4flex paper cap 2 (CLEAN 27, 3 slips, -3u). B_demon_3flex/5flex red (REQUAL HOLD 11-09). _ROTATION rotation cap 1 (steals cool ewma 0.369, turnovers ok 0.685). H_* active cap 1 (NP101/102/103 rows updated 11-29 20:13 UTC).
+- Pipelines: P2A 11-30 success (03:31-03:42 PT); P2A/P2B/P3 11-29 all success (P3 claimed 12:01 PT, finished 12:24 PT, Afternoon Light, all steps success, no soft-step failures). Scheduler tick 9s old. Outside the pipeline: NBA Underdog Login (one-time token) failed 11-29 20:29 PT (run 46353552665); NBA Friend Page Run failed 11-29 14:06 PT and NBA Honest Referee failed 11-29 12:52 PT (later runs success/none).
+- PP 11-29 (PLAY): 9 slips (graded + graded_void), 9u staked, 2u returned, net -7u, ROI -77.8%. Season: 179 slips, 179u, 198.7u, +19.7u, ROI +11.0% (38 days).
+- UD P5 (shadow) 11-29: 3 slips, 3u, 0 returned, -3u, ROI -100%. Season P5 (stake>0, profit col): 127 slips, 120u, +17.47u, ROI +14.6% (39 days).
+- Edge monitors: PP z 3.70 (39 slates, look 0, RUNNING information only), UD z 1.49 (39 slates, RUNNING), no ALARM. Latest look-30 rows (11-20) UNDECIDED.
+- Boards 11-30 (7 games): 0 rows for every app and sportsbook at 05:52 PT - empty-board flag; same early-morning pattern as prior days (11-29 filled later: PP 33,602, UD 21,107, Sleeper 14,956, Betr 6,768, Fliff 8,652, 10 sportsbooks). P2B ~08:06 PT.
