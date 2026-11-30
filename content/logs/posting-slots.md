@@ -523,3 +523,12 @@
 - No DUPLICATE BLOCKED lines. Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback step succeeded (same as prior runs).
 - Next due: z5s2 ig/fb reels 2026-11-30 20:00Z (12:05 PT).
 - Run ids used: 46332816192.
+
+## 2026-11-30 02:08 UTC OK
+- Slot: 18:05 PT Stories (Sun Nov 29). Run 46338755104 (social-post, success; created 02:05:57Z, triggered once with no inputs). "Anything due?" = no; Post step skipped.
+- Nothing posted: no queue item due this slot. Queue: 246 items; 0 past-due without done/hold (z6t1 ig/fb already done); no retries needed.
+- TikTok backlog -> Buffer: step succeeded; nothing reported as scheduled.
+- Anomaly, no post impact: a second social-post run 46338850999 (created 02:06:54Z, success, Post skipped) appeared although only one dispatch was sent by this task; source not identified.
+- No DUPLICATE BLOCKED lines; no errors.
+- Next due: z5s2 ig/fb reels 2026-11-30 20:00Z (12:05 PT).
+- Run ids used: 46338755104, 46338850999.
