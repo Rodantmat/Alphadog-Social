@@ -62,3 +62,6 @@ Slate 5 games; P3 status success (run_key 2026-11-28, reached success at ~13:52 
 
 ## 2026-11-29T21:17Z OK
 Slate 10 games; P3 status success (run_key 2026-11-29, already success at the 13:16 PT check, so no polling needed). Pipeline text step delivered: rodo (20:30:12Z) and friend (20:30:11Z) rows present in text_alert_log, pipeline, no fallback needed. A jessi row also logged (20:32:47Z), outside this check. Friend snapshot step not needed (friend row exists). No fallback texts sent. Gmail not used (no send).
+
+## 2026-11-30T21:52Z OK
+Slate 7 games; P3 status success (run_key 2026-11-30, reached success at ~13:48 PT, waited 3 min). Pipeline text step delivered: rodo (21:45:27Z) and friend (21:45:24Z) rows present in text_alert_log, pipeline, no fallback needed. Slips exist (45 live, 17 Underdog, 16 Sleeper, 6 Betr, 17 Fliff). A jessi row also logged (21:48:03Z), outside this check. Friend snapshot step not needed (friend row exists). No fallback texts sent. Gmail not used (no send).
