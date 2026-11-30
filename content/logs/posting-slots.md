@@ -515,3 +515,11 @@
 - No DUPLICATE BLOCKED lines; no errors. Run log read via social_run_log (grep filter).
 - Next due: z4s5 ig/fb reels 2026-11-29 20:00Z (12:05 PT).
 - Run ids used: 46298982629.
+
+## 2026-11-30 01:12 UTC OK
+- Slot: 17:05 PT Reels (Sun Nov 29). Run 46332816192 (social-post, success; created 01:06:03Z, triggered with no inputs). Posted z5s1_ig https://www.instagram.com/reel/DgWMTamxdKX/ (IG media_id 18200122030395741) and z5s1_fb https://www.facebook.com/reel/4609520105962644/ (FB post_id 1134303806035278). No retries needed.
+- TikTok backlog -> Buffer: step succeeded. Buffer scheduled zion_p6_z6s3.mp4 for 2026-12-03T22:00Z (Buffer 6b0ccc14fdca5b48941db440).
+- Queue check: z5s1 ig/fb were the only past-due items without done/hold; both now done. No retries needed.
+- No DUPLICATE BLOCKED lines. Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback step succeeded (same as prior runs).
+- Next due: z5s2 ig/fb reels 2026-11-30 20:00Z (12:05 PT).
+- Run ids used: 46332816192.
