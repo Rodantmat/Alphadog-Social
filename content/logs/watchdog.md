@@ -31,3 +31,11 @@
 - yt-link: latest 46262731836 (2026-11-29 12:31Z) success. Not the 02:35Z backup slot, so no dispatch.
 - Run ids: social-post 46304562501 (failure), 46304378395; yt-followup 46307429502 (dispatched); yt-link 46262731836; no yt-link dispatch.
 - The 63 entries lost in commit e013bb6 are still not restored in this file. Recovery source is commit 59bbf07. Not restored by this run.
+
+## 2026-11-30 01:36 UTC ALERT
+- Posts: 0 missed. social_queue.json: 246 items, none past-due without done/hold (nothing to post). tiktok_backlog.json: every past-due item has "scheduled". Nothing triggered.
+- social-post: latest 3 visible runs checked: 46332816192 (2026-11-30 01:06Z) success; 46304562501 (2026-11-29 20:06Z) conclusion failure, same as the 21:35 entry: "Post" step succeeded, failing step "Save post log" (error: "nothing added to commit but untracked files present"), so no post was lost; 46304378395 (20:04Z) success. The 4th-latest run is outside the 100-run listing, not checked.
+- YouTube: 7 pending comment files, all "after" in the future (earliest 2026-11-30T20:06Z). yt-followup not triggered.
+- yt-link: latest 46320607993 (2026-11-29 22:57Z) success, within 12 h. Current time is about 01:35Z (17:35 PT), not the 02:35Z backup slot, so no dispatch.
+- Log note: the 63 entries lost in commit e013bb6 are still not restored. Commit 59bbf07 is not in the local checkout, so this run could not restore them.
+- Run ids: social-post 46332816192, 46304562501, 46304378395; yt-link 46320607993; no dispatches.
