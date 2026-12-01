@@ -64,3 +64,11 @@
 - yt-link: 46438106586 (2026-11-30 14:21Z) still the latest failure, in the "Link" step: "status: login" (YouTube Studio session rejected). Needs a manual re-login to refresh YT_STUDIO_SESSION. No yt-link success in the last 12 h (last success 46320607993, 2026-11-29 22:57Z). Current time is not the 02:35Z backup slot, so no dispatch.
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Commit 59bbf07 is not in the local checkout, so this run could not restore them.
 - Run ids: social-post 46502390485, 46491471570, 46415213056; yt-link 46438106586 (failure); no dispatches.
+
+## 2026-12-01 01:38 UTC ALERT
+- Posts: 0 missed. social_queue.json: 246 items checked; every past-due item has a done record or hold. Nothing to post. tiktok_backlog.json: every past-due item has "scheduled".
+- social-post: latest 4 runs all success: 46550570750 (01:05Z), 46502390485 (20:05Z), 46491471570 (19:05Z), 46415213056 (12:05Z, per the 20:32 entry). No failures in these four.
+- YouTube: 2 comments were past their 30-min window (YWKXvmVLD18 after 2026-11-30T20:06Z; xEqDcOZYHMA after 2026-12-01T01:06Z). yt-followup 46554704653 triggered once: success. Log: "comment posted YWKXvmVLD18 106 chars", "comment posted xEqDcOZYHMA 106 chars". The other 5 pending are not yet due (earliest after 2026-12-01T20:06Z).
+- yt-link: 46531567311 (2026-11-30 22:53Z) and 46438106586 (14:21Z) failed in the "Link" step: "status: login" (YouTube Studio session rejected; rolling copy from 2026-11-29 23:11 UTC). Latest success 46320607993 (2026-11-29 22:57Z) is older than 12 h. This run is not the 02:35Z backup slot, so no dispatch. Needs a manual re-login to refresh YT_STUDIO_SESSION.
+- Log note: the 63 entries lost in commit e013bb6 are still not restored. Commit 59bbf07 is not in the local checkout, so this run could not restore them.
+- Run ids: yt-followup 46554704653; social-post 46550570750, 46502390485, 46491471570, 46415213056; yt-link 46531567311, 46438106586; no yt-link dispatch.
