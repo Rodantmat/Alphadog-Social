@@ -1,5 +1,12 @@
 # AlphaDog Studio — COMPASS (master reference + improvement tracker)
 
+> **BINDING GATES (owner 2026-11-30, "never more") - every scheduled task and every build obeys these:**
+> 1. No picture and no cover may appear in two videos (perceptual hash): `content/zion/tools/xvideo_dup_qa.py` (cache `pic_hashes.json`; posted exceptions in `xvideo_dup_known.txt`, never add).
+> 2. Every Short/Story mixes the owner's OWN D: clips (first shot own, >=40% own scenes, >=1 clip per Short): `own_mix_qa.py` (posted exceptions in `own_mix_exempt.txt`, never add). Own footage: D:\Rodo\Photos & Videos\Travels & Events\<year>\<trip>\<spot> via the linked-computer tools.
+> 3. Colour variety: `color_mix_qa.py`.  All three run in zion-p3..p6 builds, and `scripts/publish_guard.py` runs at the start of EVERY social-post run and HOLDS any pending item that fails 1 or 2. A "hold" containing "V52" must NEVER be removed or bypassed (no forced post, no `only=` override); fix the video (rebuild with own clips / new pictures) instead. Tasks: when you see a V52 hold, report it, do not post it.
+> 4. Status 2026-11-30: z5s4, z5s5 held (no own Rockville/Springdale town footage on D:; need owner pointer).
+
+
 Read this FIRST when anything is unclear. Owner: Rodo (San Diego, Pacific time). Every scheduled task reads it at the start and updates the tracker at the end.
 Last reviewed: 2026-11-25. Related: EDITING_RULES.md (rules V1–V48), content/logs/*.md (run logs), content/metrics/ (data + reports).
 
