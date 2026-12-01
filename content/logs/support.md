@@ -347,3 +347,6 @@ No new messages (list run 46575276051): answered 0, escalated 0, spam 0. Run too
 
 ## 2026-12-01 05:25 UTC OK
 No new messages (list run 46582463383): answered 0, escalated 0, spam 0. Run took ~1 min but succeeded.
+
+## 2026-12-01 06:35 UTC ALERT
+Inbox not read: store-support workflow list runs 46589878534 and 46591091050 (retry) stayed in "queued" status for 15+ min, never started. answered 0, escalated 0, spam 0. Owner notified by push.
