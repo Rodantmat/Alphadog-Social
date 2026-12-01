@@ -549,3 +549,12 @@
 - Next due: z5s3 ig/fb reels 2026-12-01 01:00Z was already done; next pending is z5s4 (not yet due).
 - Log written via local clone (social_put_file would require resending the full ~44KB file); commit to main.
 - Run ids used: 46558485750.
+
+## 2026-12-01 19:12 UTC ALERT
+- Slot: 11:05 PT Stories (Mon Dec 1). Run 46722425527 (social-post, success; created 19:06:07Z, triggered with no inputs). Nothing posted: "Anything due?" = no, Post step skipped.
+- Guard: "GUARD ok: nothing to hold"; V48 adjacent gate PASS (6 pending, 0 problems). V52 HELD: none reported this run.
+- HELD, not posted (owner hold note "photos only, no own clips (rule I37/I40)", not V52 text): z5s4 ig/fb (due 2026-12-01 20:00Z) and z5s5 ig/fb (due 2026-12-02 01:00Z). Not forced, not un-held. They stay missing until rebuilt with own D: clips or the owner decides.
+- Queue check: 246 items; 0 past-due without done/hold; no retries needed. Next pending: z5s4 (held), z6s1 ig/fb 2026-12-02 20:00Z.
+- TikTok backlog -> Buffer: "nothing to feed" (no unscheduled items due within 4 days).
+- No DUPLICATE BLOCKED lines; no errors.
+- Run ids used: 46722425527.
