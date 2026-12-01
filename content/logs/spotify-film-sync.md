@@ -104,3 +104,15 @@
   2. CHIRICAHUA (full film, public since 10-26): ES has audio only, EN unconfirmed, no video release folder on the footage branch. Owner decision needed.
 - COMPASS I30: updated 11-30 (the repo clone works from this session, so the row was edited directly).
 - Commit attribution: Co-Authored-By Claude Haiku 5.5 (per the session attribution reminder).
+
+## 2026-12-01
+- Checked: full films public on YouTube vs Spotify. Yellowstone film nEf7KCM5Ors: on EN and ES since 11-17 (done). Zion film ugASzW14E9s: on EN since 11-21 (run 44937536102); ES missing. Chiricahua LfoM0KAi8Yo (public since 2026-10-26): ES audio only, EN status not visible in the stats log, no video release folder on the footage branch. No new full film is public that is missing from Spotify.
+- Spotify duplicate check: spotify-stats run 46718557693 (success, 2026-12-01 18:46Z). EN show 5K5ZytGhBYz2xJ8Iwvf8ss: latest episode "Zion National Park: The Complete Story (Full Documentary)", Published Nov 21, 2026. ES show 0Ylyy2y3qBkG0AUpAgGT7Q: Yellowstone film Published 11/17/26 (video) and Chiricahua Published 10/27/26 (audio). No Zion film on ES.
+- Footage branch: the repo bridge returned 404 for yellowstone-release/zionfilm on the default branch today, so the film_es.m4a check could not be repeated. The last footage listing (2026-11-30) showed no film_es.m4a. Treat it as still missing until the footage listing shows it.
+- Posted: nothing. EN: Zion film already Published. ES: blocked (no film_es.m4a), so no Spanish title/desc files were written and spotify-upload was not dispatched. No Spotify write action was taken.
+- Run ids: spotify-stats 46718557693 (success).
+- Blockers:
+  1. ZION ES (OVERDUE): public on YouTube 2026-11-21 against a 2026-11-19 due date, so it is more than 3 days overdue (12 days past the due date). Needed: film_es.m4a in yellowstone-release/zionfilm; then content/zion/film_title_es.txt and film_desc_es.txt; then spotify-upload lang=es (base=yellowstone-release, film=zionfilm, mode=publish). Confirm Published on the ES show.
+  2. CHIRICAHUA (full film, public since 2026-10-26): no video release assets on the footage branch; EN status not visible in the stats log; ES audio only. Owner decision needed on whether its video assets exist and whether to post.
+- COMPASS: I30 and I32 updated (12-01).
+- Commit attribution: Co-Authored-By Claude Haiku 5.5 (per the session attribution reminder).
