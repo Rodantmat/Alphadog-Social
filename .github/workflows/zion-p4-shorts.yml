@@ -20,6 +20,9 @@ jobs:
         run: |
           git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
           cd /tmp/fbs && git sparse-checkout set --no-cone /yellowstone-media/zion3/img /zion4/img /zion4b/img /zion5/img /zion-narr/p4/am_michael /zion4 /zion4b /yellowstone-shorts/zion4
+      - name: Cross-video duplicate gate (no picture/cover shared with any other video)
+        run: |
+          pip -q install numpy pillow; ONLY="${{ inputs.only }}"; python3 content/zion/tools/xvideo_dup_qa.py /nonexistent content/zion/tools/shorts_p3_spec.json content/zion/tools/shorts_p4_spec.json content/zion/tools/shorts_p5_spec.json content/zion/tools/shorts_p6_spec.json $( [ -n "$ONLY" ] && echo "--only $(echo $ONLY | tr ' ' ',')" )
       - name: Build
         run: cp /tmp/fbs/zion4b/img/*.jpg /tmp/fbs/zion4/img/ && python3 -c "import glob,os;from PIL import Image;[Image.open(f).convert('RGB').save(f[:-4]+'.jpg',quality=95) for f in glob.glob('/tmp/fbs/zion4/img/*.png')]" && MOTION=2 XIMG=/tmp/fbs/yellowstone-media/zion3/img:/tmp/fbs/zion4/img:/tmp/fbs/zion4b/img:/tmp/fbs/zion5/img NARR=/tmp/fbs/zion-narr/p4/am_michael IMG=/tmp/fbs/zion4/img AI=/nonexistent SEGS=content/zion/p4_segments.json SPEC=content/zion/tools/shorts_p4_spec.json OUT=/tmp/fbs/yellowstone-shorts/zion4 THUMB=content/zion/p3_thumb.jpg python3 content/zion/tools/build_shorts_p3.py ${{ inputs.only }}
       - name: Metas + QA

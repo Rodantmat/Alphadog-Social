@@ -1,0 +1,10 @@
+# already-published pairs that share a picture (left as posted, owner rule). New work must never add to this list.
+z3s1 z3t5
+z3s3 z3t5
+z3s3 z3s7
+z3s4 z3t7
+z3s9 z3t9
+z4s1 z4t1
+z4s2 z4t1
+z4s3 z5s2
+z5s2 z5s3

@@ -4,7 +4,7 @@ on:
     inputs:
       only: { description: "optional comma ids", default: "" }
 permissions:
-  contents: read
+  contents: write
 jobs:
   qa:
     runs-on: ubuntu-latest
@@ -21,4 +21,9 @@ jobs:
       - name: Gate
         run: |
           O=""; [ -n "${{ inputs.only }}" ] && O="--only ${{ inputs.only }}"
-          python3 content/zion/tools/xvideo_dup_qa.py /tmp/fbs/yellowstone-media/zion3/img:/tmp/fbs/zion4/img:/tmp/fbs/zion4b/img:/tmp/fbs/zion5/img:/tmp/fbs/zion6/img:content/zion/own content/zion/tools/shorts_p3_spec.json content/zion/tools/shorts_p4_spec.json content/zion/tools/shorts_p5_spec.json content/zion/tools/shorts_p6_spec.json $O || true
+          python3 content/zion/tools/xvideo_dup_qa.py /tmp/fbs/yellowstone-media/zion3/img:/tmp/fbs/zion4/img:/tmp/fbs/zion4b/img:/tmp/fbs/zion5/img:/tmp/fbs/zion6/img:content/zion/own content/zion/tools/shorts_p3_spec.json content/zion/tools/shorts_p4_spec.json content/zion/tools/shorts_p5_spec.json content/zion/tools/shorts_p6_spec.json $O --writecache
+      - name: Commit hash cache
+        if: always()
+        run: |
+          git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com
+          git add content/zion/tools/pic_hashes.json && (git diff --cached --quiet || git commit -qm "pic hash cache") ; for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done

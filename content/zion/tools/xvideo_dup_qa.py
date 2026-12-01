@@ -25,12 +25,17 @@ vids=collections.OrderedDict()
 for s in specs:
     d=json.load(open(s)); its=d["items"] if isinstance(d,dict) else d
     for it in its: vids[it["id"]]=it.get("imgs",[])
+CF=os.path.join(os.path.dirname(os.path.abspath(__file__)),"pic_hashes.json")
+cache=json.load(open(CF)) if os.path.exists(CF) else {}
 H={}; miss=set()
 for v,ims in vids.items():
     for i in ims:
         if i in H: continue
-        if i in files: H[i]=(dh(files[i]),hv(files[i]))
+        if i in files:
+            H[i]=(dh(files[i]),hv(files[i])); cache[i]={"d":"".join("1" if b else "0" for b in H[i][0]),"c":[round(float(x),1) for x in H[i][1]]}
+        elif i in cache: H[i]=(np.array([c=="1" for c in cache[i]["d"]]),np.array(cache[i]["c"],dtype=np.float32))
         else: miss.add(i)
+if "--writecache" in sys.argv: json.dump(cache,open(CF,"w"))
 ids=list(H); par={i:i for i in ids}
 def find(x):
     while par[x]!=x: par[x]=par[par[x]]; x=par[x]
@@ -43,11 +48,25 @@ for v,ims in vids.items():
         if i in H:
             use[find(i)].add(v)
             if k==0: cover[find(i)].add(v)
+known=set()
+kf=os.path.join(os.path.dirname(os.path.abspath(__file__)),"xvideo_dup_known.txt")
+if os.path.exists(kf):
+    for l in open(kf):
+        w=l.split()
+        if len(w)==2 and not l.startswith("#"): known.add(frozenset(w))
+def new_conflict(vs):
+    return any(frozenset(p) not in known for p in itertools.combinations(sorted(vs),2))
 bad=[]
 for c,vs in use.items():
-    if len(vs)>1 and (not only or vs&only): bad.append(("PICTURE",sorted(vs),sorted(i for i in ids if find(i)==c)))
+    if len(vs)>1 and new_conflict(vs) and (not only or vs&only): bad.append(("PICTURE",sorted(vs),sorted(i for i in ids if find(i)==c)))
 for c,vs in cover.items():
-    if len(vs)>1 and (not only or vs&only): bad.append(("COVER",sorted(vs),[]))
+    if len(vs)>1 and new_conflict(vs) and (not only or vs&only): bad.append(("COVER",sorted(vs),[]))
+vu=collections.defaultdict(set)
+for v,ims in vids.items():
+    for i in ims:
+        if i in miss: vu[i].add(v)
+for i,vs in vu.items():
+    if len(vs)>1 and new_conflict(vs) and (not only or vs&only): bad.append(("CLIP "+i,sorted(vs),[]))
 for t,vs,ims in bad: print(f"DUP {t}: videos {vs} pictures {ims}")
 if miss: print("unresolved ids (not hashed):",sorted(miss))
 print(f"pictures hashed {len(H)}, clusters {len(set(find(i) for i in ids))}, videos {len(vids)}")
