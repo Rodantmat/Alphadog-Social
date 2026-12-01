@@ -20,7 +20,7 @@ jobs:
         run: |
           git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
           cd /tmp/fbs && git sparse-checkout set --no-cone /yellowstone-media/zion3/img /zion4/img /zion4b/img /zion5/img /zion-narr/p4/am_michael /zion4 /zion4b /yellowstone-shorts/zion4
-      - name: Own-footage mix gate (owner rule I37/I40: own D: clips mandatory)
+      - name: "Own-footage mix gate (owner rule I37/I40 - own D drive clips mandatory)"
         run: python3 content/zion/tools/own_mix_qa.py content/zion/tools/shorts_p4_spec.json
       - name: Cross-video duplicate gate (no picture/cover shared with any other video)
         run: |
