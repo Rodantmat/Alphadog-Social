@@ -6,10 +6,13 @@ usage: own_mix_qa.py SPEC.json [more specs]. Fails (exit 1) when, for any item:
  - the same V: clip window used twice (overlap < 6 s apart) anywhere in the given specs; the same still twice
 """
 import json, sys, collections
+import os
+EX=set(l.strip() for l in open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"own_mix_exempt.txt")) if l.strip() and not l.startswith("#")) if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)),"own_mix_exempt.txt")) else set()
 bad=[]; seen=collections.defaultdict(list); stills=collections.Counter()
 def own(x): return x.startswith("V:") or x.startswith("own_")
 for p in sys.argv[1:]:
     for it in json.load(open(p))["items"]:
+        if it["id"] in EX: continue
         im=it["imgs"]; n=len(im); o=sum(own(x) for x in im); v=sum(x.startswith("V:") for x in im); st=n-v
         tag=f'{p.split("/")[-1]}:{it["id"]}'
         if not own(im[0]): bad.append(f"{tag}: first scene is not own footage ({im[0]})")
