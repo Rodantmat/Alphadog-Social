@@ -1,0 +1,84 @@
+name: voiceclone-kaggle
+# Owner's voice-clone project. Runs GPU jobs on Kaggle's free T4s with the KAGGLE_API_TOKEN secret.
+# Voice data lives only on the private branch voiceclone-data and in PRIVATE Kaggle datasets; the job refuses to run if
+# this repository is ever public. Results (text, small files) go to the voiceclone-results branch.
+# modes: check | dataset | run
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { default: "check" }
+      script: { description: "scripts/voiceclone/<file> for mode=run", default: "" }
+      label: { default: "t1" }
+      datasets: { description: "comma list of kaggle dataset slugs (owner/slug) to attach for mode=run", default: "" }
+      gpu: { default: "NvidiaTeslaT4" }
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+    steps:
+      - name: Refuse if repo is public
+        run: |
+          echo "private=${{ github.event.repository.private }} visibility=${{ github.event.repository.visibility }}"
+          [ "${{ github.event.repository.private }}" = "true" ] || { echo "REPO IS NOT PRIVATE - STOP"; exit 1; }
+      - uses: actions/checkout@v4
+        if: inputs.mode != 'check'
+      - uses: actions/setup-python@v5
+        if: inputs.mode != 'check'
+        with: { python-version: "3.12" }
+      - name: Kaggle CLI
+        if: inputs.mode != 'check'
+        run: |
+          pip install -q -U "kaggle>=2.2.4"
+          U=$(python3 -c "from kaggle.api.kaggle_api_extended import KaggleApi as K;a=K();a.authenticate();print((getattr(a,'config_values',{}) or {}).get('username') or a.get_config_value('username'))")
+          echo "KU=$U" >> $GITHUB_ENV; echo "kaggle user ok"
+      - name: Build private dataset from voiceclone-data branch
+        if: inputs.mode == 'dataset'
+        run: |
+          git clone -q --depth 1 --branch voiceclone-data "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" /tmp/vd
+          mkdir -p /tmp/ds && cp /tmp/vd/*.zip /tmp/ds/ && ls -la /tmp/ds && du -sh /tmp/ds
+          SLUG="voiceclone-raw-${{ inputs.label }}"
+          echo "{\"title\": \"$SLUG\", \"id\": \"$KU/$SLUG\", \"licenses\": [{\"name\": \"other\"}]}" > /tmp/ds/dataset-metadata.json
+          kaggle datasets create -p /tmp/ds --dir-mode zip || kaggle datasets version -p /tmp/ds -m "update" --dir-mode zip
+          sleep 60; kaggle datasets status "$KU/$SLUG" || true
+          python3 -c "print('dataset id: $KU/$SLUG')"
+      - name: Push GPU notebook
+        if: inputs.mode == 'run'
+        run: |
+          SLUG="voiceclone-${{ inputs.label }}"; echo "KID=$KU/$SLUG" >> $GITHUB_ENV
+          mkdir -p k && cp "scripts/voiceclone/${{ inputs.script }}" k/run.py
+          DS=$(python3 -c "import json,sys;print(json.dumps([d.strip() for d in '${{ inputs.datasets }}'.split(',') if d.strip()]))")
+          cat > k/kernel-metadata.json <<EOF
+          {"id": "$KU/$SLUG", "title": "$SLUG", "code_file": "run.py", "language": "python", "kernel_type": "script",
+           "is_private": true, "enable_gpu": true, "enable_internet": true, "machine_shape": "${{ inputs.gpu }}",
+           "dataset_sources": $DS, "competition_sources": [], "kernel_sources": []}
+          EOF
+          cat k/kernel-metadata.json
+          kaggle kernels push -p k --accelerator "${{ inputs.gpu }}" || kaggle kernels push -p k
+      - name: Wait (polls every 2 min)
+        if: inputs.mode == 'run'
+        run: |
+          for i in $(seq 1 170); do
+            s=$(kaggle kernels status "$KID" 2>&1 | tail -1); echo "$(date +%T) $s"
+            echo "$s" | grep -qiE "complete|error|cancel" && break; sleep 120
+          done
+      - name: Fetch outputs (text/small files) to voiceclone-results branch
+        if: always() && inputs.mode == 'run'
+        run: |
+          mkdir -p out && kaggle kernels output "$KID" -p out || true
+          python3 -c "
+          import json,glob
+          for f in glob.glob('out/*.log'):
+              try:
+                  for e in json.load(open(f)): print(e['data'], end='')
+              except Exception as x: print(open(f).read()[-20000:])
+          " | tail -150 || true
+          find out -type f -size +90M -delete; ls -la out
+          git clone -q --depth 1 --branch voiceclone-results "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" /tmp/rb 2>/dev/null || { git init -q /tmp/rb; cd /tmp/rb; git checkout -q --orphan voiceclone-results; cd -; }
+          D="/tmp/rb/${{ inputs.label }}"; mkdir -p "$D"; cp -r out/* "$D/" 2>/dev/null || true
+          cd /tmp/rb; git config user.name "alphadog-bot"; git config user.email "bot@users.noreply.github.com"
+          git add -A && git commit -qm "voiceclone results ${{ inputs.label }}" || exit 0
+          git push -q "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" HEAD:voiceclone-results
