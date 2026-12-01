@@ -647,7 +647,8 @@
    "buffer_id": "6b0a8cc3cf6d9177300f947d",
    "at": "2026-11-28T08:11:21Z",
    "due": "2026-12-02T00:00:00Z"
-  }
+  },
+  "hold": "HOLD 2026-11-30 owner: photos only, no own clips (rule I37/I40); rebuild with own D: clips before posting"
  },
  {
   "mode": "post",
@@ -660,7 +661,8 @@
    "buffer_id": "6b0a8cc6d7e53b12ebece004",
    "at": "2026-11-28T08:11:21Z",
    "due": "2026-12-02T03:00:00Z"
-  }
+  },
+  "hold": "HOLD 2026-11-30 owner: photos only, no own clips (rule I37/I40); rebuild with own D: clips before posting"
  },
  {
   "mode": "post",
