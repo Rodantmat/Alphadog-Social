@@ -147,3 +147,10 @@
 - No other failed runs, 0 missed posts, no duplicates, 7 pending comments none overdue, no viewer comments. social-post "Save post log" fix verified (I41 DONE). Spotify ES for the film still blocked (I32).
 - YouTube 31 subs (+3 in 7 d), 23,005 views (+1,288 in 24 h; +6,147 in 7 d), long-form 83.0 h (+1.1 h in 24 h; +15.0 h in 7 d) of 8,000. Median Short 98; bighorn 1,055 (10.8x) and its twin "14 sheep to 500" 637 (6.5x); Grafton 306 at 20 h. IG median 194 (newest 145-164, avg watch 5.7-7.9 s), FB 152 flat, TikTok median 188 (top 8,400). .git 221 MB.
 - Details: content/metrics/health_2026-11-30.md. COMPASS NOT rewritten (44 KB); tracker deltas (I02, I11, I17, I20, I24b, I29, I33, I39, I41) are in the health report.
+
+## 2026-12-01T23:05Z ALERT
+- yt-link is DOWN: Studio session expired (step "Link" exit 2) in run 46754203207 (21:55Z), same as 11-30; 19:37Z cron skipped a 23rd evening. OWNER must re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION; not retried (I17, I11).
+- Lead time: IG/FB Reels last 12-03 20:00Z (1.9 d), TikTok last due 12-03 22:00Z (1.9 d), Stories 0 pending (22nd report). z5s4/z5s5 still HELD (own-clip rule), not posted. Nothing for the Zion FILM or after Part 6 (I29/I33).
+- Failures: yt-followup 403 on private Rockville Short 58d1HXTL4rE (re-dispatch same, new I42: comment script should skip private videos); social-post 20:35Z ffmpeg-install step one-off, nothing due, no post lost. 0 missed posts, no duplicates.
+- YouTube 31 subs (+2 in 7 d), 23,524 views (~650/day over 7 d), median Short 92.5. New Grafton photo Shorts 0-3 views at 22-26 h vs bighorn/14-sheep 844-1,105. IG median 194.5, FB 152 flat, TikTok median 179.
+- Details: content/metrics/health_2026-12-01.md. COMPASS not rewritten (44 KB); deltas I02, I11, I17, I24b/I38, I29, I33, I40, new I42 in the report.
