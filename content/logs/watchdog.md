@@ -31,3 +31,60 @@
 - YouTube: 7 pending comment files; earliest "after" 2026-11-30T20:06Z, under 30 min past. yt-followup not triggered.
 - yt-link: 46438106586 (2026-11-30 14:21Z) still the latest failure, "Link" step: "status: login". Needs a manual re-login. No yt-link success in the last 12 h. Not the backup slot, so no dispatch.
 - Run ids: social-post 46502390485, 46491471570, 46415213056; yt-link 46438106586 (failure); no dispatches.
+
+## 2026-11-30 19:36 UTC ALERT
+- Posts: 0 missed. social_queue.json: 246 items, every past-due item has a done record; none past-due without done/hold. tiktok_backlog.json: every past-due item has "scheduled". Nothing triggered.
+- social-post: last 4 runs all success: 46491471570 (19:05Z), 46415213056 (12:05Z), 46338850999 (02:06Z), 46338755104 (02:05Z). No failures in these four.
+- YouTube: 7 pending comment files, all "after" in the future (earliest 2026-11-30T20:06Z). yt-followup not triggered.
+- yt-link: latest run 46438106586 (2026-11-30 14:21Z) conclusion failure in the "Link" step. Log: "status: login" (YouTube Studio session rejected; rolling copy from 2026-11-29 23:11 UTC). Session needs manual re-login to refresh YT_STUDIO_SESSION. No yt-link success in the last 12 h (last success 46320607993, 2026-11-29 22:57Z). Current time 19:36Z, not the 02:35Z backup slot, so no dispatch.
+- Log note: the 63 entries lost in commit e013bb6 are still not restored. Commit 59bbf07 is not in the local checkout, so this run could not restore them.
+- Run ids: social-post 46491471570, 46415213056, 46338850999, 46338755104; yt-link 46438106586 (failure); no dispatches.
+
+## 2026-11-30 02:37 UTC ALERT
+- Posts: 0 missed. social_queue.json: 246 items, every past-due item has a done record (posted, with permalink or media/video id). Nothing triggered.
+- tiktok_backlog.json: every past-due item has "scheduled". Nothing triggered.
+- social-post: latest 3 runs 46338850999 (02:06Z), 46338755104 (02:05Z), 46332816192 (01:06Z) all success. 4th-latest 46304562501 (2026-11-29 20:06Z) failure, re-checked this run: failing step "Save post log" (exit 1), error "nothing added to commit but untracked files present (use "git add" to track)" (media/ untracked). "Post" step succeeded, so no post was lost.
+- YouTube: 7 pending comment files, earliest "after" 2026-11-30T20:06Z (future). yt-followup not triggered.
+- yt-link: 46335968413 (2026-11-30 01:37Z) failure in the "Link" step. Log: "status: login" (YouTube Studio session rejected; rolling copy from 2026-11-29 23:11 UTC). Needs a manual re-login to refresh YT_STUDIO_SESSION. Latest success 46320607993 (2026-11-29 22:57Z) is within 12 h, so no backup dispatch at the 02:35Z slot.
+- Run ids: social-post 46338850999, 46338755104, 46332816192, 46304562501; yt-link 46335968413 (failure), 46320607993; no dispatches.
+- Log note: the 63 entries lost in commit e013bb6 are still not restored. Commit 59bbf07 is not in the local checkout, so this run could not restore them.
+
+## 2026-11-30 01:36 UTC ALERT
+- Posts: 0 missed. social_queue.json: 246 items, none past-due without done/hold (nothing to post). tiktok_backlog.json: every past-due item has "scheduled". Nothing triggered.
+- social-post: latest 3 visible runs checked: 46332816192 (2026-11-30 01:06Z) success; 46304562501 (2026-11-29 20:06Z) conclusion failure, same as the 21:35 entry: "Post" step succeeded, failing step "Save post log" (error: "nothing added to commit but untracked files present"), so no post was lost; 46304378395 (20:04Z) success. The 4th-latest run is outside the 100-run listing, not checked.
+- YouTube: 7 pending comment files, all "after" in the future (earliest 2026-11-30T20:06Z). yt-followup not triggered.
+- yt-link: latest 46320607993 (2026-11-29 22:57Z) success, within 12 h. Current time is about 01:35Z (17:35 PT), not the 02:35Z backup slot, so no dispatch.
+- Log note: the 63 entries lost in commit e013bb6 are still not restored. Commit 59bbf07 is not in the local checkout, so this run could not restore them.
+- Run ids: social-post 46332816192, 46304562501, 46304378395; yt-link 46320607993; no dispatches.
+
+## 2026-11-29 21:35 UTC ALERT
+- Posts: 0 missed. social_queue.json: 246 items checked, none past-due without done/hold. tiktok_backlog.json: every past-due item has "scheduled". Nothing reposted.
+- social-post: latest 4 runs checked. 46304562501 (20:06Z) conclusion failure: steps "Post" succeeded; failing step "Save post log" (exit 1). Error line: "nothing added to commit but untracked files present (use "git add" to track)" (the queue was unchanged, so the commit had nothing to record; no post was lost). Also logged, but step-level success: download-artifact "shorts" and "promo" reported "Artifact not found". 46304378395 (20:04Z) success.
+- YouTube: 9 pending comment files; 1AV0X6lkH34 (after 20:06Z) was past 30 min. Triggered yt-followup once: run 46307429502 success, log "comment posted 1AV0X6lkH34 106 chars". The other 8 are not yet due (earliest remaining after 2026-11-30T01:06Z).
+- yt-link: latest 46262731836 (2026-11-29 12:31Z) success. Not the 02:35Z backup slot, so no yt-link dispatch.
+- Run ids: social-post 46304562501 (failure), 46304378395; yt-followup 46307429502 (dispatched); yt-link 46262731836; no yt-link dispatch.
+- The 63 entries lost in commit e013bb6 are still not restored in this file. Recovery source is commit 59bbf07. Not restored by this run.
+
+## 2026-11-29 19:40 UTC OK
+- Posts: 0 missed. social_queue.json: 246 items checked, none past-due without done/hold. tiktok_backlog.json: every past-due item has "scheduled". Nothing triggered.
+- social-post: latest runs 46298982629 (19:06Z) and 46258220075 (11:38Z), both success. The 20-run listing shows no others; no failures.
+- YouTube: 9 pending comment files, earliest "after" 2026-11-29T20:06Z (still in the future). yt-followup not triggered.
+- yt-link: latest 46262731836 (2026-11-29 12:31Z) success, within 12 h. Not the 02:35Z backup slot, so no dispatch.
+- Log note: the 63 entries lost in the earlier overwrite (commit e013bb6) are still not restored here. Recovery source is commit 59bbf07. This run did not touch them.
+- Run ids: social-post 46298982629, 46258220075; yt-link 46262731836; no dispatches.
+
+## 2026-11-29 01:36 UTC ALERT
+- Posts: 0 missed in social_queue.json (246 items checked; next due 2026-12-02T20:00Z). tiktok_backlog.json: every past-due item has "scheduled".
+- social-post: latest visible runs 46209555626 (01:05Z), 46192410263 (2026-11-28 21:35Z), 46184582199 (20:05Z), all success. A 4th-latest run is older than the 40-run listing, not checked.
+- YouTube: 9 pending comment files, all "after" in the future (earliest 2026-11-29T20:06Z). yt-followup not triggered.
+- yt-link: latest 46208222921 success (2026-11-29 00:49Z). This run is not the 18:35 PT backup slot, so no backup dispatch.
+- ALERT, self-inflicted: during this run the watchdog accidentally overwrote this file with placeholder text via social_put_file (commit e013bb6). The 63 prior entries are NOT in this file any more. They are intact in git at commit 59bbf07 (content/logs/watchdog.md, 52771 bytes). Restore: `git show 59bbf07:content/logs/watchdog.md`, then re-add the entries from there, keeping this one on top.
+- Run ids: social-post 46209555626; yt-link 46208222921; no dispatches made.
+
+## 2026-11-29 02:36 UTC ALERT
+- Posts: 0 missed. social_queue.json: 246 items, none past-due without done/hold. tiktok_backlog.json: every past-due item has "scheduled". Nothing triggered.
+- social-post: latest runs 46214188297 (02:05Z), 46209555626 (01:05Z), 46192410263 (2026-11-28 21:35Z), all success. No failures in the window.
+- YouTube: 9 pending comment files, all "after" in the future (earliest 2026-11-29T20:06Z). yt-followup not triggered.
+- yt-link: 46208222921 (00:49Z) and 46198911596 (2026-11-28 22:53Z) both success. Backup dispatch not needed (success within 12 h).
+- ALERT, still open: the previous run's overwrite of this file (commit e013bb6) removed 63 entries. They remain in git at commit 59bbf07 (content/logs/watchdog.md, 52771 bytes). Not restored by this run. Restore: `git show 59bbf07:content/logs/watchdog.md`, re-add the old entries below this one.
+- Run ids: social-post 46214188297, 46209555626; yt-link 46208222921. No dispatches.
