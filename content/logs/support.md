@@ -59,3 +59,6 @@ Inbox not read: store-support workflow list runs 46589878534 and 46591091050 (re
 
 ## 2026-12-01 07:45 UTC ALERT
 Inbox not read: store-support workflow list runs 46597839430 and 46599693829 (retry) stayed in "queued" for 15+ min, never started; earlier runs 46589878534 and 46591091050 also still queued (GitHub Actions queue stuck since ~06:22 UTC). answered 0, escalated 0, spam 0. Owner notified by push.
+
+## 2026-12-01 08:30 UTC ALERT
+Inbox not read: store-support workflow list runs 46606423366 and 46607044671 (retry) stayed "queued" 5+ min, never started; runs 46591091050, 46597839430, 46599693829 also still queued (Actions queue stuck since ~06:30 UTC). answered 0, escalated 0, spam 0. Owner notified by push.
