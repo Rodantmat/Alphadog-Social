@@ -5237,7 +5237,13 @@
   "at": "2026-12-01T01:00:00Z",
   "caption": "A slow fade, almost everyone gone by the mid 1940s, then a film location and a restoration. Grafton, Utah.\n\nPhotos: inkknife_2000, Don Graham and Ivy I. Anderson (CC BY-SA, Wikimedia Commons); George A. Grant / National Park Service, Donald W. Dickensheets and Brian C. Grogan / HABS-HAER (public domain).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/30zzYRt_Mgk",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18108844001647613",
+   "permalink": "https://www.instagram.com/reel/DgYw-MLgusY/",
+   "posted": "2026-12-01T01:09:21+0000",
+   "at": "2026-12-01T01:08:55Z"
+  }
  },
  {
   "id": "z5s3_fb",
@@ -5245,7 +5251,40 @@
   "file": "zion_p5_z5s3.mp4",
   "at": "2026-12-01T01:00:00Z",
   "caption": "A slow fade, almost everyone gone by the mid 1940s, then a film location and a restoration. Grafton, Utah.\n\nPhotos: inkknife_2000, Don Graham and Ivy I. Anderson (CC BY-SA, Wikimedia Commons); George A. Grant / National Park Service, Donald W. Dickensheets and Brian C. Grogan / HABS-HAER (public domain).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/30zzYRt_Mgk"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/30zzYRt_Mgk",
+  "done": {
+   "video_id": "1470027278618499",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1135338902598435"
+   },
+   "permalink": "https://www.facebook.com/reel/1470027278618499/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 23997051
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-01T01:09:31+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1470027278618499_30670130435909781"
+   },
+   "status_errors": null,
+   "at": "2026-12-01T01:08:55Z"
+  }
  },
  {
   "id": "z5s4_ig",
