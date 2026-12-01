@@ -558,3 +558,12 @@
 - TikTok backlog -> Buffer: "nothing to feed" (no unscheduled items due within 4 days).
 - No DUPLICATE BLOCKED lines; no errors.
 - Run ids used: 46722425527.
+
+## 2026-12-01 20:10 UTC ALERT
+- Slot: 12:05 PT Reels (Tue Dec 1). Run 46733883873 (social-post, success; created 20:06:17Z, triggered with no inputs).
+- ALERT (held, not missed by the bot): z5s4 ig/fb (due 2026-12-01 20:00Z) and z5s5 ig/fb (due 2026-12-02 01:00Z) are HELD by the publish guard: "HOLD 2026-11-30 owner: photos only, no own clips (rule I37/I40); rebuild with own D: clips before posting". The hold text does not say V52, but these are the known COMPASS holds. Not posted, not forced, not un-held. Needs own D: clips rebuild or owner decision.
+- Queue check: no past-due undone items without hold; z6s1-z6s3 not yet due. No retries needed.
+- TikTok backlog -> Buffer: "nothing to feed" (no unscheduled items due within 4 days).
+- Guard: "GUARD ok: nothing to hold" (publish_guard); no DUPLICATE BLOCKED lines; non-fatal download-artifact "shorts"/"promo" not found, footage-branch fallback succeeded.
+- V52 HELD: none reported as V52 by the guard this run.
+- Run ids used: 46733883873.
