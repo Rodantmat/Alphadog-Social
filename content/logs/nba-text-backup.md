@@ -65,3 +65,6 @@ Slate 10 games; P3 status success (run_key 2026-11-29, already success at the 13
 
 ## 2026-11-30T21:52Z OK
 Slate 7 games; P3 status success (run_key 2026-11-30, reached success at ~13:48 PT, waited 3 min). Pipeline text step delivered: rodo (21:45:27Z) and friend (21:45:24Z) rows present in text_alert_log, pipeline, no fallback needed. Slips exist (45 live, 17 Underdog, 16 Sleeper, 6 Betr, 17 Fliff). A jessi row also logged (21:48:03Z), outside this check. Friend snapshot step not needed (friend row exists). No fallback texts sent. Gmail not used (no send).
+
+## 2026-12-01T21:55Z FALLBACK
+Slate 8 games; P3 status success (reached success ~13:43 PT, waited 3 min). Pipeline text step did NOT deliver to rodo: no rodo row in text_alert_log for 2026-12-01 after P3 success (only friend at 06:35 PT and jessi at 06:38 PT, both pipeline rows; the friend row predates the P3 run, so its timing is unexplained). Slips exist (58 live, 16 Underdog, 20 Sleeper, 2 Betr, 18 Fliff). Gmail account confirmed as rodolfoaamattos@gmail.com. No sent Voice text today to rodo beforehand. Fallback sent: rodo received "AlphaDog Slips are ready" text at ~13:50 PT. Friend: pipeline row present, no fallback. Pipeline text job log not inspected. Logging step succeeded.
