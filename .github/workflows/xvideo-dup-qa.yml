@@ -1,0 +1,24 @@
+name: xvideo-dup-qa
+on:
+  workflow_dispatch:
+    inputs:
+      only: { description: "optional comma ids", default: "" }
+permissions:
+  contents: read
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip -q install numpy pillow
+      - name: Fetch pools
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
+          cd /tmp/fbs && git sparse-checkout set --no-cone /yellowstone-media/zion3/img /zion4/img /zion4b/img /zion5/img /zion6/img
+      - name: Gate
+        run: |
+          O=""; [ -n "${{ inputs.only }}" ] && O="--only ${{ inputs.only }}"
+          python3 content/zion/tools/xvideo_dup_qa.py /tmp/fbs/yellowstone-media/zion3/img:/tmp/fbs/zion4/img:/tmp/fbs/zion4b/img:/tmp/fbs/zion5/img:/tmp/fbs/zion6/img:content/zion/own content/zion/tools/shorts_p3_spec.json content/zion/tools/shorts_p4_spec.json content/zion/tools/shorts_p5_spec.json content/zion/tools/shorts_p6_spec.json $O || true
