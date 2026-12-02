@@ -128,7 +128,6 @@
    "V:TAPE1",
    "I:commons_792a105d55.jpg",
    "V:INV2",
-   "V:OWN_RAPID",
    "V:PIMA"
   ],
   "THE SCALE OF IT": [
@@ -141,7 +140,6 @@
    "V:YAKI",
    "I:commons_0b6c0110d1.jpg",
    "V:SUMCL",
-   "V:OWN_BRIDGE",
    "V:MATHB",
    "I:commons_d5aca464bb.jpg"
   ],
@@ -154,7 +152,6 @@
    "V:PIMA",
    "I:commons_975a9de16d.jpg",
    "V:MATH",
-   "V:OWN_PETRO",
    "I:commons_a7bc26bec9.jpg",
    "V:CLOUDS3"
   ],
@@ -165,7 +162,6 @@
    "V:OWN_RAPID",
    "V:TAPE1",
    "I:commons_17027b21c0.jpg",
-   "V:OWN_TRAIL",
    "V:RAIN",
    "I:commons_48c92efc0f.jpg",
    "V:TONTO"
@@ -179,8 +175,7 @@
    "I:commons_31c70c02e6.jpg",
    "V:INV2",
    "V:PIMA",
-   "I:commons_7b7d713e19.jpg",
-   "V:OWN_TRAIL"
+   "I:commons_7b7d713e19.jpg"
   ],
   "SEPARATION RAPID": [
    "V:OWN_RAPID",
@@ -188,7 +183,6 @@
    "I:commons_ce0d899feb.jpg",
    "V:TAPE1",
    "V:INV1",
-   "V:OWN_TRAIL",
    "I:commons_17027b21c0.jpg",
    "V:CL4861"
   ],
@@ -215,7 +209,6 @@
    "V:YAKI",
    "I:commons_0b6c0110d1.jpg",
    "V:SUMCL",
-   "V:OWN_BRIDGE",
    "V:MATHB",
    "I:commons_d5aca464bb.jpg"
   ]
