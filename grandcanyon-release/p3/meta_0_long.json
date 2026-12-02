@@ -1,0 +1,31 @@
+{
+ "file": "gc_p3_final.mp4",
+ "title": "The Grand Canyon: Two Airliners, a Dam on the River, and Leave It As It Is",
+ "description_file": "desc_long.txt",
+ "tags": [
+  "grand canyon",
+  "grand canyon national park",
+  "1956 grand canyon collision",
+  "glen canyon dam",
+  "colorado river",
+  "california condor",
+  "national parks history",
+  "uranium mining",
+  "grand canyon documentary",
+  "history",
+  "documentary"
+ ],
+ "category": "27",
+ "privacy": "public",
+ "thumbnail": "thumb.jpg",
+ "made_for_kids": false,
+ "synthetic": false,
+ "language": "en",
+ "captions": [
+  {
+   "file": "gc_p3.en.srt",
+   "language": "en",
+   "name": "English"
+  }
+ ]
+}
