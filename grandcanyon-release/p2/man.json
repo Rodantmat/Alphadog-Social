@@ -235,12 +235,12 @@
   "dur": 5.24
  },
  "s016_2": {
-  "layer": "web_video",
+  "layer": "archival_photo",
   "orient": "h",
   "dur": 5.24
  },
  "s017_0": {
-  "layer": "archival_photo",
+  "layer": "web_video",
   "orient": "h",
   "dur": 5.13
  },
@@ -255,17 +255,17 @@
   "dur": 5.13
  },
  "s018_0": {
-  "layer": "web_video",
-  "orient": "h",
+  "layer": "own",
+  "orient": "v",
   "dur": 4.56
  },
  "s018_1": {
-  "layer": "archival_photo",
+  "layer": "web_video",
   "orient": "h",
   "dur": 4.56
  },
  "s018_2": {
-  "layer": "web_video",
+  "layer": "photo",
   "orient": "h",
   "dur": 4.56
  },
@@ -280,7 +280,7 @@
   "dur": 4.78
  },
  "s019_2": {
-  "layer": "photo",
+  "layer": "web_video",
   "orient": "h",
   "dur": 4.78
  },
@@ -310,8 +310,8 @@
   "dur": 3.54
  },
  "s022_0": {
-  "layer": "web_video",
-  "orient": "h",
+  "layer": "own",
+  "orient": "v",
   "dur": 4.41
  },
  "s022_1": {
