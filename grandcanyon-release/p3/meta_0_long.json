@@ -16,7 +16,7 @@
   "documentary"
  ],
  "category": "27",
- "privacy": "public",
+ "privacy": "private",
  "thumbnail": "thumb.jpg",
  "made_for_kids": false,
  "synthetic": false,
@@ -27,5 +27,6 @@
    "language": "en",
    "name": "English"
   }
- ]
+ ],
+ "publish_at": "2026-12-05T17:00:00Z"
 }
