@@ -1,0 +1,31 @@
+{
+ "file": "gc_p1_final.mp4",
+ "title": "The Grand Canyon: Ten Men, Four Boats and the River That Cut a Mile Deep",
+ "description_file": "desc_long.txt",
+ "tags": [
+  "grand canyon",
+  "grand canyon national park",
+  "colorado river",
+  "john wesley powell",
+  "powell expedition 1869",
+  "national parks",
+  "national parks history",
+  "grand canyon documentary",
+  "history",
+  "documentary",
+  "separation rapid"
+ ],
+ "category": "27",
+ "privacy": "public",
+ "thumbnail": "thumb.jpg",
+ "made_for_kids": false,
+ "synthetic": false,
+ "language": "en",
+ "captions": [
+  {
+   "file": "gc_p1.en.srt",
+   "language": "en",
+   "name": "English"
+  }
+ ]
+}

@@ -1,0 +1,552 @@
+{
+ "s001_0": {
+  "layer": "drone",
+  "orient": "h",
+  "dur": 6.04
+ },
+ "s001_1": {
+  "layer": "own",
+  "orient": "v",
+  "dur": 6.04
+ },
+ "s002_0": {
+  "layer": "drone",
+  "orient": "h",
+  "dur": 4.5
+ },
+ "s002_1": {
+  "layer": "archival_photo",
+  "orient": "h",
+  "dur": 4.5
+ },
+ "s002_2": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 4.5
+ },
+ "s003_0": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 4.27
+ },
+ "s003_1": {
+  "layer": "drone",
+  "orient": "h",
+  "dur": 4.27
+ },
+ "s004_0": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.38
+ },
+ "s004_1": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.38
+ },
+ "s004_2": {
+  "layer": "photo",
+  "orient": "h",
+  "dur": 5.38
+ },
+ "s005_0": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.99
+ },
+ "s005_1": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.99
+ },
+ "s006_0": {
+  "layer": "own",
+  "orient": "v",
+  "dur": 5.46
+ },
+ "s006_1": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.46
+ },
+ "s006_2": {
+  "layer": "photo",
+  "orient": "h",
+  "dur": 5.46
+ },
+ "s007_0": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.04
+ },
+ "s007_1": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.04
+ },
+ "s007_2": {
+  "layer": "photo",
+  "orient": "h",
+  "dur": 5.04
+ },
+ "s008_0": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 4.58
+ },
+ "s008_1": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 4.58
+ },
+ "s009_0": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.44
+ },
+ "s009_1": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.44
+ },
+ "s009_2": {
+  "layer": "own",
+  "orient": "v",
+  "dur": 5.44
+ },
+ "s010_0": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 4.89
+ },
+ "s010_1": {
+  "layer": "photo",
+  "orient": "h",
+  "dur": 4.89
+ },
+ "s011_0": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.39
+ },
+ "s011_1": {
+  "layer": "own",
+  "orient": "v",
+  "dur": 5.39
+ },
+ "s011_2": {
+  "layer": "photo",
+  "orient": "h",
+  "dur": 5.39
+ },
+ "s012_0": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.27
+ },
+ "s012_1": {
+  "layer": "photo",
+  "orient": "h",
+  "dur": 5.27
+ },
+ "s012_2": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.27
+ },
+ "s013_0": {
+  "layer": "photo",
+  "orient": "h",
+  "dur": 5.71
+ },
+ "s013_1": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.71
+ },
+ "s013_2": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.71
+ },
+ "s014_0": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 4.39
+ },
+ "s014_1": {
+  "layer": "own",
+  "orient": "v",
+  "dur": 4.39
+ },
+ "s014_2": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 4.39
+ },
+ "s015_0": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.03
+ },
+ "s015_1": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.03
+ },
+ "s015_2": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.03
+ },
+ "s016_0": {
+  "layer": "drone",
+  "orient": "h",
+  "dur": 4.24
+ },
+ "s016_1": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 4.24
+ },
+ "s017_0": {
+  "layer": "photo",
+  "orient": "h",
+  "dur": 5.76
+ },
+ "s017_1": {
+  "layer": "own",
+  "orient": "v",
+  "dur": 5.76
+ },
+ "s017_2": {
+  "layer": "drone",
+  "orient": "h",
+  "dur": 5.76
+ },
+ "s018_0": {
+  "layer": "photo",
+  "orient": "h",
+  "dur": 4.71
+ },
+ "s018_1": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 4.71
+ },
+ "s018_2": {
+  "layer": "photo",
+  "orient": "h",
+  "dur": 4.71
+ },
+ "s018_3": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 4.71
+ },
+ "s019_0": {
+  "layer": "drone",
+  "orient": "h",
+  "dur": 4.42
+ },
+ "s019_1": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 4.42
+ },
+ "s019_2": {
+  "layer": "own",
+  "orient": "v",
+  "dur": 4.42
+ },
+ "s020_0": {
+  "layer": "drone",
+  "orient": "h",
+  "dur": 5.12
+ },
+ "s020_1": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.12
+ },
+ "s020_2": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.12
+ },
+ "s021_0": {
+  "layer": "archival_photo",
+  "orient": "h",
+  "dur": 4.67
+ },
+ "s021_1": {
+  "layer": "drone",
+  "orient": "h",
+  "dur": 4.67
+ },
+ "s022_0": {
+  "layer": "own",
+  "orient": "v",
+  "dur": 4.85
+ },
+ "s022_1": {
+  "layer": "drone",
+  "orient": "h",
+  "dur": 4.85
+ },
+ "s022_2": {
+  "layer": "archival_photo",
+  "orient": "h",
+  "dur": 4.85
+ },
+ "s023_0": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.09
+ },
+ "s023_1": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.09
+ },
+ "s023_2": {
+  "layer": "archival_photo",
+  "orient": "h",
+  "dur": 5.09
+ },
+ "s024_0": {
+  "layer": "drone",
+  "orient": "h",
+  "dur": 4.57
+ },
+ "s024_1": {
+  "layer": "own",
+  "orient": "v",
+  "dur": 4.57
+ },
+ "s024_2": {
+  "layer": "drone",
+  "orient": "h",
+  "dur": 4.57
+ },
+ "s025_0": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.24
+ },
+ "s025_1": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.24
+ },
+ "s026_0": {
+  "layer": "drone",
+  "orient": "h",
+  "dur": 5.28
+ },
+ "s026_1": {
+  "layer": "own",
+  "orient": "v",
+  "dur": 5.28
+ },
+ "s026_2": {
+  "layer": "drone",
+  "orient": "h",
+  "dur": 5.28
+ },
+ "s027_0": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.38
+ },
+ "s027_1": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.38
+ },
+ "s028_0": {
+  "layer": "own",
+  "orient": "v",
+  "dur": 4.52
+ },
+ "s028_1": {
+  "layer": "drone",
+  "orient": "h",
+  "dur": 4.52
+ },
+ "s028_2": {
+  "layer": "drone",
+  "orient": "h",
+  "dur": 4.52
+ },
+ "s029_0": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 4.96
+ },
+ "s029_1": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 4.96
+ },
+ "s029_2": {
+  "layer": "own",
+  "orient": "v",
+  "dur": 4.96
+ },
+ "s030_0": {
+  "layer": "drone",
+  "orient": "h",
+  "dur": 6.33
+ },
+ "s030_1": {
+  "layer": "drone",
+  "orient": "h",
+  "dur": 6.33
+ },
+ "s031_0": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.01
+ },
+ "s031_1": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.01
+ },
+ "s032_0": {
+  "layer": "own",
+  "orient": "v",
+  "dur": 5.52
+ },
+ "s032_1": {
+  "layer": "drone",
+  "orient": "h",
+  "dur": 5.52
+ },
+ "s032_2": {
+  "layer": "drone",
+  "orient": "h",
+  "dur": 5.52
+ },
+ "s033_0": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.42
+ },
+ "s033_1": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.42
+ },
+ "s034_0": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.66
+ },
+ "s034_1": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.66
+ },
+ "s035_0": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 4.52
+ },
+ "s035_1": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 4.52
+ },
+ "s035_2": {
+  "layer": "photo",
+  "orient": "h",
+  "dur": 4.52
+ },
+ "s036_0": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.06
+ },
+ "s036_1": {
+  "layer": "drone",
+  "orient": "h",
+  "dur": 5.06
+ },
+ "s036_2": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.06
+ },
+ "s037_0": {
+  "layer": "photo",
+  "orient": "h",
+  "dur": 5.75
+ },
+ "s037_1": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.75
+ },
+ "s038_0": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 4.89
+ },
+ "s038_1": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 4.89
+ },
+ "s038_2": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 4.89
+ },
+ "s039_0": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 4.55
+ },
+ "s039_1": {
+  "layer": "drone",
+  "orient": "h",
+  "dur": 4.55
+ },
+ "s039_2": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 4.55
+ },
+ "s040_0": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.33
+ },
+ "s040_1": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.33
+ },
+ "s040_2": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.33
+ },
+ "s041_0": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.43
+ },
+ "s041_1": {
+  "layer": "web_video",
+  "orient": "h",
+  "dur": 5.43
+ },
+ "s041_2": {
+  "layer": "drone",
+  "orient": "h",
+  "dur": 5.43
+ }
+}
