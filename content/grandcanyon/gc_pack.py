@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Grand Canyon Part 1 pack: --metas DIR (YouTube Shorts metas) / --queue (append IG/FB/story queue + TikTok backlog, idempotent). env YT_URL (full film link; required for --queue)."""
 import json, sys, os, datetime as dt
-SPEC=json.load(open("content/grandcanyon/shorts_p1_spec.json"))["items"]; Y=os.environ.get("YT_URL","").strip()
-START=dt.datetime(2026,12,4,1,0,tzinfo=dt.timezone.utc)
+PART=os.environ.get("PART","p1"); PN=PART[1]; SUB={"p1":"Ten Men, Four Boats","p2":"The People Who Were Already Home","p3":"Leave It As It Is"}[PART]; QID={"p1":"grandcanyon1","p2":"grandcanyon2","p3":"grandcanyon3"}[PART]
+SPEC=json.load(open(f"content/grandcanyon/shorts_{PART}_spec.json"))["items"]; Y=os.environ.get("YT_URL","").strip()
+START=dt.datetime(2026,12,4,1,0,tzinfo=dt.timezone.utc)+dt.timedelta(days={"p1":0,"p2":4,"p3":6}[PART])
 shorts=[i for i in SPEC if i["kind"]=="short"]; stories=[i for i in SPEC if i["kind"]=="story"]
 def z(d): return d.strftime("%Y-%m-%dT%H:%M:%SZ")
 def slot(n): d=START+dt.timedelta(days=n//2); return d if n%2==0 else d.replace(hour=20)
@@ -13,8 +14,8 @@ if "--metas" in sys.argv:
     out=sys.argv[sys.argv.index("--metas")+1]
     for n,i in enumerate(shorts):
         t=slot(n)
-        m={"file":i["file"],"title":i["hook"].rstrip(".")+" #Shorts","description":f"{i['caption']}\n\n{i['credit']}\n\n▶ Grand Canyon documentary (Part 1: Ten Men, Four Boats): {Y}\n\n#Shorts #GrandCanyon #History #NationalParks","tags":["Grand Canyon","national parks","Grand Canyon National Park","Shorts","history","Colorado River","John Wesley Powell"],"category":"27","privacy":"private","publish_at":z(t),"made_for_kids":False,"synthetic":True,"language":"en",
-           "queue_comment":{"after":z(t+dt.timedelta(minutes=6)),"text":f"▶ Watch the full documentary here: {Y}\nGrand Canyon, Part 1 of our national parks series."}}
+        m={"file":i["file"],"title":i["hook"].rstrip(".")+" #Shorts","description":f"{i['caption']}\n\n{i['credit']}\n\n▶ Grand Canyon documentary (Part {PN}: {SUB}): {Y}\n\n#Shorts #GrandCanyon #History #NationalParks","tags":["Grand Canyon","national parks","Grand Canyon National Park","Shorts","history","Colorado River"]+{"p1":["John Wesley Powell"],"p2":["Havasupai","Grand Canyon Railway"],"p3":["Glen Canyon Dam","California condor"]}[PART],"category":"27","privacy":"private","publish_at":z(t),"made_for_kids":False,"synthetic":True,"language":"en",
+           "queue_comment":{"after":z(t+dt.timedelta(minutes=6)),"text":f"▶ Watch the full documentary here: {Y}\nGrand Canyon, Part {PN} of our national parks series."}}
         json.dump(m,open(f"{out}/meta_{i['id']}.json","w"),ensure_ascii=False,indent=1)
 if "--queue" in sys.argv:
     assert Y, "YT_URL required"
@@ -35,6 +36,6 @@ if "--queue" in sys.argv:
         for plat,suf in (("instagram_story","ig"),("facebook_story","fb")):
             iid=f"{i['id']}_{suf}"
             if iid in have: continue
-            q.append({"id":iid,"platform":plat,"file":i["file"],"at":z(t),"story_v2":f"{i['hook']} | grandcanyon1"})
+            q.append({"id":iid,"platform":plat,"file":i["file"],"at":z(t),"story_v2":f"{i['hook']} | {QID}"})
     json.dump(q,open("content/social_queue.json","w"),ensure_ascii=False,indent=1); json.dump(tb,open("content/tiktok_backlog.json","w"),ensure_ascii=False,indent=1)
     print("queue",len(q),"backlog",len(tb))

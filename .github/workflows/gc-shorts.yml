@@ -1,0 +1,53 @@
+name: gc-shorts
+# Grand Canyon part (p2/p3) Shorts + Stories (own clips first, V52/V53 gates) -> footage yellowstone-shorts/grandcanyon{N}
+on:
+  workflow_dispatch:
+    inputs:
+      yt_url: { description: "full film URL for metas (https://youtu.be/...)", default: "https://www.youtube.com/@AlphaDogStudio" }
+      only: { description: "optional item ids", default: "" }
+      part: { description: "p2 | p3", default: "p2" }
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      PN: ${{ inputs.part == 'p2' && '2' || '3' }}
+      PART: ${{ inputs.part }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg fonts-dejavu-core >/dev/null && pip -q install numpy pillow opencv-python-headless
+      - name: Fetch media
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
+          cd /tmp/fbs && git sparse-checkout set --no-cone /grandcanyon/img /grandcanyon3/img /grandcanyon5/img /grandcanyon-narr/${{ inputs.part }} /grandcanyon-release/${{ inputs.part }}/thumb.jpg /yellowstone-shorts/grandcanyon${PN}
+          mkdir -p /tmp/img; for d in grandcanyon grandcanyon3 grandcanyon5; do cp -f $d/img/*.* /tmp/img/ || true; done; ls /tmp/img | wc -l
+      - name: Own-footage mix gate (I37/I40)
+        run: python3 content/zion/tools/own_mix_qa.py content/grandcanyon/shorts_p1_spec.json content/grandcanyon/shorts_${{ inputs.part }}_spec.json
+      - name: Cross-video duplicate gate (V52)
+        run: python3 content/zion/tools/xvideo_dup_qa.py /tmp/img content/grandcanyon/shorts_p1_spec.json content/grandcanyon/shorts_${{ inputs.part }}_spec.json
+      - name: Build
+        run: |
+          mkdir -p /tmp/fbs/yellowstone-shorts/grandcanyon$PN
+          MOTION=2 XIMG=/tmp/img NARR=/tmp/fbs/grandcanyon-narr/${{ inputs.part }}/am_michael IMG=/tmp/img AI=/nonexistent SEGS=content/grandcanyon/${{ inputs.part }}_segments.json SPEC=content/grandcanyon/shorts_${{ inputs.part }}_spec.json OWN=content/grandcanyon/own/clips OUT=/tmp/fbs/yellowstone-shorts/grandcanyon$PN THUMB=/tmp/fbs/grandcanyon-release/${{ inputs.part }}/thumb.jpg python3 content/zion/tools/build_shorts_p3.py ${{ inputs.only }}
+      - name: Metas + QA
+        run: |
+          YT_URL="${{ inputs.yt_url }}" python3 content/grandcanyon/gc_pack.py --metas /tmp/fbs/yellowstone-shorts/grandcanyon$PN
+          cd /tmp/fbs/yellowstone-shorts/grandcanyon$PN && for f in gc_${{ inputs.part }}_*.mp4; do ffprobe -v error -show_entries stream=codec_type,width,height:format=duration -of compact $f | tr '\n' ' '; echo $f; done; ls | wc -l
+      - name: Motion QA gate
+        run: python3 content/zion/tools/motion_qa.py /tmp/fbs/yellowstone-shorts/grandcanyon$PN
+      - name: Colour-mix QA gate
+        run: python3 content/zion/tools/color_mix_qa.py $(ls /tmp/fbs/yellowstone-shorts/grandcanyon$PN/gc_${{ inputs.part }}_*.mp4)
+      - name: Contact sheets
+        run: |
+          cd /tmp/fbs/yellowstone-shorts/grandcanyon$PN && mkdir -p contact && for f in gc_${{ inputs.part }}_*.mp4; do b=${f%.mp4}; d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $f); for k in 1 2 3 4 5 6; do t=$(python3 -c "print($d*$k/7)"); ffmpeg -v error -y -ss $t -i $f -frames:v 1 -vf scale=180:-2 contact/${b}_$k.jpg; done; done
+      - name: Drop temp dirs
+        run: rm -rf /tmp/fbs/yellowstone-shorts/grandcanyon$PN/_*
+      - name: Commit to footage
+        run: |
+          cd /tmp/fbs && git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com
+          git add yellowstone-shorts/grandcanyon$PN && git commit -qm "grandcanyon ${{ inputs.part }}: shorts + stories" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && break; sleep $((i*5)); done
