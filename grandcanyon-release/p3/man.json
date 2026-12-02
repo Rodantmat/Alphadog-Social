@@ -130,22 +130,22 @@
   "dur": 4.7
  },
  "s010_2": {
-  "layer": "web_video",
+  "layer": "photo",
   "orient": "h",
   "dur": 4.7
  },
  "s011_0": {
-  "layer": "photo",
+  "layer": "web_video",
   "orient": "h",
   "dur": 4.64
  },
  "s011_1": {
-  "layer": "drone",
+  "layer": "web_video",
   "orient": "h",
   "dur": 4.64
  },
  "s011_2": {
-  "layer": "drone",
+  "layer": "web_video",
   "orient": "h",
   "dur": 4.64
  },
@@ -155,12 +155,12 @@
   "dur": 4.64
  },
  "s012_0": {
-  "layer": "photo",
+  "layer": "drone",
   "orient": "h",
   "dur": 4.97
  },
  "s012_1": {
-  "layer": "drone",
+  "layer": "photo",
   "orient": "h",
   "dur": 4.97
  },
@@ -175,17 +175,17 @@
   "dur": 5.15
  },
  "s013_1": {
-  "layer": "photo",
+  "layer": "web_video",
   "orient": "h",
   "dur": 5.15
  },
  "s013_2": {
-  "layer": "web_video",
+  "layer": "drone",
   "orient": "h",
   "dur": 5.15
  },
  "s014_0": {
-  "layer": "web_video",
+  "layer": "photo",
   "orient": "h",
   "dur": 5.57
  },
@@ -195,12 +195,12 @@
   "dur": 5.57
  },
  "s014_2": {
-  "layer": "drone",
+  "layer": "web_video",
   "orient": "h",
   "dur": 5.57
  },
  "s015_0": {
-  "layer": "drone",
+  "layer": "web_video",
   "orient": "h",
   "dur": 4.62
  },
@@ -210,7 +210,7 @@
   "dur": 4.62
  },
  "s015_2": {
-  "layer": "drone",
+  "layer": "web_video",
   "orient": "h",
   "dur": 4.62
  },
@@ -220,8 +220,8 @@
   "dur": 5.32
  },
  "s016_1": {
-  "layer": "own",
-  "orient": "v",
+  "layer": "drone",
+  "orient": "h",
   "dur": 5.32
  },
  "s016_2": {
@@ -240,12 +240,12 @@
   "dur": 4.72
  },
  "s017_2": {
-  "layer": "web_video",
+  "layer": "photo",
   "orient": "h",
   "dur": 4.72
  },
  "s018_0": {
-  "layer": "photo",
+  "layer": "web_video",
   "orient": "h",
   "dur": 6.05
  },
@@ -265,12 +265,12 @@
   "dur": 5.83
  },
  "s019_2": {
-  "layer": "photo",
+  "layer": "web_video",
   "orient": "h",
   "dur": 5.83
  },
  "s020_0": {
-  "layer": "web_video",
+  "layer": "photo",
   "orient": "h",
   "dur": 5.35
  },
@@ -285,13 +285,13 @@
   "dur": 5.45
  },
  "s021_1": {
-  "layer": "photo",
-  "orient": "h",
+  "layer": "own",
+  "orient": "v",
   "dur": 5.45
  },
  "s022_0": {
-  "layer": "own",
-  "orient": "v",
+  "layer": "web_video",
+  "orient": "h",
   "dur": 4.62
  },
  "s022_1": {
@@ -310,57 +310,57 @@
   "dur": 4.94
  },
  "s023_1": {
-  "layer": "drone",
+  "layer": "archival_photo",
   "orient": "h",
   "dur": 4.94
  },
  "s023_2": {
-  "layer": "drone",
+  "layer": "web_video",
   "orient": "h",
   "dur": 4.94
  },
  "s024_0": {
-  "layer": "photo",
+  "layer": "drone",
   "orient": "h",
   "dur": 4.88
  },
  "s024_1": {
-  "layer": "drone",
+  "layer": "web_video",
   "orient": "h",
   "dur": 4.88
  },
  "s024_2": {
-  "layer": "web_video",
+  "layer": "archival_photo",
   "orient": "h",
   "dur": 4.88
  },
  "s024_3": {
-  "layer": "web_video",
+  "layer": "drone",
   "orient": "h",
   "dur": 4.88
  },
  "s025_0": {
-  "layer": "photo",
-  "orient": "h",
-  "dur": 5.91
- },
- "s025_1": {
   "layer": "own",
   "orient": "v",
   "dur": 5.91
  },
- "s025_2": {
+ "s025_1": {
   "layer": "web_video",
   "orient": "h",
   "dur": 5.91
  },
+ "s025_2": {
+  "layer": "photo",
+  "orient": "h",
+  "dur": 5.91
+ },
  "s026_0": {
-  "layer": "web_video",
+  "layer": "drone",
   "orient": "h",
   "dur": 4.51
  },
  "s026_1": {
-  "layer": "drone",
+  "layer": "web_video",
   "orient": "h",
   "dur": 4.51
  },
@@ -370,7 +370,7 @@
   "dur": 4.51
  },
  "s027_0": {
-  "layer": "drone",
+  "layer": "archival_photo",
   "orient": "h",
   "dur": 4.67
  },
@@ -385,27 +385,27 @@
   "dur": 4.67
  },
  "s027_3": {
-  "layer": "web_video",
+  "layer": "drone",
   "orient": "h",
   "dur": 4.67
  },
  "s028_0": {
-  "layer": "own",
-  "orient": "v",
+  "layer": "web_video",
+  "orient": "h",
   "dur": 4.88
  },
  "s028_1": {
-  "layer": "web_video",
+  "layer": "drone",
   "orient": "h",
   "dur": 4.88
  },
  "s028_2": {
-  "layer": "web_video",
-  "orient": "h",
+  "layer": "own",
+  "orient": "v",
   "dur": 4.88
  },
  "s028_3": {
-  "layer": "drone",
+  "layer": "web_video",
   "orient": "h",
   "dur": 4.88
  },
@@ -415,7 +415,7 @@
   "dur": 5.22
  },
  "s029_1": {
-  "layer": "drone",
+  "layer": "web_video",
   "orient": "h",
   "dur": 5.22
  },
