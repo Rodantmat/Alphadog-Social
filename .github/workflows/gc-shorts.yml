@@ -44,7 +44,7 @@ jobs:
         run: python3 content/zion/tools/color_mix_qa.py $(ls /tmp/fbs/yellowstone-shorts/grandcanyon$PN/gc_${{ inputs.part }}_*.mp4)
       - name: Contact sheets
         run: |
-          cd /tmp/fbs/yellowstone-shorts/grandcanyon$PN && mkdir -p contact && for f in gc_${{ inputs.part }}_*.mp4; do b=${f%.mp4}; d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $f); for k in 1 2 3 4 5 6; do t=$(python3 -c "print($d*$k/7)"); ffmpeg -v error -y -ss $t -i $f -frames:v 1 -vf scale=180:-2 contact/${b}_$k.jpg; done; done
+          cd /tmp/fbs/yellowstone-shorts/grandcanyon$PN && mkdir -p /tmp/ct && for f in gc_${{ inputs.part }}_*.mp4; do b=${f%.mp4}; d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $f); for k in 1 2 3 4 5 6; do t=$(python3 -c "print($d*$k/7)"); ffmpeg -v error -y -ss $t -i $f -frames:v 1 -vf scale=180:-2 /tmp/ct/${b}_$k.jpg; done; done
       - name: Drop temp dirs
         run: rm -rf /tmp/fbs/yellowstone-shorts/grandcanyon$PN/_*
       - name: Commit to footage
