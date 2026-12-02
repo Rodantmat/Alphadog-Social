@@ -23,16 +23,16 @@ def win(order,need):
 RIV=["G","H","O","P","R","N","K","M","U","V","X","Y","a2","a5","a9","b1","b2","b3","a6","a7"]; RIM=["A","B","C","D","E","L","S","Q","a4","a8","a1"]; WALK=["I","J","N","F","K","P","Q","T","U","W","a1","a3","a7"]
 ST={}
 if PART=="p2":
-    ST={k:"commons_"+v for k,v in {"mile":"8bdc6d25b2","m2":"07d66b91fc","m3":"303bb479e8","h1":"fe4b07f1a8","h2":"a0fc78ff00","h3":"d665722ab3","t1":"ff96cccf32","t2":"af4f55795e","t3":"ca2f0e59be","k1":"84f415db10","k2":"94b92bd16e","k3":"351d9f45d7","l1":"4ce8565750","l2":"90aa2243cc","c1":"c751f4865f","c2":"6f40b6eaba","w1":"d3dbc61ecd","w2":"b615f0b6ab","v1":"c31e9fd372","v2":"dcb9e9aae7"}.items()}
+    ST={k:"commons_"+v for k,v in {"mile":"8bdc6d25b2","m2":"07d66b91fc","m3":"303bb479e8","h1":"fe4b07f1a8","h2":"a0fc78ff00","h3":"d665722ab3","t1":"ff96cccf32","t2":"af4f55795e","t3":"ca2f0e59be","k1":"84f415db10","k2":"94b92bd16e","k3":"351d9f45d7","l1":"4ce8565750","l2":"90aa2243cc","c1":"c751f4865f","c2":"6f40b6eaba","w1":"d3dbc61ecd","w2":"b615f0b6ab","v1":"c31e9fd372","v2":"dcb9e9aae7","s1":"e500ee36ca","s2":"dc571ef53d"}.items()}
     items=[
 ("gs11","short",["s004","s005"],"Almost 12,000 years of people. Then came the maps.",RIM,["mile","m2","m3"],"The oldest human artifacts found in the Grand Canyon area are nearly 12,000 years old, and eleven tribes are traditionally associated with the canyon today."),
 ("gs12","short",["s013"],"518 acres for a whole people",WALK,["h1","h2"],"In 1882 the government set aside a Havasupai reservation of roughly 518 acres, for a people whose homeland spanned much of the canyon and plateau."),
 ("gs13","short",["s019","s020"],"They built the most luxurious hotel west of the Mississippi",RIM,["t1","t2","t3"],"The Santa Fe Railway partnered with the Fred Harvey Company, and El Tovar opened on the rim in 1905."),
-("gs14","short",["s029","s030"],"The brothers who filmed the river and got shut out",WALK,["k1","k2","k3"],"Emery and Ellsworth Kolb filmed the Colorado River through the canyon, then were stopped from showing the film at their rim studio."),
+("gs14","short",["s029","s030"],"The brothers who filmed the river and got shut out",WALK,["k1","s1","s2"],"Emery and Ellsworth Kolb filmed the Colorado River through the canyon, then were stopped from showing the film at their rim studio."),
 ("st11","story",["s016"],"September 17, 1901: the first train",RIM,["l1","l2"],"On 17 September 1901 the first train rolled from Williams to the South Rim of the Grand Canyon."),
 ("st12","story",["s024"],"Hopi House, Hermit's Rest, the Watchtower",RIM,["c1","c2"],"The Park Service credits architect Mary Colter with Hopi House (1905), Hermit's Rest and Lookout Studio (1914) and the Desert View Watchtower (1932)."),
 ("st13","story",["s009"],"A dollar a rider for the trail",WALK,["w1","w2"],"In 1903 Ralph Cameron began charging a dollar per rider on the Bright Angel Trail. The Park Service took over the trail in 1928."),
-("st14","story",["s010"],"People of the blue-green waters",RIV,["v1","v2"],"Havasupai means people of the blue-green waters, in their language."),
+("st14","story",["s010"],"People of the blue-green waters",RIV,["v1","h3"],"Havasupai means people of the blue-green waters, in their language."),
 ]
 else:
     ST={k:"commons_"+v for k,v in {"i1":"c1f5d585e8","i2":"a730527e8c","i3":"0efd3f0ac0","d1":"ceb90c123a","d2":"45df566b60","d3":"09ad32ff5a","c1":"23ad4c4a93","c2":"afd710e95f","c3":"e125fafbb8","b1":"e0bbe4eeb9","b2":"1eedd9ffcc","f1":"e96706f743","f2":"f43a5df3bb","p1":"85fe6c07fd","p2":"513a082490","m1":"c2a458c9cf","m2":"a217211c78"}.items()}
