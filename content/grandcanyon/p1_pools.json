@@ -1,0 +1,232 @@
+{
+ "clips": {
+  "INV1": {
+   "file": "commons_7764a0d4ac",
+   "layer": "web_video",
+   "dur": 29.6,
+   "orient": "h"
+  },
+  "INV2": {
+   "file": "commons_174ce1c52b",
+   "layer": "web_video",
+   "dur": 60,
+   "orient": "h"
+  },
+  "MATH": {
+   "file": "commons_3bf10c9eba",
+   "layer": "web_video",
+   "dur": 21,
+   "orient": "h"
+  },
+  "YAKI": {
+   "file": "commons_e30af4034f",
+   "layer": "web_video",
+   "dur": 45,
+   "orient": "h"
+  },
+  "SUNSET": {
+   "file": "commons_ec087987dc",
+   "layer": "web_video",
+   "dur": 22,
+   "orient": "h"
+  },
+  "TONTO": {
+   "file": "commons_0adb6b1bb9",
+   "layer": "web_video",
+   "dur": 33,
+   "orient": "h"
+  },
+  "CLOUDS3": {
+   "file": "commons_fc08af9669",
+   "layer": "web_video",
+   "dur": 89,
+   "orient": "h"
+  },
+  "SUMCL": {
+   "file": "commons_7cc0df7b0b",
+   "layer": "web_video",
+   "dur": 17,
+   "orient": "h"
+  },
+  "PIMA": {
+   "file": "commons_d79f7a1df5",
+   "layer": "web_video",
+   "dur": 23,
+   "orient": "h"
+  },
+  "CL4861": {
+   "file": "commons_4861ba200a",
+   "layer": "web_video",
+   "dur": 10,
+   "orient": "h"
+  },
+  "TAPE1": {
+   "file": "commons_8201971490",
+   "layer": "drone",
+   "dur": 14,
+   "orient": "h"
+  },
+  "TAPE2": {
+   "file": "commons_723348a479",
+   "layer": "drone",
+   "dur": 29.6,
+   "orient": "h"
+  },
+  "MATHB": {
+   "file": "commons_e0f8390eea",
+   "layer": "web_video",
+   "dur": 29,
+   "orient": "h"
+  },
+  "RAIN": {
+   "file": "commons_38e1abb597",
+   "layer": "web_video",
+   "dur": 30,
+   "orient": "h"
+  },
+  "OWN_DEER": {
+   "file": "gc_plateau_deer",
+   "layer": "own",
+   "dur": 16.8,
+   "orient": "v"
+  },
+  "OWN_PETRO": {
+   "file": "gc_petroglyphs",
+   "layer": "own",
+   "dur": 22.6,
+   "orient": "v"
+  },
+  "OWN_BRIDGE": {
+   "file": "gc_footbridge",
+   "layer": "own",
+   "dur": 16,
+   "orient": "v"
+  },
+  "OWN_DINO": {
+   "file": "gc_dinotracks",
+   "layer": "own",
+   "dur": 34,
+   "orient": "v"
+  },
+  "OWN_TRAIL": {
+   "file": "gc_r2r_5444",
+   "layer": "own",
+   "dur": 14.8,
+   "orient": "v"
+  },
+  "OWN_RAPID": {
+   "file": "gc_r2r_5465",
+   "layer": "own",
+   "dur": 14,
+   "orient": "v"
+  }
+ },
+ "chapters": {
+  "Ten Men, Four Boats": [
+   "V:TAPE2",
+   "V:OWN_TRAIL",
+   "V:TAPE1",
+   "I:commons_792a105d55.jpg",
+   "V:INV2",
+   "V:OWN_RAPID",
+   "V:PIMA"
+  ],
+  "THE SCALE OF IT": [
+   "V:MATH",
+   "V:SUNSET",
+   "I:commons_0f16cf2552.jpg",
+   "V:PIMA",
+   "V:INV1",
+   "V:OWN_DEER",
+   "V:YAKI",
+   "I:commons_0b6c0110d1.jpg",
+   "V:SUMCL",
+   "V:OWN_BRIDGE",
+   "V:MATHB",
+   "I:commons_d5aca464bb.jpg"
+  ],
+  "THE ROCK AND THE MISSING TIME": [
+   "V:TONTO",
+   "I:commons_c0e52a9340.jpg",
+   "V:YAKI",
+   "V:OWN_DINO",
+   "I:commons_8c0461af9e.jpg",
+   "V:PIMA",
+   "I:commons_975a9de16d.jpg",
+   "V:MATH",
+   "V:OWN_PETRO",
+   "I:commons_a7bc26bec9.jpg",
+   "V:CLOUDS3"
+  ],
+  "THE RIVER": [
+   "V:TAPE2",
+   "V:PIMA",
+   "I:commons_ce0d899feb.jpg",
+   "V:OWN_RAPID",
+   "V:TAPE1",
+   "I:commons_17027b21c0.jpg",
+   "V:OWN_TRAIL",
+   "V:RAIN",
+   "I:commons_48c92efc0f.jpg",
+   "V:TONTO"
+  ],
+  "POWELL, 1869": [
+   "I:commons_e20e72b08e.jpg",
+   "V:TAPE1",
+   "V:OWN_RAPID",
+   "I:commons_792a105d55.jpg",
+   "V:TAPE2",
+   "I:commons_31c70c02e6.jpg",
+   "V:INV2",
+   "V:PIMA",
+   "I:commons_7b7d713e19.jpg",
+   "V:OWN_TRAIL"
+  ],
+  "SEPARATION RAPID": [
+   "V:OWN_RAPID",
+   "V:TAPE2",
+   "I:commons_ce0d899feb.jpg",
+   "V:TAPE1",
+   "V:INV1",
+   "V:OWN_TRAIL",
+   "I:commons_17027b21c0.jpg",
+   "V:CL4861"
+  ],
+  "WHAT THE RIVER LEFT": [
+   "I:commons_31c70c02e6.jpg",
+   "V:SUNSET",
+   "V:CLOUDS3",
+   "I:commons_e20e72b08e.jpg",
+   "V:SUMCL",
+   "V:MATHB",
+   "I:commons_95cc5bdc39.jpg",
+   "V:YAKI",
+   "V:TAPE2",
+   "V:INV2",
+   "I:commons_4c545c89a4.jpg"
+  ],
+  "_default": [
+   "V:MATH",
+   "V:SUNSET",
+   "I:commons_0f16cf2552.jpg",
+   "V:PIMA",
+   "V:INV1",
+   "V:OWN_DEER",
+   "V:YAKI",
+   "I:commons_0b6c0110d1.jpg",
+   "V:SUMCL",
+   "V:OWN_BRIDGE",
+   "V:MATHB",
+   "I:commons_d5aca464bb.jpg"
+  ]
+ },
+ "archival": [
+  "e20e72b08e",
+  "792a105d55",
+  "31c70c02e6",
+  "7b7d713e19",
+  "007750f5cd",
+  "94b92bd16e",
+  "800450e9a6"
+ ]
+}
