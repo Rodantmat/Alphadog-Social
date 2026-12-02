@@ -23,7 +23,7 @@ items=[
 ("gs5","short",["s004"],"277 miles long",RIM,"iss","The Grand Canyon runs about 277 miles along the Colorado River."),
 ("gs6","short",["s007","s008"],"Almost 5 million visits. Most never leave the rim.",RIM,"hopi","Grand Canyon National Park counted 4,919,163 recreation visits in 2024. Most of the canyon is seen by almost nobody."),
 ("gs7","short",["s037","s038"],"From a blank on the map to a national park",WALK,"kayak2","Powell gave the canyon a map, the Kolb brothers gave it a face, and the Grand Canyon became a national park on 26 February 1919."),
-("st1","story",["s009"],"232 rescues in one year",RIM,"watch","Grand Canyon National Park recorded 232 search and rescue incidents in 2025."),
+("st1","story",["s009"],"232 rescues in one year",RIV,"watch","Grand Canyon National Park recorded 232 search and rescue incidents in 2025."),
 ("st2","story",["s017"],"How old is the river?",RIV,"river","The standard estimate: the Colorado River carved the main canyon over the last 5 to 6 million years. Scientists still debate it."),
 ("st3","story",["s022"],"The one-armed explorer",WALK,"plateau","John Wesley Powell lost his right arm at Shiloh, then led the first recorded run through the Grand Canyon in 1869."),
 ("st4","story",["s026"],"August 1869: food spoiling",RIV,"lcr","By August 1869 Powell's crew had reached the head of the Grand Canyon with spoiled food and rotting clothes."),

@@ -175,10 +175,10 @@
    ],
    "hook": "232 rescues in one year",
    "imgs": [
-    "V:gc_grandview@6.1",
-    "V:gc_moran@6.1",
+    "V:gc_r2r_5444@6.1",
+    "V:gc_r2r_5465@6.1",
     "commons_4c545c89a4",
-    "V:gc_point_imperial@6.1"
+    "V:gc_ribbon_5354@6.1"
    ],
    "file": "gc_p1_st1.mp4",
    "key": 30,
@@ -197,10 +197,10 @@
    ],
    "hook": "How old is the river?",
    "imgs": [
-    "V:gc_r2r_5444@6.1",
-    "V:gc_r2r_5465@6.1",
+    "V:gc_r2r_5435@6.1",
+    "V:gc_bright_154133@6.1",
     "commons_17027b21c0",
-    "V:gc_ribbon_5354@6.1"
+    "V:gc_r2r_164440@6.1"
    ],
    "file": "gc_p1_st2.mp4",
    "key": 30,
@@ -219,10 +219,10 @@
    ],
    "hook": "The one-armed explorer",
    "imgs": [
-    "V:gc_r2r_5435@6.1",
     "V:gc_northrim_5329@6.1",
+    "V:gc_r2r_154511@6.1",
     "commons_48c92efc0f",
-    "V:gc_r2r_154511@6.1"
+    "V:gc_grandview@6.1"
    ],
    "file": "gc_p1_st3.mp4",
    "key": 30,
@@ -241,8 +241,8 @@
    ],
    "hook": "August 1869: food spoiling",
    "imgs": [
-    "V:gc_bright_154133@6.1",
-    "V:gc_r2r_164440@6.1",
+    "V:gc_moran@6.1",
+    "V:gc_point_imperial@6.1",
     "commons_a7bc26bec9",
     "V:gc_moran_5173@6.1"
    ],
