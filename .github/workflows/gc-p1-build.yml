@@ -19,7 +19,7 @@ jobs:
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
-          cd /tmp/fbs && git sparse-checkout set --no-cone /grandcanyon /grandcanyon3 /grandcanyon4 /grandcanyon-narr/p1 /grandcanyon-release
+          cd /tmp/fbs && git sparse-checkout set --no-cone /grandcanyon /grandcanyon3 /grandcanyon4 /grandcanyon-narr/p1 /grandcanyon-release /grandcanyon-review
           mkdir -p /tmp/vid /tmp/img; for d in grandcanyon grandcanyon3 grandcanyon4; do cp -f $d/video/*.mp4 /tmp/vid/ || true; cp -f $d/img/*.* /tmp/img/ || true; done
           python3 - <<'P'
           import json
@@ -44,8 +44,8 @@ jobs:
           cd /tmp/fbs/grandcanyon-release/p1 && cat gc_p1_final.mp4.part* > /tmp/f.mp4 && ffprobe -v error -show_entries format=duration:stream=codec_type,width,height -of compact /tmp/f.mp4
           python3 -c "import subprocess;d=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0','/tmp/f.mp4'],capture_output=True,text=True).stdout);print(d);assert 540<d<760,d"
           ffmpeg -hide_banner -i /tmp/f.mp4 -af volumedetect -f null - 2>&1 | grep -i mean_volume || true; ffmpeg -i /tmp/f.mp4 -vf blackdetect=d=1.5:pix_th=0.05 -an -f null - 2>&1 | grep -c black_start || true
-          mkdir -p /tmp/cs && for t in 20 60 120 180 240 300 360 420 480; do ffmpeg -v error -y -ss $t -i /tmp/f.mp4 -frames:v 1 -vf scale=320:-1 /tmp/cs/f$t.jpg; done; cp -r /tmp/cs /tmp/fbs/grandcanyon-release/p1/contact; cp /tmp/p1_man.json /tmp/p1_plan.txt /tmp/fbs/grandcanyon-release/p1/
+          mkdir -p /tmp/cs && for t in 20 60 120 180 240 300 360 420 480; do ffmpeg -v error -y -ss $t -i /tmp/f.mp4 -frames:v 1 -vf scale=320:-1 /tmp/cs/f$t.jpg; done; mkdir -p /tmp/fbs/grandcanyon-review/p1 && rm -rf /tmp/fbs/grandcanyon-review/p1/contact && cp -r /tmp/cs /tmp/fbs/grandcanyon-review/p1/contact; cp /tmp/p1_man.json /tmp/p1_plan.txt /tmp/fbs/grandcanyon-release/p1/
       - name: Commit to footage
         run: |
           cd /tmp/fbs && git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com
-          git add grandcanyon-release/p1 && git commit -qm "grandcanyon p1: release package" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && break; sleep $((i*5)); done
+          git add grandcanyon-release/p1 grandcanyon-review/p1 && git commit -qm "grandcanyon p1: release package" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && break; sleep $((i*5)); done
