@@ -26,7 +26,12 @@ def fid(s): return hashlib.md5(s.encode()).hexdigest()[:10]
 def save_video(url, src, meta):
     if len(log["video"]) >= MAXV: return
     name = f"{src}_{fid(url)}.mp4"; raw = f"/tmp/{name}.raw"; dst = f"{OUT}/video/{name}"
+    import time
     r = get(url, timeout=300)
+    for wait in (20, 45, 90, 150):
+        if not isinstance(r, Exception) and r.status_code == 429:
+            time.sleep(wait); r = get(url, timeout=300)
+    time.sleep(3)
     if isinstance(r, Exception) or r.status_code != 200 or len(r.content) < 100_000:
         meta["err"] = str(r)[:120] if isinstance(r, Exception) else r.status_code; log.setdefault("fail", []).append(meta); return
     open(raw, "wb").write(r.content)
