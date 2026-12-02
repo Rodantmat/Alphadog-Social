@@ -3,3 +3,12 @@
 - grandcanyon2: Coverr = REJECT ALL (AI stock, wrong places: Joshua Tree, snow road, studio people; V8/V2). Archive.org picks = 240 s low-res (320x240/640x480) items, not reviewed as usable; reject until frame-reviewed.
 - Gap: no real HD drone/aerial and almost no archival film/photo video of the canyon. NEXT sources to try: NPS media (nps.gov/grca video pages via scraper), USGS/Powell survey photos (LoC), Kolb Brothers photos (LoC/NAU), Wikimedia Commons categories "Aerial photographs of Grand Canyon", "Videos of Grand Canyon", Prelinger/NASA/USGS archive items with explicit PD licence, plus the owner's own D: drone/landscape clips if any.
 - Consequence: a 16:9 film cannot meet V53 shares with current web supply; Shorts (own clips + the ~10 usable Commons clips + LoC stills) can.
+
+## Update 2026-12-02 (grandcanyon3, footage branch grandcanyon3/)
+- Wikimedia: 11 videos + 100 images saved; 46 video downloads failed with HTTP 429 (rate limit) -> backoff added to collect_place_media.py; retry run `grandcanyon4` (NPS B-roll, Colorado River time-lapse, North Rim sunrise, Georgie White clip, Desert View Watchtower interior, Minute Out In It) launched.
+- KEEP (real Grand Canyon, PD, 1080p horizontal aerial): commons_8201971490 (Tapeats Creek, 14 s), commons_723348a479 (Tapeats Creek, 30 s) = first real drone layer.
+- LOW-USE: commons_bdda17e450 / 0c4c8f6c4e (NPS DEIS aerial slideshow, 1280x720, NPS-logo captions burned in: stills only), commons_a56aa32ded / 6774aa3dbf / c5978ac288 (aerial 480x320: reject for 1080p frames), commons_1dfc36dc6f / 7fcf84add5 (Bright Angel helicopter 404x720: too soft).
+- REJECT: commons_4a60140d30 "Le grand voyage" (unrelated world travel montage, CC BY 3.0), commons_e298be9790 (640x426).
+- Own clips committed as 720x1280 proxies in content/grandcanyon/own/clips: gc_plateau_deer, gc_petroglyphs, gc_footbridge, gc_dinotracks, gc_r2r_5444 (river/trail), gc_r2r_5465 (rapids). gc_r2r_5456 rejected (blurred motion).
+- Gate: content/zion/tools/composition_qa.py (V53, fail-closed) needs a media manifest per park (layer, orient, w, h, dur).
+- Pipeline order for the batch: film script -> segments -> TTS (Modal key budget) -> film build -> Shorts/Stories cut from the film narration (build_shorts_p3.py reads the film's segment audio), so Shorts cannot be built before the film narration exists.
