@@ -567,3 +567,12 @@
 - Guard: "GUARD ok: nothing to hold" (publish_guard); no DUPLICATE BLOCKED lines; non-fatal download-artifact "shorts"/"promo" not found, footage-branch fallback succeeded.
 - V52 HELD: none reported as V52 by the guard this run.
 - Run ids used: 46733883873.
+
+## 2026-12-02 01:10 UTC ALERT
+- Slot: 17:05 PT Reels (Mon Dec 1). Run 46784451103 (social-post, success; created 01:06:01Z, triggered with no inputs). Nothing posted: the publish guard held the two due items, so Post had nothing to send.
+- ALERT, still missing: z5s4 ig/fb (due 2026-12-01 20:00Z) and z5s5 ig/fb (due 2026-12-02 01:00Z) are HELD with "HOLD 2026-11-30 owner: photos only, no own clips (rule I37/I40); rebuild with own D: clips before posting". The hold text does not contain "V52", but it is the same photos-only look-alike case the owner blocked, so they were not forced or un-held. Needs own D: clips rebuild or an owner decision.
+- V52 HELD: none tagged V52 in this run.
+- Queue check (queue fetched 01:06Z): 246 items, 10 undone; the only past-due undone items are the 4 held ones above; no retries needed; next pending z6s1-z6s3 (not yet due).
+- Non-fatal: download-artifact "shorts"/"promo" not found; footage-branch fallback succeeded. No DUPLICATE BLOCKED lines; no workflow step broken.
+- TikTok backlog -> Buffer: nothing to feed (no unscheduled items due within 4 days).
+- Run ids used: 46784451103.
