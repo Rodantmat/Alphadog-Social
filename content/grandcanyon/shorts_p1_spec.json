@@ -5,92 +5,86 @@
    "id": "gs1",
    "kind": "short",
    "segs": [
-    "s001",
-    "s002"
+    "s002",
+    "s003"
    ],
-   "hook": "Ten men. Four boats. Three never came out.",
+   "hook": "Three men walked out of the canyon. They never arrived.",
    "imgs": [
     "V:gc_r2r_5444@0.0",
     "commons_e20e72b08e",
     "V:gc_r2r_5465@0.0",
     "V:gc_ribbon_5354@0.0",
-    "V:gc_r2r_5435@0.0",
-    "V:gc_ribbon_5358@0.0"
+    "V:gc_r2r_5435@0.0"
    ],
    "file": "gc_p1_gs1.mp4",
    "key": 30,
    "end1": "Grand Canyon, Part 1",
    "end2": "Full documentary on YouTube",
-   "caption": "In May 1869 ten men set out down the Green River into an unmapped Grand Canyon. Three of them climbed out on foot three months later and were never seen again.",
+   "caption": "In 1869 ten men set out down the Green River into an unmapped Grand Canyon. Three of them left the expedition on foot and were never seen again.",
    "url": "",
    "credit": "Photos: Kolb Bros., copyright claimant (public domain). Video: the creator's own footage.",
-   "style": 1
+   "style": 0
   },
   {
    "id": "gs2",
    "kind": "short",
    "segs": [
-    "s014",
-    "s015"
+    "s015",
+    "s016"
    ],
-   "hook": "The rim you stand on was a sea floor",
+   "hook": "The rim was once a sea floor. So who cut the canyon?",
    "imgs": [
     "V:gc_bright_angel_pt@0.0",
     "commons_c0e52a9340",
     "V:gc_desert_view@0.0",
     "V:gc_grandview@0.0",
-    "V:gc_moran@0.0",
-    "V:gc_point_imperial@0.0"
+    "V:gc_moran@0.0"
    ],
    "file": "gc_p1_gs2.mp4",
    "key": 30,
    "end1": "Grand Canyon, Part 1",
    "end2": "Full documentary on YouTube",
-   "caption": "The Kaibab Limestone that forms the Grand Canyon's rim was laid down about 270 million years ago on the floor of a shallow sea.",
+   "caption": "The Kaibab Limestone that forms the Grand Canyon's rim was laid down about 270 million years ago on the floor of a shallow sea. How the river cut through it is still debated.",
    "url": "",
    "credit": "Photos: Mx. Granger (CC0). Video: the creator's own footage.",
-   "style": 2
+   "style": 1
   },
   {
    "id": "gs3",
    "kind": "short",
    "segs": [
-    "s029",
-    "s030"
+    "s030",
+    "s031"
    ],
    "hook": "The rapid where the crew split in two",
    "imgs": [
-    "V:gc_r2r_124557@0.0",
+    "V:gc_ribbon_5358@0.0",
     "commons_ce0d899feb",
+    "V:gc_r2r_124557@0.0",
     "V:gc_plateau_5520@0.0",
-    "V:gc_bright_154133@0.0",
-    "V:gc_r2r_164440@0.0",
-    "V:gc_plateau_deer@0.0"
+    "V:gc_bright_154133@0.0"
    ],
    "file": "gc_p1_gs3.mp4",
    "key": 30,
    "end1": "Grand Canyon, Part 1",
    "end2": "Full documentary on YouTube",
-   "caption": "On 28 August 1869 three of Powell's men left the river at what is now called Separation Rapid. Powell and the rest ran it.",
+   "caption": "On 28 August 1869 three of Powell's men left the river at what is now called Separation Rapid. Powell and the rest ran it and survived.",
    "url": "",
    "credit": "Photos: U.S. Geological Survey (CC0). Video: the creator's own footage.",
-   "style": 3
+   "style": 2
   },
   {
    "id": "gs4",
    "kind": "short",
    "segs": [
-    "s032",
-    "s033"
+    "s032"
    ],
-   "hook": "They left just days before the end",
+   "hook": "They walked away and vanished",
    "imgs": [
     "V:gc_dinotracks@0.0",
     "commons_975a9de16d",
     "V:gc_petroglyphs@0.0",
-    "V:gc_northrim_5329@0.0",
-    "V:gc_r2r_154511@0.0",
-    "V:gc_moran_5173@0.0"
+    "V:gc_plateau_deer@0.0"
    ],
    "file": "gc_p1_gs4.mp4",
    "key": 30,
@@ -99,32 +93,29 @@
    "caption": "Oramel Howland, Seneca Howland and William Dunn were never seen again after leaving Powell's 1869 expedition. What happened to them is still uncertain.",
    "url": "",
    "credit": "Photos: Dietmar Rabich (CC BY-SA 4.0). Video: the creator's own footage.",
-   "style": 4
+   "style": 3
   },
   {
    "id": "gs5",
    "kind": "short",
    "segs": [
-    "s004",
-    "s005"
+    "s004"
    ],
-   "hook": "277 miles long. A mile deep.",
+   "hook": "277 miles long",
    "imgs": [
-    "V:gc_moran_195447@0.0",
+    "V:gc_point_imperial@0.0",
     "commons_0f16cf2552",
-    "V:gc_bright_angel_pt@6.1",
-    "V:gc_desert_view@6.1",
-    "V:gc_grandview@6.1",
-    "V:gc_moran@6.1"
+    "V:gc_moran_5173@0.0",
+    "V:gc_moran_195447@0.0"
    ],
    "file": "gc_p1_gs5.mp4",
    "key": 30,
    "end1": "Grand Canyon, Part 1",
    "end2": "Full documentary on YouTube",
-   "caption": "The Grand Canyon runs about 277 miles along the Colorado River, up to 18 miles wide and roughly a mile deep.",
+   "caption": "The Grand Canyon runs about 277 miles along the Colorado River.",
    "url": "",
    "credit": "Photos: NASA Johnson Space Center (public domain). Video: the creator's own footage.",
-   "style": 1
+   "style": 0
   },
   {
    "id": "gs6",
@@ -135,12 +126,12 @@
    ],
    "hook": "Almost 5 million visits. Most never leave the rim.",
    "imgs": [
-    "V:gc_point_imperial@6.1",
+    "V:gc_northrim_5329@0.0",
     "commons_d5aca464bb",
-    "V:gc_moran_5173@6.1",
-    "V:gc_bright_154133@6.1",
-    "V:gc_moran_195447@6.1",
-    "V:gc_northrim_5329@6.1"
+    "V:gc_r2r_154511@0.0",
+    "V:gc_r2r_164440@0.0",
+    "V:gc_bright_angel_pt@6.1",
+    "V:gc_desert_view@6.1"
    ],
    "file": "gc_p1_gs6.mp4",
    "key": 30,
@@ -149,16 +140,16 @@
    "caption": "Grand Canyon National Park counted 4,919,163 recreation visits in 2024. Most of the canyon is seen by almost nobody.",
    "url": "",
    "credit": "Photos: Tuxyso (CC BY-SA 3.0). Video: the creator's own footage.",
-   "style": 2
+   "style": 1
   },
   {
    "id": "gs7",
    "kind": "short",
    "segs": [
-    "s035",
-    "s036"
+    "s037",
+    "s038"
    ],
-   "hook": "Two brothers filmed the river in 1911",
+   "hook": "From a blank on the map to a national park",
    "imgs": [
     "V:gc_dinotracks@6.1",
     "commons_7b7d713e19",
@@ -171,10 +162,10 @@
    "key": 30,
    "end1": "Grand Canyon, Part 1",
    "end2": "Full documentary on YouTube",
-   "caption": "In 1911-12 Emery and Ellsworth Kolb ran the Colorado through the Grand Canyon with cameras, a trip of about 101 days.",
+   "caption": "Powell gave the canyon a map, the Kolb brothers gave it a face, and the Grand Canyon became a national park on 26 February 1919.",
    "url": "",
    "credit": "Photos: Grand Canyon National Park (CC BY 2.0). Video: the creator's own footage.",
-   "style": 3
+   "style": 2
   },
   {
    "id": "st1",
@@ -184,10 +175,10 @@
    ],
    "hook": "232 rescues in one year",
    "imgs": [
-    "V:gc_r2r_5444@6.1",
-    "V:gc_r2r_5465@6.1",
+    "V:gc_grandview@6.1",
+    "V:gc_moran@6.1",
     "commons_4c545c89a4",
-    "V:gc_ribbon_5354@6.1"
+    "V:gc_point_imperial@6.1"
    ],
    "file": "gc_p1_st1.mp4",
    "key": 30,
@@ -196,7 +187,7 @@
    "caption": "Grand Canyon National Park recorded 232 search and rescue incidents in 2025.",
    "url": "",
    "credit": "Photos: Grand Canyon NPS (CC BY 2.0). Video: the creator's own footage.",
-   "style": 4
+   "style": 3
   },
   {
    "id": "st2",
@@ -206,10 +197,10 @@
    ],
    "hook": "How old is the river?",
    "imgs": [
-    "V:gc_r2r_5435@6.1",
-    "V:gc_r2r_164440@6.1",
+    "V:gc_r2r_5444@6.1",
+    "V:gc_r2r_5465@6.1",
     "commons_17027b21c0",
-    "V:gc_r2r_154511@6.1"
+    "V:gc_ribbon_5354@6.1"
    ],
    "file": "gc_p1_st2.mp4",
    "key": 30,
@@ -218,7 +209,7 @@
    "caption": "The standard estimate: the Colorado River carved the main canyon over the last 5 to 6 million years. Scientists still debate it.",
    "url": "",
    "credit": "Photos: WeiHsiang Wang (CC BY-SA 3.0). Video: the creator's own footage.",
-   "style": 1
+   "style": 0
   },
   {
    "id": "st3",
@@ -228,10 +219,10 @@
    ],
    "hook": "The one-armed explorer",
    "imgs": [
-    "V:gc_ribbon_5358@6.1",
-    "V:gc_dinotracks@12.3",
+    "V:gc_r2r_5435@6.1",
+    "V:gc_northrim_5329@6.1",
     "commons_48c92efc0f",
-    "V:gc_petroglyphs@12.3"
+    "V:gc_r2r_154511@6.1"
    ],
    "file": "gc_p1_st3.mp4",
    "key": 30,
@@ -240,7 +231,7 @@
    "caption": "John Wesley Powell lost his right arm at Shiloh, then led the first recorded run through the Grand Canyon in 1869.",
    "url": "",
    "credit": "Photos: Grand Canyon NPS (CC BY 2.0). Video: the creator's own footage.",
-   "style": 2
+   "style": 1
   },
   {
    "id": "st4",
@@ -250,10 +241,10 @@
    ],
    "hook": "August 1869: food spoiling",
    "imgs": [
-    "V:gc_r2r_124557@12.3",
-    "V:gc_bright_154133@12.2",
+    "V:gc_bright_154133@6.1",
+    "V:gc_r2r_164440@6.1",
     "commons_a7bc26bec9",
-    "V:gc_r2r_164440@12.2"
+    "V:gc_moran_5173@6.1"
    ],
    "file": "gc_p1_st4.mp4",
    "key": 30,
@@ -262,29 +253,29 @@
    "caption": "By August 1869 Powell's crew had reached the head of the Grand Canyon with spoiled food and rotting clothes.",
    "url": "",
    "credit": "Photos: Eric Kilby (CC BY-SA 2.0). Video: the creator's own footage.",
-   "style": 3
+   "style": 2
   },
   {
    "id": "st5",
    "kind": "story",
    "segs": [
-    "s038"
+    "s035"
    ],
-   "hook": "26 February 1919",
+   "hook": "Two brothers filmed the river",
    "imgs": [
-    "V:gc_moran_5173@12.2",
-    "V:gc_moran_195447@12.2",
+    "V:gc_moran_195447@6.1",
+    "V:gc_ribbon_5358@6.1",
     "commons_95cc5bdc39",
-    "V:gc_northrim_5329@12.2"
+    "V:gc_grandview@12.2"
    ],
    "file": "gc_p1_st5.mp4",
    "key": 30,
    "end1": "Grand Canyon, Part 1",
    "end2": "Full documentary on YouTube",
-   "caption": "The Grand Canyon became a national park on 26 February 1919, fifty years after Powell's expedition.",
+   "caption": "In 1911-12 Emery and Ellsworth Kolb ran the Colorado through the Grand Canyon with cameras, a trip of about 101 days.",
    "url": "",
    "credit": "Photos: Grand Canyon NPS (public domain). Video: the creator's own footage.",
-   "style": 4
+   "style": 3
   },
   {
    "id": "st6",
@@ -294,10 +285,10 @@
    ],
    "hook": "The river that changed color",
    "imgs": [
-    "V:gc_r2r_154511@12.2",
-    "V:gc_r2r_124557@18.4",
+    "V:gc_r2r_124557@12.2",
+    "V:gc_bright_154133@12.2",
     "commons_a59c4529da",
-    "V:gc_bright_154133@18.3"
+    "V:gc_r2r_164440@12.2"
    ],
    "file": "gc_p1_st6.mp4",
    "key": 30,
@@ -306,7 +297,7 @@
    "caption": "Before Glen Canyon Dam closed in 1963, the Colorado ran warm, red and muddy. Now it runs cold and clear.",
    "url": "",
    "credit": "Photos: SpaceEconomist192 (CC BY-SA 4.0). Video: the creator's own footage.",
-   "style": 1
+   "style": 0
   },
   {
    "id": "st7",
@@ -316,10 +307,10 @@
    ],
    "hook": "1.8 billion years old",
    "imgs": [
-    "V:gc_moran_5173@18.3",
-    "V:gc_moran_195447@18.3",
+    "V:gc_moran_5173@12.2",
+    "V:gc_moran_195447@12.2",
     "commons_8c0461af9e",
-    "V:gc_dinotracks@18.4"
+    "V:gc_dinotracks@12.2"
    ],
    "file": "gc_p1_st7.mp4",
    "key": 30,
@@ -328,7 +319,7 @@
    "caption": "The dark Vishnu Basement Rocks at the bottom of the Grand Canyon are about 1.8 billion years old.",
    "url": "",
    "credit": "Photos: Grand Canyon National Park (CC BY 2.0). Video: the creator's own footage.",
-   "style": 2
+   "style": 1
   }
  ]
 }
