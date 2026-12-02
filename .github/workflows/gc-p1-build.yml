@@ -20,7 +20,7 @@ jobs:
         run: |
           git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
           cd /tmp/fbs && git sparse-checkout set --no-cone /grandcanyon /grandcanyon3 /grandcanyon-narr/p1 /grandcanyon-release
-          mkdir -p /tmp/vid /tmp/img; cp grandcanyon/video/*.mp4 grandcanyon3/video/*.mp4 /tmp/vid/ 2>/dev/null; cp grandcanyon/img/* grandcanyon3/img/* /tmp/img/ 2>/dev/null
+          mkdir -p /tmp/vid /tmp/img; for d in grandcanyon grandcanyon3; do cp -f $d/video/*.mp4 /tmp/vid/ || true; cp -f $d/img/*.* /tmp/img/ || true; done
           python3 - <<'P'
           import json
           m={}
