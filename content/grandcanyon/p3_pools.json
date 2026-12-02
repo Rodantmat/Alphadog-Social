@@ -342,7 +342,7 @@
  },
  "chapters": {
   "Twenty-One Thousand Feet": [
-   "V:AER2",
+   "V:INV2",
    "V:AFTER",
    "V:BAC1",
    "I:commons_a665f89459.jpg",
@@ -371,7 +371,7 @@
    "I:commons_899e165fc2.jpg",
    "V:SUNSET",
    "V:AFTER",
-   "V:CL306",
+   "V:TONTO",
    "I:commons_f89d4d8b55.jpg",
    "V:O_GV",
    "V:CRTL",
@@ -380,13 +380,13 @@
    "V:SINGRANG"
   ],
   "THE DAM": [
-   "V:DAMAD",
+   "V:PIMA",
    "V:FLAT",
    "I:commons_6145d587a1.jpg",
    "V:POWELL",
    "V:CRTL",
    "V:RAFT",
-   "V:DAMAD",
+   "V:AFTER",
    "V:BAC2",
    "I:commons_09ad32ff5a.jpg",
    "V:SPLIT",
@@ -413,7 +413,7 @@
   ],
   "THE SKY": [
    "V:CLOUDS3",
-   "V:CL306",
+   "V:FLAT",
    "V:SNOWPI",
    "I:commons_57d72d18b4.jpg",
    "V:TONTO",
@@ -432,7 +432,7 @@
    "V:AFTER",
    "V:NRSNOW",
    "I:commons_7a4518732b.jpg",
-   "V:AER2",
+   "V:SPLIT",
    "V:O_GV",
    "V:AFTER",
    "I:commons_c2a458c9cf.jpg",
