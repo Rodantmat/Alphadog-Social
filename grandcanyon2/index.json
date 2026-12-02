@@ -1,0 +1,440 @@
+{
+ "probes": {
+  "commons_pages": 0,
+  "coverr:grand canyon": 35,
+  "coverr:canyon aerial": 103,
+  "coverr:desert canyon drone": 103,
+  "coverr:colorado river": 81,
+  "coverr:arizona desert road": 51,
+  "coverr:red rock canyon": 39
+ },
+ "video": [
+  {
+   "source": "archive.org",
+   "id": "amateur_old_west",
+   "title": "Amateur: Old West, Cowboys and Indians, Arizona and New Mexico",
+   "license": "http://creativecommons.org/licenses/publicdomain/",
+   "year": null,
+   "file": "video/archive_d249c73d46.mp4",
+   "src_url": "https://archive.org/download/amateur_old_west/amateur_old_west.mp4",
+   "w": 640,
+   "h": 480,
+   "dur": 240.006433
+  },
+  {
+   "source": "archive.org",
+   "id": "roads_to_romance_1949",
+   "title": "Roads to Romance: 1949",
+   "license": "http://creativecommons.org/licenses/publicdomain/prelinger/",
+   "year": null,
+   "file": "video/archive_839f4e6ad1.mp4",
+   "src_url": "https://archive.org/download/roads_to_romance_1949/roads_to_romance_1949.mp4",
+   "w": 640,
+   "h": 480,
+   "dur": 240.006433
+  },
+  {
+   "source": "archive.org",
+   "id": "HowtoGoP1954",
+   "title": "How to Go Places",
+   "license": "http://creativecommons.org/licenses/publicdomain/",
+   "year": "1954",
+   "file": "video/archive_10aa5ec59b.mp4",
+   "src_url": "https://archive.org/download/HowtoGoP1954/HowtoGoP1954.mp4",
+   "w": 640,
+   "h": 480,
+   "dur": 240.006433
+  },
+  {
+   "source": "archive.org",
+   "id": "6267HMGrandCanyonInThe1920s01005220",
+   "title": "[Home Movies: Grand Canyon in the 1920s]",
+   "license": "see item",
+   "year": null,
+   "file": "video/archive_20633591f5.mp4",
+   "src_url": "https://archive.org/download/6267HMGrandCanyonInThe1920s01005220/6267_HM_Grand_Canyon_in_the_1920s_01_00_52_20.mp4",
+   "w": 640,
+   "h": 480,
+   "dur": 240.006673
+  },
+  {
+   "source": "archive.org",
+   "id": "SVS-1348",
+   "title": "Grand Canyon (542)",
+   "license": "see item",
+   "year": "1999",
+   "file": "video/archive_384a111371.mp4",
+   "src_url": "https://archive.org/download/SVS-1348/a001348.mp4",
+   "w": 320,
+   "h": 240,
+   "dur": 74.407741
+  },
+  {
+   "source": "archive.org",
+   "id": "SVS-1351",
+   "title": "Grand Canyon, natural color",
+   "license": "see item",
+   "year": "1999",
+   "file": "video/archive_3c7869c7f2.mp4",
+   "src_url": "https://archive.org/download/SVS-1351/a001351.mp4",
+   "w": 320,
+   "h": 240,
+   "dur": 75.041708
+  },
+  {
+   "source": "archive.org",
+   "id": "SVS-908",
+   "title": "Grand Canyon (542) with No Exaggeration and Correct Lighting",
+   "license": "see item",
+   "year": "1999",
+   "file": "video/archive_99f561ccb7.mp4",
+   "src_url": "https://archive.org/download/SVS-908/a000908.mp4",
+   "w": 320,
+   "h": 240,
+   "dur": 75.041708
+  },
+  {
+   "source": "archive.org",
+   "id": "002431-001",
+   "title": "Home movie: 002431_001: 1970s Southwest road trip and rafting",
+   "license": "see item",
+   "year": null,
+   "file": "video/archive_a6038c3c53.mp4",
+   "src_url": "https://archive.org/download/002431-001/002431_001.mp4",
+   "w": 640,
+   "h": 480,
+   "dur": 240.0
+  },
+  {
+   "source": "coverr",
+   "query": "grand canyon",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_ec3361752f.mp4",
+   "src_url": "https://cdn.coverr.co/videos/user-ai-generation-VlzTMEbjgVkr/1080p.mp4",
+   "w": 606,
+   "h": 1080,
+   "dur": 4.01
+  },
+  {
+   "source": "coverr",
+   "query": "grand canyon",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_c9d24030a1.mp4",
+   "src_url": "https://cdn.coverr.co/videos/coverr-temp-gpt-image-2-6-studio-banner-2258/1080p.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 10.0
+  },
+  {
+   "source": "coverr",
+   "query": "grand canyon",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_daa6ee9577.mp4",
+   "src_url": "https://cdn-staging.coverr.co/videos/user-ai-generation-OmXFUqh0VETQ/1080p.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 5.041667
+  },
+  {
+   "source": "coverr",
+   "query": "grand canyon",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_dd3184bd1b.mp4",
+   "src_url": "https://cdn-staging.coverr.co/videos/user-ai-generation-L2cNwxIociwt/1080p.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 5.046708
+  },
+  {
+   "source": "coverr",
+   "query": "grand canyon",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_b721005182.mp4",
+   "src_url": "https://cdn-staging.coverr.co/videos/user-ai-generation-ux3JA5DvXZHu/1080p.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 5.041667
+  },
+  {
+   "source": "coverr",
+   "query": "grand canyon",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_7073c175ca.mp4",
+   "src_url": "https://cdn.coverr.co/videos/coverr-temp-lv020260723151034-mp4-6563/1080p.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 7.966016
+  },
+  {
+   "source": "coverr",
+   "query": "canyon aerial",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_ec3361752f.mp4",
+   "src_url": "https://cdn.coverr.co/videos/user-ai-generation-VlzTMEbjgVkr/1080p.mp4",
+   "w": 606,
+   "h": 1080,
+   "dur": 4.01
+  },
+  {
+   "source": "coverr",
+   "query": "canyon aerial",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_2260cb3c1b.mp4",
+   "src_url": "https://cdn.coverr.co/videos/coverr-mountain-tops-734/720p.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 14.48
+  },
+  {
+   "source": "coverr",
+   "query": "canyon aerial",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_c9d24030a1.mp4",
+   "src_url": "https://cdn.coverr.co/videos/coverr-temp-gpt-image-2-6-studio-banner-2258/1080p.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 10.0
+  },
+  {
+   "source": "coverr",
+   "query": "canyon aerial",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_dd3184bd1b.mp4",
+   "src_url": "https://cdn-staging.coverr.co/videos/user-ai-generation-L2cNwxIociwt/1080p.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 5.046708
+  },
+  {
+   "source": "coverr",
+   "query": "canyon aerial",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_e2f60c91e4.mp4",
+   "src_url": "https://cdn.coverr.co/videos/coverr-bridge-between-mountains-6281/1080p.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 16.16
+  },
+  {
+   "source": "coverr",
+   "query": "canyon aerial",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_4ee15b6f31.mp4",
+   "src_url": "https://cdn.coverr.co/videos/coverr-premium-mountains-covered-in-fog-9483/720p.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 12.083333
+  },
+  {
+   "source": "coverr",
+   "query": "desert canyon drone",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_ec3361752f.mp4",
+   "src_url": "https://cdn.coverr.co/videos/user-ai-generation-VlzTMEbjgVkr/1080p.mp4",
+   "w": 606,
+   "h": 1080,
+   "dur": 4.01
+  },
+  {
+   "source": "coverr",
+   "query": "desert canyon drone",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_2260cb3c1b.mp4",
+   "src_url": "https://cdn.coverr.co/videos/coverr-mountain-tops-734/720p.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 14.48
+  },
+  {
+   "source": "coverr",
+   "query": "desert canyon drone",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_8a595c4eb9.mp4",
+   "src_url": "https://cdn.coverr.co/videos/coverr-man-setting-up-a-drone-8960/1080p.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 16.625
+  },
+  {
+   "source": "coverr",
+   "query": "desert canyon drone",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_c9d24030a1.mp4",
+   "src_url": "https://cdn.coverr.co/videos/coverr-temp-gpt-image-2-6-studio-banner-2258/1080p.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 10.0
+  },
+  {
+   "source": "coverr",
+   "query": "desert canyon drone",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_23fe0f2de2.mp4",
+   "src_url": "https://cdn.coverr.co/videos/coverr-premium-a-guy-using-a-drone-on-his-terrace-6394/1080p.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 18.541667
+  },
+  {
+   "source": "coverr",
+   "query": "desert canyon drone",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_f0b656d249.mp4",
+   "src_url": "https://cdn.coverr.co/videos/coverr-road-with-a-cloudy-sky-in-the-background-2884/720p.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 14.72
+  },
+  {
+   "source": "coverr",
+   "query": "colorado river",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_ec3361752f.mp4",
+   "src_url": "https://cdn.coverr.co/videos/user-ai-generation-VlzTMEbjgVkr/1080p.mp4",
+   "w": 606,
+   "h": 1080,
+   "dur": 4.01
+  },
+  {
+   "source": "coverr",
+   "query": "colorado river",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_c9d24030a1.mp4",
+   "src_url": "https://cdn.coverr.co/videos/coverr-temp-gpt-image-2-6-studio-banner-2258/1080p.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 10.0
+  },
+  {
+   "source": "coverr",
+   "query": "colorado river",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_fad57aa331.mp4",
+   "src_url": "https://cdn.coverr.co/videos/coverr-dnipro-river-view-7367/1080p.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 14.4144
+  },
+  {
+   "source": "coverr",
+   "query": "colorado river",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_0f1c793e31.mp4",
+   "src_url": "https://cdn.coverr.co/videos/coverr-river-surrounded-by-mountains-425/720p.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 12.958333
+  },
+  {
+   "source": "coverr",
+   "query": "colorado river",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_dd3184bd1b.mp4",
+   "src_url": "https://cdn-staging.coverr.co/videos/user-ai-generation-L2cNwxIociwt/1080p.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 5.046708
+  },
+  {
+   "source": "coverr",
+   "query": "colorado river",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_2cda6d7686.mp4",
+   "src_url": "https://cdn.coverr.co/videos/coverr-photographer-standing-by-the-river-4541/1080p.mp4",
+   "w": 1920,
+   "h": 1012,
+   "dur": 8.925583
+  },
+  {
+   "source": "coverr",
+   "query": "arizona desert road",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_ec3361752f.mp4",
+   "src_url": "https://cdn.coverr.co/videos/user-ai-generation-VlzTMEbjgVkr/1080p.mp4",
+   "w": 606,
+   "h": 1080,
+   "dur": 4.01
+  },
+  {
+   "source": "coverr",
+   "query": "arizona desert road",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_c9d24030a1.mp4",
+   "src_url": "https://cdn.coverr.co/videos/coverr-temp-gpt-image-2-6-studio-banner-2258/1080p.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 10.0
+  },
+  {
+   "source": "coverr",
+   "query": "arizona desert road",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_9951a69c3c.mp4",
+   "src_url": "https://cdn.coverr.co/videos/coverr-desert-in-california-329/1080p.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 13.888875
+  },
+  {
+   "source": "coverr",
+   "query": "arizona desert road",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_dd3184bd1b.mp4",
+   "src_url": "https://cdn-staging.coverr.co/videos/user-ai-generation-L2cNwxIociwt/1080p.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 5.046708
+  },
+  {
+   "source": "coverr",
+   "query": "arizona desert road",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_93c62e56e3.mp4",
+   "src_url": "https://cdn.coverr.co/videos/coverr-curvy-road-in-a-snow-covered-forest-5595/1080p.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 13.36
+  },
+  {
+   "source": "coverr",
+   "query": "arizona desert road",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_d507d22e6f.mp4",
+   "src_url": "https://cdn.coverr.co/videos/coverr-driving-in-the-desert-8925/1080p.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 21.5215
+  },
+  {
+   "source": "coverr",
+   "query": "red rock canyon",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_ec3361752f.mp4",
+   "src_url": "https://cdn.coverr.co/videos/user-ai-generation-VlzTMEbjgVkr/1080p.mp4",
+   "w": 606,
+   "h": 1080,
+   "dur": 4.01
+  },
+  {
+   "source": "coverr",
+   "query": "red rock canyon",
+   "license": "Coverr license (free, commercial OK)",
+   "file": "video/coverr_c9d24030a1.mp4",
+   "src_url": "https://cdn.coverr.co/videos/coverr-temp-gpt-image-2-6-studio-banner-2258/1080p.mp4",
+   "w": 1920,
+   "h": 1080,
+   "dur": 10.0
+  }
+ ],
+ "img": [],
+ "fail": [
+  {
+   "source": "archive.org",
+   "id": "trip_by_boat_through_grand_canyon",
+   "title": "Trip By Boat Through Grand Canyon of Utah and Arizona: One of the Scenic Wonders of the World, A",
+   "license": "see item",
+   "year": null,
+   "err": "Failed to perform, curl: (28) Operation timed out after 300001 milliseconds with 53180459 out of 112321579 bytes receive"
+  }
+ ]
+}
