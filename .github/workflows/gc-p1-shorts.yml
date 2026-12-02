@@ -41,6 +41,8 @@ jobs:
       - name: Contact sheets
         run: |
           cd /tmp/fbs/grandcanyon-shorts/p1 && mkdir -p contact && for f in gc_p1_*.mp4; do b=${f%.mp4}; d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $f); for k in 1 2 3 4 5 6; do t=$(python3 -c "print($d*$k/7)"); ffmpeg -v error -y -ss $t -i $f -frames:v 1 -vf scale=180:-2 contact/${b}_$k.jpg; done; done
+      - name: Drop temp dirs
+        run: rm -rf /tmp/fbs/grandcanyon-shorts/p1/_*
       - name: Commit to footage
         run: |
           cd /tmp/fbs && git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com
