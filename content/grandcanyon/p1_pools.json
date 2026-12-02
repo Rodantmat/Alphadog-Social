@@ -131,20 +131,65 @@
    "layer": "own",
    "dur": 15.5,
    "orient": "v"
+  },
+  "RAFT": {
+   "file": "commons_78b17921f9",
+   "layer": "web_video",
+   "dur": 60,
+   "orient": "h"
+  },
+  "FLAT": {
+   "file": "commons_7ee6ba14f0",
+   "layer": "web_video",
+   "dur": 87,
+   "orient": "h"
+  },
+  "DEER": {
+   "file": "commons_0d7a02cf59",
+   "layer": "web_video",
+   "dur": 59,
+   "orient": "h"
+  },
+  "SPLIT": {
+   "file": "commons_34895d3e4c",
+   "layer": "web_video",
+   "dur": 61,
+   "orient": "h"
+  },
+  "CL306": {
+   "file": "commons_306b26679c",
+   "layer": "web_video",
+   "dur": 36,
+   "orient": "h"
+  },
+  "INV85": {
+   "file": "commons_85c10344b8",
+   "layer": "web_video",
+   "dur": 52,
+   "orient": "h"
+  },
+  "AFTER": {
+   "file": "commons_71bf0b9c33",
+   "layer": "web_video",
+   "dur": 57,
+   "orient": "h"
   }
  },
  "chapters": {
   "Ten Men, Four Boats": [
    "V:TAPE2",
+   "V:RAFT",
    "V:OWN_TRAIL",
+   "V:FLAT",
    "V:OWN_H1",
-   "V:TAPE1",
    "V:INV2",
    "V:PIMA"
   ],
   "THE SCALE OF IT": [
    "V:MATH",
+   "V:CL306",
    "V:SUNSET",
+   "V:AFTER",
    "I:commons_0f16cf2552.jpg",
    "V:OWN_H1",
    "V:PIMA",
@@ -158,7 +203,9 @@
   ],
   "THE ROCK AND THE MISSING TIME": [
    "V:TONTO",
+   "V:CL306",
    "I:commons_c0e52a9340.jpg",
+   "V:INV85",
    "V:YAKI",
    "V:OWN_DINO",
    "I:commons_8c0461af9e.jpg",
@@ -170,10 +217,13 @@
   ],
   "THE RIVER": [
    "V:TAPE2",
+   "V:RAFT",
    "V:PIMA",
+   "V:DEER",
    "I:commons_ce0d899feb.jpg",
+   "V:FLAT",
    "V:OWN_RAPID",
-   "V:TAPE1",
+   "V:SPLIT",
    "I:commons_17027b21c0.jpg",
    "V:RAIN",
    "I:commons_48c92efc0f.jpg",
@@ -181,9 +231,11 @@
   ],
   "POWELL, 1869": [
    "I:commons_e20e72b08e.jpg",
-   "V:TAPE1",
+   "V:FLAT",
    "V:OWN_RAPID",
+   "V:RAFT",
    "V:TAPE2",
+   "V:SPLIT",
    "I:commons_31c70c02e6.jpg",
    "V:INV2",
    "V:PIMA",
@@ -191,17 +243,22 @@
   ],
   "SEPARATION RAPID": [
    "V:OWN_RAPID",
+   "V:RAFT",
    "V:TAPE2",
+   "V:DEER",
    "I:commons_ce0d899feb.jpg",
-   "V:TAPE1",
+   "V:FLAT",
    "V:INV1",
    "I:commons_17027b21c0.jpg",
    "V:CL4861"
   ],
   "WHAT THE RIVER LEFT": [
    "I:commons_31c70c02e6.jpg",
+   "V:INV85",
    "V:SUNSET",
+   "V:AFTER",
    "V:OWN_H1",
+   "V:FLAT",
    "V:CLOUDS3",
    "I:commons_e20e72b08e.jpg",
    "V:SUMCL",
@@ -214,7 +271,9 @@
   ],
   "_default": [
    "V:MATH",
+   "V:CL306",
    "V:SUNSET",
+   "V:AFTER",
    "I:commons_0f16cf2552.jpg",
    "V:OWN_H1",
    "V:PIMA",

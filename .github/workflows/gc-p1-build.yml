@@ -19,12 +19,12 @@ jobs:
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
-          cd /tmp/fbs && git sparse-checkout set --no-cone /grandcanyon /grandcanyon3 /grandcanyon-narr/p1 /grandcanyon-release
-          mkdir -p /tmp/vid /tmp/img; for d in grandcanyon grandcanyon3; do cp -f $d/video/*.mp4 /tmp/vid/ || true; cp -f $d/img/*.* /tmp/img/ || true; done
+          cd /tmp/fbs && git sparse-checkout set --no-cone /grandcanyon /grandcanyon3 /grandcanyon4 /grandcanyon-narr/p1 /grandcanyon-release
+          mkdir -p /tmp/vid /tmp/img; for d in grandcanyon grandcanyon3 grandcanyon4; do cp -f $d/video/*.mp4 /tmp/vid/ || true; cp -f $d/img/*.* /tmp/img/ || true; done
           python3 - <<'P'
           import json
           m={}
-          for d in ("grandcanyon","grandcanyon3"):
+          for d in ("grandcanyon","grandcanyon3","grandcanyon4"):
               ix=json.load(open(f"/tmp/fbs/{d}/index.json"))
               for k in ("img","video"):
                   for i in ix.get(k,[]): m[i["file"].split("/")[-1].rsplit(".",1)[0]]=i
