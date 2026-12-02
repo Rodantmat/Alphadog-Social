@@ -52,12 +52,13 @@
    "file": "commons_c5978ac288",
    "layer": "drone",
    "dur": 60,
-   "orient": "h"
+   "orient": "h",
+   "ss0": 3.0
   },
   "AER2": {
    "file": "commons_a56aa32ded",
    "layer": "drone",
-   "dur": 78,
+   "dur": 58,
    "orient": "h"
   },
   "BAC1": {
@@ -262,7 +263,8 @@
    "file": "commons_306b26679c",
    "layer": "web_video",
    "dur": 37,
-   "orient": "h"
+   "orient": "h",
+   "ss0": 4.0
   },
   "AFTER": {
    "file": "commons_71bf0b9c33",
