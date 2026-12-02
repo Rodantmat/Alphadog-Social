@@ -1,0 +1,433 @@
+{
+ "clips": {
+  "NATIVE1": {
+   "file": "commons_577b758033",
+   "layer": "web_video",
+   "dur": 55,
+   "orient": "h"
+  },
+  "NATIVE2": {
+   "file": "commons_be883995c7",
+   "layer": "web_video",
+   "dur": 89,
+   "orient": "h"
+  },
+  "CROWN": {
+   "file": "commons_0de0053a3d",
+   "layer": "web_video",
+   "dur": 163,
+   "orient": "h"
+  },
+  "SASH": {
+   "file": "commons_a8a920e1d5",
+   "layer": "web_video",
+   "dur": 77,
+   "orient": "h"
+  },
+  "ARCH1": {
+   "file": "commons_b94a1d3fa3",
+   "layer": "web_video",
+   "dur": 68,
+   "orient": "h"
+  },
+  "ARCH2": {
+   "file": "commons_96f6027e01",
+   "layer": "web_video",
+   "dur": 60,
+   "orient": "h"
+  },
+  "WATCH": {
+   "file": "commons_cf85dfd979",
+   "layer": "web_video",
+   "dur": 71,
+   "orient": "h"
+  },
+  "MOTOR": {
+   "file": "commons_b61103c54c",
+   "layer": "web_video",
+   "dur": 89,
+   "orient": "h"
+  },
+  "AER1": {
+   "file": "commons_c5978ac288",
+   "layer": "drone",
+   "dur": 60,
+   "orient": "h"
+  },
+  "AER2": {
+   "file": "commons_a56aa32ded",
+   "layer": "drone",
+   "dur": 78,
+   "orient": "h"
+  },
+  "BAC1": {
+   "file": "commons_1dfc36dc6f",
+   "layer": "drone",
+   "dur": 30,
+   "orient": "h"
+  },
+  "BAC2": {
+   "file": "commons_7fcf84add5",
+   "layer": "drone",
+   "dur": 30,
+   "orient": "h"
+  },
+  "DEIS": {
+   "file": "commons_bdda17e450",
+   "layer": "drone",
+   "dur": 79,
+   "orient": "h"
+  },
+  "GEORGIE1": {
+   "file": "commons_220689237c",
+   "layer": "web_video",
+   "dur": 22,
+   "orient": "h"
+  },
+  "GEORGIE2": {
+   "file": "commons_e298be9790",
+   "layer": "web_video",
+   "dur": 22,
+   "orient": "h"
+  },
+  "PLUNGE": {
+   "file": "commons_88536ef01e",
+   "layer": "web_video",
+   "dur": 18,
+   "orient": "h"
+  },
+  "ENTR": {
+   "file": "commons_b0549ffc99",
+   "layer": "web_video",
+   "dur": 66,
+   "orient": "h"
+  },
+  "SINGRANG": {
+   "file": "commons_a10263c19f",
+   "layer": "web_video",
+   "dur": 20,
+   "orient": "h"
+  },
+  "SUNRN": {
+   "file": "commons_fcbae1896c",
+   "layer": "web_video",
+   "dur": 88,
+   "orient": "h"
+  },
+  "SNOWPI": {
+   "file": "commons_a6c559ef13",
+   "layer": "web_video",
+   "dur": 72,
+   "orient": "h"
+  },
+  "SUNPI": {
+   "file": "commons_039d899d38",
+   "layer": "web_video",
+   "dur": 70,
+   "orient": "h"
+  },
+  "CRTL": {
+   "file": "commons_e36727389c",
+   "layer": "web_video",
+   "dur": 72,
+   "orient": "h"
+  },
+  "VILINV": {
+   "file": "commons_cad849c452",
+   "layer": "web_video",
+   "dur": 16,
+   "orient": "h"
+  },
+  "DEERW": {
+   "file": "commons_3e92589e86",
+   "layer": "web_video",
+   "dur": 52,
+   "orient": "h"
+  },
+  "RAVEN": {
+   "file": "commons_a5fc4cf592",
+   "layer": "web_video",
+   "dur": 31,
+   "orient": "h"
+  },
+  "FROG": {
+   "file": "commons_effd348d12",
+   "layer": "web_video",
+   "dur": 60,
+   "orient": "h"
+  },
+  "SNAKE": {
+   "file": "commons_b26f1bd520",
+   "layer": "web_video",
+   "dur": 20,
+   "orient": "h"
+  },
+  "AGAVE": {
+   "file": "commons_74b1872d20",
+   "layer": "web_video",
+   "dur": 30,
+   "orient": "h"
+  },
+  "CACTI": {
+   "file": "commons_d558dbea4c",
+   "layer": "web_video",
+   "dur": 88,
+   "orient": "h"
+  },
+  "WILDF": {
+   "file": "commons_98eabb0d0c",
+   "layer": "web_video",
+   "dur": 88,
+   "orient": "h"
+  },
+  "CACTF": {
+   "file": "commons_711b723ebc",
+   "layer": "web_video",
+   "dur": 83,
+   "orient": "h"
+  },
+  "SEEP": {
+   "file": "commons_9d1ab03cc3",
+   "layer": "web_video",
+   "dur": 37,
+   "orient": "h"
+  },
+  "NRSNOW": {
+   "file": "commons_351fc52d5b",
+   "layer": "web_video",
+   "dur": 26,
+   "orient": "h"
+  },
+  "CLOUDS3": {
+   "file": "commons_fc08af9669",
+   "layer": "web_video",
+   "dur": 90,
+   "orient": "h"
+  },
+  "INV2": {
+   "file": "commons_174ce1c52b",
+   "layer": "web_video",
+   "dur": 60,
+   "orient": "h"
+  },
+  "SUNSET": {
+   "file": "commons_ec087987dc",
+   "layer": "web_video",
+   "dur": 23,
+   "orient": "h"
+  },
+  "YAKI": {
+   "file": "commons_e30af4034f",
+   "layer": "web_video",
+   "dur": 45,
+   "orient": "h"
+  },
+  "TONTO": {
+   "file": "commons_0adb6b1bb9",
+   "layer": "web_video",
+   "dur": 33,
+   "orient": "h"
+  },
+  "FLAT": {
+   "file": "commons_7ee6ba14f0",
+   "layer": "web_video",
+   "dur": 88,
+   "orient": "h"
+  },
+  "RAFT": {
+   "file": "commons_78b17921f9",
+   "layer": "web_video",
+   "dur": 60,
+   "orient": "h"
+  },
+  "DEERC": {
+   "file": "commons_0d7a02cf59",
+   "layer": "web_video",
+   "dur": 60,
+   "orient": "h"
+  },
+  "SPLIT": {
+   "file": "commons_34895d3e4c",
+   "layer": "web_video",
+   "dur": 61,
+   "orient": "h"
+  },
+  "PIMA": {
+   "file": "commons_d79f7a1df5",
+   "layer": "web_video",
+   "dur": 24,
+   "orient": "h"
+  },
+  "CL306": {
+   "file": "commons_306b26679c",
+   "layer": "web_video",
+   "dur": 37,
+   "orient": "h"
+  },
+  "AFTER": {
+   "file": "commons_71bf0b9c33",
+   "layer": "web_video",
+   "dur": 57,
+   "orient": "h"
+  },
+  "O_RIB61": {
+   "file": "gc_ribbon_5361",
+   "layer": "own",
+   "dur": 21.8,
+   "orient": "v"
+  },
+  "O_PETRO": {
+   "file": "gc_petro_5577",
+   "layer": "own",
+   "dur": 22.6,
+   "orient": "v"
+  },
+  "O_DINOH": {
+   "file": "gc_dino_160605",
+   "layer": "own_h",
+   "dur": 34,
+   "orient": "h"
+  },
+  "O_RIBH": {
+   "file": "gc_ribbon_5357",
+   "layer": "own_h",
+   "dur": 14.8,
+   "orient": "h"
+  },
+  "O_NR": {
+   "file": "gc_northrim_5329",
+   "layer": "own",
+   "dur": 16.7,
+   "orient": "v"
+  },
+  "O_DV": {
+   "file": "gc_desert_view",
+   "layer": "own",
+   "dur": 15.9,
+   "orient": "v"
+  },
+  "O_PI": {
+   "file": "gc_point_imperial",
+   "layer": "own",
+   "dur": 15.8,
+   "orient": "v"
+  },
+  "O_GV": {
+   "file": "gc_grandview",
+   "layer": "own",
+   "dur": 16.4,
+   "orient": "v"
+  }
+ },
+ "chapters": {
+  "The Home They Were Already In": [
+   "V:AER1",
+   "V:NATIVE1",
+   "V:O_DINOH",
+   "I:commons_1f664a7781.jpg",
+   "V:SUNRN",
+   "V:BAC1",
+   "V:NATIVE2",
+   "V:TONTO",
+   "V:SASH"
+  ],
+  "THE BUILDER AND THE PHOTOGRAPHERS": [
+   "V:WATCH",
+   "V:PIMA",
+   "V:SUNSET",
+   "I:commons_66f7ffa055.jpg",
+   "V:MOTOR",
+   "V:YAKI",
+   "V:WATCH",
+   "I:commons_d7fe04703d.jpg",
+   "V:CLOUDS3",
+   "V:ENTR",
+   "V:O_DV",
+   "I:commons_94b92bd16e.jpg"
+  ],
+  "THE FIRST PEOPLE": [
+   "V:ARCH1",
+   "V:O_PETRO",
+   "V:ARCH2",
+   "I:commons_c751f4865f.jpg",
+   "V:NATIVE2",
+   "V:O_RIBH",
+   "V:TONTO",
+   "I:commons_6045b8a3c4.jpg",
+   "V:SASH",
+   "V:CROWN",
+   "V:O_DINOH",
+   "V:AER2"
+  ],
+  "THE HAVASUPAI": [
+   "V:BAC2",
+   "V:PLUNGE",
+   "V:SPLIT",
+   "I:commons_e4ef5f0d30.jpg",
+   "V:SEEP",
+   "V:NATIVE1",
+   "V:DEERC",
+   "I:commons_84f415db10.jpg",
+   "V:SASH",
+   "V:BAC1",
+   "V:O_RIB61",
+   "I:commons_a0fc78ff00.jpg",
+   "V:WILDF"
+  ],
+  "THE LAND BACK": [
+   "V:CROWN",
+   "V:NATIVE2",
+   "V:AER2",
+   "I:commons_35992cb279.jpg",
+   "V:NATIVE1",
+   "V:SUNPI",
+   "V:SASH",
+   "I:commons_bd3667f373.jpg",
+   "V:O_PI",
+   "V:DEIS",
+   "V:ARCH1"
+  ],
+  "THE TRAIN": [
+   "V:MOTOR",
+   "V:ENTR",
+   "V:WATCH",
+   "I:commons_7db08ef0d6.jpg",
+   "V:MOTOR",
+   "V:CRTL",
+   "V:SINGRANG",
+   "I:commons_d7fe04703d.jpg",
+   "V:MOTOR",
+   "V:YAKI",
+   "V:AFTER",
+   "I:commons_55a93c84b1.jpg"
+  ],
+  "_default": [
+   "V:ARCH1",
+   "V:O_PETRO",
+   "V:ARCH2",
+   "I:commons_c751f4865f.jpg",
+   "V:NATIVE2",
+   "V:O_RIBH",
+   "V:TONTO",
+   "I:commons_6045b8a3c4.jpg",
+   "V:SASH",
+   "V:CROWN",
+   "V:O_DINOH",
+   "V:AER2"
+  ]
+ },
+ "archival": [
+  "e20e72b08e",
+  "792a105d55",
+  "31c70c02e6",
+  "7b7d713e19",
+  "007750f5cd",
+  "94b92bd16e",
+  "800450e9a6",
+  "94b92bd16e",
+  "84f415db10",
+  "800450e9a6",
+  "d7fe04703d",
+  "7db08ef0d6"
+ ]
+}

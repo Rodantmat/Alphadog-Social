@@ -6,10 +6,10 @@ import json,os,subprocess,sys
 SEGS=json.load(open(os.environ["SEGS"])); NARR=os.environ["NARR"]; POOLS=json.load(open(os.environ["POOLS"]))
 CLIPS=POOLS["clips"]   # name -> {layer,dur,orient}
 def dur(p): return float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",p],capture_output=True,text=True).stdout)
-used_still=set(); off={k:0.0 for k in CLIPS}; plan=[]; man={}; prev=[]
+used_still=set(); FR=float(os.environ.get("OFFFRAC","0")); off={k:(CLIPS[k]["dur"]*FR if FR else 0.0) for k in CLIPS}; plan=[]; man={}; prev=[]
 def next_clip(name,d):
     c=CLIPS[name]; o=off[name]
-    if o+d>c["dur"]: o=0.0 if d<=c["dur"] else 0.0
+    if o+d>c["dur"]: o=0.0
     off[name]=o+d+0.7
     return o
 for s in SEGS:

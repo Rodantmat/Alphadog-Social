@@ -1,0 +1,54 @@
+name: gc-build
+# Grand Canyon part (p2/p3): narration + web/drone video + own clips + stills (V53 plan, composition-gated) -> footage branch grandcanyon-release/${{ inputs.part }}
+on:
+  workflow_dispatch:
+    inputs:
+      part: { description: "p2 | p3", default: "p2" }
+      mindur: { description: "min seconds QA", default: "470" }
+      offfrac: { description: "clip start fraction", default: "0.45" }
+      publish_at: { description: "optional ISO UTC premiere", default: "" }
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg fonts-dejavu-core >/dev/null && pip -q install numpy pillow
+      - name: Fetch media
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
+          cd /tmp/fbs && git sparse-checkout set --no-cone /grandcanyon /grandcanyon3 /grandcanyon4 /grandcanyon5 /grandcanyon-narr/${{ inputs.part }} /grandcanyon-release /grandcanyon-review
+          mkdir -p /tmp/vid /tmp/img; for d in grandcanyon grandcanyon3 grandcanyon4 grandcanyon5; do cp -f $d/video/*.mp4 /tmp/vid/ || true; cp -f $d/img/*.* /tmp/img/ || true; done
+          python3 - <<'P'
+          import json
+          m={}
+          for d in ("grandcanyon","grandcanyon3","grandcanyon4","grandcanyon5"):
+              ix=json.load(open(f"/tmp/fbs/{d}/index.json"))
+              for k in ("img","video"):
+                  for i in ix.get(k,[]): m[i["file"].split("/")[-1].rsplit(".",1)[0]]=i
+          json.dump(m,open("/tmp/midx.json","w"))
+          print(len(m))
+          P
+          ls /tmp/vid | wc -l; ls /tmp/img | wc -l; ls grandcanyon-narr/${{ inputs.part }}/am_michael | wc -l
+      - name: Plan (V53 composition gate)
+        run: OFFFRAC=${{ inputs.offfrac }} SEGS=content/grandcanyon/${{ inputs.part }}_segments.json NARR=/tmp/fbs/grandcanyon-narr/${{ inputs.part }}/am_michael POOLS=content/grandcanyon/${{ inputs.part }}_pools.json OUT_PLAN=/tmp/plan.txt OUT_MANIFEST=/tmp/man.json python3 content/grandcanyon/gen_plan_gc.py
+      - name: Build
+        run: NARR=/tmp/fbs/grandcanyon-narr/${{ inputs.part }}/am_michael IMG=/tmp/img VID=/tmp/vid OWN=content/grandcanyon/own/clips SEGS=content/grandcanyon/${{ inputs.part }}_segments.json PLAN=/tmp/plan.txt OUT=/tmp/gcb python3 content/grandcanyon/build_gc.py
+      - name: Package
+        env: { PUBLISH_AT: "${{ inputs.publish_at }}" }
+        run: OUT=/tmp/gcb REL=/tmp/fbs/grandcanyon-release/${{ inputs.part }} IMG=/tmp/img MIDX=/tmp/midx.json PART=${{ inputs.part }} RJ=content/grandcanyon/${{ inputs.part }}_release.json THUMB_SRC=$(ls /tmp/img/*$(python3 -c "import json;print(json.load(open('content/grandcanyon/${{ inputs.part }}_release.json'))['thumb_hash'])")* | head -1) SEGS=content/grandcanyon/${{ inputs.part }}_segments.json python3 content/grandcanyon/gc_release_g.py
+      - name: QA gate
+        run: |
+          cd /tmp/fbs/grandcanyon-release/${{ inputs.part }} && cat gc_${{ inputs.part }}_final.mp4.part* > /tmp/f.mp4 && ffprobe -v error -show_entries format=duration:stream=codec_type,width,height -of compact /tmp/f.mp4
+          python3 -c "import subprocess;d=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0','/tmp/f.mp4'],capture_output=True,text=True).stdout);print(d);assert ${{ inputs.mindur }}<d<760,d"
+          ffmpeg -hide_banner -i /tmp/f.mp4 -af volumedetect -f null - 2>&1 | grep -i mean_volume || true; ffmpeg -i /tmp/f.mp4 -vf blackdetect=d=1.5:pix_th=0.05 -an -f null - 2>&1 | grep -c black_start || true
+          mkdir -p /tmp/cs && for t in 20 60 120 180 240 300 360 420 480; do ffmpeg -v error -y -ss $t -i /tmp/f.mp4 -frames:v 1 -vf scale=320:-1 /tmp/cs/f$t.jpg; done; mkdir -p /tmp/fbs/grandcanyon-review/${{ inputs.part }} && rm -rf /tmp/fbs/grandcanyon-review/${{ inputs.part }}/contact && cp -r /tmp/cs /tmp/fbs/grandcanyon-review/${{ inputs.part }}/contact; cp /tmp/man.json /tmp/plan.txt /tmp/fbs/grandcanyon-release/${{ inputs.part }}/
+      - name: Commit to footage
+        run: |
+          cd /tmp/fbs && git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com
+          git add grandcanyon-release/${{ inputs.part }} grandcanyon-review/${{ inputs.part }} && git commit -qm "grandcanyon ${{ inputs.part }}: release package" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && break; sleep $((i*5)); done
