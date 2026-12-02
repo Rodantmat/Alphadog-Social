@@ -28,6 +28,8 @@ jobs:
           import json
           m={}
           for d in ("grandcanyon","grandcanyon3","grandcanyon4","grandcanyon5"):
+              import os
+              if not os.path.exists(f"/tmp/fbs/{d}/index.json"): continue
               ix=json.load(open(f"/tmp/fbs/{d}/index.json"))
               for k in ("img","video"):
                   for i in ix.get(k,[]): m[i["file"].split("/")[-1].rsplit(".",1)[0]]=i
