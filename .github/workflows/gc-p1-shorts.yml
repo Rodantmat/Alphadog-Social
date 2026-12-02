@@ -20,7 +20,7 @@ jobs:
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
-          cd /tmp/fbs && git sparse-checkout set --no-cone /grandcanyon/img /grandcanyon3/img /grandcanyon-narr/p1 /grandcanyon-release/p1/thumb.jpg /grandcanyon-shorts
+          cd /tmp/fbs && git sparse-checkout set --no-cone /grandcanyon/img /grandcanyon3/img /grandcanyon-narr/p1 /grandcanyon-release/p1/thumb.jpg /yellowstone-shorts/grandcanyon1
           mkdir -p /tmp/img; for d in grandcanyon grandcanyon3; do cp -f $d/img/*.* /tmp/img/ || true; done; ls /tmp/img | wc -l
       - name: Own-footage mix gate (I37/I40)
         run: python3 content/zion/tools/own_mix_qa.py content/grandcanyon/shorts_p1_spec.json
@@ -28,22 +28,22 @@ jobs:
         run: python3 content/zion/tools/xvideo_dup_qa.py /tmp/img content/grandcanyon/shorts_p1_spec.json
       - name: Build
         run: |
-          mkdir -p /tmp/fbs/grandcanyon-shorts/p1
-          MOTION=2 XIMG=/tmp/img NARR=/tmp/fbs/grandcanyon-narr/p1/am_michael IMG=/tmp/img AI=/nonexistent SEGS=content/grandcanyon/p1_segments.json SPEC=content/grandcanyon/shorts_p1_spec.json OWN=content/grandcanyon/own/clips OUT=/tmp/fbs/grandcanyon-shorts/p1 THUMB=/tmp/fbs/grandcanyon-release/p1/thumb.jpg python3 content/zion/tools/build_shorts_p3.py ${{ inputs.only }}
+          mkdir -p /tmp/fbs/yellowstone-shorts/grandcanyon1
+          MOTION=2 XIMG=/tmp/img NARR=/tmp/fbs/grandcanyon-narr/p1/am_michael IMG=/tmp/img AI=/nonexistent SEGS=content/grandcanyon/p1_segments.json SPEC=content/grandcanyon/shorts_p1_spec.json OWN=content/grandcanyon/own/clips OUT=/tmp/fbs/yellowstone-shorts/grandcanyon1 THUMB=/tmp/fbs/grandcanyon-release/p1/thumb.jpg python3 content/zion/tools/build_shorts_p3.py ${{ inputs.only }}
       - name: Metas + QA
         run: |
-          YT_URL="${{ inputs.yt_url }}" python3 content/grandcanyon/gc_pack.py --metas /tmp/fbs/grandcanyon-shorts/p1
-          cd /tmp/fbs/grandcanyon-shorts/p1 && for f in gc_p1_*.mp4; do ffprobe -v error -show_entries stream=codec_type,width,height:format=duration -of compact $f | tr '\n' ' '; echo $f; done; ls | wc -l
+          YT_URL="${{ inputs.yt_url }}" python3 content/grandcanyon/gc_pack.py --metas /tmp/fbs/yellowstone-shorts/grandcanyon1
+          cd /tmp/fbs/yellowstone-shorts/grandcanyon1 && for f in gc_p1_*.mp4; do ffprobe -v error -show_entries stream=codec_type,width,height:format=duration -of compact $f | tr '\n' ' '; echo $f; done; ls | wc -l
       - name: Motion QA gate
-        run: python3 content/zion/tools/motion_qa.py /tmp/fbs/grandcanyon-shorts/p1
+        run: python3 content/zion/tools/motion_qa.py /tmp/fbs/yellowstone-shorts/grandcanyon1
       - name: Colour-mix QA gate
-        run: python3 content/zion/tools/color_mix_qa.py $(ls /tmp/fbs/grandcanyon-shorts/p1/gc_p1_*.mp4)
+        run: python3 content/zion/tools/color_mix_qa.py $(ls /tmp/fbs/yellowstone-shorts/grandcanyon1/gc_p1_*.mp4)
       - name: Contact sheets
         run: |
-          cd /tmp/fbs/grandcanyon-shorts/p1 && mkdir -p contact && for f in gc_p1_*.mp4; do b=${f%.mp4}; d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $f); for k in 1 2 3 4 5 6; do t=$(python3 -c "print($d*$k/7)"); ffmpeg -v error -y -ss $t -i $f -frames:v 1 -vf scale=180:-2 contact/${b}_$k.jpg; done; done
+          cd /tmp/fbs/yellowstone-shorts/grandcanyon1 && mkdir -p contact && for f in gc_p1_*.mp4; do b=${f%.mp4}; d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $f); for k in 1 2 3 4 5 6; do t=$(python3 -c "print($d*$k/7)"); ffmpeg -v error -y -ss $t -i $f -frames:v 1 -vf scale=180:-2 contact/${b}_$k.jpg; done; done
       - name: Drop temp dirs
-        run: rm -rf /tmp/fbs/grandcanyon-shorts/p1/_*
+        run: rm -rf /tmp/fbs/yellowstone-shorts/grandcanyon1/_*
       - name: Commit to footage
         run: |
           cd /tmp/fbs && git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com
-          git add grandcanyon-shorts/p1 && git commit -qm "grandcanyon p1: shorts + stories" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && break; sleep $((i*5)); done
+          git add yellowstone-shorts/grandcanyon1 && git commit -qm "grandcanyon p1: shorts + stories" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && break; sleep $((i*5)); done

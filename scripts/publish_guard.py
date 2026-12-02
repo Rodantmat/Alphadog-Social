@@ -5,18 +5,18 @@ For every PENDING Zion short/story (not done / not scheduled, not already held) 
 An item that fails is HELD (field "hold") in content/social_queue.json and content/tiktok_backlog.json and the reason is logged,
 so a look-alike / photos-only video can never go out, whichever scheduled task or workflow tries to post it. Held items are never un-held automatically."""
 import json, re, subprocess, sys, os
-T="content/zion/tools/"; specs=[T+f"shorts_p{n}_spec.json" for n in (3,4,5,6)]
+T="content/zion/tools/"; specs=[T+f"shorts_p{n}_spec.json" for n in (3,4,5,6)]+["content/grandcanyon/shorts_p1_spec.json"]
 def run(cmd): r=subprocess.run(cmd,capture_output=True,text=True); return r.stdout+r.stderr
 bad={}
 for l in run(["python3",T+"xvideo_dup_qa.py","/nonexistent"]+specs).splitlines():
     m=re.match(r"DUP (\S+(?: \S+)?): videos \[(.*?)\]",l)
     if m:
-        ids=re.findall(r"'(z\d[st]\d+)'",l)
+        ids=re.findall(r"'(z\d[st]\d+|g?[st]\d+)'",l)
         for i in ids: bad.setdefault(i,[]).append("shares a picture/cover with "+",".join(x for x in ids if x!=i))
 for l in run(["python3",T+"own_mix_qa.py"]+specs).splitlines():
-    m=re.match(r" - \S+:(z\d[st]\d+): (.*)",l)
+    m=re.match(r" - \S+:(z\d[st]\d+|g?[st]\d+): (.*)",l)
     if m: bad.setdefault(m.group(1),[]).append("own-clip rule: "+m.group(2))
-def vid(f): m=re.search(r"_(z\d[st]\d+)\.",f or ""); return m and m.group(1)
+def vid(f): m=re.search(r"_(z\d[st]\d+|g?[st]\d+)\.",f or ""); return m and m.group(1)
 changed=False
 for path in ("content/social_queue.json","content/tiktok_backlog.json"):
     d=json.load(open(path)); its=d if isinstance(d,list) else d["items"]
