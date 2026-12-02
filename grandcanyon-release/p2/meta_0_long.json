@@ -1,0 +1,33 @@
+{
+ "file": "gc_p2_final.mp4",
+ "title": "The Grand Canyon: The People Who Were Already Home, and the Railroad That Followed",
+ "description_file": "desc_long.txt",
+ "tags": [
+  "grand canyon",
+  "grand canyon national park",
+  "havasupai",
+  "havasu falls",
+  "grand canyon railway",
+  "kolb brothers",
+  "mary colter",
+  "fred harvey",
+  "national parks history",
+  "native american history",
+  "grand canyon documentary",
+  "history",
+  "documentary"
+ ],
+ "category": "27",
+ "privacy": "public",
+ "thumbnail": "thumb.jpg",
+ "made_for_kids": false,
+ "synthetic": false,
+ "language": "en",
+ "captions": [
+  {
+   "file": "gc_p2.en.srt",
+   "language": "en",
+   "name": "English"
+  }
+ ]
+}
