@@ -317,6 +317,24 @@
    "layer": "own",
    "dur": 16.4,
    "orient": "v"
+  },
+  "CONDOR": {
+   "file": "commons_17f1f92431",
+   "layer": "web_video",
+   "dur": 60,
+   "orient": "h"
+  },
+  "DAMAD": {
+   "file": "commons_6dc1b23cfd",
+   "layer": "web_video",
+   "dur": 66,
+   "orient": "h"
+  },
+  "POWELL": {
+   "file": "commons_fdaece2308",
+   "layer": "web_video",
+   "dur": 17,
+   "orient": "h"
   }
  },
  "chapters": {
@@ -359,33 +377,36 @@
    "V:SINGRANG"
   ],
   "THE DAM": [
+   "V:DAMAD",
    "V:FLAT",
+   "I:commons_6145d587a1.jpg",
+   "V:POWELL",
    "V:CRTL",
    "V:RAFT",
-   "I:commons_4bd8f3a393.jpg",
-   "V:DEIS",
-   "V:AER2",
-   "V:SPLIT",
-   "I:commons_0c60e1b5e3.jpg",
+   "V:DAMAD",
    "V:BAC2",
-   "V:FLAT",
+   "I:commons_09ad32ff5a.jpg",
+   "V:SPLIT",
    "V:O_RIB61",
-   "I:commons_c7fc4e42ca.jpg"
+   "V:FLAT",
+   "V:DEIS",
+   "I:commons_45df566b60.jpg"
   ],
   "THE LAST WILD THINGS": [
+   "V:CONDOR",
    "V:DEERW",
+   "I:commons_23ad4c4a93.jpg",
    "V:RAVEN",
+   "V:CONDOR",
    "V:FROG",
-   "I:commons_e0bbe4eeb9.jpg",
    "V:SNAKE",
+   "V:CONDOR",
+   "I:commons_afd710e95f.jpg",
    "V:SEEP",
-   "V:DEERW",
-   "I:commons_cb54a49032.jpg",
    "V:AGAVE",
+   "V:O_NR",
    "V:WILDF",
-   "V:CACTF",
-   "I:commons_1eedd9ffcc.jpg",
-   "V:O_NR"
+   "V:DEERW"
   ],
   "THE SKY": [
    "V:CLOUDS3",
@@ -403,16 +424,19 @@
   ],
   "THE URANIUM FIGHT": [
    "V:AER1",
-   "V:DEIS",
-   "V:AER2",
-   "I:commons_cb2698b4fc.jpg",
-   "V:BAC1",
+   "I:commons_a217211c78.jpg",
    "V:SNOWPI",
+   "V:DEIS",
    "V:NRSNOW",
-   "I:commons_a730527e8c.jpg",
+   "I:commons_7a4518732b.jpg",
+   "V:AER2",
    "V:O_GV",
    "V:SUNRN",
-   "V:WATCH"
+   "I:commons_c2a458c9cf.jpg",
+   "V:BAC1",
+   "V:WATCH",
+   "V:AER1",
+   "I:commons_8e63ef4f23.jpg"
   ],
   "_default": [
    "V:SUNRN",
@@ -440,6 +464,9 @@
   "84f415db10",
   "800450e9a6",
   "d7fe04703d",
-  "7db08ef0d6"
+  "7db08ef0d6",
+  "a217211c78",
+  "7a4518732b",
+  "8e63ef4f23"
  ]
 }
