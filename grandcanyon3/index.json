@@ -1,0 +1,1422 @@
+{
+ "probes": {
+  "commons_pages": 714,
+  "https://www.nps.gov/grca/learn/photosmultimedia/videos.htm": 404,
+  "https://www.nps.gov/grca/learn/photosmultimedia/index.htm": {
+   "mp4": 0,
+   "img": 0,
+   "links": 0
+  },
+  "loc:powell colorado river expedition 1871": 7,
+  "loc:kolb brothers grand canyon": 2,
+  "loc:grand canyon railway santa fe 1905": 0,
+  "loc:havasupai": 40,
+  "loc:grand canyon el tovar": 40
+ },
+ "video": [
+  {
+   "source": "wikimedia",
+   "title": "File:2010 08 18 Grand Canyon Video Aerial (4908347418).webm",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": "Aerial video of the Grand Canyon",
+   "file": "video/commons_c5978ac288.mp4",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/2010_08_18_Grand_Canyon_Video_Aerial_%284908347418%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 480,
+   "h": 320,
+   "dur": 60.427
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Aerial View of Bright Angel Canyon (55503817002).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "Aerial view of Bright Angel Canyon from AZ Department of Public Safety, September 1, 2026.\nVideo by AZ DPS\n\nDescription: A helicopter moves through a canyon. The camera follows the creek that has brow",
+   "file": "video/commons_1dfc36dc6f.mp4",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Aerial_View_of_Bright_Angel_Canyon_%2855503817002%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 404,
+   "h": 720,
+   "dur": 29.966016
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Aerial View of Bright Angel Canyon (55505196570).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "Aerial view of Bright Angel Canyon from AZ Department of Public Safety, September 1, 2026.\nVideo by AZ DPS\n\nDescription: Views of a canyon in a moving helicopter on a day with blue skies and some clou",
+   "file": "video/commons_7fcf84add5.mp4",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Aerial_View_of_Bright_Angel_Canyon_%2855505196570%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 404,
+   "h": 720,
+   "dur": 29.933333
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Aerial over Rim and Canyon2010 08 19 (4908273030).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "Grand Canyon_Aerial over Rim and Canyon2010 08 19",
+   "file": "video/commons_a56aa32ded.mp4",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Grand_Canyon_Aerial_over_Rim_and_Canyon2010_08_19_%284908273030%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 480,
+   "h": 320,
+   "dur": 77.91
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Aerial over Rim and Canyon 2010 08 19 (4908273030).webm",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": "Aerial video of the Grand Canyon",
+   "file": "video/commons_6774aa3dbf.mp4",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Grand_Canyon_Aerial_over_Rim_and_Canyon_2010_08_19_%284908273030%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 480,
+   "h": 320,
+   "dur": 77.91
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon DEIS Aerial- Slide Show (5526596338).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "This slide show presents views from one of the routes in the National Park Service (NPS) Preferred Alternative within the Draft Environmental Impact Statement (EIS), Special Flight Rules Area in the V",
+   "file": "video/commons_bdda17e450.mp4",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Grand_Canyon_DEIS_Aerial-_Slide_Show_%285526596338%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 1280,
+   "h": 720,
+   "dur": 78.945533
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon DEIS Aerial Slide Show (5526596338).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon National Park",
+   "desc": "This slide show presents views from one of the routes in the National Park Service (NPS) Preferred Alternative within the Draft Environmental Impact Statement (EIS), Special Flight Rules Area in the V",
+   "file": "video/commons_0c4c8f6c4e.mp4",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/7/71/Grand_Canyon_DEIS_Aerial_Slide_Show_%285526596338%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 1280,
+   "h": 720,
+   "dur": 78.945533
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Le grand voyage.webm",
+   "license": "CC BY 3.0",
+   "artist": "Nomadik Footprints",
+   "desc": "Le Grand Voyage. \nMy best drone shots from around the world. Exploring the wild Nature and the Human-made urban landscape. Here are the different countries of these shots. This video is dedicated to m",
+   "file": "video/commons_4a60140d30.mp4",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Le_grand_voyage.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 1920,
+   "h": 1080,
+   "dur": 211.210989
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Tapeats Creek (33760921750).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "Tapeats Creek, as seen from a National Park Service-operated Unmanned Aerial System (UAS).",
+   "file": "video/commons_8201971490.mp4",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Tapeats_Creek_%2833760921750%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 1920,
+   "h": 1080,
+   "dur": 14.080414
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Tapeats Creek (33761063220).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "Tapeats Creek, as seen from a National Park Service-operated Unmanned Aerial System (UAS).",
+   "file": "video/commons_723348a479.mp4",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Tapeats_Creek_%2833761063220%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 1920,
+   "h": 1080,
+   "dur": 29.696029
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Georgie White Video Clip 2 (5144071537).webm",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": "Some scenes from a film Georgie White made to promote her commercial river rafting trips through the Grand Canyon in the 1950s.\nGeorgie White Clark (1911\u20131992) was a river-running guide in the Grand C",
+   "file": "video/commons_e298be9790.mp4",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Grand_Canyon_Georgie_White_Video_Clip_2_%285144071537%29.webm?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "w": 640,
+   "h": 426,
+   "dur": 21.555
+  }
+ ],
+ "img": [
+  {
+   "source": "wikimedia",
+   "title": "File:Aerial image of the Grand Canyon of the Yellowstone (view from the east).jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Carsten Steger",
+   "desc": "Aerial image of the Grand Canyon of the Yellowstone (view from the east)",
+   "file": "img/commons_ee9afd68da.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Aerial_image_of_the_Grand_Canyon_of_the_Yellowstone_%28view_from_the_east%29.jpg/3840px-Aerial_image_of_the_Grand_Canyon_of_the_Yellowstone_%28view_from_the_east%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Aerial view of former Grand Canyon Lodge.jpg",
+   "license": "CC BY 4.0",
+   "artist": "Grand Canyon National Park",
+   "desc": "Aerial view showing the southern reach of the Bright  Angel Peninsula, including the site of the former Grand Canyon Lodge. \nNPS Photo/M. Jenkins",
+   "file": "img/commons_557cd52c8a.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Aerial_view_of_former_Grand_Canyon_Lodge.jpg/3840px-Aerial_view_of_former_Grand_Canyon_Lodge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon (Arizona, USA), Luftaufnahme -- 2012 -- 5928.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Dietmar Rabich",
+   "desc": "Aerial view of the Grand Canyon north of Grand Canyon Village, Arizona, USAGrand Canyon National Park in the US state of Arizona was declared a national park in 1919 and is one of the most famous prot",
+   "file": "img/commons_0b6c0110d1.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Grand_Canyon_%28Arizona%2C_USA%29%2C_Luftaufnahme_--_2012_--_5928.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon (Arizona, USA), Luftaufnahme -- 2012 -- 5942.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Dietmar Rabich",
+   "desc": "Aerial view of the Grand Canyon with the Colorado River north of Grand Canyon Village, Arizona, USAGrand Canyon National Park in the US state of Arizona was declared a national park in 1919 and is one",
+   "file": "img/commons_a665f89459.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Grand_Canyon_%28Arizona%2C_USA%29%2C_Luftaufnahme_--_2012_--_5942.jpg/3840px-Grand_Canyon_%28Arizona%2C_USA%29%2C_Luftaufnahme_--_2012_--_5942.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon (Arizona, USA), Luftaufnahme -- 2012 -- 5960.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Dietmar Rabich",
+   "desc": "Aerial view of the Grand Canyon north of Grand Canyon Village, Arizona, USAGrand Canyon National Park in the US state of Arizona was declared a national park in 1919 and is one of the most famous prot",
+   "file": "img/commons_bb180694a9.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Grand_Canyon_%28Arizona%2C_USA%29%2C_Luftaufnahme_--_2012_--_5960.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon (Arizona, USA), Luftaufnahme -- 2012 -- 5962.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Dietmar Rabich",
+   "desc": "Aerial view of the Grand Canyon with the Colorado River north of Grand Canyon Village, Arizona, USAGrand Canyon National Park in the US state of Arizona was declared a national park in 1919 and is one",
+   "file": "img/commons_480d9bb857.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Grand_Canyon_%28Arizona%2C_USA%29%2C_Luftaufnahme_--_2012_--_5962.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon (Arizona, USA), Luftaufnahme -- 2012 -- 5963.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Dietmar Rabich",
+   "desc": "Aerial view of the Grand Canyon north of Grand Canyon Village, Arizona, USAGrand Canyon National Park in the US state of Arizona was declared a national park in 1919 and is one of the most famous prot",
+   "file": "img/commons_1c2f1e5aea.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Grand_Canyon_%28Arizona%2C_USA%29%2C_Luftaufnahme_--_2012_--_5963.jpg/3840px-Grand_Canyon_%28Arizona%2C_USA%29%2C_Luftaufnahme_--_2012_--_5963.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon (Arizona, USA), Luftaufnahme -- 2012 -- 5964.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Dietmar Rabich",
+   "desc": "Aerial view of the Grand Canyon with the Colorado River north of Grand Canyon Village, Arizona, USAGrand Canyon National Park in the US state of Arizona was declared a national park in 1919 and is one",
+   "file": "img/commons_c4bb4fd995.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Grand_Canyon_%28Arizona%2C_USA%29%2C_Luftaufnahme_--_2012_--_5964.jpg/3840px-Grand_Canyon_%28Arizona%2C_USA%29%2C_Luftaufnahme_--_2012_--_5964.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon (Arizona, USA), Luftaufnahme -- 2012 -- 5968.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Dietmar Rabich",
+   "desc": "Aerial view of the Grand Canyon north of Grand Canyon Village, Arizona, USAGrand Canyon National Park in the US state of Arizona was declared a national park in 1919 and is one of the most famous prot",
+   "file": "img/commons_9574993ea1.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Grand_Canyon_%28Arizona%2C_USA%29%2C_Luftaufnahme_--_2012_--_5968.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon (Arizona, USA), Luftaufnahme -- 2012 -- 5997.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Dietmar Rabich",
+   "desc": "Aerial view of the Grand Canyon north of Grand Canyon Village, Arizona, USAGrand Canyon National Park in the US state of Arizona was declared a national park in 1919 and is one of the most famous prot",
+   "file": "img/commons_975a9de16d.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Grand_Canyon_%28Arizona%2C_USA%29%2C_Luftaufnahme_--_2012_--_5997.jpg/3840px-Grand_Canyon_%28Arizona%2C_USA%29%2C_Luftaufnahme_--_2012_--_5997.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon (Arizona, USA), Luftaufnahme -- 2012 -- 6009.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Dietmar Rabich",
+   "desc": "Aerial view of the Grand Canyon north of Grand Canyon Village, Arizona, USAGrand Canyon National Park in the US state of Arizona was declared a national park in 1919 and is one of the most famous prot",
+   "file": "img/commons_679e33e351.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Grand_Canyon_%28Arizona%2C_USA%29%2C_Luftaufnahme_--_2012_--_6009.jpg/3840px-Grand_Canyon_%28Arizona%2C_USA%29%2C_Luftaufnahme_--_2012_--_6009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon - Aerial with Boats on River (53943307685).jpg",
+   "license": "Public domain",
+   "artist": "National Park Service",
+   "desc": "Grand Canyon - Aerial with Boats on River",
+   "file": "img/commons_792a105d55.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Grand_Canyon_-_Aerial_with_Boats_on_River_%2853943307685%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon North.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Hendric Stattmann",
+   "desc": "An aerial view over the north part of the Grand Canyon.",
+   "file": "img/commons_11d699896a.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Grand_Canyon_North.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Leaving the Grand Canyon - 3804801997.jpg",
+   "license": "CC BY-SA 2.0",
+   "artist": "brewbooks",
+   "desc": "Grand Canyon aerial photograph",
+   "file": "img/commons_1cdcd07508.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Leaving_the_Grand_Canyon_-_3804801997.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Leaving the Grand Canyon - 3804803545.jpg",
+   "license": "CC BY-SA 2.0",
+   "artist": "brewbooks",
+   "desc": "Grand Canyon aerial photograph",
+   "file": "img/commons_79e6070b00.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Leaving_the_Grand_Canyon_-_3804803545.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Leaving the Grand Canyon - 3804804897.jpg",
+   "license": "CC BY-SA 2.0",
+   "artist": "brewbooks",
+   "desc": "Grand Canyon aerial photograph",
+   "file": "img/commons_d6e011937c.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Leaving_the_Grand_Canyon_-_3804804897.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Leaving the Grand Canyon - 3805618754.jpg",
+   "license": "CC BY-SA 2.0",
+   "artist": "brewbooks",
+   "desc": "Grand Canyon aerial photograph",
+   "file": "img/commons_39e5998265.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Leaving_the_Grand_Canyon_-_3805618754.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Leaving the Grand Canyon - 3805619992.jpg",
+   "license": "CC BY-SA 2.0",
+   "artist": "brewbooks",
+   "desc": "Grand Canyon aerial photograph",
+   "file": "img/commons_6e743498dc.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Leaving_the_Grand_Canyon_-_3805619992.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Leaving the Grand Canyon - 3805621258.jpg",
+   "license": "CC BY-SA 2.0",
+   "artist": "brewbooks",
+   "desc": "Grand Canyon aerial photograph",
+   "file": "img/commons_33f2c898f8.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Leaving_the_Grand_Canyon_-_3805621258.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Near North Rim of Grand Canyon - 3786773793.jpg",
+   "license": "CC BY-SA 2.0",
+   "artist": "brewbooks",
+   "desc": "Grand Canyon aerial photograph",
+   "file": "img/commons_f3d3513d3c.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Near_North_Rim_of_Grand_Canyon_-_3786773793.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Views (Unsplash).jpg",
+   "license": "CC0",
+   "artist": "Andrew Charney awcharney",
+   "desc": "Grand Canyon National Park, United States",
+   "file": "img/commons_18bd715be0.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Grand_Canyon_Views_%28Unsplash%29.jpg/3840px-Grand_Canyon_Views_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Earth from Space- Grand Canyon, US ESA523619.tiff",
+   "license": "Attribution",
+   "artist": "European Space Agency",
+   "desc": "The Grand Canyon, a stunning natural feature in the landscape of Arizona, US, is featured in these two satellite views.This river valley in the southwestern portion of the Colorado Plateau stretches f",
+   "file": "img/commons_bd15d029b9.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Earth_from_Space-_Grand_Canyon%2C_US_ESA523619.tiff/lossy-page1-3840px-Earth_from_Space-_Grand_Canyon%2C_US_ESA523619.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Earth from Space- Grand Canyon, US ESA523619 - Digital Elevation Model of the Grand Canyon in the United States.jpg",
+   "license": "Attribution",
+   "artist": "European Space Agency",
+   "desc": "The Grand Canyon, a stunning natural feature in the landscape of Arizona, US, is featured in these two satellite views.This river valley in the southwestern portion of the Colorado Plateau stretches f",
+   "file": "img/commons_f596085295.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Earth_from_Space-_Grand_Canyon%2C_US_ESA523619_-_Digital_Elevation_Model_of_the_Grand_Canyon_in_the_United_States.jpg/3840px-Earth_from_Space-_Grand_Canyon%2C_US_ESA523619_-_Digital_Elevation_Model_of_the_Grand_Canyon_in_the_United_States.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Earth from Space- Grand Canyon, US ESA523619 - Earth from Space Grand Canyon US.jpg",
+   "license": "Attribution",
+   "artist": "European Space Agency",
+   "desc": "The Grand Canyon, a stunning natural feature in the landscape of Arizona, US, is featured in these two satellite views.This river valley in the southwestern portion of the Colorado Plateau stretches f",
+   "file": "img/commons_e9d0823881.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Earth_from_Space-_Grand_Canyon%2C_US_ESA523619_-_Earth_from_Space_Grand_Canyon_US.jpg/3840px-Earth_from_Space-_Grand_Canyon%2C_US_ESA523619_-_Earth_from_Space_Grand_Canyon_US.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:GRCA 50851 Grand Canyon Historical Boat Collection Kirschbaum Kayak (7420788140).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": ".\nCatalog # GRCA 50581 .\nObject KAYAK .\nDescription .\nFIRST KAYAK USED IN RUNNING COLORADO RIVER IN GRAND CANYON IN JUNE 1960, BY .\nWALTER KIRSCHBAUM, FIRST KAYAKER TO PADDLE THROUGH ALL THE RAPIDS. P",
+   "file": "img/commons_31c70c02e6.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/GRCA_50851_Grand_Canyon_Historical_Boat_Collection_Kirschbaum_Kayak_%287420788140%29.jpg/3840px-GRCA_50851_Grand_Canyon_Historical_Boat_Collection_Kirschbaum_Kayak_%287420788140%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:GRCA 50851 Grand Canyon Historical Boat Collection Kirschbaum Kayak (7420790012).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": ".\nCatalog # GRCA 50581 .\nObject KAYAK .\nDescription .\nFIRST KAYAK USED IN RUNNING COLORADO RIVER IN GRAND CANYON IN JUNE 1960, BY .\nWALTER KIRSCHBAUM, FIRST KAYAKER TO PADDLE THROUGH ALL THE RAPIDS. P",
+   "file": "img/commons_7b7d713e19.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/GRCA_50851_Grand_Canyon_Historical_Boat_Collection_Kirschbaum_Kayak_%287420790012%29.jpg/3840px-GRCA_50851_Grand_Canyon_Historical_Boat_Collection_Kirschbaum_Kayak_%287420790012%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:GRCA 50851 Grand Canyon Historical Boat Collection Kirschbaum Kayak (7420796688).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": ".\nCatalog # GRCA 50581 .\nObject KAYAK .\nDescription .\nFIRST KAYAK USED IN RUNNING COLORADO RIVER IN GRAND CANYON IN JUNE 1960, BY .\nWALTER KIRSCHBAUM, FIRST KAYAKER TO PADDLE THROUGH ALL THE RAPIDS. P",
+   "file": "img/commons_007750f5cd.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/GRCA_50851_Grand_Canyon_Historical_Boat_Collection_Kirschbaum_Kayak_%287420796688%29.jpg/3840px-GRCA_50851_Grand_Canyon_Historical_Boat_Collection_Kirschbaum_Kayak_%287420796688%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon (MODIS 2026-04-21).jpg",
+   "license": "Public domain",
+   "artist": "MODIS Land Rapid Response Team, NASA GSFC",
+   "desc": "The Grand Canyon sweeps across the high plateau country of northern Arizona, stretching over millennia by the action of the Colorado River, the massive crack in the Earth\u2019s surface is one of the most ",
+   "file": "img/commons_ff57d74cc1.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Grand_Canyon_%28MODIS_2026-04-21%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon ESA207956.tiff",
+   "license": "CC BY-SA 3.0 igo",
+   "artist": "European Space Agency",
+   "desc": "The Grand Canyon, one of the seven natural wonders of the world, is featured in this Envisat image. The canyon (the rock-like formation stretching across the centre of the image in hues of pink, viole",
+   "file": "img/commons_acf63a0017.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Grand_Canyon_ESA207956.tiff/lossy-page1-1920px-Grand_Canyon_ESA207956.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park- Desert View Point and Watchtower.jpg",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon NPS",
+   "desc": "From Desert View\u2026 aptly named because of the views to the east of the Painted Desert\u2026you can see the Colorado River make a big bend and continue to the west, the North Rim more than 10 miles away, and",
+   "file": "img/commons_4c545c89a4.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Grand_Canyon_National_Park-_Desert_View_Point_and_Watchtower.jpg/3840px-Grand_Canyon_National_Park-_Desert_View_Point_and_Watchtower.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park 2014 Total Inversion 7240 (15815529958).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": "Total cloud inversion as seen from just south of Yaki Point on the South Rim of Grand Canyon National Park, December 11, 2014 NPS photo by Michael Quinn\nHave you watched our new video about Phantom Ra",
+   "file": "img/commons_f89d4d8b55.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Grand_Canyon_National_Park_2014_Total_Inversion_7240_%2815815529958%29.jpg/3840px-Grand_Canyon_National_Park_2014_Total_Inversion_7240_%2815815529958%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park 2014 Total Inversion 7281 (16000955401).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": "Total cloud inversion looking down on the South Kaibab Trail on the South Rim of Grand Canyon National Park, December 11, 2014 NPS photo by Michael Quinn\nHave you watched our new video about Phantom R",
+   "file": "img/commons_ed3631f0e7.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Grand_Canyon_National_Park_2014_Total_Inversion_7281_%2816000955401%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park 2014 Total Inversion 7376 (15383293153).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": "Total cloud inversion as seen from Mather Point on the South Rim of Grand Canyon National Park, December 11, 2014 NPS photo by Michael Quinn\nHave you watched our new video about Phantom Ranch, the  hi",
+   "file": "img/commons_2cbeb2a239.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Grand_Canyon_National_Park_2014_Total_Inversion_7376_%2815383293153%29.jpg/3840px-Grand_Canyon_National_Park_2014_Total_Inversion_7376_%2815383293153%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park Visitor Center 3975 (7117366433).jpg",
+   "license": "Public domain",
+   "artist": "Grand Canyon National Park",
+   "desc": "April 23, 2012 - Grand Canyon National Park recently completed installation of new interpretive and orientation exhibits at the Grand Canyon Visitor Center located near Mather Point on the South Rim. ",
+   "file": "img/commons_66f7ffa055.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Grand_Canyon_National_Park_Visitor_Center_3975_%287117366433%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park Visitor Center 3977 (6971294010).jpg",
+   "license": "Public domain",
+   "artist": "Grand Canyon National Park",
+   "desc": "April 23, 2012 - Visitor Center Information Desk. Grand Canyon National Park recently completed installation of new interpretive and orientation exhibits at the Grand Canyon Visitor Center located nea",
+   "file": "img/commons_59a3ac87d2.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Grand_Canyon_National_Park_Visitor_Center_3977_%286971294010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park Visitor Center 3982 (7117367017).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": "April 23, 2012 - Cultural and natural history exhibit cubes. Each cube includes one or more display items inside, a reading rail with text, and a touchable element. Grand Canyon National Park recently",
+   "file": "img/commons_4294efcf03.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/7/78/Grand_Canyon_National_Park_Visitor_Center_3982_%287117367017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park Visitor Center 3985 (6971290664).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": "April 23, 2012 - Grand Canyon National Park recently completed installation of new interpretive and orientation exhibits at the Grand Canyon Visitor Center located near Mather Point on the South Rim. ",
+   "file": "img/commons_7ba3302764.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Grand_Canyon_National_Park_Visitor_Center_3985_%286971290664%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park Visitor Center 3988 (7117368815).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": "April 23, 2012 - Grand Canyon National Park recently completed installation of new interpretive and orientation exhibits at the Grand Canyon Visitor Center located near Mather Point on the South Rim. ",
+   "file": "img/commons_8444ddc7a8.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Grand_Canyon_National_Park_Visitor_Center_3988_%287117368815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park Visitor Center 3991 (6971291762).jpg",
+   "license": "Public domain",
+   "artist": "Grand Canyon National Park",
+   "desc": "April 23, 2012 - Grand Canyon National Park recently completed installation of new interpretive and orientation exhibits at the Grand Canyon Visitor Center located near Mather Point on the South Rim. ",
+   "file": "img/commons_3f3a532079.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Grand_Canyon_National_Park_Visitor_Center_3991_%286971291762%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park Visitor Center 3993 (7117369959).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": "April 23, 2012 - Grand Canyon National Park recently completed installation of new interpretive and orientation exhibits at the Grand Canyon Visitor Center located near Mather Point on the South Rim. ",
+   "file": "img/commons_e338b5e176.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Grand_Canyon_National_Park_Visitor_Center_3993_%287117369959%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park Visitor Center 3996 (7117370539).jpg",
+   "license": "Public domain",
+   "artist": "Grand Canyon National Park",
+   "desc": "April 23, 2012 - Grand Canyon National Park recently completed installation of new interpretive and orientation exhibits at the Grand Canyon Visitor Center located near Mather Point on the South Rim. ",
+   "file": "img/commons_f8a537bcb4.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Grand_Canyon_National_Park_Visitor_Center_3996_%287117370539%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park Visitor Center 4004 (7117367627).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": "April 23, 2012 - Visitor Center Information Desk. Grand Canyon National Park recently completed installation of new interpretive and orientation exhibits at the Grand Canyon Visitor Center located nea",
+   "file": "img/commons_36fd2cb90b.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Grand_Canyon_National_Park_Visitor_Center_4004_%287117367627%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park Watching Clouds from Mather Point (15773877478).jpg",
+   "license": "Public domain",
+   "artist": "Grand Canyon National Park",
+   "desc": "December 5, 2014. Subtropical moisture, passing through the state of Arizona for several days created fog and partial cloud inversions. NPS photo by Michael Quinn.\nHave you watched our new video about",
+   "file": "img/commons_899e165fc2.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Grand_Canyon_National_Park_Watching_Clouds_from_Mather_Point_%2815773877478%29.jpg/3840px-Grand_Canyon_National_Park_Watching_Clouds_from_Mather_Point_%2815773877478%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon area of Arizona by Sally Ride EarthKAM.jpg",
+   "license": "Public domain",
+   "artist": "NASA/Sally Ride EarthKAM",
+   "desc": "A student on Earth programmed a space station camera, the Sally Ride EarthKAM, to capture this image of the Grand Canyon area of Arizona\u2026",
+   "file": "img/commons_9b3fddc55a.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Grand_Canyon_area_of_Arizona_by_Sally_Ride_EarthKAM.jpg/3840px-Grand_Canyon_area_of_Arizona_by_Sally_Ride_EarthKAM.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Great Blue Heron along the Colorado River (53427644910).jpg",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "A Great Blue Heron struts along a cliff at a Colorado River beach. \nWhen experiencing the Grand Canyon from the rims, the Great Blue Heron (Ardea herodias) might be the last bird that comes to mind. Y",
+   "file": "img/commons_e0bbe4eeb9.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Great_Blue_Heron_along_the_Colorado_River_%2853427644910%29.jpg/3840px-Great_Blue_Heron_along_the_Colorado_River_%2853427644910%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Great Blue Heron in flight along Colorado River (53426240567).jpg",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "When experiencing the Grand Canyon from the rims, the Great Blue Heron (Ardea herodias) might be the last bird that comes to mind. Yet, along the waters coursing deep inside the Canyon walls, waterfow",
+   "file": "img/commons_1eedd9ffcc.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Great_Blue_Heron_in_flight_along_Colorado_River_%2853426240567%29.jpg/3840px-Great_Blue_Heron_in_flight_along_Colorado_River_%2853426240567%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:ISS-39 Grand Canyon.jpg",
+   "license": "Public domain",
+   "artist": "NASA",
+   "desc": "Not only do millions of tourists have special attractions to the Grand Canyon, but also through the years astronauts and cosmonauts in space.\nOne of the Expedition 39 crew members aboard the Earth-orb",
+   "file": "img/commons_a730527e8c.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/ISS-39_Grand_Canyon.jpg/3840px-ISS-39_Grand_Canyon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Lake Powell, Colorado River, Utah and Grand Canyon, Arizona (SL2-04-018).jpg",
+   "license": "Public domain",
+   "artist": "NASA Johnson Space Center",
+   "desc": "SL2-04-018 (June 1973) --- A vertical view of the Arizona-Utah border area showing the Colorado River and Grand Canyon photographed from the Skylab 1/2 space station in Earth orbit. This picture was t",
+   "file": "img/commons_4bd8f3a393.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Lake_Powell%2C_Colorado_River%2C_Utah_and_Grand_Canyon%2C_Arizona_%28SL2-04-018%29.jpg/3840px-Lake_Powell%2C_Colorado_River%2C_Utah_and_Grand_Canyon%2C_Arizona_%28SL2-04-018%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Low hover of a Great Blue Heron along Colorado River (53426251842).jpg",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "A Great Blue Heron flies low to the water over a cliff band along the Colorado River. \nWhen experiencing the Grand Canyon from the rims, the Great Blue Heron (Ardea herodias) might be the last bird th",
+   "file": "img/commons_0c60e1b5e3.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Low_hover_of_a_Great_Blue_Heron_along_Colorado_River_%2853426251842%29.jpg/3840px-Low_hover_of_a_Great_Blue_Heron_along_Colorado_River_%2853426251842%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:The Grand Canyon in Arizona pictured from the International Space Station (iss074e0208838).jpg",
+   "license": "Public domain",
+   "artist": "NASA Johnson Space Center",
+   "desc": "iss074e0208838 (Jan. 26, 2026) --- The Colorado River began carving the Grand Canyon\u2014one of the Seven Natural Wonders of the World and a UNESCO World Heritage Site in Arizona\u2014about 5 to 6 million year",
+   "file": "img/commons_c1f5d585e8.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/The_Grand_Canyon_in_Arizona_pictured_from_the_International_Space_Station_%28iss074e0208838%29.jpg/3840px-The_Grand_Canyon_in_Arizona_pictured_from_the_International_Space_Station_%28iss074e0208838%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:The Grand Canyon in Arizona pictured from the International Space Station (iss074e0208848).jpg",
+   "license": "Public domain",
+   "artist": "NASA Johnson Space Center",
+   "desc": "iss074e0208848 (Jan. 26, 2026) --- The Colorado River began carving the Grand Canyon\u2014one of the Seven Natural Wonders of the World and a UNESCO World Heritage Site in Arizona\u2014about 5 to 6 million year",
+   "file": "img/commons_0efd3f0ac0.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/The_Grand_Canyon_in_Arizona_pictured_from_the_International_Space_Station_%28iss074e0208848%29.jpg/3840px-The_Grand_Canyon_in_Arizona_pictured_from_the_International_Space_Station_%28iss074e0208848%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:The Grand Canyon streches about 277 miles across Arizona (iss074e0301902).jpg",
+   "license": "Public domain",
+   "artist": "NASA Johnson Space Center",
+   "desc": "iss074e0301902 (Feb. 3, 2026) --- The Grand Canyon stretches about 277 miles across Arizona in the southwestern corner of the Colorado Plateau. The Colorado River began carving the Grand Canyon\u2014one of",
+   "file": "img/commons_0f16cf2552.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/The_Grand_Canyon_streches_about_277_miles_across_Arizona_%28iss074e0301902%29.jpg/3840px-The_Grand_Canyon_streches_about_277_miles_across_Arizona_%28iss074e0301902%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Bridal Veil Falls, Cataract Canyon, Havasu, Arizona, ca.1900 (CHS-4681).jpg",
+   "license": "Public domain",
+   "artist": "James, George Wharton",
+   "desc": "\nBridal Veil Falls, Cataract Canyon, Havasu, Arizona, ca.1900\nPhotograph of Bridal Veil Falls, Cataract Canyon, Havasu, Arizona, ca.1900. The falls spill out over a rocky ledge in narrow ribbons flowi",
+   "file": "img/commons_94b92bd16e.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Bridal_Veil_Falls%2C_Cataract_Canyon%2C_Havasu%2C_Arizona%2C_ca.1900_%28CHS-4681%29.jpg/3840px-Bridal_Veil_Falls%2C_Cataract_Canyon%2C_Havasu%2C_Arizona%2C_ca.1900_%28CHS-4681%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Bridal Veil Falls, Cataract Canyon, Havasu, Arizona, ca.1900 (CHS-4684).jpg",
+   "license": "Public domain",
+   "artist": "James, George Wharton",
+   "desc": "\nBridal Veil Falls, Cataract Canyon, Havasu, Arizona, ca.1900\nPhotograph of Bridal Veil Falls, Cataract Canyon, Havasu, Arizona, ca.1900. The translucent falls flow over a wide rocky ledge crashing in",
+   "file": "img/commons_4c42a58c8e.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Bridal_Veil_Falls%2C_Cataract_Canyon%2C_Havasu%2C_Arizona%2C_ca.1900_%28CHS-4684%29.jpg/3840px-Bridal_Veil_Falls%2C_Cataract_Canyon%2C_Havasu%2C_Arizona%2C_ca.1900_%28CHS-4684%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Bridal Veil Falls, Cataract Canyon, Havasu Canyon, Arizona, ca.1900 (CHS-4686).jpg",
+   "license": "Public domain",
+   "artist": "James, George Wharton",
+   "desc": "\nBridal Veil Falls, Cataract Canyon, Havasu Canyon, Arizona, ca.1900\nPhotograph of Bridal Veil Falls, Cataract Canyon, Havasu, Arizona, ca.1900. The translucent falls flow over a wide rocky ledge cras",
+   "file": "img/commons_c31e9fd372.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Bridal_Veil_Falls%2C_Cataract_Canyon%2C_Havasu_Canyon%2C_Arizona%2C_ca.1900_%28CHS-4686%29.jpg/3840px-Bridal_Veil_Falls%2C_Cataract_Canyon%2C_Havasu_Canyon%2C_Arizona%2C_ca.1900_%28CHS-4686%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Bridal Veil Falls, Cataract Canyon, Havasu Canyon, Arizona, ca.1900 (CHS-4687).jpg",
+   "license": "Public domain",
+   "artist": "James, George Wharton",
+   "desc": "\nBridal Veil Falls, Cataract Canyon, Havasu Canyon, Arizona, ca.1900\nPhotograph of Bridal Veil Falls, Cataract Canyon, Havasu, Arizona, ca.1900. Viewed from above. The translucent falls flow over a wi",
+   "file": "img/commons_dcb9e9aae7.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Bridal_Veil_Falls%2C_Cataract_Canyon%2C_Havasu_Canyon%2C_Arizona%2C_ca.1900_%28CHS-4687%29.jpg/3840px-Bridal_Veil_Falls%2C_Cataract_Canyon%2C_Havasu_Canyon%2C_Arizona%2C_ca.1900_%28CHS-4687%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Bridal Veil Falls, Cataract Canyon, Havasu Canyon, Arizona, ca.1900 (CHS-4688).jpg",
+   "license": "Public domain",
+   "artist": "James, George Wharton",
+   "desc": "\nBridal Veil Falls, Cataract Canyon, Havasu Canyon, Arizona, ca.1900\nPhotograph of Bridal Veil Falls, Cataract Canyon, Havasu, Arizona, ca.1900. Panoramic view from above. The translucent falls flow o",
+   "file": "img/commons_a3f6bc2a10.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Bridal_Veil_Falls%2C_Cataract_Canyon%2C_Havasu_Canyon%2C_Arizona%2C_ca.1900_%28CHS-4688%29.jpg/3840px-Bridal_Veil_Falls%2C_Cataract_Canyon%2C_Havasu_Canyon%2C_Arizona%2C_ca.1900_%28CHS-4688%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Bridal Veil Falls, Havasu Canyon, Grand Canyon, ca.1900.jpg",
+   "license": "Public domain",
+   "artist": "George Wharton James, 1858\u20141923",
+   "desc": "\nBridal Veil Falls, Havasu Canyon, Grand Canyon, ca.1900\nPhotograph of Bridal Veil Falls, Havasu Canyon, Grand Canyon, ca.1900. The gossamer veil of the falls spills out over a wide grouping of boulde",
+   "file": "img/commons_800450e9a6.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Bridal_Veil_Falls%2C_Havasu_Canyon%2C_Grand_Canyon%2C_ca.1900.jpg/3840px-Bridal_Veil_Falls%2C_Havasu_Canyon%2C_Grand_Canyon%2C_ca.1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Bridal Veil Falls, Havasu Canyon, Grand Canyon, ca.1900 (CHS-4597).jpg",
+   "license": "Public domain",
+   "artist": "George Wharton James, 1858\u20141923",
+   "desc": "\nBridal Veil Falls, Havasu Canyon, Grand Canyon, ca.1900\nPhotograph of Bridal Veil Falls, Havasu Canyon, Grand Canyon, ca.1900. The gossamer veil of the falls spills out over a wide grouping of boulde",
+   "file": "img/commons_84f415db10.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Bridal_Veil_Falls%2C_Havasu_Canyon%2C_Grand_Canyon%2C_ca.1900_%28CHS-4597%29.jpg/3840px-Bridal_Veil_Falls%2C_Havasu_Canyon%2C_Grand_Canyon%2C_ca.1900_%28CHS-4597%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Bridal Veil Falls (full-length), Havasu Canyon, Grand Canyon, ca.1900 (CHS-4599).jpg",
+   "license": "Public domain",
+   "artist": "George Wharton James, 1858\u20141923",
+   "desc": "\nBridal Veil Falls (full-length), Havasu Canyon, Grand Canyon, ca.1900\nPhotograph of Bridal Veil Falls, Havasu Canyon, Grand Canyon, ca.1900. The gossamer veil of the falls spills out over a wide grou",
+   "file": "img/commons_351d9f45d7.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Bridal_Veil_Falls_%28full-length%29%2C_Havasu_Canyon%2C_Grand_Canyon%2C_ca.1900_%28CHS-4599%29.jpg/3840px-Bridal_Veil_Falls_%28full-length%29%2C_Havasu_Canyon%2C_Grand_Canyon%2C_ca.1900_%28CHS-4599%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Havasu Falls, Grand Canyon.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Traveling Man",
+   "desc": "Early morning photograph of Havasu Falls \u2014 at Supai, within the Havasupai Indian Reservation.\nLocated in the lower Grand Canyon, Arizona.",
+   "file": "img/commons_e4ef5f0d30.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Havasu_Falls%2C_Grand_Canyon.jpg/3840px-Havasu_Falls%2C_Grand_Canyon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Havasu Falls.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "RebexArt",
+   "desc": "Havasu Falls",
+   "file": "img/commons_57e1be53ab.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Havasu_Falls.jpg/3840px-Havasu_Falls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Havasu Falls at Night.jpg",
+   "license": "CC BY-SA 2.0",
+   "artist": "Jeremy Evans",
+   "desc": "Havasu Falls at Night.",
+   "file": "img/commons_59872be822.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Havasu_Falls_at_Night.jpg/3840px-Havasu_Falls_at_Night.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Havasu Falls at Sunrise - panoramio.jpg",
+   "license": "CC BY-SA 3.0",
+   "artist": "Outdoor Craziness",
+   "desc": "Havasu Falls at Sunrise",
+   "file": "img/commons_a0fc78ff00.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Havasu_Falls_at_Sunrise_-_panoramio.jpg/1920px-Havasu_Falls_at_Sunrise_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Havasupai at Night (Unsplash).jpg",
+   "license": "CC0",
+   "artist": "Jeremy Bishop tidesinourveins",
+   "desc": "Havasu Falls, United States",
+   "file": "img/commons_d665722ab3.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Havasupai_at_Night_%28Unsplash%29.jpg/3840px-Havasupai_at_Night_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Hiking Havasu Falls (Unsplash).jpg",
+   "license": "CC0",
+   "artist": "Jeremy Bishop tidesinourveins",
+   "desc": "Havasu Falls, United States",
+   "file": "img/commons_f4ca652b24.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Hiking_Havasu_Falls_%28Unsplash%29.jpg/3840px-Hiking_Havasu_Falls_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:New havasu falls.JPG",
+   "license": "CC BY-SA 3.0",
+   "artist": "Gonzo fan2007",
+   "desc": "Havasu Falls after the August 2008 flood in Havasupai.  The falls have shifted to the right and the pool below has been greatly changed.  The natural pools have been destroyed and artificial damns hav",
+   "file": "img/commons_fe4b07f1a8.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/New_havasu_falls.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Arizona Centennial Locomotive Being Serviced At Grand Canyon 3323 (6883642509).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": "February 14, 2012. Grand Canyon Railway employee oiling steam locomotive #4960 in preparation for the return trip from Grand Canyon National Park to Williams, Arizona. Grand Canyon Railway (GCR) opera",
+   "file": "img/commons_f168a2b161.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Arizona_Centennial_Locomotive_Being_Serviced_At_Grand_Canyon_3323_%286883642509%29.jpg/3840px-Arizona_Centennial_Locomotive_Being_Serviced_At_Grand_Canyon_3323_%286883642509%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Arizona Centennial Train Departure from Grand Canyon 3359 (6883653877).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": "February 14, 2012. Grand Canyon Railway's (GCR) steam locomotive #4960 preparing to depart from Grand Canyon. This historic locomotive has been converted to use recycled vegetable oil for fuel, and re",
+   "file": "img/commons_dcf00d422e.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Arizona_Centennial_Train_Departure_from_Grand_Canyon_3359_%286883653877%29.jpg/3840px-Arizona_Centennial_Train_Departure_from_Grand_Canyon_3359_%286883653877%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Locomotive 1 (14924033213).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Tony Hisgett from Birmingham, UK",
+   "desc": "An SC-3 class 2-8-0 locomotive,  No. 29 was built in 1906 by ALCO in Pittsburgh.",
+   "file": "img/commons_af4f55795e.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Grand_Canyon_Locomotive_1_%2814924033213%29.jpg/3840px-Grand_Canyon_Locomotive_1_%2814924033213%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Locomotive 2 (15544224315).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Tony Hisgett from Birmingham, UK",
+   "desc": "Grand Canyon Locomotive 2",
+   "file": "img/commons_ca2f0e59be.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Grand_Canyon_Locomotive_2_%2815544224315%29.jpg/3840px-Grand_Canyon_Locomotive_2_%2815544224315%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Locomotive 3 (15544214835).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Tony Hisgett from Birmingham, UK",
+   "desc": "An SC-3 class 2-8-0 locomotive,  No. 29 was built in 1906 by ALCO in Pittsburgh.",
+   "file": "img/commons_90aa2243cc.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Grand_Canyon_Locomotive_3_%2815544214835%29.jpg/3840px-Grand_Canyon_Locomotive_3_%2815544214835%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park 2014 Celebration of Art 0095 (15105307588).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": "Artist Jim Wodark from Orange County, CA painting the fall colors in Grand Canyon Village during the 6th Annual 2014 Grand Canyon Celebration of Art. NPS photo by Michael Quinn.\nHosted each year by th",
+   "file": "img/commons_dd683d8988.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Grand_Canyon_National_Park_2014_Celebration_of_Art_0095_%2815105307588%29.jpg/3840px-Grand_Canyon_National_Park_2014_Celebration_of_Art_0095_%2815105307588%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway 2015 001.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+   "desc": "Grand Canyon Railway, photographed in Grand Canyon Village, Arizona, USA",
+   "file": "img/commons_7db08ef0d6.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Grand_Canyon_Railway_2015_001.jpg/3840px-Grand_Canyon_Railway_2015_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway 2015 002.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+   "desc": "Grand Canyon Railway, photographed in Grand Canyon Village, Arizona, USA",
+   "file": "img/commons_1d3703d603.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Grand_Canyon_Railway_2015_002.jpg/3840px-Grand_Canyon_Railway_2015_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway 2015 003.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+   "desc": "Grand Canyon Railway, photographed in Grand Canyon Village, Arizona, USA",
+   "file": "img/commons_b7709b2c8c.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Grand_Canyon_Railway_2015_003.jpg/3840px-Grand_Canyon_Railway_2015_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway 2015 004.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+   "desc": "Grand Canyon Railway, photographed in Grand Canyon Village, Arizona, USA",
+   "file": "img/commons_3ece83872e.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Grand_Canyon_Railway_2015_004.jpg/3840px-Grand_Canyon_Railway_2015_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway 2015 006.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+   "desc": "Grand Canyon Railway, photographed in Grand Canyon Village, Arizona, USA",
+   "file": "img/commons_f0de5e864b.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Grand_Canyon_Railway_2015_006.jpg/3840px-Grand_Canyon_Railway_2015_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway 2015 007.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+   "desc": "Grand Canyon Railway, photographed in Grand Canyon Village, Arizona, USA",
+   "file": "img/commons_4f4f41ee2e.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Grand_Canyon_Railway_2015_007.jpg/3840px-Grand_Canyon_Railway_2015_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway 2015 008.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+   "desc": "Grand Canyon Railway, photographed in Grand Canyon Village, Arizona, USA",
+   "file": "img/commons_774981562c.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Grand_Canyon_Railway_2015_008.jpg/3840px-Grand_Canyon_Railway_2015_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway 2015 009.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+   "desc": "Grand Canyon Railway, photographed in Grand Canyon Village, Arizona, USA",
+   "file": "img/commons_1efdac1910.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Grand_Canyon_Railway_2015_009.jpg/3840px-Grand_Canyon_Railway_2015_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway 2015 011.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+   "desc": "Grand Canyon Railway, photographed in Grand Canyon Village, Arizona, USA",
+   "file": "img/commons_718f24469f.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Grand_Canyon_Railway_2015_011.jpg/3840px-Grand_Canyon_Railway_2015_011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway 2015 012.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+   "desc": "Grand Canyon Railway, photographed in Grand Canyon Village, Arizona, USA",
+   "file": "img/commons_4299ce8724.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Grand_Canyon_Railway_2015_012.jpg/3840px-Grand_Canyon_Railway_2015_012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway 2019.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Steven Lek",
+   "desc": "De spoorlijn door het nationale park Grand Canyon.",
+   "file": "img/commons_12d600391c.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Grand_Canyon_Railway_2019.jpg/3840px-Grand_Canyon_Railway_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway 2019 2.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Steven Lek",
+   "desc": "De spoorlijn door het nationale park Grand Canyon.",
+   "file": "img/commons_7c6081da46.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Grand_Canyon_Railway_2019_2.jpg/3840px-Grand_Canyon_Railway_2019_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway 2019 3.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Steven Lek",
+   "desc": "De spoorlijn door het nationale park Grand Canyon.",
+   "file": "img/commons_1a5ca4a374.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Grand_Canyon_Railway_2019_3.jpg/3840px-Grand_Canyon_Railway_2019_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway 29 2015 001.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+   "desc": "",
+   "file": "img/commons_2f2b126750.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Grand_Canyon_Railway_29_2015_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway 29 2015 002.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+   "desc": "",
+   "file": "img/commons_d42603b844.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Grand_Canyon_Railway_29_2015_002.jpg/3840px-Grand_Canyon_Railway_29_2015_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway 29 2015 003.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+   "desc": "",
+   "file": "img/commons_1181faf791.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Grand_Canyon_Railway_29_2015_003.jpg/3840px-Grand_Canyon_Railway_29_2015_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway 29 2015 004.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+   "desc": "",
+   "file": "img/commons_651b01dfb7.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Grand_Canyon_Railway_29_2015_004.jpg/3840px-Grand_Canyon_Railway_29_2015_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway 29 2015 005.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+   "desc": "",
+   "file": "img/commons_f401b2d8b4.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Grand_Canyon_Railway_29_2015_005.jpg/3840px-Grand_Canyon_Railway_29_2015_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway 29 2015 006.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+   "desc": "",
+   "file": "img/commons_24057dbe43.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Grand_Canyon_Railway_29_2015_006.jpg/3840px-Grand_Canyon_Railway_29_2015_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway 29 2015 007.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+   "desc": "",
+   "file": "img/commons_eb0f712388.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Grand_Canyon_Railway_29_2015_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway 4960 June 2006.jpg",
+   "license": "CC BY 2.0",
+   "artist": "Bill Morrow",
+   "desc": "UPDATE--Locomotive 4960 (shown here), built in 1923 by Baldwin Locomotive Works in Philadelphia, has now been fully converted to operate on WASTE VEGETABLE OIL.\nThe first scheduled run for the convert",
+   "file": "img/commons_4ce8565750.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Grand_Canyon_Railway_4960_June_2006.jpg/3840px-Grand_Canyon_Railway_4960_June_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway EMD F40PH 237, Grand Canyon Village 20110810 1.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "DXR",
+   "desc": "Grand Canyon Railway EMD F40PH 237, Grand Canyon Village",
+   "file": "img/commons_55a93c84b1.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Grand_Canyon_Railway_EMD_F40PH_237%2C_Grand_Canyon_Village_20110810_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway EMD F40PH 237, Grand Canyon Village 20110810 2.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "DXR",
+   "desc": "Grand Canyon Railway EMD F40PH 237, Grand Canyon Village",
+   "file": "img/commons_00f163c500.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Grand_Canyon_Railway_EMD_F40PH_237%2C_Grand_Canyon_Village_20110810_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway Line.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Patrick Montenegro",
+   "desc": "Photos of the Grand Canyon Railway in Williams, Arizona.",
+   "file": "img/commons_ff96cccf32.jpg",
+   "src_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Grand_Canyon_Railway_Line.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Railway Station 2015 004.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+   "desc": "",
+   "file": "img/commons_a07de416f8.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Grand_Canyon_Railway_Station_2015_004.jpg/3840px-Grand_Canyon_Railway_Station_2015_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:The Grand Canyon Railway (48306379861).jpg",
+   "license": "CC BY 2.0",
+   "artist": "Mike McBey",
+   "desc": "At their Terminus at Williams, Arizona.\nFrom their website:\nSteam locomotive No. 29 was built in 1906 by the American Locomotive Company in Lima, Ohio to haul iron ore trains on the Lake Superior &amp",
+   "file": "img/commons_d4f0ce7bba.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/The_Grand_Canyon_Railway_%2848306379861%29.jpg/3840px-The_Grand_Canyon_Railway_%2848306379861%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Williams-Grand Canyon Railway-Locomotive No. 539-1917.jpg",
+   "license": "CC BY-SA 4.0",
+   "artist": "Marine 69-71",
+   "desc": "Pictured is he Grand Canyon Railway Locomotive No. 539 which was built in 1917 and is located at 235 N. Grand Canyon Blvd. in Williams, Arizona",
+   "file": "img/commons_d7fe04703d.jpg",
+   "src_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Williams-Grand_Canyon_Railway-Locomotive_No._539-1917.jpg/3840px-Williams-Grand_Canyon_Railway-Locomotive_No._539-1917.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  }
+ ],
+ "fail": [
+  {
+   "source": "wikimedia",
+   "title": "File:Channeled Scablands - Drone Cinematic Art.webm",
+   "license": "CC BY 3.0",
+   "artist": "toddwatkinsphoto",
+   "desc": "Filmed by drone from 2022-2023.\nThe Channeled Scablands of Washington State is an alien landscape resembling the Grand Canyon that was created by massive repeated floods (The Missoula Floods) over tho",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Red Bluff - The Grand Canyon of Mississippi - Drone Video.webm",
+   "license": "CC BY 3.0",
+   "artist": "Nick Ortego",
+   "desc": "Red Bluff is a geological formation created by erosion from the Pearl River. It's located near Columbia, MS and makes a great stop if you're on a road trip to New Orleans. \nThe land is privately owned",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:2016 Grand Canyon Non-commercial River Trip Lottery Open Through Noon of Tues Feb 24, 2015 (15801284244).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "Applications will be accepted online from Sunday February 1, through noon MST on Tuesday, February 24, 2015. Details here: go.nps.gov/6hlmof \nIndividuals must be 18 years or older to apply for a river",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Archaeology Exhibit- April 30 - September 7, 2011 (5676448458).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "Excavation and Discovery along the Colorado River in Grand Canyon National Park at the historic Kolb Studio on the South Rim. Open daily 8:00 a.m. to 7:00 pm.\nGrand Canyon is a cultural homeland for m",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Archaeology Exhibit April 30 - September 7, 2011 (5676448458).webm",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": "Excavation and Discovery along the Colorado River in Grand Canyon National Park at the historic Kolb Studio on the South Rim. Open daily 8:00 a.m. to 7:00 pm.\nGrand Canyon is a cultural homeland for m",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Desert View Watchtower Interior B-Roll Video (8057328332).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "From Desert View\u2026 aptly named because of the views to the east of the Painted Desert\u2026you can see the Colorado River make a big bend and continue to the west, the North Rim more than 10 miles away, and",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Georgie White Video Clip 1 (5144678308).webm",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": "Some scenes from a film Georgie White made to promote her commercial river rafting trips through the Grand Canyon in the 1950s.\nGeorgie White Clark (1911\u20131992) was a river-running guide in the Grand C",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park- B-roll Video- Flat Water Boating and Reflections - Colorado River (8664290652).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "This sequence opens with a 38 second P.O.V. clip taken from a raft moving through flat water on the Colorado River at the bottom of Grand Canyon. Three short clips follow: views of canyon cliffs refle",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park- Colorado River Time-lapse and Sunset (8616673351).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "B-roll video clips.\n1) Clouds moving across the sky. Tilt down to reveal the Colorado River flowing.\n2) Looking up from river level at the last rays of sunset falling onto the cliffs above.\n\nNPS video",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park- Minute Out In It - Deer Creek Falls (8639043264).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "\"Just after dinner we pass a stream on the right, which leaps into the Colorado by a direct fall of more than 100 feet, forming a beautiful cascade. On the rocks in the cave-like chamber are ferns, wi",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park- Patch-nosed Snake 3126 (8614460814).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "(Salvadora hexalepis) Body length: 20 - 46\" Nonvenomous. Eats eggs, lizards, small mammals, insects. Some scientists believe that the distinctive \"patch nose\" or enlarged nose scale, is an adaptation ",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park- Sunrise on the North Rim (Time-lapse) (8616466313).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "B-roll video clips.\nScenes 1 and 3 were recorded in the Cape Royal vicinity. Scene 2 was recorded near the Grand Canyon Lodge.\nWhen the North Rim of Grand Canyon National Park opens for the season on ",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park- Three Time-Lapse Cloud Videos (8615519876).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "Three 30 second time-lapse video clips of clouds passing over Grand Canyon. \n1) From Lipan Point looking west down the Colorado River.\n2) Looking up at summer clouds billowing over Grand Canyon.\n3) Cl",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park B-roll Video- Cape Royal Sunset - Time-lapse (8661965788).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "This sequence is made up of 3 scenes.:\n1) 30 second close-up of the sun setting from Cape Royal. \n2) 15 seconds (just after sunset ) a colorful cloud blanket slowly moving. \n3) 40 second time-lapse pa",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park B-roll Video- River Rapids - Slow Motion (8660897919).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "This sequence is made up of three clips that are close-ups of Colorado River rapids. \n1) 30 seconds of churning whitewater waves.\n2) 30 seconds of a wave train that forms, changes, then reforms.\n3) 30",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park Pima Point- zoom back from river (7000415971).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "Along the scenic road to Hermit's Rest, Pima Point is one of the best places on the rim to see and sometimes hear the Colorado River. The splash and grind of Granite Rapids below can be heard echoing ",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park South Entrance Station 3798 (6889731072).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "Grand Canyon National Park South Entrance Station. View looking north. Grand Canyon National Park's South Entrance Sign is located just before the entrance station and has a parking area with restroom",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Raven Calls 20110217 -ew (5454480073).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "Ravens are one of the most extremely common birds found at the Grand Canyon. Many visitors will ask questions about them because they look like the crow but are quite larger and have a bigger bill. Cr",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Home Movies - Western U.S., New Mexico, Mexico, California, Colorado, Utah.webm",
+   "license": "Public Domain",
+   "artist": "Unknown authorUnknown author",
+   "desc": "Many good travel and automobile tourism shots on this reel, but exposure and color quality uneven.\n[Kodachrome]\ndriving POV / Fort Knox sign / LS Fort Knox gold depository / sign: \"3 States View Touri",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Native Fish in the Grand Canyon (51278837126).webm",
+   "license": "Public domain",
+   "artist": "USFWS Mountain Prairie",
+   "desc": "Flannelmouth suckers and endangered humpback chub, videoed within the Grand Canyon, are both native to the Colorado River.\nVideo: USFWS",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:2015 Grand Canyon Celebration of Art - Sept 12 through 20 (21335813085).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "Time-lapse video of artist David Haskell doing a Plein Air painting during the 2014 Quick Draw Competition.\nThis year's Celebration of Art will feature over 23 artists from around the country who will",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:B-roll Video - Time-lapse of Clouds over the Canyon - November 20, 2025 (55087231001).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "Colder temperatures, shorter days, and oftentimes snow bring a slower pace to one of the nation's most visited national parks.\nAfter the December holidays, during January and February, winter visitors",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Clouds time lapse VP8.webm",
+   "license": "CC BY-SA 3.0",
+   "artist": "John Kees",
+   "desc": "A short time lapse of clouds and their shadows traveling across the Grand Canyon",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Inversion- December 11, 2014 (16020663885).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "Time-lapse video of the total cloud inversion that filled Grand Canyon on Thursday December 11, 2014. The action in this 1 minute video would take 15 minutes in real time. Almost looks like the ocean ",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Inversion Clouds Forming 2014 02 01 Time-lapse Video (12354061465).webm",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": "Warmer air rising up from the bottom of the canyon, meets cooler, moister air and creates the clouds you see in this video. NPS Video by M. Quinn\nWinter conditions on the South Rim can be extreme. Be ",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Inversion December 11, 2014 (16020663885).webm",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": "Time-lapse video of the total cloud inversion that filled Grand Canyon on Thursday December 11, 2014. The action in this 1 minute video would take 15 minutes in real time. Almost looks like the ocean ",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Nat Park- Time-lapse Video from Yaki Point (8931531533).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "Recorded on Sunday, June, 2nd, 2013 from Yaki Point on the South Rim of Grand Canyon National Park. Clouds were passing over the canyon most of the day, but it did not rain. \nThis 45 second time-lapse",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park- Bright and Colorful - After a Gentle Rain (13115283315).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "Time-lapse video recorded on March 2, 2014 from Verkamp's Visitor Center on the South Rim of the park.",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park- Light and Shadow Show (13831652883).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "Time-lapse from 10:30 am on Sunday, April 13, 2014. In this video, what would normally take 4 minutes in real time, takes place in one minute. In the lower right-hand corner, you may notice some tiny ",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park- Time-lapse of Inversion Clouds (sunset) (11197630903).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "(No audio with this video) Inversion clouds moving, forming and dissolving are caused by the interaction of warm and cold air masses and currents. Recorded by Verkamp's Visitor Center on the South Rim",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park- Time-lapse video from Tonto Platform 3248 (8611052594).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "Fast moving clouds create patterns of light and shadow within Grand Canyon. The vast expanse of the Tonto Platform is located approximately 3900 ft (1200 m) below the South Rim, and separates the inne",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park- Timelapse Video - Summer Clouds (7775362134).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "Summer clouds drifting over the South Rim of the Grand Canyon. This view is from the South Rim Village area. NPS video. \nTo download current Grand Canyon trip planning information and maps visit: www.",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park Bright and Colorful - After a Gentle Rain (13115283315).webm",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": "Time-lapse video recorded on March 2, 2014 from Verkamp's Visitor Center on the South Rim of the park.",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park Light and Shadow Show (13831652883).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon National Park",
+   "desc": "Time-lapse from 10:30 am on Sunday, April 13, 2014. In this video, what would normally take 4 minutes in real time, takes place in one minute. In the lower right-hand corner, you may notice some tiny ",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park Time-lapse of Inversion Clouds (sunset) (11197630903).webm",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": "(No audio with this video) Inversion clouds moving, forming and dissolving are caused by the interaction of warm and cold air masses and currents. Recorded by Verkamp's Visitor Center on the South Rim",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon National Park timelapse from Yaki Point.webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon National Park Service",
+   "desc": "Recorded on Sunday, June, 2nd, 2013 from Yaki Point on the South Rim of Grand Canyon National Park. Clouds were passing over the canyon most of the day, but it did not rain.\nThis 45 second time-lapse ",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Yellowstone time lapse.webm",
+   "license": "CC BY 3.0",
+   "artist": "MoneySavingVideos",
+   "desc": "Time lapse video of Grand Canyon of the Yellowstone, 120x speed",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Rain Moving Through Grand Canyon National Park.webm",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": "Saturday, July 13, 2013. Time-lapse video of rain moving through the canyon during a summer thundershower. The view is from Shoshone Point on the South Rim. NPS video by M. Quinn\nGrand Canyon National",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Rain Moving Through Grand Canyon National Park (9281641242).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "Saturday, July 13, 2013. Time-lapse video of rain moving through the canyon during a summer thundershower. The view is from Shoshone Point on the South Rim. NPS video by M. Quinn\nGrand Canyon National",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Time-lapse Video- Winter Storm at Yaki Point Grand Canyon 2014-01-31 (12242435983).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "After 40 days of dry weather with temperatures warmer than normal, winter storm clouds moving across the canyon was a welcome site. The view is from Yaki (Yaqui) point on the South Rim. In this time-l",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:\u2665\u2665 Relaxing Sunrise, Waterfall, and Birds at Grand Canyon of the Yellowstone (2 hours).webm",
+   "license": "CC BY 3.0",
+   "artist": "MoneySavingVideos",
+   "desc": "Please SUBSCRIBE by clicking here:\nhttps://www.youtube.com/subscription_center?add_user=MoneySavingVideos\nAnother video you might like:\n\u25b6 The Best Fireplace Video (3 hours long)  -\nhttps://www.youtube",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:2026-06-26 45 Minutes of Pure Survival Canary Wharf to Victoria via 277, 26 & Tube \u2013 Extreme Heatwave.webm",
+   "license": "CC BY 4.0",
+   "artist": "London Bus Rider",
+   "desc": "\ud83d\udd25 Extreme Heatwave Special: Canary Wharf to Victoria via 277, 26 &amp; Tube \u2013 45 Minutes of Pure Survival\n\ud83d\udcc5 Date: Friday, 26 June 2026 | \u23f1\ufe0f Duration: 45 Minutes | \ud83c\udf21\ufe0f Weather: Extreme Heatwave | \ud83d\udccd Rout",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Grand Canyon Nat Park- Railroad Motorcars Departing Depot (8083722610).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "Saturday, October 13, 2012. Railroad motorcars, or speeders, departing the historic Grand Canyon Railroad Depot on the South Rim of the park. This excursion was sponsored by Motorcar Operators West, u",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Steam Locomotive Leaving Depot 10-01-2022.webm",
+   "license": "CC BY 2.0",
+   "artist": "Grand Canyon National Park",
+   "desc": "Grand Canyon Railway Steam Locomotives are Scheduled to Pull the Train on the First Saturday of the month March-September\nDuring busy periods like Spring Break, It is possible to park in Williams, AZ,",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Steam Locomotive Leaving Depot 10-01-2022 (52709930473).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "Grand Canyon Railway Steam Locomotives are Scheduled to Pull the Train on the First Saturday of the month March-September\nDuring busy periods like Spring Break, It is possible to park in Williams, AZ,",
+   "err": 429
+  },
+  {
+   "source": "wikimedia",
+   "title": "File:Steam Locomotives- GCR 4960 and Santa Fe 3751 May 16, 2012 (7216564286).webm",
+   "license": "Public domain",
+   "artist": "Grand Canyon NPS",
+   "desc": "Grand Canyon Limited departing the park at 4:10 p.m. May 16, 2012. The special trip, organized by the Central Coast Chapter of the National Railway Historical Society, featured Grand Canyon Railway's ",
+   "err": 429
+  }
+ ]
+}
