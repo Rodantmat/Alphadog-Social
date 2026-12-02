@@ -206,3 +206,12 @@
 - Strategies: no state/cap changes vs 11-30 entry. RED cap 0: A_core_3power, A_regular_5power, A_wrebounds_4flex, A_wsteals_5flex (RED_STICKY 1, CLEAN 0), B_demon_3flex/5flex (REQUAL HOLD 11-09). C_wstocks_4flex paper cap 2 (CLEAN 28). _ROTATION rotation cap 1 (steals cool ewma 0.454, turnovers ok 0.646). H_* active cap 1.
 - Edge monitors: PP z 3.63 (40 slates, RUNNING information only), UD z 0.99 (40 slates, RUNNING), no ALARM. Look-30 rows (11-20) UNDECIDED.
 - Boards 12-01 (8 games): 0 rows for every app and sportsbook at 05:53 PT - empty-board flag; same early-morning pattern as prior days (apps fill after P2B ~08:06 PT; Betr in P3 window).
+
+## 2026-12-02 14:05 UTC ACTION
+- Pipelines: P2B 12-01 FAILED (claimed 08:06 PT, finished 09:35 PT; run 46686950684, step "Refit the confidence deduction model" failed, so snapshot/final_hp/price-lines/Certify P2 steps skipped). P2A 12-02 success (03:51-04:10 PT); P2A 12-01 and P3 12-01 success (P3 claimed 13:16 PT, finished 13:41 PT, all steps success). Scheduler tick ~50s old. P3 12-01 soft-failed warning not seen in log grep.
+- Market term: review revert. audit_market_coverage (run 46896393355) VERDICT NOT READY, 41 dates pooled: coverage 21.0% (ref 64.3%), depth 2.58, >=4 books 27.0%, player match 9.2% (<95%). 12-01 alone: coverage 23.5%, depth 2.50. 12-01 window rungs 1,732, avg 2.50 books.
+- PP 12-01 (PLAY): 7 slips (H_NP101_5p x2, H_NP102_6p x2, H_NP103_6p x2, H_NP110_4f), 7u staked, 0 returned, net -7u, ROI -100%. Season: 192 slips, 192u, 199.95u, +7.95u, ROI +4.1%.
+- UD P5 12-01: 3 slips, 3u staked, 3.5u payout (payout-based; half-stake rows overstate). Season P5 payout-based: 133 slips, 126u staked, 152.15u payout.
+- Strategies: no state/cap changes vs previous slate. RED cap 0: A_core_3power, A_regular_5power, A_wrebounds_4flex, A_wsteals_5flex, B_demon_3flex/5flex. C_wstocks_4flex paper cap 2 (CLEAN 29). _ROTATION normal cap 0 (steals ok 0.518, turnovers ok 0.631). H_* active cap 1.
+- Edge monitors: PP z 3.83 (41 slates, RUNNING information only), UD z 0.95 (41 slates, RUNNING), no ALARM. Look-30 rows UNDECIDED.
+- Boards 12-02 (8 games): 0 rows for every app and sportsbook at 05:53 PT - empty-board flag; same early-morning pattern as prior days (apps fill after P2B ~08:06 PT; Betr in P3 window).
