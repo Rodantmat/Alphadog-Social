@@ -340,7 +340,7 @@
  "chapters": {
   "Twenty-One Thousand Feet": [
    "V:AER2",
-   "V:SUNRN",
+   "V:AFTER",
    "V:BAC1",
    "I:commons_a665f89459.jpg",
    "V:DEIS",
@@ -349,9 +349,9 @@
    "V:O_NR"
   ],
   "LEAVE IT AS IT IS": [
-   "V:SUNRN",
+   "V:AFTER",
    "V:NRSNOW",
-   "V:SUNPI",
+   "V:SNOWPI",
    "I:commons_ed3631f0e7.jpg",
    "V:WATCH",
    "V:SNOWPI",
@@ -411,7 +411,7 @@
   "THE SKY": [
    "V:CLOUDS3",
    "V:CL306",
-   "V:SUNPI",
+   "V:SNOWPI",
    "I:commons_57d72d18b4.jpg",
    "V:TONTO",
    "V:YAKI",
@@ -431,7 +431,7 @@
    "I:commons_7a4518732b.jpg",
    "V:AER2",
    "V:O_GV",
-   "V:SUNRN",
+   "V:AFTER",
    "I:commons_c2a458c9cf.jpg",
    "V:BAC1",
    "V:WATCH",
@@ -439,9 +439,9 @@
    "I:commons_8e63ef4f23.jpg"
   ],
   "_default": [
-   "V:SUNRN",
+   "V:AFTER",
    "V:NRSNOW",
-   "V:SUNPI",
+   "V:SNOWPI",
    "I:commons_ed3631f0e7.jpg",
    "V:WATCH",
    "V:SNOWPI",
