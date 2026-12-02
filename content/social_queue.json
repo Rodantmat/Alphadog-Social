@@ -5389,7 +5389,13 @@
   "at": "2026-12-02T20:00:00Z",
   "caption": "In 1924 there were no chains and no Walter's Wiggles on the way up Angels Landing. A newspaper said the ridge narrowed from ten feet to ten inches. \n\nVideo: the channel's own footage from Zion (2021). Photos: NPS, HABS/HAER, NARA (Beaman/Hillers) and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "17962002885272582",
+   "permalink": "https://www.instagram.com/reel/DgdYMlVNYiE/",
+   "posted": "2026-12-02T20:09:07+0000",
+   "at": "2026-12-02T20:08:38Z"
+  }
  },
  {
   "id": "z6s1_fb",
@@ -5397,7 +5403,40 @@
   "file": "zion_p6_z6s1.mp4",
   "at": "2026-12-02T20:00:00Z",
   "caption": "In 1924 there were no chains and no Walter's Wiggles on the way up Angels Landing. A newspaper said the ridge narrowed from ten feet to ten inches. \n\nVideo: the channel's own footage from Zion (2021). Photos: NPS, HABS/HAER, NARA (Beaman/Hillers) and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
+  "done": {
+   "video_id": "1720958123083547",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1137307635734895"
+   },
+   "permalink": "https://www.facebook.com/reel/1720958123083547/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 22954399
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-02T20:09:17+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1720958123083547_1137630512394819"
+   },
+   "status_errors": null,
+   "at": "2026-12-02T20:08:38Z"
+  }
  },
  {
   "id": "z6s2_ig",
