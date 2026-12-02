@@ -116,3 +116,16 @@
   2. CHIRICAHUA (full film, public since 2026-10-26): no video release assets on the footage branch; EN status not visible in the stats log; ES audio only. Owner decision needed on whether its video assets exist and whether to post.
 - COMPASS: I30 and I32 updated (12-01).
 - Commit attribution: Co-Authored-By Claude Haiku 5.5 (per the session attribution reminder).
+
+## 2026-12-02
+- Checked: full films public on YouTube vs Spotify. Yellowstone film nEf7KCM5Ors: on EN and ES since 11-17 (done). Zion film ugASzW14E9s: on EN since 11-21 (run 44937536102); ES still missing. Chiricahua LfoM0KAi8Yo (public since 2026-10-26): ES audio only, EN status not visible in the stats log. No new full film is public that is missing from Spotify.
+- Footage branch (GitHub contents API, ref footage, 2026-12-02): yellowstone-release/zionfilm still has NO film_es.m4a (files: chapters.txt, desc_long.txt, film_cuts.json, meta_0_long.json, thumb.jpg, zion_film.en/es/pt.srt, zion_film_final.mp4.part00-part13, .sha256). yellowstone-release/ has no chiricahua or zion film folder; ch1/ch2/ch3 are Yellowstone chapter parts, not a Chiricahua film.
+- Spotify duplicate check: not run, because nothing is being posted.
+- Posted: nothing. EN: Zion film already Published 11-21. ES: blocked (no film_es.m4a), so no Spanish title/desc files were written and spotify-upload was not dispatched.
+- Run ids: none for posting. Read-only checks only.
+- Blockers:
+  1. ZION ES (OVERDUE): public on YouTube 2026-11-21 against a 2026-11-19 due date, so it is more than 3 days overdue (13 days past the due date). Needed: film_es.m4a in yellowstone-release/zionfilm; then content/zion/film_title_es.txt and film_desc_es.txt; then spotify-upload lang=es (base=yellowstone-release, film=zionfilm, mode=publish). Confirm Published on the ES show.
+  2. CHIRICAHUA (full film, public since 2026-10-26): no video release assets on the footage branch; EN status not visible in the stats log; ES audio only. Owner decision needed.
+- Tooling note: gh repo clone returned a GraphQL refusal and a plain git clone timed out, so this run read and wrote the repo through the REST API (gh api contents).
+- COMPASS: I30 and I32 updated (12-02).
+- Commit attribution: Co-Authored-By Claude Sonnet 5.5 (per the scheduled prompt).
