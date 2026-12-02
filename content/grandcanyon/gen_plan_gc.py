@@ -29,7 +29,7 @@ for s in SEGS:
             shots.append((item,0.0,tot/n,lay,"h")); used_still.add(item)
         else:
             name=item.split(":",1)[1]; c=CLIPS[name]; d=tot/n; o=next_clip(name,d)
-            shots.append((("O:" if c["layer"]=="own" else "V:")+c["file"],o,d,c["layer"],c["orient"]))
+            shots.append((("H:" if c["layer"]=="own_h" else "O:" if c["layer"]=="own" else "V:")+c["file"],o,d,c["layer"],c["orient"]))
         prev=(prev+[(item,shots[-1][3])])[-4:]
     cur[ch]=i
     if len(shots)<2: raise SystemExit(f"cannot plan {s['id']}")
@@ -43,7 +43,7 @@ for v in man.values(): by[v["layer"]]=by.get(v["layer"],0)+v["dur"]
 print({k:f"{100*v/tot:.0f}%" for k,v in by.items()},"shots",len(man))
 
 # ---- film-level V53 gate (duration-weighted); fails the build
-st=(by.get("photo",0)+by.get("archival_photo",0))/tot; ve=by.get("own",0)/tot; wv=(by.get("web_video",0)+by.get("drone",0))/tot
+st=(by.get("photo",0)+by.get("archival_photo",0))/tot; ve=by.get("own",0)/tot; wv=(by.get("web_video",0)+by.get("drone",0)+by.get("own_h",0))/tot
 errs=[]
 if st>0.20: errs.append(f"stills {st:.0%} > 20%")
 if ve>0.12: errs.append(f"vertical own {ve:.0%} > 12%")

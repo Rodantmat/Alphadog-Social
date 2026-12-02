@@ -75,6 +75,9 @@ for s in segs:
         elif src.startswith("V:"):
             c=f"{VID}/{src[2:]}.mp4"
             if os.path.exists(c): shots.append(("vid",c,ss,w))
+        elif src.startswith("H:"):
+            c=f"{OWN}/{src[2:]}.mp4"
+            if os.path.exists(c): shots.append(("vid",c,ss,w))
         elif src.startswith("O:"):
             c=f"{OWN}/{src[2:]}.mp4"
             if os.path.exists(c): shots.append(("own",c,ss,w))

@@ -119,14 +119,26 @@
    "layer": "own",
    "dur": 14,
    "orient": "v"
+  },
+  "OWN_H1": {
+   "file": "gcH_cape_royal",
+   "layer": "own_h",
+   "dur": 11.3,
+   "orient": "h"
+  },
+  "OWN_MORAN": {
+   "file": "gc_moran",
+   "layer": "own",
+   "dur": 15.5,
+   "orient": "v"
   }
  },
  "chapters": {
   "Ten Men, Four Boats": [
    "V:TAPE2",
    "V:OWN_TRAIL",
+   "V:OWN_H1",
    "V:TAPE1",
-   "I:commons_792a105d55.jpg",
    "V:INV2",
    "V:PIMA"
   ],
@@ -134,6 +146,7 @@
    "V:MATH",
    "V:SUNSET",
    "I:commons_0f16cf2552.jpg",
+   "V:OWN_H1",
    "V:PIMA",
    "V:INV1",
    "V:OWN_DEER",
@@ -170,7 +183,6 @@
    "I:commons_e20e72b08e.jpg",
    "V:TAPE1",
    "V:OWN_RAPID",
-   "I:commons_792a105d55.jpg",
    "V:TAPE2",
    "I:commons_31c70c02e6.jpg",
    "V:INV2",
@@ -189,6 +201,7 @@
   "WHAT THE RIVER LEFT": [
    "I:commons_31c70c02e6.jpg",
    "V:SUNSET",
+   "V:OWN_H1",
    "V:CLOUDS3",
    "I:commons_e20e72b08e.jpg",
    "V:SUMCL",
@@ -203,6 +216,7 @@
    "V:MATH",
    "V:SUNSET",
    "I:commons_0f16cf2552.jpg",
+   "V:OWN_H1",
    "V:PIMA",
    "V:INV1",
    "V:OWN_DEER",
