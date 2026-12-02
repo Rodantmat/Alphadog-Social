@@ -576,3 +576,13 @@
 - Non-fatal: download-artifact "shorts"/"promo" not found; footage-branch fallback succeeded. No DUPLICATE BLOCKED lines; no workflow step broken.
 - TikTok backlog -> Buffer: nothing to feed (no unscheduled items due within 4 days).
 - Run ids used: 46784451103.
+
+## 2026-12-02 02:12 UTC ALERT
+- Slot: 18:05 PT Stories (Mon Dec 1). Run 46792451724 (social-post, success; created 02:05:59Z, triggered with no inputs).
+- Nothing posted by the run: publish guard said "GUARD ok: nothing to hold" only for the guard step; both due items were already held by the earlier guard (see below), so Post had nothing to send.
+- ALERT, still missing: z5s4 ig/fb (due 2026-12-01 20:00Z) and z5s5 ig/fb (due 2026-12-02 01:00Z) are HELD with "HOLD 2026-11-30 owner: photos only, no own clips (rule I37/I40); rebuild with own D: clips before posting". No "V52" text in the hold. Not forced, not un-held. Needs own D: clips rebuild or an owner decision.
+- V52 HELD: none tagged V52 in this run.
+- Queue check (queue fetched after the run): 246 items; the only past-due undone items are the 4 held ones; z6s1-z6s3 (due 2026-12-02 20:00Z onward) not yet due. No retries needed.
+- Non-fatal: download-artifact "shorts"/"promo" not found; footage-branch fallback succeeded. No DUPLICATE BLOCKED lines; no workflow step broken.
+- TikTok backlog -> Buffer: step succeeded; no scheduled item was reported in the run log.
+- Run ids used: 46792451724.
