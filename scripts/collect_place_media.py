@@ -111,6 +111,18 @@ for q in CFG.get("archive", []):
             save_video(f"https://archive.org/download/{d['identifier']}/{urllib.parse.quote(f['name'])}", "archive",
                        {"source": "archive.org", "id": d["identifier"], "title": d.get("title"), "license": d.get("licenseurl"), "year": d.get("year")})
 
+
+# explicit archive.org identifiers (vetted by hand for PD/CC0); picks the best mp4 under 120 MB
+for ident in CFG.get("archive_ids", []):
+    m = get(f"https://archive.org/metadata/{ident}")
+    if isinstance(m, Exception): continue
+    mj = m.json(); files = [f for f in mj.get("files", []) if f.get("name", "").lower().endswith(".mp4") and 0 < int(f.get("size", 0)) < 120_000_000]
+    if files:
+        f = sorted(files, key=lambda f: int(f.get("size", 0)))[-1]
+        md = mj.get("metadata", {})
+        save_video(f"https://archive.org/download/{ident}/{urllib.parse.quote(f['name'])}", "archive",
+                   {"source": "archive.org", "id": ident, "title": md.get("title"), "license": md.get("licenseurl") or "see item", "year": md.get("year")})
+
 # ---------- Coverr (free license) ----------
 def mp4s(html): return [u.replace("\\/", "/") for u in set(re.findall(r'https?:\\?/\\?/[^"\'\s<>]+?\.mp4', html))]
 for q in CFG.get("coverr", []):
