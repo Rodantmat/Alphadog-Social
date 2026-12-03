@@ -5293,7 +5293,13 @@
   "at": "2026-12-03T01:08:00Z",
   "caption": "Rockville, Utah: a red sandstone house with a telegraph and post office, listed on the National Register in 1972.\n\nPhotos: inkknife_2000, Don Graham and Ivy I. Anderson (CC BY-SA, Wikimedia Commons); George A. Grant / National Park Service, Donald W. Dickensheets and Brian C. Grogan / HABS-HAER (public domain).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/30zzYRt_Mgk",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18081601334738217",
+   "permalink": "https://www.instagram.com/reel/Dgd6s7ZtYAe/",
+   "posted": "2026-12-03T01:10:38+0000",
+   "at": "2026-12-03T01:10:08Z"
+  }
  },
  {
   "id": "z5s4_fb",
@@ -5301,7 +5307,40 @@
   "file": "zion_p5_z5s4.mp4",
   "at": "2026-12-03T01:08:00Z",
   "caption": "Rockville, Utah: a red sandstone house with a telegraph and post office, listed on the National Register in 1972.\n\nPhotos: inkknife_2000, Don Graham and Ivy I. Anderson (CC BY-SA, Wikimedia Commons); George A. Grant / National Park Service, Donald W. Dickensheets and Brian C. Grogan / HABS-HAER (public domain).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/30zzYRt_Mgk"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/30zzYRt_Mgk",
+  "done": {
+   "video_id": "1588075466417052",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1137494065716252"
+   },
+   "permalink": "https://www.facebook.com/reel/1588075466417052/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 30682610
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-03T01:10:46+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1588075466417052_1053201607803549"
+   },
+   "status_errors": null,
+   "at": "2026-12-03T01:10:08Z"
+  }
  },
  {
   "id": "z5s5_ig",
@@ -5310,7 +5349,13 @@
   "at": "2026-12-03T01:08:00Z",
   "caption": "Springdale began in 1862 as a cotton mission farm town at the mouth of Zion Canyon. Local lore explains the name.\n\nPhotos: inkknife_2000, Don Graham and Ivy I. Anderson (CC BY-SA, Wikimedia Commons); George A. Grant / National Park Service, Donald W. Dickensheets and Brian C. Grogan / HABS-HAER (public domain).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/30zzYRt_Mgk",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18184227898431351",
+   "permalink": "https://www.instagram.com/reel/Dgd63JtOU2s/",
+   "posted": "2026-12-03T01:12:02+0000",
+   "at": "2026-12-03T01:10:08Z"
+  }
  },
  {
   "id": "z5s5_fb",
@@ -5318,7 +5363,40 @@
   "file": "zion_p5_z5s5.mp4",
   "at": "2026-12-03T01:08:00Z",
   "caption": "Springdale began in 1862 as a cotton mission farm town at the mouth of Zion Canyon. Local lore explains the name.\n\nPhotos: inkknife_2000, Don Graham and Ivy I. Anderson (CC BY-SA, Wikimedia Commons); George A. Grant / National Park Service, Donald W. Dickensheets and Brian C. Grogan / HABS-HAER (public domain).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/30zzYRt_Mgk"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/30zzYRt_Mgk",
+  "done": {
+   "video_id": "1667647461401597",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1137495135716145"
+   },
+   "permalink": "https://www.facebook.com/reel/1667647461401597/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 32458883
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-03T01:12:09+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1667647461401597_1144742174861214"
+   },
+   "status_errors": null,
+   "at": "2026-12-03T01:10:08Z"
+  }
  },
  {
   "id": "z5t1_ig",
@@ -5441,7 +5519,13 @@
   "at": "2026-12-03T01:00:00Z",
   "caption": "Walter's Wiggles: 21 steep switchbacks cut into solid rock in 1926, named for Walter Ruesch, Zion's first superintendent. The last hurdle before Scout Lookout.\n\nVideo: the channel's own footage from Zion (2021). Photos: NPS, HABS/HAER, NARA (Beaman/Hillers) and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "17937514458161335",
+   "permalink": "https://www.instagram.com/reel/Dgd6_wavpub/",
+   "posted": "2026-12-03T01:13:10+0000",
+   "at": "2026-12-03T01:10:08Z"
+  }
  },
  {
   "id": "z6s2_fb",
@@ -5449,7 +5533,40 @@
   "file": "zion_p6_z6s2.mp4",
   "at": "2026-12-03T01:00:00Z",
   "caption": "Walter's Wiggles: 21 steep switchbacks cut into solid rock in 1926, named for Walter Ruesch, Zion's first superintendent. The last hurdle before Scout Lookout.\n\nVideo: the channel's own footage from Zion (2021). Photos: NPS, HABS/HAER, NARA (Beaman/Hillers) and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
+  "done": {
+   "video_id": "1806288870675445",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1137495789049413"
+   },
+   "permalink": "https://www.facebook.com/reel/1806288870675445/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 29622293
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-03T01:13:18+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1806288870675445_1730837361992614"
+   },
+   "status_errors": null,
+   "at": "2026-12-03T01:10:08Z"
+  }
  },
  {
   "id": "z6s3_ig",
