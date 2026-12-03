@@ -102,3 +102,9 @@ Status: DONE · IN-PROGRESS · OPEN · WAIT-DATA · MONITOR. "Backed" = evidence
 ## Grand Canyon progress (2026-12-02)
 - Part 1 LIVE https://youtu.be/scoizFsVLp8 (9:47; web+drone video 77%, own vertical 9%, stills 14%; V53 film gate in gen_plan_gc.py). 7 Shorts uploaded private/scheduled from 2026-12-04 (YouTube) + IG/FB/TikTok queue (gs1-7) + 7 Stories (st1-7) in social_queue.json; files in footage yellowstone-shorts/grandcanyon1. Own clips (19 vertical + 2 horizontal 1920x1080: gcH_cape_royal, gc_ribbon_5357) in content/grandcanyon/own/clips. Pipeline: p1_segments.json -> tts.yml -> gc-p1-build.yml (gen_plan_gc.py + build_gc.py + gc_release.py) -> yt-publish.yml footage_dir=grandcanyon-release/p1 -> gen_shorts_p1.py + gc-p1-shorts.yml -> gc_pack.py --metas/--queue. Lessons: shorts narration <=26 s (end card adds 4 s); own_mix_qa needs >=6 s between windows of one clip; cp -r of contact dir broke yt-publish (keep review sheets in grandcanyon-review/); best web footage = grandcanyon4 (rafting, falls, clouds).
 - Next: Part 2, Part 3, then complete film, Yosemite.
+
+## Grand Canyon progress (2026-12-02, update)
+- Part 1 public (scoizFsVLp8). Part 2 public (tVb-NHcaKPk). Part 3 scheduled public Dec 5 17:00Z (rM0Lx2rsEOA).
+- Shorts/Stories: P1 7+7, P2 4+4 (from Dec 8), P3 3+4 (from Dec 10); queued IG/FB/TikTok, Shorts uploaded private-scheduled. P1 gs2 re-uploaded (uWLZ8itX-rM) because the old cut used a dark clip; old 1NlIv3--l7w unscheduled.
+- LESSONS (added to gates mentally, check before build): own clip gc_grandview is near-black (never use); web clips with black sections - DEIS slideshow, LBJ dam ad, watchtower interior late part, Aerial Rim 2010 (a56aa32ded), clouds 306b26679c, dawn timelapses SUNRN/SUNPI start dark. Always run blackdetect (d=1, pix_th=0.12) on the final film: only chapter cards may be black. yt-publish dir must contain no subfolders.
+- NEXT: Yosemite batch; complete Grand Canyon full-film concat; Spotify EN/ES.
