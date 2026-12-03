@@ -32,3 +32,14 @@
 - Other failures seen (not social-post): gc-p1-shorts 46958320677 and 46957389862, gc-p1-build 46947685860 and 46945596435; yt-publish 46964803284 failed (20:34Z). Not investigated.
 - Log note: the 63 entries lost in commit e013bb6 are still not restored (recovery: git show 59bbf07:content/logs/watchdog.md).
 - Run ids: yt-followup 46965191641 (dispatched), 46954066274 (failure); social-post 46959629756, 46947399672, 46927242724 (failure); yt-link 46918627124 (failure); no yt-link dispatch.
+
+## 2026-12-03 01:40 UTC ALERT
+- Posts: 0 missed. social_queue.json: 304 items; all 244 past-due items carry "done"; no past-due item without done and without hold. Nothing posted now, no only= overrides, no forced posts.
+- V52 HELD: none. No queue item hold mentions V52.
+- HELD, not posted: TikTok backlog z5s4 (zion_p5_z5s4.mp4) and z5s5 (zion_p5_z5s5.mp4), hold "photos only, no own clips (rule I37/I40)", due 2026-12-02 00:00Z and 03:00Z. Owner: rebuild with own D: clips or release.
+- tiktok_backlog.json: every past-due non-held item has "scheduled".
+- yt-followup: dispatched once, run 47013103173 (01:37Z) success. Posted Sereu4zaxUU and UENS_VxBS74 (128 chars each). Still pending: 58d1HXTL4rE and LdC139z0nPY, skipped with "video not public yet, stays pending" (both videos private). Owner: make these two videos public or they stay overdue. Other 14 pending not yet due.
+- social-post, latest runs: 47008796782 (01:06Z) success; 47008379260 (01:03Z) success. No social-post failure in the recent run list.
+- yt-link: no run in the recent list (reaches back to 23:19Z 2026-12-02). This run is 17:37 PT, not the 18:35 PT backup slot, so no dispatch.
+- Other failure seen, not investigated: yt-publish 46997885756 (2026-12-02 23:48Z) failure.
+- Run ids: yt-followup 47013103173 (dispatched, success); social-post 47008796782, 47008379260 (success).
