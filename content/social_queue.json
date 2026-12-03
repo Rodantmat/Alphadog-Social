@@ -5575,7 +5575,13 @@
   "at": "2026-12-03T20:00:00Z",
   "caption": "The Narrows from the top down: 16 miles one way from Chamberlain's Ranch, walls up to 1,000 feet, in places only 30 feet wide. Our own footage from the Virgin River.\n\nVideo: the channel's own footage from Zion (2021). Photos: NPS, HABS/HAER, NARA (Beaman/Hillers) and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "17980062813156086",
+   "permalink": "https://www.instagram.com/reel/Dgf9jl_vTfH/",
+   "posted": "2026-12-03T20:14:02+0000",
+   "at": "2026-12-03T20:13:35Z"
+  }
  },
  {
   "id": "z6s3_fb",
@@ -5583,7 +5589,40 @@
   "file": "zion_p6_z6s3.mp4",
   "at": "2026-12-03T20:00:00Z",
   "caption": "The Narrows from the top down: 16 miles one way from Chamberlain's Ranch, walls up to 1,000 feet, in places only 30 feet wide. Our own footage from the Virgin River.\n\nVideo: the channel's own footage from Zion (2021). Photos: NPS, HABS/HAER, NARA (Beaman/Hillers) and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
+  "done": {
+   "video_id": "2491980894666048",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1138336052298720"
+   },
+   "permalink": "https://www.facebook.com/reel/2491980894666048/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 30050405
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-03T20:14:11+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "2491980894666048_1210696992007232"
+   },
+   "status_errors": null,
+   "at": "2026-12-03T20:13:35Z"
+  }
  },
  {
   "id": "z6t1_ig",
