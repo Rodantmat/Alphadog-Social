@@ -87,7 +87,7 @@
 - PP 11-17 (PLAY, $10 unit): 4 slips (P_B5_3power 3/3 +5u, P_T6_flex +2u, P_B3_3power -1u, P_B4_4flex -1u), 4u staked, 9u returned, net +5u, ROI +125%. Season: 120 slips, 120u, 167u, +47u, ROI +39.2%.
 - UD live 11-17: 3 slips (T 2, C 1), 3u, 5.35u returned, +2.35u, ROI +78%. Season live T+C: 59 slips, 59u, +22.74u (profit column), ROI +38.5%; 1 T slip (11-01) payout still null.
 - UD P5 (shadow) 11-17: 3 slips, 3u, 3.5u returned, +0.5u, ROI +16.7%. Season P5 (paper+shadow, stake>0, profit column): 93 slips, 87u, +16.25u, ROI +18.7%; 3 older slips (11-02, 11-06, 11-07) payout null.
-- Strategies: no state/cap changes vs 11-16 on the 12 strategies; CLEAN 14->15 on A_core_3power, A_regular_5power, A_wrebounds_4flex, A_wsteals_5flex, C_wstocks_4flex. B_demon_3flex / B_demon_5flex still red (REQUAL HOLD 11-09). CHANGE: _ROTATION state normal -> rotation, live_cap 0 -> 1; steals ok -> cool (ewma 0.548 -> 0.466, trail10 0.475); turnovers ok (0.620).
+- Strategies: no state/cap changes on the 12 strategies vs 11-16; CLEAN 14->15 on A_core_3power, A_regular_5power, A_wrebounds_4flex, A_wsteals_5flex, C_wstocks_4flex. B_demon_3flex / B_demon_5flex still red (REQUAL HOLD 11-09). CHANGE: _ROTATION state normal -> rotation, live_cap 0 -> 1; steals ok -> cool (ewma 0.548 -> 0.466, trail10 0.475); turnovers ok (0.620).
 - Edge monitors: PP z 2.37, UD z 2.25, both RUNNING (28 slates), no ALARM.
 - Boards 11-18 (12 games, routine snapshot): PrizePicks 675, Underdog 411, Sleeper 221, Fliff 84. Betr and sportsbooks 0 so far (Betr only in P3 window; books after P2B ~08:06 PT).
 
@@ -215,3 +215,12 @@
 - Strategies: no state/cap changes vs previous slate. RED cap 0: A_core_3power, A_regular_5power, A_wrebounds_4flex, A_wsteals_5flex, B_demon_3flex/5flex. C_wstocks_4flex paper cap 2 (CLEAN 29). _ROTATION normal cap 0 (steals ok 0.518, turnovers ok 0.631). H_* active cap 1.
 - Edge monitors: PP z 3.83 (41 slates, RUNNING information only), UD z 0.95 (41 slates, RUNNING), no ALARM. Look-30 rows UNDECIDED.
 - Boards 12-02 (8 games): 0 rows for every app and sportsbook at 05:53 PT - empty-board flag; same early-morning pattern as prior days (apps fill after P2B ~08:06 PT; Betr in P3 window).
+
+## 2026-12-03 13:57 UTC ACTION
+- Market term: review revert. audit_market_coverage (run 47120505226) VERDICT NOT READY, 42 dates pooled: coverage 21.1% (ref 64.3%), depth 2.57, >=4 books 26.8%, player match 8.9% (<95%). 12-02 alone: coverage 23.6%, depth 2.23. 12-02 window rungs 2,047, avg 2.23 books.
+- Pipelines: P2A 12-03 success (03:31-03:48 PT); P2A/P2B/P3 12-02 all success (P2B 12-02 recovered after 12-01 failure; P3 claimed 13:16 PT, finished 13:45 PT). P3 12-02 soft-failed step: slips-screen-warm (run green; also 11-17, 11-21). Scheduler tick 36s old. Today 3 games on the slate.
+- PP 12-02 (PLAY): 6 slips (4 graded + 2 graded_void), 6u staked, 2u returned, net -4u, ROI -66.7%. Season: 198 slips, 198u, 201.95u, +3.95u, ROI +2.0%. (39 graded_shadow slips not PLAY.)
+- UD P5 12-02 (stake>0): 3 slips, 2.5u staked, 3.5u returned, +1.0u, ROI +40%. Season P5 (stake>0, graded): 136 slips, 128.5u, 155.65u returned, +16.97u (profit col), ROI +13.2%.
+- Strategies: no state/cap changes vs previous slate (live_state_history diff empty). RED cap 0: A_core_3power (3 slips, +3u), A_regular_5power (2 slips, -2u), A_wrebounds_4flex (3 slips, 0u), A_wsteals_5flex (9 slips, +2.2u), B_demon_3flex/5flex (REQUAL HOLD 11-09). C_wstocks_4flex paper cap 2 (3 slips, -3u, H1_z -1.96). _ROTATION normal cap 0 (steals ok 0.515, turnovers ok 0.653). H_* active cap 1.
+- Edge monitors: PP z 3.86 (42 slates, RUNNING information only), UD z 1.14 (42 slates, RUNNING), no ALARM. Look-30 rows UNDECIDED.
+- Boards 12-03 (3 games): 0 rows for every app (PP, UD, Sleeper, Betr, Fliff) and sportsbooks at 05:55 PT - empty-board flag; same early-morning pattern as prior days (apps fill after P2B ~08:06 PT; Betr in P3 window). Only PP has 123 rows for 12-05.
