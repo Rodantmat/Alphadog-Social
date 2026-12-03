@@ -777,7 +777,12 @@
   "file": "gc_p1_gs7.mp4",
   "due": "2026-12-07T03:00:00Z",
   "service": "tiktok",
-  "text": "Powell gave the canyon a map, the Kolb brothers gave it a face, and the Grand Canyon became a national park on 26 February 1919.\\n\\nPhotos: Grand Canyon National Park (CC BY 2.0). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Grand Canyon\\n\\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks"
+  "text": "Powell gave the canyon a map, the Kolb brothers gave it a face, and the Grand Canyon became a national park on 26 February 1919.\\n\\nPhotos: Grand Canyon National Park (CC BY 2.0). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Grand Canyon\\n\\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
+  "scheduled": {
+   "buffer_id": "6b11b785f0936f6ae693a931",
+   "at": "2026-12-03T18:39:59Z",
+   "due": "2026-12-07T03:00:00Z"
+  }
  },
  {
   "mode": "post",
