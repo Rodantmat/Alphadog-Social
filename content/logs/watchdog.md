@@ -53,3 +53,14 @@
 - social-post, latest visible runs: 47017039919 (02:06Z) success; 47008796782 (01:06Z) success; 47008379260 (01:03Z) success. The run listing reaches back only to 23:39Z, so the 4th-latest check is incomplete (46959629756 success at 20:06Z per the 20:40 entry).
 - Other failure seen, not investigated: yt-publish 46997885756 (2026-12-02 23:48Z) failure; gc-p1-shorts 46996653134 cancelled (superseded by 46996680093 success).
 - Run ids: yt-followup 47021184617 (dispatched, success), 47013103173 (success); yt-link 47021190347 (dispatched, failure), 46918627124 (failure); social-post 47017039919, 47008796782, 47008379260 (success).
+
+## 2026-12-03 19:40 UTC ALERT
+- Posts: 0 missed. social_queue.json: 304 items; none past due without "done", none with "hold". Nothing posted by this run, no only= overrides, no forced posts.
+- V52 HELD: none.
+- Held, not posted (not V52): TikTok backlog zion_p5 z5s4 and z5s5, hold "photos only, no own clips (rule I37/I40)". Owner: rebuild with own D: clips or release.
+- tiktok_backlog.json: every past-due non-held item has "scheduled".
+- yt-followup: dispatched once, run 47186973334 (19:37Z) success, nothing posted. Overdue comments 58d1HXTL4rE (after 2026-12-01 20:06Z) and LdC139z0nPY (after 2026-12-02 01:06Z) skipped: "video not public yet, stays pending" (both videos private). Owner: make these two videos public. The other 14 pending are not yet due.
+- social-post: the bridge listing returns only 30 runs, and only 2 social-post runs fall in it: 47181257734 (19:06Z) success, 47176217285 (18:39Z) success. No failure visible; the latest-4 check is incomplete.
+- yt-link: latest 47024592561 (2026-12-03 03:03Z) FAILED in the "Link" step, exit 2, "status: login" (YouTube Studio session rejected; rolling copy from 2026-11-29 23:11 UTC). Owner action: manual YouTube Studio re-login (I17). No dispatch: this is not the 18:35 PT backup slot (02:35Z).
+- Run ids: yt-followup 47186973334 (dispatched, success); social-post 47181257734, 47176217285 (success); yt-link 47024592561 (failure).
+- Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
