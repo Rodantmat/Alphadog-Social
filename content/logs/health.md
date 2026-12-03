@@ -161,3 +161,11 @@
 - Fixed I42: yt_comment.py now leaves comments pending while the video is private (acb2e9b); yt-followup was red every run since 11-30. Verification dispatch 46990162003 was still running at write time. Other failures: gc-shorts 21:56Z one-off (same-sha rerun green), social-post 16:37Z ffmpeg timeout one-off. 0 missed posts, no duplicates.
 - YouTube 31 subs (+2 in 7 d), 23,587 views (~600/day over 7 d), long-form 86.2 h of 8,000 (1.1 %; ~1.1 h/day last 3 days). RELATED_VIDEO 324 views/4,187 min. Median Short 92.5; bighorn 1,109 (12x) and 14-sheep 845 = animal + number, 25-30 s; Grafton photo Shorts 324/3/0. IG median 196 (165 followers), FB 152 flat, TikTok median 179 (top 8,409).
 - Details: content/metrics/health_2026-12-02.md. COMPASS not rewritten (48 KB); deltas I11, I17, I29, I24b/I38, I33, I40, I42 (DONE), I20 are in the report.
+
+## 2026-12-03T23:10Z ALERT
+- yt-link is DOWN (6th report): Studio session rejected ("status: login", step "Link" exit 2) in runs 47024592561 (03:03Z) and 47194353255 (20:17Z); last OK 11-29 23:11Z. OWNER must re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION; not retried (I17, I11).
+- V53 violation found and HELD: Grand Canyon P2/P3 Shorts/Stories are 50 % stills (cap 25 %; gen_shorts_gc.py puts a still on every 2nd shot). Held 30 IG/FB/Stories queue items + 7 TikTok (commit aa42232, first due 12-08 01:00Z); effective Reels lead falls to ~12-07 until rebuilt (I43). Raw lead before holds: Reels 7.1 d, Stories 7.8 d, TikTok 7.2 d. No V52 hold touched; z5s4/z5s5 still held.
+- 0 missed posts, no duplicates, comments OK (2 private-video comments pending by design), no viewer comments. All other workflows green.
+- YouTube 33 subs (+4 in 7 d), 23,603 views (+3,955 in 7 d), long-form 86.1 h of 8,000 (+10.5 h in 7 d, slowing). Median Short 104.5; "Angels Landing 1924: no chains, no switchbacks" 1,092 (10x) and Walter's Wiggles 737 (7x); Grafton photo Shorts 3 views. IG median 185, FB 152 flat, TikTok median 179. Repo size API 31.6 GB (incl. footage branch), audit run 47223169604 pending.
+- Details: content/metrics/health_2026-12-03.md. COMPASS rows I11, I17, I18, I20, I24b, I25, I29 updated; I42, I43 added.
+
