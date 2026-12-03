@@ -43,3 +43,13 @@
 - yt-link: no run in the recent list (reaches back to 23:19Z 2026-12-02). This run is 17:37 PT, not the 18:35 PT backup slot, so no dispatch.
 - Other failure seen, not investigated: yt-publish 46997885756 (2026-12-02 23:48Z) failure.
 - Run ids: yt-followup 47013103173 (dispatched, success); social-post 47008796782, 47008379260 (success).
+
+## 2026-12-03 02:40 UTC ALERT
+- Posts: 0 missed. social_queue.json: 304 items; 244 past-due all carry "done" (no dry_run markers); no past-due item without done and without hold. Nothing posted now, no only= overrides, no forced posts. Stories all done.
+- V52 HELD: none. No queue hold mentions V52. Held, not posted: z5s4 and z5s5 (IG, FB, TikTok), hold "photos only, no own clips (rule I37/I40)".
+- tiktok_backlog.json: every past-due non-held item has "scheduled".
+- yt-followup: dispatched once, run 47021184617 (02:37Z) success, nothing posted: 58d1HXTL4rE and LdC139z0nPY still private ("video not public yet, stays pending"); 14 others not yet due.
+- yt-link: 18:35 PT backup slot; no yt-link success since 2026-11-29 23:11Z in yt-link.md (Dec 2 runs failed on login), so dispatched once: run 47021190347 (02:37Z) FAILED in the "Link" step, "status: login" (YouTube Studio session rejected; rolling copy from 2026-11-29 23:11 UTC), exit 2. Owner action: manual YouTube Studio re-login to refresh the session (I17). No linking happened.
+- social-post, latest visible runs: 47017039919 (02:06Z) success; 47008796782 (01:06Z) success; 47008379260 (01:03Z) success. The run listing reaches back only to 23:39Z, so the 4th-latest check is incomplete (46959629756 success at 20:06Z per the 20:40 entry).
+- Other failure seen, not investigated: yt-publish 46997885756 (2026-12-02 23:48Z) failure; gc-p1-shorts 46996653134 cancelled (superseded by 46996680093 success).
+- Run ids: yt-followup 47021184617 (dispatched, success), 47013103173 (success); yt-link 47021190347 (dispatched, failure), 46918627124 (failure); social-post 47017039919, 47008796782, 47008379260 (success).
