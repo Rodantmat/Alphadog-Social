@@ -5816,14 +5816,29 @@
   "platform": "instagram_story",
   "file": "gc_p1_st1.mp4",
   "at": "2026-12-04T02:00:00Z",
-  "story_v2": "232 rescues in one year | grandcanyon1"
+  "story_v2": "232 rescues in one year | grandcanyon1",
+  "done": {
+   "media_id": "18120445337521267",
+   "story": true,
+   "at": "2026-12-04T02:12:14Z"
+  }
  },
  {
   "id": "st1_fb",
   "platform": "facebook_story",
   "file": "gc_p1_st1.mp4",
   "at": "2026-12-04T02:00:00Z",
-  "story_v2": "232 rescues in one year | grandcanyon1"
+  "story_v2": "232 rescues in one year | grandcanyon1",
+  "done": {
+   "video_id": "2125582561414384",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1736085578220130"
+   },
+   "story": true,
+   "at": "2026-12-04T02:12:14Z"
+  }
  },
  {
   "id": "st2_ig",
