@@ -101,3 +101,13 @@
 - Other failure seen, not investigated: spotify-keepalive 47304946265 (2026-12-04 09:16Z) failure.
 - Run ids: social-post 47404932838, 47401591960, 47310588273 (success); yt-link 47252963123 (failure, backup dispatch of 02:37Z); spotify-keepalive 47304946265 (failure).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
+
+## 2026-12-04 20:40 UTC ALERT
+- Posts missed: 0. social_queue.json: 304 items; every past-due item carries "done"; none past due without done and without hold. Nothing forced, no only= overrides, queue not edited. No V52 holds.
+- Posted now: uWLZ8itX-rM (yt-followup run 47420280686, 20:36Z, success; log "comment posted uWLZ8itX-rM 114 chars"). It was 30+ min overdue (after 2026-12-04 20:06Z). The other 12 pending are not yet due.
+- tiktok_backlog.json: every past-due item has "scheduled". Held, not posted (not V52): zion_p5 z5s4 and z5s5 (photos only, rule I37/I40).
+- yt-link: no backup dispatch (not the 02:35Z slot). The last failed run is 47252963123 (02:37Z, "status: login", YouTube Studio session rejected). Owner action: manual YouTube Studio re-login (I17).
+- social-post latest 4: 47415059903 (20:05Z), 47404932838 (19:07Z), 47401591960 (18:48Z), 47310588273 (09:52Z) all success. No failures.
+- Other failure seen, not investigated: spotify-keepalive 47304946265 (09:16Z) failure.
+- Run ids: yt-followup 47420280686 (dispatched, success); social-post 47415059903, 47404932838, 47401591960, 47310588273 (success).
+- Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
