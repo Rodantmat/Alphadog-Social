@@ -10,12 +10,12 @@
    ],
    "hook": "Two airliners. One canyon. 128 lives.",
    "imgs": [
-    "V:gc_r2r_190154@6.1",
+    "V:gc_moran_195447@0.0",
+    "V:gc_pimp_5262@0.0",
     "commons_c1f5d585e8",
-    "V:gc_r2r_211130144259@6.1",
-    "commons_a730527e8c",
-    "V:gc_r2r_134254@6.1",
-    "commons_0efd3f0ac0"
+    "V:gc_ribbon_5344@0.0",
+    "V:gc_ribbon_5395@0.0",
+    "V:gc_r2r_5488@0.0"
    ],
    "file": "gc_p3_gs21.mp4",
    "key": 30,
@@ -23,7 +23,7 @@
    "end2": "Full documentary on YouTube",
    "caption": "On 30 June 1956 a TWA Super Constellation and a United DC-7 collided over the Grand Canyon at about 21,000 feet. All 128 people aboard both planes died.",
    "url": "",
-   "credit": "Photos: NASA Johnson Space Center (public domain); NASA (public domain); NASA Johnson Space Center (public domain). Video: the creator's own footage.",
+   "credit": "Photos: NASA Johnson Space Center (public domain). Video: the creator's own footage.",
    "style": 0
   },
   {
@@ -34,10 +34,10 @@
    ],
    "hook": "The river that went cold",
    "imgs": [
-    "V:gc_r2r_191141@6.1",
-    "commons_ceb90c123a",
-    "V:gc_r2r_211201134150@6.1",
-    "commons_45df566b60"
+    "V:gc_r2r_5490@0.0",
+    "V:gc_r2r_211130164440@0.0",
+    "V:gc_ribbon_152037@0.0",
+    "commons_ceb90c123a"
    ],
    "file": "gc_p3_gs22.mp4",
    "key": 30,
@@ -45,7 +45,7 @@
    "end2": "Full documentary on YouTube",
    "caption": "Below Glen Canyon Dam, the Colorado now runs year-round within a few degrees of 46 degrees Fahrenheit, once a warm, muddy river.",
    "url": "",
-   "credit": "Photos: Bionik123 (CC BY-SA 4.0); Christian David (CC BY-SA 4.0). Video: the creator's own footage.",
+   "credit": "Photos: Bionik123 (CC BY-SA 4.0). Video: the creator's own footage.",
    "style": 1
   },
   {
@@ -57,12 +57,12 @@
    ],
    "hook": "22 condors left in the world",
    "imgs": [
-    "V:gc_r2r_211130134751@6.1",
+    "V:gc_ribbon_152241@0.0",
+    "V:gc_r2r_211130143342@0.0",
     "commons_23ad4c4a93",
-    "V:gc_r2r_211130130716@6.1",
-    "commons_afd710e95f",
-    "V:gc_r2r_211201134552@6.1",
-    "commons_e125fafbb8"
+    "V:gc_ribbon_5344@6.1",
+    "V:gc_r2r_211130164440@6.1",
+    "V:gc_ribbon_152037@6.1"
    ],
    "file": "gc_p3_gs23.mp4",
    "key": 30,
@@ -70,7 +70,7 @@
    "end2": "Full documentary on YouTube",
    "caption": "In 1987 only 22 California condors were left, and the last wild one was captured that spring. Captive-bred condors were released at Vermilion Cliffs in December 1996.",
    "url": "",
-   "credit": "Photos: Silent Paws (public domain); Grand Canyon National Park (CC BY 2.0); Grand Canyon National Park (CC BY 2.0). Video: the creator's own footage.",
+   "credit": "Photos: Silent Paws (public domain). Video: the creator's own footage.",
    "style": 2
   },
   {
@@ -81,10 +81,10 @@
    ],
    "hook": "70 aboard one plane, 58 on the other",
    "imgs": [
+    "V:gc_moran_195447@6.1",
+    "V:gc_pimp_5262@6.1",
     "V:gc_r2r_211201134230@6.1",
-    "commons_e0bbe4eeb9",
-    "V:gc_r2r_211201142845@6.1",
-    "commons_1eedd9ffcc"
+    "commons_e0bbe4eeb9"
    ],
    "file": "gc_p3_st21.mp4",
    "key": 30,
@@ -92,7 +92,7 @@
    "end2": "Full documentary on YouTube",
    "caption": "Seventy people were aboard the TWA flight and 58 aboard the United flight. There were no survivors.",
    "url": "",
-   "credit": "Photos: Grand Canyon NPS (public domain); Grand Canyon NPS (public domain). Video: the creator's own footage.",
+   "credit": "Photos: Grand Canyon NPS (public domain). Video: the creator's own footage.",
    "style": 3
   },
   {
@@ -103,10 +103,10 @@
    ],
    "hook": "How a crash created the FAA",
    "imgs": [
-    "V:gc_ribbon_5361@12.3",
-    "commons_e96706f743",
-    "V:gc_petroglyphs@12.2",
-    "commons_f43a5df3bb"
+    "V:gc_r2r_5488@6.1",
+    "V:gc_r2r_5490@6.1",
+    "V:gc_ribbon_152241@6.1",
+    "commons_e96706f743"
    ],
    "file": "gc_p3_st22.mp4",
    "key": 30,
@@ -114,7 +114,7 @@
    "end2": "Full documentary on YouTube",
    "caption": "In August 1958 Congress passed the Federal Aviation Act, creating the Federal Aviation Agency. Its records call the Grand Canyon collision a major factor.",
    "url": "",
-   "credit": "Photos: Tuxyso (CC BY-SA 3.0); Adbar (CC BY-SA 3.0). Video: the creator's own footage.",
+   "credit": "Photos: Tuxyso (CC BY-SA 3.0). Video: the creator's own footage.",
    "style": 0
   },
   {
@@ -125,10 +125,10 @@
    ],
    "hook": "A nine-and-a-half-foot wingspan",
    "imgs": [
-    "V:gc_r2r_154511@12.2",
-    "commons_85fe6c07fd",
+    "V:gc_r2r_211130143342@6.1",
+    "V:gc_petroglyphs@12.2",
     "V:gc_petro_5577@12.2",
-    "commons_513a082490"
+    "commons_85fe6c07fd"
    ],
    "file": "gc_p3_st23.mp4",
    "key": 30,
@@ -136,7 +136,7 @@
    "end2": "Full documentary on YouTube",
    "caption": "California condors, with wingspans of 9.5 feet, again ride the thermals above the Grand Canyon. Lead poisoning is their greatest threat.",
    "url": "",
-   "credit": "Photos: Grand Canyon NPS (public domain); Grand Canyon National Park (CC BY 2.0). Video: the creator's own footage.",
+   "credit": "Photos: Grand Canyon NPS (public domain). Video: the creator's own footage.",
    "style": 1
   },
   {
@@ -147,10 +147,10 @@
    ],
    "hook": "4 million pounds of uranium oxide",
    "imgs": [
-    "V:gc_r2r_124557@18.3",
-    "commons_c2a458c9cf",
-    "V:gc_bright_154133@18.3",
-    "commons_a217211c78"
+    "V:gc_ribbon_5361@12.2",
+    "V:gc_r2r_211130164440@12.2",
+    "V:gc_ribbon_152241@12.2",
+    "commons_c2a458c9cf"
    ],
    "file": "gc_p3_st24.mp4",
    "key": 30,
@@ -158,7 +158,7 @@
    "end2": "Full documentary on YouTube",
    "caption": "The Orphan Mine on the South Rim produced more than 4 million pounds of uranium oxide before it closed in 1969.",
    "url": "",
-   "credit": "Photos: Alan Levine (CC BY 2.0); Killam, David, creator (public domain). Video: the creator's own footage.",
+   "credit": "Photos: Alan Levine (CC BY 2.0). Video: the creator's own footage.",
    "style": 2
   }
  ]
