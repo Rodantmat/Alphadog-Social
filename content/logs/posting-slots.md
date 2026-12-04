@@ -586,3 +586,13 @@
 - Non-fatal: download-artifact "shorts"/"promo" not found; footage-branch fallback succeeded. No DUPLICATE BLOCKED lines; no workflow step broken.
 - TikTok backlog -> Buffer: step succeeded; no scheduled item was reported in the run log.
 - Run ids used: 46792451724.
+
+## 2026-12-04 02:14 UTC OK
+- Slot: 11:05 PT Stories (Thu Dec 3). Run 47248982331 (social-post, success). Triggered run; log read after completion.
+- Posted st1_ig story (media_id 18120445337521267; stories have no permalink)
+- Posted st1_fb story (video_id 2125582561414384, post_id 1736085578220130)
+- V52 guard: GUARD ok, nothing to hold. No "V52 HELD" items. No DUPLICATE BLOCKED lines.
+- TikTok backlog -> Buffer: step ran, log shows "pending: 9"; no explicit scheduled-count line found in log, not confirmed.
+- Non-fatal: download-artifact "shorts" and "promo" not found (expired); job continued and concluded success.
+- Queue check: only st1 was due and unposted; nothing overdue left. Queue holds on gs11-14, st11-14, gs21-23, st21-24 are V53 health-monitor holds (not V52), not forced.
+- Next due: gs2 / st2 at 19:00-20:00Z Dec 4.
