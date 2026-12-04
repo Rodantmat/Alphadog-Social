@@ -10,3 +10,12 @@ z5s2 -kEGO8dw7zk -> YWKXvmVLD18
 z5s3 4uMIUTCd9Us -> xEqDcOZYHMA
 z5s4 K2sxrMKeaKo -> 58d1HXTL4rE
 z5s5 bTqRyxX-uwk -> LdC139z0nPY
+z5s4 58d1HXTL4rE -> kcXKsniiWhA (own-clip rebuild 12-03)
+z5s5 LdC139z0nPY -> EiuFtCXkB_I
+gs11 MIcXBWDrmXw -> EC0WSr5j72o
+gs12 WzlT9jABZ88 -> Axme_jcjEDY
+gs13 x09g2Fm9pkQ -> XoUUxcJuzms
+gs14 Uqevw_jsL_E -> 46PosTaa_4E
+gs21 3E-IIBCyiJA -> y4Fa9S6DJ54
+gs22 WXzb4tyg-EU -> T8kNy8MihKU
+gs23 mgtLK_c6bQg -> 01CzvRv6sns
