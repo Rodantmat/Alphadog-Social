@@ -91,3 +91,13 @@
 - yt-link: 18:35 PT backup slot (02:35Z). No yt-link success since 2026-11-29 23:11Z, so dispatched once: run 47252963123 (02:37Z) FAILED in the "Link" step, scripts/yt_studio_link.py exit 2, "status: login" (YouTube Studio session rejected). Same failure in 47194353255 (2026-12-03 20:17Z). No linking happened. Owner action: manual YouTube Studio re-login (I17).
 - social-post, latest 4: 47248982331 (02:06Z), 47240575345 (01:06Z), 47192304167 (20:06Z), 47181257734 (19:06Z) all success. No failures.
 - Run ids: yt-followup 47252959231 (dispatched, success); yt-link 47252963123 (dispatched, failure), 47194353255 (failure); social-post 47248982331, 47240575345, 47192304167, 47181257734 (success).
+
+## 2026-12-04 19:37 UTC ALERT
+- Posts missed: 0. social_queue.json: 304 items; every past-due item carries "done"; no item with a "hold" field; none past due without done. Nothing posted by this run, no only= overrides, no forced posts, queue not edited. No V52 holds.
+- tiktok_backlog.json: every past-due item has "scheduled". Held, not posted (not V52): zion_p5 z5s4 and z5s5 (photos only, rule I37/I40), both marked late with buffer schedule fields; owner to confirm status.
+- yt-followup: not dispatched. The earliest pending comment is due 2026-12-04 20:06Z (uWLZ8itX-rM), so none is more than 30 min overdue. 58d1HXTL4rE and LdC139z0nPY no longer appear in content/pending.
+- yt-link: 02:35Z backup dispatch run 47252963123 FAILED in the "Link" step, "status: login" (YouTube Studio session rejected). No dispatch this run (11:37 PT, not the backup slot). Owner action: manual YouTube Studio re-login (I17). The 47252963123 run was the last yt-link run visible; the 100-run listing reaches back only to 07:49Z.
+- social-post: 47404932838 (19:07Z), 47401591960 (18:48Z), 47310588273 (09:52Z) all success. No social-post failures in the visible runs.
+- Other failure seen, not investigated: spotify-keepalive 47304946265 (2026-12-04 09:16Z) failure.
+- Run ids: social-post 47404932838, 47401591960, 47310588273 (success); yt-link 47252963123 (failure, backup dispatch of 02:37Z); spotify-keepalive 47304946265 (failure).
+- Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
