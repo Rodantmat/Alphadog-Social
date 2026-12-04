@@ -82,3 +82,12 @@
 - yt-link: latest 47194353255 (2026-12-03 20:17Z) FAILED in the "Link" step: scripts/yt_studio_link.py exit 2, "status: login" (YouTube Studio session rejected; rolling copy from 2026-11-29 23:11 UTC). No dispatch: this is 17:36 PT, not the 02:35Z backup slot. Owner: manual YouTube Studio re-login (I17).
 - social-post: latest 4 visible runs 47240575345 (01:06Z), 47192304167 (20:06Z), 47181257734 (19:06Z), 47176217285 (18:39Z) all success. No failures.
 - Run ids: yt-followup 47244992498 (dispatched, success), 47197812287 (success); yt-link 47194353255 (failure); social-post 47240575345, 47192304167, 47181257734, 47176217285 (success).
+
+## 2026-12-04 02:41 UTC ALERT
+- Posts missed: 0. social_queue.json: 304 items; 250 past-due items all carry "done" (no dry_run markers); no past-due item without done and without hold. Nothing forced, no only= overrides, nothing edited in the queue.
+- V52 HELD: none. No queue hold mentions V52. Held, not posted (not V52): zion_p5 z5s4 and z5s5 (hold "photos only, no own clips", rule I37/I40); grand-canyon gc_p2 gs11-gs14 and gc_p3 gs21-gs23 (hold "V53": stills are 50% of shots, limit 25%). Owner: rebuild or release.
+- tiktok_backlog.json: every past-due non-held item has "scheduled".
+- yt-followup: dispatched once, run 47252959231 (02:36Z) success, nothing posted: 58d1HXTL4rE and LdC139z0nPY skipped "video not public yet, stays pending" (both videos private). 13 others not yet due. Owner: make those two videos public or they stay overdue.
+- yt-link: 18:35 PT backup slot (02:35Z). No yt-link success since 2026-11-29 23:11Z, so dispatched once: run 47252963123 (02:37Z) FAILED in the "Link" step, scripts/yt_studio_link.py exit 2, "status: login" (YouTube Studio session rejected). Same failure in 47194353255 (2026-12-03 20:17Z). No linking happened. Owner action: manual YouTube Studio re-login (I17).
+- social-post, latest 4: 47248982331 (02:06Z), 47240575345 (01:06Z), 47192304167 (20:06Z), 47181257734 (19:06Z) all success. No failures.
+- Run ids: yt-followup 47252959231 (dispatched, success); yt-link 47252963123 (dispatched, failure), 47194353255 (failure); social-post 47248982331, 47240575345, 47192304167, 47181257734 (success).
