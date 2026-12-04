@@ -224,3 +224,12 @@
 - Strategies: no state/cap changes vs previous slate (live_state_history diff empty). RED cap 0: A_core_3power (3 slips, +3u), A_regular_5power (2 slips, -2u), A_wrebounds_4flex (3 slips, 0u), A_wsteals_5flex (9 slips, +2.2u), B_demon_3flex/5flex (REQUAL HOLD 11-09). C_wstocks_4flex paper cap 2 (3 slips, -3u, H1_z -1.96). _ROTATION normal cap 0 (steals ok 0.515, turnovers ok 0.653). H_* active cap 1.
 - Edge monitors: PP z 3.86 (42 slates, RUNNING information only), UD z 1.14 (42 slates, RUNNING), no ALARM. Look-30 rows UNDECIDED.
 - Boards 12-03 (3 games): 0 rows for every app (PP, UD, Sleeper, Betr, Fliff) and sportsbooks at 05:55 PT - empty-board flag; same early-morning pattern as prior days (apps fill after P2B ~08:06 PT; Betr in P3 window). Only PP has 123 rows for 12-05.
+
+## 2026-12-04 13:57 UTC ACTION
+- Pipelines: P2B 12-03 FAILED (claimed 08:06 PT, finished 09:20 PT) - only non-success run. P2A 12-04 success (03:31-03:45 PT), P2A 12-03 success, P3 12-03 success (claimed 13:16 PT, finished 13:42 PT). Scheduler tick 12s old. P3 12-03 soft-failed grep NOT done (run outside last-100-runs window). Not pulled: P2B failure step.
+- Market term: review revert. audit_market_coverage (run 47348102231) VERDICT NOT READY, 43 dates pooled: coverage 21.1% (ref 64.3%), depth 2.57, >=4 books 26.8%, player match 8.8% (<95%). 12-03 alone: coverage 23.6%, depth 2.48. 12-03 window rungs 728, avg 2.48 books.
+- PP 12-03 (PLAY): 1 slip (H_NP104_6f, 5 hits), 1u staked, 2u returned, net +1u, ROI +100%. Season: 199 slips, 199u, 203.95u, +4.95u, ROI +2.5%. (H_NP109_6p graded_quote_skip, not PLAY.)
+- UD 12-03: H live 3 slips, 3u, +0.9u; P5 shadow 2 slips, 2u, -2u; P4 shadow 2 slips -2u; T shadow 1 slip -1u. Season (profit col, stake>0): P5 138 slips, 130.5u, +14.97u (+11.5%); H 74 slips +23.71u; T 79 +19.78u; C 50 +4.37u; P4 138 +3.74u.
+- Strategies: no state/cap changes. RED cap 0: A_core_3power, A_regular_5power, A_wrebounds_4flex, A_wsteals_5flex (RED_CLEAN 2), B_demon_3flex/5flex (REQUAL HOLD 11-09). C_wstocks_4flex paper cap 2 (CLEAN 31, H1_z -1.48). _ROTATION normal cap 0 (steals ok 0.578, turnovers ok 0.705). H_* active cap 1. live_state_history diff not queried.
+- Edge monitors: PP z 3.97 (43 slates, RUNNING information only), UD z 0.87 (43 slates, RUNNING), no ALARM.
+- Boards 12-04 (2 games): PrizePicks 1,750, Sleeper 1,100, Betr 752, Fliff 574, Underdog 321. No app empty; sportsbooks 0 so far.
