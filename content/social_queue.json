@@ -5716,7 +5716,13 @@
   "at": "2026-12-04T20:00:00Z",
   "caption": "The Kaibab Limestone that forms the Grand Canyon's rim was laid down about 270 million years ago on the floor of a shallow sea. How the river cut through it is still debated.\n\nPhotos: Mx. Granger (CC0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/scoizFsVLp8",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "17901872136654785",
+   "permalink": "https://www.instagram.com/reel/DgiiQ37zbj6/",
+   "posted": "2026-12-04T20:13:18+0000",
+   "at": "2026-12-04T20:12:48Z"
+  }
  },
  {
   "id": "gs2_fb",
@@ -5724,7 +5730,40 @@
   "file": "gc_p1_gs2.mp4",
   "at": "2026-12-04T20:00:00Z",
   "caption": "The Kaibab Limestone that forms the Grand Canyon's rim was laid down about 270 million years ago on the floor of a shallow sea. How the river cut through it is still debated.\n\nPhotos: Mx. Granger (CC0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/scoizFsVLp8"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/scoizFsVLp8",
+  "done": {
+   "video_id": "1384011927064724",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1139425708856421"
+   },
+   "permalink": "https://www.facebook.com/reel/1384011927064724/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 21299670
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-04T20:13:30+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1384011927064724_1374851737947802"
+   },
+   "status_errors": null,
+   "at": "2026-12-04T20:12:48Z"
+  }
  },
  {
   "id": "gs3_ig",
