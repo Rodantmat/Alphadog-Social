@@ -10,12 +10,12 @@
    ],
    "hook": "Two airliners. One canyon. 128 lives.",
    "imgs": [
-    "V:gc_moran_195447@0.0",
     "V:gc_r2r_190154@6.1",
-    "commons_c1f5d585e8",
     "V:gc_r2r_211130144259@6.1",
-    "V:gc_r2r_134254@6.1",
-    "V:gc_pimp_5262@6.1"
+    "commons_c1f5d585e8",
+    "V:gc_pimp_5262@6.1",
+    "V:gc_r2r_211130130716@6.1",
+    "V:gc_r2r_211201134150@6.1"
    ],
    "file": "gc_p3_gs21.mp4",
    "key": 30,
@@ -34,9 +34,9 @@
    ],
    "hook": "The river that went cold",
    "imgs": [
-    "V:gc_r2r_211201134150@6.1",
     "V:gc_r2r_211201134552@6.1",
     "V:gc_r2r_211201142845@6.1",
+    "V:gc_r2r_5488@6.1",
     "commons_ceb90c123a"
    ],
    "file": "gc_p3_gs22.mp4",
@@ -57,12 +57,12 @@
    ],
    "hook": "22 condors left in the world",
    "imgs": [
-    "V:gc_r2r_211130134751@6.1",
     "V:gc_ribbon_5344@6.1",
-    "commons_23ad4c4a93",
-    "V:gc_r2r_211130164440@6.1",
     "V:gc_ribbon_152037@6.1",
-    "V:gc_ribbon_152241@6.1"
+    "commons_23ad4c4a93",
+    "V:gc_ribbon_152241@6.1",
+    "V:gc_r2r_5490@6.1",
+    "V:gc_r2r_211130143342@6.1"
    ],
    "file": "gc_p3_gs23.mp4",
    "key": 30,
@@ -81,9 +81,9 @@
    ],
    "hook": "70 aboard one plane, 58 on the other",
    "imgs": [
-    "V:gc_moran_195447@6.1",
-    "V:gc_r2r_211130130716@6.1",
     "V:gc_r2r_211201134230@6.1",
+    "V:gc_ribbon_5379@6.1",
+    "V:gc_r2r_5436@6.1",
     "commons_e0bbe4eeb9"
    ],
    "file": "gc_p3_st21.mp4",
@@ -103,9 +103,9 @@
    ],
    "hook": "How a crash created the FAA",
    "imgs": [
-    "V:gc_r2r_5488@6.1",
-    "V:gc_r2r_5490@6.1",
-    "V:gc_r2r_211130143342@6.1",
+    "V:gc_ribbon_5361@12.2",
+    "V:gc_ribbon_152241@12.2",
+    "V:gc_petroglyphs@12.2",
     "commons_e96706f743"
    ],
    "file": "gc_p3_st22.mp4",
@@ -125,9 +125,9 @@
    ],
    "hook": "A nine-and-a-half-foot wingspan",
    "imgs": [
-    "V:gc_petroglyphs@12.2",
     "V:gc_petro_5577@12.2",
-    "V:gc_r2r_211130164440@12.2",
+    "V:gc_dinotracks@18.3",
+    "V:gc_moran_5173@18.3",
     "commons_85fe6c07fd"
    ],
    "file": "gc_p3_st23.mp4",
@@ -147,9 +147,9 @@
    ],
    "hook": "4 million pounds of uranium oxide",
    "imgs": [
-    "V:gc_ribbon_5361@12.3",
-    "V:gc_ribbon_152241@12.2",
-    "V:gc_moran_195447@12.2",
+    "V:gc_bright_154133@18.3",
+    "V:gc_moran_195447@18.3",
+    "V:gc_dinotracks@24.4",
     "commons_c2a458c9cf"
    ],
    "file": "gc_p3_st24.mp4",
