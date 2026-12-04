@@ -5660,7 +5660,13 @@
   "at": "2026-12-04T01:00:00Z",
   "caption": "In 1869 ten men set out down the Green River into an unmapped Grand Canyon. Three of them left the expedition on foot and were never seen again.\n\nPhotos: Kolb Bros., copyright claimant (public domain). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/scoizFsVLp8",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18128169532935039",
+   "permalink": "https://www.instagram.com/reel/DggfnixB5SG/",
+   "posted": "2026-12-04T01:11:41+0000",
+   "at": "2026-12-04T01:11:13Z"
+  }
  },
  {
   "id": "gs1_fb",
@@ -5668,7 +5674,40 @@
   "file": "gc_p1_gs1.mp4",
   "at": "2026-12-04T01:00:00Z",
   "caption": "In 1869 ten men set out down the Green River into an unmapped Grand Canyon. Three of them left the expedition on foot and were never seen again.\n\nPhotos: Kolb Bros., copyright claimant (public domain). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/scoizFsVLp8"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/scoizFsVLp8",
+  "done": {
+   "video_id": "1194975916807792",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1138537612278564"
+   },
+   "permalink": "https://www.facebook.com/reel/1194975916807792/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 25680326
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-04T01:11:50+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1194975916807792_1159884633074299"
+   },
+   "status_errors": null,
+   "at": "2026-12-04T01:11:13Z"
+  }
  },
  {
   "id": "gs2_ig",
