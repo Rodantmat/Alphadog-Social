@@ -10,12 +10,12 @@
    ],
    "hook": "Almost 12,000 years of people. Then came the maps.",
    "imgs": [
+    "V:gc_moran_195447@0.0",
     "V:gc_r2r_190154@0.0",
-    "V:gc_r2r_211130144259@0.0",
     "commons_8bdc6d25b2",
+    "V:gc_r2r_211130144259@0.0",
     "V:gc_r2r_134254@0.0",
-    "V:gc_ribbon_5361@0.0",
-    "V:gc_r2r_150640@0.0"
+    "V:gc_pimp_5262@0.0"
    ],
    "file": "gc_p2_gs11.mp4",
    "key": 30,
@@ -57,12 +57,12 @@
    ],
    "hook": "They built the most luxurious hotel west of the Mississippi",
    "imgs": [
+    "V:gc_ribbon_5361@0.0",
+    "V:gc_r2r_150640@0.0",
+    "commons_ff96cccf32",
     "V:gc_r2r_191141@0.0",
     "V:gc_r2r_211130130716@0.0",
-    "commons_ff96cccf32",
-    "V:gc_r2r_211201134150@0.0",
-    "V:gc_r2r_211201134230@0.0",
-    "V:gc_r2r_211201134552@0.0"
+    "V:gc_r2r_211201134150@0.0"
    ],
    "file": "gc_p2_gs13.mp4",
    "key": 30,
@@ -82,12 +82,12 @@
    ],
    "hook": "The brothers who filmed the river and got shut out",
    "imgs": [
-    "V:gc_r2r_211201142845@0.0",
-    "V:gc_ribbon_5379@0.0",
+    "V:gc_ribbon_5344@0.0",
+    "V:gc_r2r_211130164440@0.0",
     "commons_84f415db10",
-    "V:gc_r2r_5436@0.0",
-    "V:gc_petro_5577@6.1",
-    "V:gc_r2r_134254@6.1"
+    "V:gc_ribbon_5395@0.0",
+    "V:gc_ribbon_152037@0.0",
+    "V:gc_ribbon_152241@0.0"
    ],
    "file": "gc_p2_gs14.mp4",
    "key": 30,
@@ -106,9 +106,9 @@
    ],
    "hook": "September 17, 1901: the first train",
    "imgs": [
-    "V:gc_r2r_190154@6.1",
-    "V:gc_r2r_211130144259@6.1",
-    "V:gc_ribbon_5361@6.1",
+    "V:gc_r2r_211201134230@0.0",
+    "V:gc_r2r_211201134552@0.0",
+    "V:gc_r2r_211201142845@0.0",
     "commons_4ce8565750"
    ],
    "file": "gc_p2_st11.mp4",
@@ -128,9 +128,9 @@
    ],
    "hook": "Hopi House, Hermit's Rest, the Watchtower",
    "imgs": [
-    "V:gc_r2r_150640@6.1",
-    "V:gc_r2r_191141@6.2",
-    "V:gc_r2r_211130130716@6.2",
+    "V:gc_ribbon_5379@0.0",
+    "V:gc_r2r_5436@0.0",
+    "V:gc_r2r_5488@0.0",
     "commons_c751f4865f"
    ],
    "file": "gc_p2_st12.mp4",
@@ -150,9 +150,9 @@
    ],
    "hook": "A dollar a rider for the trail",
    "imgs": [
-    "V:gc_r2r_211130134751@6.1",
-    "V:gc_r2r_211201134150@6.2",
-    "V:gc_r2r_211201134552@6.2",
+    "V:gc_r2r_5490@0.0",
+    "V:gc_r2r_211130143342@0.0",
+    "V:gc_petro_5577@6.1",
     "commons_d3dbc61ecd"
    ],
    "file": "gc_p2_st13.mp4",
@@ -172,9 +172,9 @@
    ],
    "hook": "People of the blue-green waters",
    "imgs": [
-    "V:gc_r2r_5436@6.1",
-    "V:gc_r2r_211201142845@6.1",
-    "V:gc_plateau_5520@12.2",
+    "V:gc_ribbon_5361@6.2",
+    "V:gc_r2r_150640@6.2",
+    "V:gc_r2r_191141@6.2",
     "commons_c31e9fd372"
    ],
    "file": "gc_p2_st14.mp4",

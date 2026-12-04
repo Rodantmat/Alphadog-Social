@@ -16,7 +16,7 @@ for pf in prev:
             m=re.match(r"V:([^@]+)@([\d.]+)",x)
             if m: k=name2k[m.group(1)]; cur[k]=max(cur[k],float(m.group(2))+6.1); uses[k]+=1
 def win(order,need):
-    cand=[k for k in list(order)+[c for c in clips if c not in order] if k not in inrow and k!="C" and cur[k]+need<=clips[k][1]-0.2]
+    cand=[k for k in list(order)+[c for c in clips if c not in order] if k not in inrow and k!="C" and cur[k]+need<=clips[k][1]-0.9]
     if not cand: raise SystemExit(f"no clip window left for {order} need {need:.1f}")
     pr=lambda k:(uses[k], list(order).index(k) if k in order else 99)
     k=min(cand,key=pr); n,l=clips[k]; o=cur[k]; cur[k]+=max(need+0.8,6.1); uses[k]+=1; inrow.add(k); return f"V:{n}@{o:.1f}"
