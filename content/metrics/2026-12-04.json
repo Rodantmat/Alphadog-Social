@@ -1,22 +1,32 @@
 {
- "at": "2026-12-04T07:50:02Z",
+ "at": "2026-12-04T21:31:51Z",
  "youtube": {
   "channel": {
-   "viewCount": "25542",
+   "viewCount": "29387",
    "subscriberCount": "37",
    "hiddenSubscriberCount": false,
-   "videoCount": "89"
+   "videoCount": "90"
   },
   "videos": [
+   {
+    "id": "uWLZ8itX-rM",
+    "title": "The rim was once a sea floor. So who cut the canyon? #Shorts",
+    "published": "2026-12-04T20:00:03Z",
+    "privacy": "public",
+    "duration": "PT27S",
+    "views": 197,
+    "likes": 3,
+    "comments": 1
+   },
    {
     "id": "EiuFtCXkB_I",
     "title": "How Springdale got its name #Shorts",
     "published": "2026-12-04T05:47:58Z",
     "privacy": "public",
     "duration": "PT30S",
-    "views": 331,
+    "views": 593,
     "likes": 3,
-    "comments": 0
+    "comments": 1
    },
    {
     "id": "kcXKsniiWhA",
@@ -24,9 +34,9 @@
     "published": "2026-12-04T05:47:58Z",
     "privacy": "public",
     "duration": "PT30S",
-    "views": 301,
-    "likes": 4,
-    "comments": 0
+    "views": 843,
+    "likes": 7,
+    "comments": 2
    },
    {
     "id": "01CzvRv6sns",
@@ -104,7 +114,7 @@
     "published": "2026-12-04T01:00:27Z",
     "privacy": "public",
     "duration": "PT26S",
-    "views": 1413,
+    "views": 1448,
     "likes": 8,
     "comments": 1
    },
@@ -114,7 +124,7 @@
     "published": "2026-12-03T20:00:00Z",
     "privacy": "public",
     "duration": "PT25S",
-    "views": 990,
+    "views": 1078,
     "likes": 18,
     "comments": 1
    },
@@ -124,7 +134,7 @@
     "published": "2026-12-03T01:00:13Z",
     "privacy": "public",
     "duration": "PT25S",
-    "views": 780,
+    "views": 794,
     "likes": 7,
     "comments": 1
    },
@@ -164,16 +174,6 @@
     "published": "2026-12-02T23:58:06Z",
     "privacy": "private",
     "duration": "PT9M16S",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
-   },
-   {
-    "id": "uWLZ8itX-rM",
-    "title": "The rim was once a sea floor. So who cut the canyon? #Shorts",
-    "published": "2026-12-02T23:53:03Z",
-    "privacy": "private",
-    "duration": "PT27S",
     "views": 0,
     "likes": 0,
     "comments": 0
@@ -224,7 +224,7 @@
     "published": "2026-12-02T23:03:55Z",
     "privacy": "public",
     "duration": "PT9M40S",
-    "views": 26,
+    "views": 47,
     "likes": 1,
     "comments": 0
    },
@@ -294,7 +294,7 @@
     "published": "2026-12-02T20:36:52Z",
     "privacy": "public",
     "duration": "PT9M48S",
-    "views": 22,
+    "views": 25,
     "likes": 0,
     "comments": 0
    },
@@ -304,7 +304,7 @@
     "published": "2026-12-02T20:00:16Z",
     "privacy": "public",
     "duration": "PT27S",
-    "views": 1088,
+    "views": 1505,
     "likes": 12,
     "comments": 3
    },
@@ -314,7 +314,7 @@
     "published": "2026-12-01T01:00:21Z",
     "privacy": "public",
     "duration": "PT31S",
-    "views": 3,
+    "views": 0,
     "likes": 0,
     "comments": 1
    },
@@ -354,7 +354,7 @@
     "published": "2026-11-29T01:00:19Z",
     "privacy": "public",
     "duration": "PT25S",
-    "views": 1115,
+    "views": 1116,
     "likes": 18,
     "comments": 1
    },
@@ -874,7 +874,7 @@
     "published": "2026-11-21T00:56:05Z",
     "privacy": "public",
     "duration": "PT33M54S",
-    "views": 170,
+    "views": 173,
     "likes": 3,
     "comments": 0
    },
@@ -984,7 +984,7 @@
     "published": "2026-11-20T18:00:31Z",
     "privacy": "public",
     "duration": "PT34S",
-    "views": 1090,
+    "views": 1091,
     "likes": 20,
     "comments": 1
    },
@@ -1669,7 +1669,7 @@
     "comments": 1
    }
   ],
-  "scopes": "https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
+  "scopes": "https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.force-ssl",
   "analytics_by_video": {
    "columns": [
     "video",
@@ -1696,10 +1696,10 @@
     ],
     [
      "V1kQP7DZLs8",
-     1153,
+     1155,
      199,
      14,
-     59.32999999999999,
+     59.5,
      15,
      1,
      0,
@@ -1718,7 +1718,7 @@
     ],
     [
      "zcv2grwSUyw",
-     1109,
+     1110,
      170,
      17,
      71.62,
@@ -1726,6 +1726,17 @@
      1,
      1,
      0
+    ],
+    [
+     "Sereu4zaxUU",
+     1089,
+     217,
+     16,
+     60.77,
+     10,
+     3,
+     0,
+     1
     ],
     [
      "BuIp2REquPw",
@@ -1740,10 +1751,10 @@
     ],
     [
      "zscU0YPpl_Y",
-     1063,
-     147,
+     1066,
+     148,
      11,
-     50.580000000000005,
+     50.79,
      9,
      1,
      0,
@@ -1762,10 +1773,10 @@
     ],
     [
      "C8TXhVDX4TU",
-     1041,
-     284,
-     22,
-     65.62,
+     1043,
+     285,
+     23,
+     65.76,
      7,
      1,
      0,
@@ -1773,10 +1784,10 @@
     ],
     [
      "0xmoyQ9hZsc",
-     1024,
-     181,
+     1029,
+     185,
      18,
-     64.94,
+     66.45,
      10,
      1,
      0,
@@ -1817,10 +1828,10 @@
     ],
     [
      "1AV0X6lkH34",
-     846,
-     131,
+     850,
+     132,
      16,
-     56.21000000000001,
+     56.32,
      7,
      1,
      0,
@@ -1847,6 +1858,17 @@
      2,
      0,
      2
+    ],
+    [
+     "UENS_VxBS74",
+     710,
+     170,
+     26,
+     106.42,
+     4,
+     1,
+     0,
+     1
     ],
     [
      "J_uFe3-xCVQ",
@@ -1894,10 +1916,10 @@
     ],
     [
      "50XkGgJ5nNQ",
-     491,
-     102,
+     493,
+     103,
      24,
-     57.93000000000001,
+     58.37,
      15,
      0,
      0,
@@ -1916,10 +1938,10 @@
     ],
     [
      "0c8WvCxQWHY",
-     383,
-     78,
-     19,
-     57.67,
+     388,
+     93,
+     23,
+     69.08,
      5,
      1,
      0,
@@ -1959,23 +1981,23 @@
      0
     ],
     [
-     "TGu4GdZ-ZbA",
-     258,
-     30,
-     21,
-     81.9,
-     3,
+     "TPB5_pBj50U",
+     261,
+     75,
+     43,
+     180.38,
+     1,
      1,
      0,
      0
     ],
     [
-     "TPB5_pBj50U",
-     258,
-     74,
-     43,
-     179.94,
-     1,
+     "TGu4GdZ-ZbA",
+     259,
+     30,
+     21,
+     81.9,
+     3,
      1,
      0,
      0
@@ -2014,6 +2036,17 @@
      0
     ],
     [
+     "nEf7KCM5Ors",
+     167,
+     2684,
+     1312,
+     62.63000000000001,
+     2,
+     0,
+     0,
+     0
+    ],
+    [
      "UIScDxTtq3k",
      166,
      26,
@@ -2025,22 +2058,11 @@
      0
     ],
     [
-     "nEf7KCM5Ors",
-     166,
-     2684,
-     1312,
-     62.63000000000001,
-     2,
-     0,
-     0,
-     0
-    ],
-    [
      "ugASzW14E9s",
-     160,
-     960,
-     550,
-     27.04,
+     166,
+     1034,
+     567,
+     27.92,
      3,
      0,
      3,
@@ -2070,7 +2092,7 @@
     ],
     [
      "Hlr80lyDlwA",
-     136,
+     137,
      377,
      214,
      32.92,
@@ -2092,10 +2114,10 @@
     ],
     [
      "YTQT_qQYGSQ",
-     108,
-     35,
-     31,
-     62,
+     112,
+     38,
+     33,
+     65.93,
      1,
      1,
      0,
@@ -2114,10 +2136,10 @@
     ],
     [
      "cpWUzLRok5I",
-     98,
-     12,
-     22,
-     64.47,
+     101,
+     14,
+     24,
+     70.64,
      1,
      1,
      0,
@@ -2135,6 +2157,17 @@
      0
     ],
     [
+     "tb-0953M_T8",
+     90,
+     14,
+     16,
+     67.58,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
      "GBtH7GfGO3o",
      87,
      93,
@@ -2144,17 +2177,6 @@
      0,
      0,
      1
-    ],
-    [
-     "tb-0953M_T8",
-     86,
-     13,
-     15,
-     62.53999999999999,
-     0,
-     1,
-     0,
-     0
     ],
     [
      "vfEdsxIDZZ0",
@@ -2179,6 +2201,17 @@
      0
     ],
     [
+     "jfFx5yB_qFA",
+     72,
+     23,
+     24,
+     44.63,
+     1,
+     1,
+     0,
+     0
+    ],
+    [
      "rxGpPtUx0h4",
      72,
      27,
@@ -2186,17 +2219,6 @@
      98,
      0,
      0,
-     0,
-     0
-    ],
-    [
-     "jfFx5yB_qFA",
-     71,
-     23,
-     25,
-     45.11,
-     1,
-     1,
      0,
      0
     ],
@@ -2223,6 +2245,28 @@
      0
     ],
     [
+     "Y3ztJLv8Igg",
+     36,
+     5,
+     18,
+     67.58,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
+     "4X1O7pEr_FQ",
+     34,
+     8,
+     43,
+     139.78,
+     1,
+     0,
+     0,
+     0
+    ],
+    [
      "l3Wsfo7k-Lo",
      34,
      3,
@@ -2245,24 +2289,13 @@
      0
     ],
     [
-     "4X1O7pEr_FQ",
-     33,
-     7,
-     45,
-     146.69,
-     1,
+     "eNV_qLTs2Js",
+     25,
+     4,
+     27,
+     87.2,
      0,
      0,
-     0
-    ],
-    [
-     "Y3ztJLv8Igg",
-     28,
-     3,
-     12,
-     45.53,
-     0,
-     1,
      0,
      0
     ],
@@ -2278,11 +2311,11 @@
      0
     ],
     [
-     "eNV_qLTs2Js",
+     "wBQ0FKBps08",
      22,
-     2,
-     19,
-     64.39,
+     6,
+     50,
+     91.53,
      0,
      0,
      0,
@@ -2300,6 +2333,17 @@
      0
     ],
     [
+     "T5BjlD54g9Y",
+     21,
+     3,
+     21,
+     99.94,
+     0,
+     1,
+     0,
+     0
+    ],
+    [
      "tLN9SN6m6rs",
      21,
      2,
@@ -2307,17 +2351,6 @@
      58.02,
      0,
      1,
-     0,
-     0
-    ],
-    [
-     "wBQ0FKBps08",
-     20,
-     5,
-     44,
-     80.73,
-     0,
-     0,
      0,
      0
     ],
@@ -2333,23 +2366,56 @@
      0
     ],
     [
-     "T5BjlD54g9Y",
-     16,
-     2,
-     13,
-     60.43999999999999,
-     0,
-     1,
-     0,
-     0
-    ],
-    [
      "jbZbPS173wc",
      15,
      0,
      4,
      0.7,
      1,
+     0,
+     0,
+     0
+    ],
+    [
+     "scoizFsVLp8",
+     14,
+     52,
+     244,
+     41.56,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "bJgBuP716E8",
+     13,
+     5,
+     58,
+     129.29,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "bWSnXlwtW04",
+     13,
+     2,
+     23,
+     50.11,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "cJ6ZFKlq0Sg",
+     13,
+     2,
+     19,
+     39.34,
+     0,
      0,
      0,
      0
@@ -2366,39 +2432,6 @@
      0
     ],
     [
-     "bWSnXlwtW04",
-     12,
-     1,
-     20,
-     45.39,
-     0,
-     0,
-     0,
-     0
-    ],
-    [
-     "cJ6ZFKlq0Sg",
-     12,
-     1,
-     13,
-     27.889999999999997,
-     0,
-     0,
-     0,
-     0
-    ],
-    [
-     "bJgBuP716E8",
-     11,
-     4,
-     55,
-     122.26000000000002,
-     0,
-     0,
-     0,
-     0
-    ],
-    [
      "VrWOyOk0urw",
      9,
      1,
@@ -2411,13 +2444,24 @@
     ],
     [
      "naMTvf4CXt0",
-     8,
+     9,
      2,
-     27,
-     67.83,
+     23,
+     59.099999999999994,
      0,
      0,
      0,
+     0
+    ],
+    [
+     "tVb-NHcaKPk",
+     8,
+     14,
+     92,
+     15.960000000000003,
+     0,
+     0,
+     1,
      0
     ],
     [
@@ -2432,11 +2476,33 @@
      0
     ],
     [
+     "av9mIcktn6A",
+     6,
+     2,
+     50,
+     87.44,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
      "x1PAl5B-IeI",
-     5,
+     6,
      1,
-     24,
-     50.36999999999999,
+     19,
+     41.47,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     "McdCi05pBzg",
+     5,
+     0,
+     9,
+     21.12,
      0,
      0,
      0,
@@ -2448,28 +2514,6 @@
      0,
      0,
      0,
-     0,
-     0,
-     0,
-     0
-    ],
-    [
-     "McdCi05pBzg",
-     4,
-     0,
-     5,
-     13.01,
-     0,
-     0,
-     0,
-     0
-    ],
-    [
-     "av9mIcktn6A",
-     4,
-     1,
-     44,
-     76.93,
      0,
      0,
      0,
@@ -2645,33 +2689,33 @@
   "traffic_sources": [
    [
     "NO_LINK_OTHER",
-    34,
-    355
+    36,
+    395
    ],
    [
     "SUBSCRIBER",
-    285,
-    268
+    291,
+    271
    ],
    [
     "YT_CHANNEL",
-    111,
-    158
+    115,
+    160
    ],
    [
     "YT_SEARCH",
-    615,
-    259
+    634,
+    262
    ],
    [
     "RELATED_VIDEO",
-    325,
-    4167
+    346,
+    4264
    ],
    [
     "YT_OTHER_PAGE",
-    145,
-    90
+    156,
+    92
    ],
    [
     "EXT_URL",
@@ -2690,8 +2734,8 @@
    ],
    [
     "SHORTS",
-    22064,
-    4787
+    23898,
+    5208
    ],
    [
     "HASHTAGS",
@@ -3038,23 +3082,36 @@
  "instagram": {
   "profile": {
    "username": "alphadog.studio",
-   "followers_count": 166,
-   "media_count": 118,
+   "followers_count": 165,
+   "media_count": 119,
    "id": "28926959546914399"
   },
   "media": [
+   {
+    "id": "17901872136654785",
+    "at": "2026-12-04T20:13:18+0000",
+    "caption": "The Kaibab Limestone that forms the Grand Canyon's rim was laid down about 270 m",
+    "likes": 1,
+    "comments": 1,
+    "views": 135,
+    "reach": 66,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 9198
+   },
    {
     "id": "18128169532935039",
     "at": "2026-12-04T01:11:41+0000",
     "caption": "In 1869 ten men set out down the Green River into an unmapped Grand Canyon. Thre",
     "likes": 2,
     "comments": 1,
-    "views": 146,
-    "reach": 130,
+    "views": 166,
+    "reach": 144,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 8897
+    "ig_reels_avg_watch_time": 8982
    },
    {
     "id": "17980062813156086",
@@ -3062,12 +3119,12 @@
     "caption": "The Narrows from the top down: 16 miles one way from Chamberlain's Ranch, walls ",
     "likes": 3,
     "comments": 1,
-    "views": 149,
-    "reach": 134,
+    "views": 169,
+    "reach": 151,
     "saved": 0,
     "shares": 0,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 6717
+    "ig_reels_avg_watch_time": 7091
    },
    {
     "id": "17937514458161335",
@@ -3075,12 +3132,12 @@
     "caption": "Walter's Wiggles: 21 steep switchbacks cut into solid rock in 1926, named for Wa",
     "likes": 2,
     "comments": 1,
-    "views": 172,
-    "reach": 159,
+    "views": 174,
+    "reach": 161,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 6627
+    "ig_reels_avg_watch_time": 6608
    },
    {
     "id": "18184227898431351",
@@ -3101,12 +3158,12 @@
     "caption": "Rockville, Utah: a red sandstone house with a telegraph and post office, listed ",
     "likes": 1,
     "comments": 1,
-    "views": 120,
-    "reach": 118,
+    "views": 121,
+    "reach": 119,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 4530
+    "ig_reels_avg_watch_time": 4537
    },
    {
     "id": "17962002885272582",
@@ -3114,12 +3171,12 @@
     "caption": "In 1924 there were no chains and no Walter's Wiggles on the way up Angels Landin",
     "likes": 3,
     "comments": 1,
-    "views": 166,
-    "reach": 156,
+    "views": 168,
+    "reach": 157,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 7691
+    "ig_reels_avg_watch_time": 7739
    },
    {
     "id": "18108844001647613",
@@ -3140,12 +3197,12 @@
     "caption": "Evacuated in 1866 during the Black Hawk War, then back to a census peak of 106 i",
     "likes": 2,
     "comments": 1,
-    "views": 196,
-    "reach": 171,
+    "views": 197,
+    "reach": 172,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 6858
+    "ig_reels_avg_watch_time": 6839
    },
    {
     "id": "18200122030395741",
@@ -3205,12 +3262,12 @@
     "caption": "Zion National Park history: $30 a month, and $25 went home\n\nThirty dollars a mon",
     "likes": 3,
     "comments": 1,
-    "views": 158,
-    "reach": 154,
+    "views": 159,
+    "reach": 155,
     "saved": 0,
     "shares": 0,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 4767
+    "ig_reels_avg_watch_time": 4747
    },
    {
     "id": "17911330281580160",
@@ -3320,14 +3377,14 @@
     "id": "18102194156093368",
     "at": "2026-11-23T20:09:12+0000",
     "caption": "Zion National Park history: 1.1 miles. 6 windows. $500,000.\n\nThe Zion-Mount Carm",
-    "likes": 0,
+    "likes": 1,
     "comments": 1,
-    "views": 329,
-    "reach": 281,
+    "views": 331,
+    "reach": 283,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 7542
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 7545
    },
    {
     "id": "17958451176335761",
@@ -3426,12 +3483,12 @@
     "caption": "Three thousand feet up, a slab of sandstone let go. August twenty-fourth, twenty",
     "likes": 8,
     "comments": 1,
-    "views": 1547,
-    "reach": 1437,
+    "views": 1548,
+    "reach": 1438,
     "saved": 0,
     "shares": 0,
     "total_interactions": 11,
-    "ig_reels_avg_watch_time": 13289
+    "ig_reels_avg_watch_time": 13280
    },
    {
     "id": "17961361086015895",
@@ -3679,19 +3736,6 @@
     "shares": 0,
     "total_interactions": 7,
     "ig_reels_avg_watch_time": 11891
-   },
-   {
-    "id": "17898614319420995",
-    "at": "2026-11-09T20:11:55+0000",
-    "caption": "General Howard followed with about 600 men and never caught up. The Nez Perce dr",
-    "likes": 9,
-    "comments": 1,
-    "views": 147,
-    "reach": 132,
-    "saved": 2,
-    "shares": 0,
-    "total_interactions": 12,
-    "ig_reels_avg_watch_time": 14801
    }
   ]
  },
@@ -3702,6 +3746,14 @@
    "id": "103210859154410"
   },
   "posts": [
+   {
+    "id": "103210859154410_1139425708856421",
+    "at": "2026-12-04T20:13:56+0000",
+    "text": "The Kaibab Limestone that forms the Grand Canyon's rim was laid down about 270 m",
+    "reactions": 0,
+    "comments": 1,
+    "shares": 0
+   },
    {
     "id": "103210859154410_1138537612278564",
     "at": "2026-12-04T01:12:26+0000",
@@ -4093,17 +4145,18 @@
     "reactions": 0,
     "comments": 1,
     "shares": 0
-   },
-   {
-    "id": "103210859154410_1113282104804115",
-    "at": "2026-11-09T20:12:43+0000",
-    "text": "General Howard followed with about 600 men and never caught up. The Nez Perce dr",
-    "reactions": 0,
-    "comments": 1,
-    "shares": 0
    }
   ],
   "reels": [
+   {
+    "id": "1384011927064724",
+    "at": "2026-12-04T20:13:30+0000",
+    "text": "The Kaibab Limestone that forms the Grand Canyon's rim was laid down about 270 m",
+    "fb_reels_total_plays": 0,
+    "blue_reels_play_count": 0,
+    "post_video_avg_time_watched": 0,
+    "post_video_followers": 0
+   },
    {
     "id": "1194975916807792",
     "at": "2026-12-04T01:11:50+0000",
@@ -4544,15 +4597,6 @@
     "blue_reels_play_count": 0,
     "post_video_avg_time_watched": 0,
     "post_video_followers": 0
-   },
-   {
-    "id": "1467031402031750",
-    "at": "2026-11-09T20:12:05+0000",
-    "text": "General Howard followed with about 600 men and never caught up. The Nez Perce dr",
-    "fb_reels_total_plays": 0,
-    "blue_reels_play_count": 0,
-    "post_video_avg_time_watched": 0,
-    "post_video_followers": 0
    }
   ]
  },
@@ -4560,11 +4604,31 @@
   "handle": "alphadogstudio",
   "videos": [
    {
+    "id": "7715389897821015309",
+    "at": "2026-12-04T10:13:31Z",
+    "title": "Rockville, Utah: a red sandstone house with a telegraph and post offi...",
+    "duration": 29,
+    "views": 121,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0
+   },
+   {
+    "id": "7715389933707382030",
+    "at": "2026-12-04T10:13:31Z",
+    "title": "Springdale began in 1862 as a cotton mission farm town at the mouth o...",
+    "duration": 29,
+    "views": 147,
+    "likes": 5,
+    "comments": 0,
+    "shares": 0
+   },
+   {
     "id": "7715278466232454414",
     "at": "2026-12-04T03:01:03Z",
     "title": "In 1869 ten men set out down the Green River into an unmapped Grand C...",
     "duration": 25,
-    "views": 100,
+    "views": 130,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -4574,8 +4638,8 @@
     "at": "2026-12-03T22:02:48Z",
     "title": "The Narrows from the top down: 16 miles one way from Chamberlain's Ra...",
     "duration": 24,
-    "views": 117,
-    "likes": 4,
+    "views": 158,
+    "likes": 6,
     "comments": 1,
     "shares": 0
    },
@@ -4584,8 +4648,8 @@
     "at": "2026-12-03T05:01:08Z",
     "title": "Walter's Wiggles: 21 steep switchbacks cut into solid rock in 1926, n...",
     "duration": 24,
-    "views": 175,
-    "likes": 5,
+    "views": 180,
+    "likes": 6,
     "comments": 0,
     "shares": 0
    },
@@ -4594,7 +4658,7 @@
     "at": "2026-12-02T22:02:47Z",
     "title": "In 1924 there were no chains and no Walter's Wiggles on the way up An...",
     "duration": 26,
-    "views": 270,
+    "views": 280,
     "likes": 7,
     "comments": 0,
     "shares": 0
@@ -4904,8 +4968,8 @@
     "at": "2026-11-15T03:01:18Z",
     "title": "In 2021 park crews hauled almost five tons of human waste off the toi...",
     "duration": 21,
-    "views": 8765,
-    "likes": 24,
+    "views": 8775,
+    "likes": 25,
     "comments": 0,
     "shares": 3
    },
@@ -4924,7 +4988,7 @@
     "at": "2026-11-14T03:01:22Z",
     "title": "At least seventeen people have died at Angels Landing in Zion. The la...",
     "duration": 32,
-    "views": 447,
+    "views": 448,
     "likes": 7,
     "comments": 0,
     "shares": 0
@@ -4944,8 +5008,8 @@
     "at": "2026-11-13T03:00:50Z",
     "title": "July 1993: three leaders and five teenage boys tried to descend Kolob...",
     "duration": 34,
-    "views": 109,
-    "likes": 2,
+    "views": 110,
+    "likes": 3,
     "comments": 0,
     "shares": 0
    },
@@ -5138,28 +5202,8 @@
     "likes": 11,
     "comments": 0,
     "shares": 0
-   },
-   {
-    "id": "7704007441255648525",
-    "at": "2026-11-03T18:03:58Z",
-    "title": "August 24, 1877. Tourists camped near Fountain Geyser see riders appe...",
-    "duration": 52,
-    "views": 142,
-    "likes": 7,
-    "comments": 0,
-    "shares": 0
-   },
-   {
-    "id": "7703744060611104014",
-    "at": "2026-11-03T01:01:39Z",
-    "title": "August 17, 1886. Captain Moses Harris rode into Mammoth with fifty me...",
-    "duration": 39,
-    "views": 191,
-    "likes": 6,
-    "comments": 0,
-    "shares": 0
    }
   ],
-  "listed": 92
+  "listed": 94
  }
 }
