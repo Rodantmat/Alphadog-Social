@@ -5845,14 +5845,29 @@
   "platform": "instagram_story",
   "file": "gc_p1_st2.mp4",
   "at": "2026-12-04T19:00:00Z",
-  "story_v2": "How old is the river? | grandcanyon1"
+  "story_v2": "How old is the river? | grandcanyon1",
+  "done": {
+   "media_id": "18204157951388868",
+   "story": true,
+   "at": "2026-12-04T19:14:53Z"
+  }
  },
  {
   "id": "st2_fb",
   "platform": "facebook_story",
   "file": "gc_p1_st2.mp4",
   "at": "2026-12-04T19:00:00Z",
-  "story_v2": "How old is the river? | grandcanyon1"
+  "story_v2": "How old is the river? | grandcanyon1",
+  "done": {
+   "video_id": "3508034109378709",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1200269632451484"
+   },
+   "story": true,
+   "at": "2026-12-04T19:14:53Z"
+  }
  },
  {
   "id": "st3_ig",
