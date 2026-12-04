@@ -142,3 +142,16 @@
   3. CHIRICAHUA (full film, public since 2026-10-26): no video release assets on the footage branch; EN status unconfirmed; ES audio only. Owner decision needed.
 - COMPASS: I30 and I32 updated (12-03).
 - Commit attribution: Co-Authored-By Claude Haiku 5.5 (per the session attribution reminder; the scheduled prompt named Sonnet 5.5).
+
+## 2026-12-04
+- Checked: full films public on YouTube vs Spotify. Yellowstone film nEf7KCM5Ors: on EN and ES since 11-17 (done). Zion film ugASzW14E9s: on EN since 11-21; ES still missing. Chiricahua LfoM0KAi8Yo (public since 2026-10-26): no video release folder on footage, ES audio only, EN status unconfirmed. No new full film to sync.
+- Footage branch (GitHub contents API, ref footage, 2026-12-04): yellowstone-release/zionfilm still has NO film_es.m4a (other files present: chapters, desc_long, meta, thumb, SRTs, zion_film_final.mp4.part00-part13, sha256). No chiricahua or other full-film folder at footage root or in yellowstone-release.
+- Spotify duplicate check: spotify-stats run 47401342026 (completed, success). Both show URLs (EN and ES) redirected to the Spotify Creators login page ("Welcome back"). Session rolled from 2026-12-04 07:51 UTC; earliest cookie expiry 2026-12-04. Episode lists could not be read.
+- Posted: nothing. EN: Zion film already Published 11-21. ES: blocked (no film_es.m4a). spotify-upload not dispatched, because the session is logged out and no film is pending on EN.
+- Run ids: spotify-stats 47401342026 (success, logged-out session).
+- Blockers:
+  1. SPOTIFY SESSION LOGGED OUT: SPOTIFY_CREATORS_SESSION is no longer valid (failed again 12-03 and 12-04). Any upload will fail until the owner refreshes the session secret in GitHub. Not fixed here.
+  2. ZION ES (OVERDUE): public on YouTube 2026-11-21 against a 2026-11-19 due date, now 15 days past the due date. Needed: film_es.m4a in yellowstone-release/zionfilm; then content/zion/film_title_es.txt and film_desc_es.txt; then spotify-upload lang=es (base=yellowstone-release, film=zionfilm, mode=publish). Confirm Published on the ES show.
+  3. CHIRICAHUA (full film, public since 2026-10-26): no video release assets on the footage branch; EN status unconfirmed; ES audio only. Owner decision needed.
+- COMPASS: I30 updated (12-04).
+- Commit attribution: Co-Authored-By Claude Sonnet 5.5 (per the scheduled prompt).
