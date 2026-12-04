@@ -169,3 +169,10 @@
 - YouTube 33 subs (+4 in 7 d), 23,603 views (+3,955 in 7 d), long-form 86.1 h of 8,000 (+10.5 h in 7 d, slowing). Median Short 104.5; "Angels Landing 1924: no chains, no switchbacks" 1,092 (10x) and Walter's Wiggles 737 (7x); Grafton photo Shorts 3 views. IG median 185, FB 152 flat, TikTok median 179. Repo size API 31.6 GB (incl. footage branch), audit run 47223169604 pending.
 - Details: content/metrics/health_2026-12-03.md. COMPASS rows I11, I17, I18, I20, I24b, I25, I29 updated; I42, I43 added.
 
+## 2026-12-04T23:15Z ALERT
+- yt-link is DOWN (7th report): 19:37Z cron did not run; my single dispatch 22:56Z (run 47442505432) failed in step "Link": "studio status: login", exit 2 (rolling session from 11-29 23:11Z). OWNER must re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION; not retried again (I17, I11). Shorts public since 11-30 have no Related-video link.
+- V53 holds of 12-03 were released after GC P2/P3 rebuild (99c965e, 60eb6f1; 1 still per item, own-mix QA pass); no hold of any kind in queue/backlog, no V52 hold touched. 0 missed posts, no duplicates, comments OK, no viewer comments. Only non-green run: pages build cancelled (noise).
+- Lead: IG/FB Reels 12 each to 12-11 01:00Z (6.1 d), Stories 13 each to 12-11 19:00Z (6.8 d), TikTok 13 to 12-11 03:00Z (6.1 d). All Grand Canyon P1-P3; nothing for Zion film Shorts or Yosemite, so lead ends 12-11.
+- YouTube 37 subs (+4 in 24 h, +8 vs 11-27), 29,387 views (+5,784 in 24 h), long-form 89.2 h of 8,000 (1.1 %; +3.0 h in 24 h, +11.8 h in 7 d, ~1.7 h/day vs ~22 needed). Median Short 125; Grand Canyon "Three men walked out of the canyon" 1,448 in ~22 h (11.6x), Narrows 1,078 (8.6x), Rockville 843 / Springdale 593 (own-clip builds); Grafton photo Shorts 3 views. IG median 179.5 (165 followers), FB 152 flat, TikTok median 176.5 (top 8,775). GC films 47 / 25 views.
+- Details: content/metrics/health_2026-12-04.md. COMPASS not rewritten (53 KB); deltas I17, I11, I20, I25, I29, I33, I43 (DONE) are in the report.
+
