@@ -74,3 +74,11 @@
 - social-post: 47192304167 (20:06Z) success, 47181257734 (19:06Z) success, 47176217285 (18:39Z) success. The 4th-latest run is outside the bridge listing, so that check is incomplete.
 - Run ids: yt-followup 47197812287 (dispatched, success), 47186973334 (success); social-post 47192304167, 47181257734, 47176217285 (success); yt-link 47194353255 (failure).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
+
+## 2026-12-04 01:40 UTC ALERT
+- Posts missed: 0. social_queue.json: 304 items; every past-due item carries "done"; none past due without done and without hold. Nothing forced, no only= overrides. No V52 holds.
+- tiktok_backlog.json: past-due held items, not posted (not V52): zion_p5 z5s4 and z5s5 (photos only, no own clips, hold rule I37/I40).
+- yt-followup: dispatched once, run 47244992498 (01:37Z) success. Posted KHL0yC9n4OU (114 chars). Still pending: 58d1HXTL4rE and LdC139z0nPY, skipped "video not public yet, stays pending" (both videos private). Other 13 not yet due.
+- yt-link: latest 47194353255 (2026-12-03 20:17Z) FAILED in the "Link" step: scripts/yt_studio_link.py exit 2, "status: login" (YouTube Studio session rejected; rolling copy from 2026-11-29 23:11 UTC). No dispatch: this is 17:36 PT, not the 02:35Z backup slot. Owner: manual YouTube Studio re-login (I17).
+- social-post: latest 4 visible runs 47240575345 (01:06Z), 47192304167 (20:06Z), 47181257734 (19:06Z), 47176217285 (18:39Z) all success. No failures.
+- Run ids: yt-followup 47244992498 (dispatched, success), 47197812287 (success); yt-link 47194353255 (failure); social-post 47240575345, 47192304167, 47181257734, 47176217285 (success).
