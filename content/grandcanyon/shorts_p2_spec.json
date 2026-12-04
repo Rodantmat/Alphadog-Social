@@ -11,11 +11,11 @@
    "hook": "Almost 12,000 years of people. Then came the maps.",
    "imgs": [
     "V:gc_r2r_190154@0.0",
-    "commons_8bdc6d25b2",
     "V:gc_r2r_211130144259@0.0",
-    "commons_07d66b91fc",
+    "commons_8bdc6d25b2",
     "V:gc_r2r_134254@0.0",
-    "commons_303bb479e8"
+    "V:gc_ribbon_5361@0.0",
+    "V:gc_r2r_150640@0.0"
    ],
    "file": "gc_p2_gs11.mp4",
    "key": 30,
@@ -23,7 +23,7 @@
    "end2": "Full documentary on YouTube",
    "caption": "The oldest human artifacts found in the Grand Canyon area are nearly 12,000 years old, and eleven tribes are traditionally associated with the canyon today.",
    "url": "",
-   "credit": "Photos: Don Graham from Redlands, CA, USA - God bless it! (CC BY-SA 2.0); Tomascastelazo (CC BY-SA 3.0); Pawan Singh (CC BY-SA 4.0). Video: the creator's own footage.",
+   "credit": "Photos: Don Graham from Redlands, CA, USA - God bless it! (CC BY-SA 2.0). Video: the creator's own footage.",
    "style": 0
   },
   {
@@ -35,9 +35,9 @@
    "hook": "518 acres for a whole people",
    "imgs": [
     "V:gc_petro_5577@0.0",
-    "commons_fe4b07f1a8",
     "V:gc_r2r_163302@0.0",
-    "commons_a0fc78ff00"
+    "V:gc_r2r_211130134751@0.0",
+    "commons_fe4b07f1a8"
    ],
    "file": "gc_p2_gs12.mp4",
    "key": 30,
@@ -45,7 +45,7 @@
    "end2": "Full documentary on YouTube",
    "caption": "In 1882 the government set aside a Havasupai reservation of roughly 518 acres, for a people whose homeland spanned much of the canyon and plateau.",
    "url": "",
-   "credit": "Photos: Gonzo fan2007 (CC BY-SA 3.0); Outdoor Craziness (CC BY-SA 3.0). Video: the creator's own footage.",
+   "credit": "Photos: Gonzo fan2007 (CC BY-SA 3.0). Video: the creator's own footage.",
    "style": 1
   },
   {
@@ -57,12 +57,12 @@
    ],
    "hook": "They built the most luxurious hotel west of the Mississippi",
    "imgs": [
-    "V:gc_ribbon_5361@0.0",
-    "commons_ff96cccf32",
-    "V:gc_r2r_150640@0.0",
-    "commons_af4f55795e",
     "V:gc_r2r_191141@0.0",
-    "commons_ca2f0e59be"
+    "V:gc_r2r_211130130716@0.0",
+    "commons_ff96cccf32",
+    "V:gc_r2r_211201134150@0.0",
+    "V:gc_r2r_211201134230@0.0",
+    "V:gc_r2r_211201134552@0.0"
    ],
    "file": "gc_p2_gs13.mp4",
    "key": 30,
@@ -70,7 +70,7 @@
    "end2": "Full documentary on YouTube",
    "caption": "The Santa Fe Railway partnered with the Fred Harvey Company, and El Tovar opened on the rim in 1905.",
    "url": "",
-   "credit": "Photos: Patrick Montenegro (CC BY-SA 4.0); Tony Hisgett from Birmingham, UK (CC BY 2.0); Tony Hisgett from Birmingham, UK (CC BY 2.0). Video: the creator's own footage.",
+   "credit": "Photos: Patrick Montenegro (CC BY-SA 4.0). Video: the creator's own footage.",
    "style": 2
   },
   {
@@ -82,12 +82,12 @@
    ],
    "hook": "The brothers who filmed the river and got shut out",
    "imgs": [
-    "V:gc_r2r_211130134751@0.0",
+    "V:gc_r2r_211201142845@0.0",
+    "V:gc_ribbon_5379@0.0",
     "commons_84f415db10",
-    "V:gc_r2r_211130130716@0.0",
-    "commons_e500ee36ca",
-    "V:gc_r2r_211201134150@0.0",
-    "commons_dc571ef53d"
+    "V:gc_r2r_5436@0.0",
+    "V:gc_petro_5577@6.1",
+    "V:gc_r2r_134254@6.1"
    ],
    "file": "gc_p2_gs14.mp4",
    "key": 30,
@@ -95,7 +95,7 @@
    "end2": "Full documentary on YouTube",
    "caption": "Emery and Ellsworth Kolb filmed the Colorado River through the canyon, then were stopped from showing the film at their rim studio.",
    "url": "",
-   "credit": "Photos: George Wharton James, 1858\u20141923 (public domain); OshPoshHosh (CC BY-SA 4.0); Dietmar Rabich (CC BY-SA 4.0). Video: the creator's own footage.",
+   "credit": "Photos: George Wharton James, 1858\u20141923 (public domain). Video: the creator's own footage.",
    "style": 3
   },
   {
@@ -106,10 +106,10 @@
    ],
    "hook": "September 17, 1901: the first train",
    "imgs": [
-    "V:gc_r2r_211201134230@0.0",
-    "commons_4ce8565750",
-    "V:gc_r2r_211201134552@0.0",
-    "commons_90aa2243cc"
+    "V:gc_r2r_190154@6.1",
+    "V:gc_r2r_211130144259@6.1",
+    "V:gc_ribbon_5361@6.1",
+    "commons_4ce8565750"
    ],
    "file": "gc_p2_st11.mp4",
    "key": 30,
@@ -117,7 +117,7 @@
    "end2": "Full documentary on YouTube",
    "caption": "On 17 September 1901 the first train rolled from Williams to the South Rim of the Grand Canyon.",
    "url": "",
-   "credit": "Photos: Bill Morrow (CC BY 2.0); Tony Hisgett from Birmingham, UK (CC BY 2.0). Video: the creator's own footage.",
+   "credit": "Photos: Bill Morrow (CC BY 2.0). Video: the creator's own footage.",
    "style": 0
   },
   {
@@ -128,10 +128,10 @@
    ],
    "hook": "Hopi House, Hermit's Rest, the Watchtower",
    "imgs": [
-    "V:gc_r2r_211201142845@0.0",
-    "commons_c751f4865f",
-    "V:gc_ribbon_5379@0.0",
-    "commons_6f40b6eaba"
+    "V:gc_r2r_150640@6.1",
+    "V:gc_r2r_191141@6.2",
+    "V:gc_r2r_211130130716@6.2",
+    "commons_c751f4865f"
    ],
    "file": "gc_p2_st12.mp4",
    "key": 30,
@@ -139,7 +139,7 @@
    "end2": "Full documentary on YouTube",
    "caption": "The Park Service credits architect Mary Colter with Hopi House (1905), Hermit's Rest and Lookout Studio (1914) and the Desert View Watchtower (1932).",
    "url": "",
-   "credit": "Photos: Davidlevy81 (CC BY-SA 4.0); Pierre Andr\u00e9 (CC BY-SA 4.0). Video: the creator's own footage.",
+   "credit": "Photos: Davidlevy81 (CC BY-SA 4.0). Video: the creator's own footage.",
    "style": 1
   },
   {
@@ -150,10 +150,10 @@
    ],
    "hook": "A dollar a rider for the trail",
    "imgs": [
-    "V:gc_r2r_5436@0.0",
-    "commons_d3dbc61ecd",
-    "V:gc_petro_5577@6.1",
-    "commons_b615f0b6ab"
+    "V:gc_r2r_211130134751@6.1",
+    "V:gc_r2r_211201134150@6.2",
+    "V:gc_r2r_211201134552@6.2",
+    "commons_d3dbc61ecd"
    ],
    "file": "gc_p2_st13.mp4",
    "key": 30,
@@ -161,7 +161,7 @@
    "end2": "Full documentary on YouTube",
    "caption": "In 1903 Ralph Cameron began charging a dollar per rider on the Bright Angel Trail. The Park Service took over the trail in 1928.",
    "url": "",
-   "credit": "Photos: dnak (CC BY 2.0); Yasemin Schmitt (CC BY-SA 4.0). Video: the creator's own footage.",
+   "credit": "Photos: dnak (CC BY 2.0). Video: the creator's own footage.",
    "style": 2
   },
   {
@@ -172,10 +172,10 @@
    ],
    "hook": "People of the blue-green waters",
    "imgs": [
-    "V:gc_ribbon_5361@6.2",
-    "commons_c31e9fd372",
-    "V:gc_r2r_150640@6.2",
-    "commons_d665722ab3"
+    "V:gc_r2r_5436@6.1",
+    "V:gc_r2r_211201142845@6.1",
+    "V:gc_plateau_5520@12.2",
+    "commons_c31e9fd372"
    ],
    "file": "gc_p2_st14.mp4",
    "key": 30,
@@ -183,7 +183,7 @@
    "end2": "Full documentary on YouTube",
    "caption": "Havasupai means people of the blue-green waters, in their language.",
    "url": "",
-   "credit": "Photos: James, George Wharton (public domain); Jeremy Bishop tidesinourveins (CC0). Video: the creator's own footage.",
+   "credit": "Photos: James, George Wharton (public domain). Video: the creator's own footage.",
    "style": 3
   }
  ]
