@@ -233,3 +233,12 @@
 - Strategies: no state/cap changes. RED cap 0: A_core_3power, A_regular_5power, A_wrebounds_4flex, A_wsteals_5flex (RED_CLEAN 2), B_demon_3flex/5flex (REQUAL HOLD 11-09). C_wstocks_4flex paper cap 2 (CLEAN 31, H1_z -1.48). _ROTATION normal cap 0 (steals ok 0.578, turnovers ok 0.705). H_* active cap 1. live_state_history diff not queried.
 - Edge monitors: PP z 3.97 (43 slates, RUNNING information only), UD z 0.87 (43 slates, RUNNING), no ALARM.
 - Boards 12-04 (2 games): PrizePicks 1,750, Sleeper 1,100, Betr 752, Fliff 574, Underdog 321. No app empty; sportsbooks 0 so far.
+
+## 2026-12-05 14:00 UTC ACTION
+- Market term: review revert. audit_market_coverage (run 47527409086) VERDICT NOT READY, 44 dates pooled: coverage 21.1% (ref 64.3%), depth 2.57, >=4 books 26.8%, player match 8.8% (<95%). 12-04 alone: coverage 27.1%, depth 2.36. 12-04 window rungs 523, avg 2.36 books (non-zero).
+- Pipelines: P2A 12-05 success (03:31-03:50 PT); P2A/P2B/P3 12-04 all success (P3 claimed 13:16 PT, finished 13:42 PT). Scheduler tick 14s old. P3 12-04 soft-failed grep NOT done (run id not in visible run window). No failed pipeline.
+- PP 12-04 (PLAY): 0 PLAY slips (21 slips all graded_shadow/quote_skip, 21u shadow, 0 payout). Season PLAY (to 12-04 query, graded/void, k<100): 199 slips, 199u, 203.95u, +4.95u, ROI +2.5%.
+- UD 12-04: P5 0 slips; H 3 slips (live, graded_at set, 1u each) 3u, 0 payout so far, hits 1/3, 3/5, 2/4 - still status live (12-04 slate games pending at last data update).
+- Strategies: RED cap 0: A_core_3power, A_regular_5power, A_wrebounds_4flex, A_wsteals_5flex (RED_STICKY 1, RED_CLEAN 3, last 12-04), B_demon_3flex/5flex (REQUAL HOLD 11-09). C_wstocks_4flex paper cap 2 (3 slips, -3u, H1_z -1.04). _ROTATION rotation cap 1 (CHANGE vs 12-04 entry: state normal -> rotation; steals ok -> cool ewma 0.492, trail10 0.46; turnovers ok 0.667). H_NP109_6p updated 12-04 21:28 UTC (active cap 1).
+- Edge monitors: PP z 3.38 (44 slates, RUNNING information only), UD z 0.87 (43 slates, RUNNING), no ALARM.
+- Boards 12-05 (4 games, 2 slates tonight): PrizePicks 1,714, Underdog 1,224, Sleeper 1,022, Betr 864, Fliff 546. No app empty.
