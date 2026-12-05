@@ -826,7 +826,12 @@
   "file": "gc_p2_gs13.mp4",
   "due": "2026-12-09T03:00:00Z",
   "service": "tiktok",
-  "text": "The Santa Fe Railway partnered with the Fred Harvey Company, and El Tovar opened on the rim in 1905.\\n\\nPhotos: Patrick Montenegro (CC BY-SA 4.0); Tony Hisgett from Birmingham, UK (CC BY 2.0); Tony Hisgett from Birmingham, UK (CC BY 2.0). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Grand Canyon\\n\\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks"
+  "text": "The Santa Fe Railway partnered with the Fred Harvey Company, and El Tovar opened on the rim in 1905.\\n\\nPhotos: Patrick Montenegro (CC BY-SA 4.0); Tony Hisgett from Birmingham, UK (CC BY 2.0); Tony Hisgett from Birmingham, UK (CC BY 2.0). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Grand Canyon\\n\\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
+  "scheduled": {
+   "buffer_id": "6b13e5a3518ba082af12ec1f",
+   "at": "2026-12-05T10:21:18Z",
+   "due": "2026-12-09T03:00:00Z"
+  }
  },
  {
   "mode": "post",
