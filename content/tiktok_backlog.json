@@ -813,7 +813,12 @@
   "file": "gc_p2_gs12.mp4",
   "due": "2026-12-09T00:00:00Z",
   "service": "tiktok",
-  "text": "In 1882 the government set aside a Havasupai reservation of roughly 518 acres, for a people whose homeland spanned much of the canyon and plateau.\\n\\nPhotos: Gonzo fan2007 (CC BY-SA 3.0); Outdoor Craziness (CC BY-SA 3.0). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Grand Canyon\\n\\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks"
+  "text": "In 1882 the government set aside a Havasupai reservation of roughly 518 acres, for a people whose homeland spanned much of the canyon and plateau.\\n\\nPhotos: Gonzo fan2007 (CC BY-SA 3.0); Outdoor Craziness (CC BY-SA 3.0). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Grand Canyon\\n\\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
+  "scheduled": {
+   "buffer_id": "6b1363ada9e9f3efc0ebc257",
+   "at": "2026-12-05T01:06:46Z",
+   "due": "2026-12-09T00:00:00Z"
+  }
  },
  {
   "mode": "post",
