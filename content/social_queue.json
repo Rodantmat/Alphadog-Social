@@ -5981,14 +5981,29 @@
   "platform": "instagram_story",
   "file": "gc_p1_st4.mp4",
   "at": "2026-12-05T19:00:00Z",
-  "story_v2": "August 1869: food spoiling | grandcanyon1"
+  "story_v2": "August 1869: food spoiling | grandcanyon1",
+  "done": {
+   "media_id": "18162563038513265",
+   "story": true,
+   "at": "2026-12-05T19:12:01Z"
+  }
  },
  {
   "id": "st4_fb",
   "platform": "facebook_story",
   "file": "gc_p1_st4.mp4",
   "at": "2026-12-05T19:00:00Z",
-  "story_v2": "August 1869: food spoiling | grandcanyon1"
+  "story_v2": "August 1869: food spoiling | grandcanyon1",
+  "done": {
+   "video_id": "2067619453948414",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2447601812733593"
+   },
+   "story": true,
+   "at": "2026-12-05T19:12:01Z"
+  }
  },
  {
   "id": "st5_ig",
