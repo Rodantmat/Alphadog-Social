@@ -5772,7 +5772,13 @@
   "at": "2026-12-05T01:00:00Z",
   "caption": "On 28 August 1869 three of Powell's men left the river at what is now called Separation Rapid. Powell and the rest ran it and survived.\n\nPhotos: U.S. Geological Survey (CC0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/scoizFsVLp8",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18386270326241075",
+   "permalink": "https://www.instagram.com/reel/DgjEa2MP-7Q/",
+   "posted": "2026-12-05T01:11:38+0000",
+   "at": "2026-12-05T01:11:16Z"
+  }
  },
  {
   "id": "gs3_fb",
@@ -5780,7 +5786,40 @@
   "file": "gc_p1_gs3.mp4",
   "at": "2026-12-05T01:00:00Z",
   "caption": "On 28 August 1869 three of Powell's men left the river at what is now called Separation Rapid. Powell and the rest ran it and survived.\n\nPhotos: U.S. Geological Survey (CC0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/scoizFsVLp8"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/scoizFsVLp8",
+  "done": {
+   "video_id": "1674954187603154",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1139620005503658"
+   },
+   "permalink": "https://www.facebook.com/reel/1674954187603154/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 35074052
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-05T01:11:46+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1674954187603154_2083170059024540"
+   },
+   "status_errors": null,
+   "at": "2026-12-05T01:11:16Z"
+  }
  },
  {
   "id": "gs4_ig",
