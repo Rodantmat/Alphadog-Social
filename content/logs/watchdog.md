@@ -111,3 +111,12 @@
 - Other failure seen, not investigated: spotify-keepalive 47304946265 (09:16Z) failure.
 - Run ids: yt-followup 47420280686 (dispatched, success); social-post 47415059903, 47404932838, 47401591960, 47310588273 (success).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
+
+## 2026-12-05 01:38 UTC ALERT
+- Posts missed: 1 (YouTube comment). social_queue.json: 304 items; the 256 past-due items all carry "done"; no past-due item has a "hold"; no V52 holds. Queue not edited, no only= overrides, no dry_run.
+- Posted now: YouTube comment mnWI2sG69YU (after 2026-12-05 01:06Z, about 31 min overdue). yt-followup run 47462417378 (01:36Z) success; log "comment posted mnWI2sG69YU 114 chars". The other 11 pending are not yet due.
+- tiktok_backlog.json: every past-due item has "scheduled". No holds in that file's past-due items.
+- yt-link: latest visible run 47442505432 (2026-12-04 22:56Z) FAILED in the "Link" step: exit 2, "status: login" (YouTube Studio session rejected; rolling copy from 2026-11-29 23:11 UTC). No backup dispatch: this run is 17:37 PT, not the 02:35Z slot. Owner action: manual YouTube Studio re-login (I17).
+- social-post latest 4: 47462422918 (01:36Z), 47459059469 (01:05Z), 47415059903 (20:05Z), 47404932838 (19:07Z) all success. No failures.
+- Run ids: yt-followup 47462417378 (dispatched, success); social-post 47462422918, 47459059469, 47415059903, 47404932838 (success); yt-link 47442505432 (failure).
+- Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
