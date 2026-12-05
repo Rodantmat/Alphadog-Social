@@ -5828,7 +5828,13 @@
   "at": "2026-12-05T20:00:00Z",
   "caption": "Oramel Howland, Seneca Howland and William Dunn were never seen again after leaving Powell's 1869 expedition. What happened to them is still uncertain.\n\nPhotos: Dietmar Rabich (CC BY-SA 4.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/scoizFsVLp8",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "17959104411281529",
+   "permalink": "https://www.instagram.com/reel/DglGv8fhAud/",
+   "posted": "2026-12-05T20:10:38+0000",
+   "at": "2026-12-05T20:10:07Z"
+  }
  },
  {
   "id": "gs4_fb",
@@ -5836,7 +5842,39 @@
   "file": "gc_p1_gs4.mp4",
   "at": "2026-12-05T20:00:00Z",
   "caption": "Oramel Howland, Seneca Howland and William Dunn were never seen again after leaving Powell's 1869 expedition. What happened to them is still uncertain.\n\nPhotos: Dietmar Rabich (CC BY-SA 4.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/scoizFsVLp8"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/scoizFsVLp8",
+  "done": {
+   "video_id": "1712788443840570",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1140545545411104"
+   },
+   "permalink": "https://www.facebook.com/reel/1712788443840570/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 18950200
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-05T20:10:52+0000"
+    },
+    "copyright_check_status": {
+     "status": "in_progress"
+    }
+   },
+   "comment": {
+    "id": "1712788443840570_1711899983882044"
+   },
+   "status_errors": null,
+   "at": "2026-12-05T20:10:07Z"
+  }
  },
  {
   "id": "gs5_ig",
