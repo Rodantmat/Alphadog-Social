@@ -159,3 +159,13 @@
 - social-post latest 4: 47591296885 (01:06Z), 47589724585 (00:48Z), 47563356038 (20:05Z), 47557566537 (19:05Z) all success. No failures.
 - Run ids: yt-followup 47593925315 (dispatched, success); social-post 47591296885, 47589724585, 47563356038, 47557566537 (success); yt-link 47591916575 (failure).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
+
+## 2026-12-06 02:36 UTC ALERT
+- Posts missed: 0. social_queue.json: 304 items; every past-due item carries "done"; no item has a "hold" field; no past-due item without done. Nothing posted by this run, no only= overrides, no forced posts, queue not edited. No V52 holds.
+- tiktok_backlog.json: every past-due item has "scheduled". No past-due unscheduled item.
+- yt-followup: not dispatched. All 9 pending comments have after-times in the future (earliest jEeGZM93D5M, after 2026-12-06 20:06Z); none more than 30 min overdue.
+- yt-link: 02:35Z backup slot. gh API shows no yt-link success since 2026-11-29 22:57Z (the 12-hour window was empty) and none queued or in progress, so dispatched once: run 47599105749 (02:36Z) FAILED in the "Link" step, scripts/yt_studio_link.py exit 2, "status: login" (YouTube Studio session rejected; rolling copy from 2026-11-29 23:11 UTC). Same failure in 47591916575 (2026-12-06 01:13Z). No linking happened. Owner action: manual YouTube Studio re-login to refresh the session (I17); until then every dispatch fails the same way.
+- social-post latest 4: 47596424882 (02:05Z), 47591296885 (01:06Z), 47589724585 (00:48Z), 47563356038 (20:05Z) all success. No failures.
+- Other failure seen, not investigated: none in this window.
+- Run ids: yt-link 47599105749 (dispatched, failure), 47591916575 (failure); social-post 47596424882, 47591296885, 47589724585, 47563356038 (success).
+- Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
