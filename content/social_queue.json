@@ -6116,14 +6116,29 @@
   "platform": "instagram_story",
   "file": "gc_p1_st6.mp4",
   "at": "2026-12-06T19:00:00Z",
-  "story_v2": "The river that changed color | grandcanyon1"
+  "story_v2": "The river that changed color | grandcanyon1",
+  "done": {
+   "media_id": "18071810165620012",
+   "story": true,
+   "at": "2026-12-06T19:10:36Z"
+  }
  },
  {
   "id": "st6_fb",
   "platform": "facebook_story",
   "file": "gc_p1_st6.mp4",
   "at": "2026-12-06T19:00:00Z",
-  "story_v2": "The river that changed color | grandcanyon1"
+  "story_v2": "The river that changed color | grandcanyon1",
+  "done": {
+   "video_id": "1899536737870367",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1969990987499187"
+   },
+   "story": true,
+   "at": "2026-12-06T19:10:36Z"
+  }
  },
  {
   "id": "st7_ig",
