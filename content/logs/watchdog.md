@@ -150,3 +150,12 @@
 - social-post latest 4: 47563356038 (20:05Z), 47557566537 (19:05Z), 47556236371 (18:52Z), 47508816652 (10:20Z) all success. No failures.
 - Run ids: yt-followup 47566368278 (dispatched, success); social-post 47563356038, 47557566537, 47556236371, 47508816652 (success); yt-link 47520301740 (failure).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
+
+## 2026-12-06 01:41 UTC ALERT
+- Posts missed: 0 queue posts. social_queue.json: 304 items; every past-due item carries "done"; no past-due item with a "hold"; no V52 holds. Nothing forced, no only= overrides, queue not edited.
+- One YouTube comment was overdue and is now posted: rIThuclXBko (after 2026-12-06 01:06Z). yt-followup run 47593925315 (dispatched 01:36Z, success; log "comment posted rIThuclXBko 114 chars"). The other 9 pending are not yet due.
+- tiktok_backlog.json: every past-due item has "scheduled". No past-due unscheduled item.
+- yt-link: latest run 47591916575 (2026-12-06 01:13Z) FAILED in the "Link" step: scripts/yt_studio_link.py exit 2, "status: login" (YouTube Studio session rejected; rolling copy from 2026-11-29 23:11 UTC). No backup dispatch: this is not the 02:35Z slot. Owner action: manual YouTube Studio re-login (I17).
+- social-post latest 4: 47591296885 (01:06Z), 47589724585 (00:48Z), 47563356038 (20:05Z), 47557566537 (19:05Z) all success. No failures.
+- Run ids: yt-followup 47593925315 (dispatched, success); social-post 47591296885, 47589724585, 47563356038, 47557566537 (success); yt-link 47591916575 (failure).
+- Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
