@@ -169,3 +169,15 @@
 - COMPASS: I30 updated (12-05).
 - Repo access: git fetch works from this session (use timeout); gh repo clone and git pull hung or were refused, so the existing checkout was updated with fetch and checkout.
 - Commit attribution: Co-Authored-By Claude Sonnet 5.5 (per the scheduled prompt).
+
+## 2026-12-06
+- Checked: full films public on YouTube vs Spotify. Yellowstone film nEf7KCM5Ors: on EN and ES since 11-17 (done). Zion film ugASzW14E9s: on EN since 11-21 (run 44937536102); ES still missing. Chiricahua LfoM0KAi8Yo (public since 2026-10-26): no video release folder on footage, ES audio only, EN status unconfirmed. Grand Canyon: p1-p3 only (Parts). No new full film to sync.
+- Footage branch (GitHub contents API, ref footage, 2026-12-06): yellowstone-release/zionfilm still has NO film_es.m4a (other files present: chapters, desc_long, film_cuts, meta_0_long, thumb, SRTs, zion_film_final.mp4.part00-part13, sha256).
+- Spotify duplicate check: not run this time, because nothing could be posted (no pending EN film, ES blocked). Last check spotify-stats run 47555747237 (12-05) found both shows behind the Spotify Creators login page, so the session is logged out.
+- Posted: nothing.
+- Blockers:
+  1. ZION ES (OVERDUE): public on YouTube 2026-11-21 against a 2026-11-19 due date, now 17 days past the due date. Needed: film_es.m4a in yellowstone-release/zionfilm; then content/zion/film_title_es.txt and film_desc_es.txt; then spotify-upload lang=es (base=yellowstone-release, film=zionfilm, mode=publish). Confirm Published on the ES show.
+  2. SPOTIFY SESSION LOGGED OUT (last checked 12-05): SPOTIFY_CREATORS_SESSION is not valid. Uploads will fail until the owner refreshes the session secret in GitHub. Not fixed here.
+  3. CHIRICAHUA (full film, public since 2026-10-26): no video release assets on the footage branch; EN status unconfirmed; ES audio only. Owner decision needed.
+- COMPASS: I30 and I32 updated (12-06).
+- Commit attribution: Co-Authored-By Claude Sonnet 5.5 (per the scheduled prompt).
