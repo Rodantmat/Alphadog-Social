@@ -80,3 +80,6 @@ Slate 2 games; P3 status success (first seen at 13:50 PT, waited 3 min to ~13:53
 
 ## 2026-12-05T22:00Z ALERT
 Slate 2 games. P3 run_key 2026-12-05 stayed at status "claimed" from 13:16 PT through 14:40 PT (not finished at the cutoff), then showed "cancelled" by 14:49 PT, so it was never success or failure. Pipeline text step did NOT deliver: no rodo or friend rows in text_alert_log for 2026-12-05, and no slips text was sent by anyone. Friend snapshot (nba_friend.snapshot) had no rows for 2026-12-05 through 14:54 PT. Fallbacks sent to rodo only: "AlphaDog ALERT: P3 not finished yet" at ~14:41 PT and "AlphaDog: friend page not ready" at ~14:55 PT. Friend received nothing today. Gmail account confirmed as rodolfoaamattos@gmail.com. P3 text job log not inspected. Logging step succeeded.
+
+## 2026-12-06T21:17Z OK
+Slate 7 games; P3 status success (run_key 2026-12-06, already success at the 13:16 PT check, so no polling needed). Pipeline text step delivered: rodo (20:39:52Z) and friend (20:39:48Z) rows present in text_alert_log, pipeline, no fallback needed. Slips exist (35 live, 9 Underdog, 19 Sleeper, 1 Betr, 12 Fliff). Friend snapshot present (5 rows). A jessi row also logged (20:42:29Z), outside this check. No fallback texts sent. Gmail not used (no send).
