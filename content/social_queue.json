@@ -5939,7 +5939,13 @@
   "at": "2026-12-06T20:00:00Z",
   "caption": "Grand Canyon National Park counted 4,919,163 recreation visits in 2024. Most of the canyon is seen by almost nobody.\n\nPhotos: Tuxyso (CC BY-SA 3.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/scoizFsVLp8",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18094753676240531",
+   "permalink": "https://www.instagram.com/reel/DgnrmEjuOyK/",
+   "posted": "2026-12-06T20:11:01+0000",
+   "at": "2026-12-06T20:10:34Z"
+  }
  },
  {
   "id": "gs6_fb",
@@ -5947,7 +5953,40 @@
   "file": "gc_p1_gs6.mp4",
   "at": "2026-12-06T20:00:00Z",
   "caption": "Grand Canyon National Park counted 4,919,163 recreation visits in 2024. Most of the canyon is seen by almost nobody.\n\nPhotos: Tuxyso (CC BY-SA 3.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/scoizFsVLp8"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/scoizFsVLp8",
+  "done": {
+   "video_id": "2151790692890194",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1141677701964555"
+   },
+   "permalink": "https://www.facebook.com/reel/2151790692890194/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 32443149
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-06T20:11:10+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "2151790692890194_2761146951004987"
+   },
+   "status_errors": null,
+   "at": "2026-12-06T20:10:34Z"
+  }
  },
  {
   "id": "gs7_ig",
