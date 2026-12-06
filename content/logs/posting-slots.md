@@ -596,3 +596,12 @@
 - Non-fatal: download-artifact "shorts" and "promo" not found (expired); job continued and concluded success.
 - Queue check: only st1 was due and unposted; nothing overdue left. Queue holds on gs11-14, st11-14, gs21-23, st21-24 are V53 health-monitor holds (not V52), not forced.
 - Next due: gs2 / st2 at 19:00-20:00Z Dec 4.
+
+## 2026-12-06 19:12 UTC OK
+- Slot: 11:05 PT Stories (Sun Dec 6). Run 47689297056 (social-post, success).
+- Posted st6_ig story (media_id 18071810165620012; stories have no permalink)
+- Posted st6_fb story (video_id 1899536737870367, post_id 1969990987499187)
+- V52 guard: ran, no HELD items, no "V52 HELD" lines. No DUPLICATE BLOCKED lines.
+- TikTok backlog -> Buffer: "nothing to feed" (no new items due within 4 days).
+- Non-fatal: download-artifact "shorts" and "promo" not found (expired); job continued and concluded success.
+- Queue check: no past-due unposted items; nothing to catch up. Next due: gs6_ig/gs6_fb at 20:00Z (12:00 PT Dec 6).
