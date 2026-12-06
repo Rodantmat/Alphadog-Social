@@ -852,7 +852,12 @@
   "file": "gc_p3_gs21.mp4",
   "due": "2026-12-10T03:00:00Z",
   "service": "tiktok",
-  "text": "On 30 June 1956 a TWA Super Constellation and a United DC-7 collided over the Grand Canyon at about 21,000 feet. All 128 people aboard both planes died.\\n\\nPhotos: NASA Johnson Space Center (public domain); NASA (public domain); NASA Johnson Space Center (public domain). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Grand Canyon\\n\\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks"
+  "text": "On 30 June 1956 a TWA Super Constellation and a United DC-7 collided over the Grand Canyon at about 21,000 feet. All 128 people aboard both planes died.\\n\\nPhotos: NASA Johnson Space Center (public domain); NASA (public domain); NASA Johnson Space Center (public domain). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Grand Canyon\\n\\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
+  "scheduled": {
+   "buffer_id": "6b151ee1b4760ec00e5ecaea",
+   "at": "2026-12-06T08:37:49Z",
+   "due": "2026-12-10T03:00:00Z"
+  }
  },
  {
   "mode": "post",
