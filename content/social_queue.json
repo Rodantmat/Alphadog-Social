@@ -5883,7 +5883,13 @@
   "at": "2026-12-06T01:00:00Z",
   "caption": "The Grand Canyon runs about 277 miles along the Colorado River.\n\nPhotos: NASA Johnson Space Center (public domain). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/scoizFsVLp8",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18345709027302245",
+   "permalink": "https://www.instagram.com/reel/DglpOpuhL5g/",
+   "posted": "2026-12-06T01:11:56+0000",
+   "at": "2026-12-06T01:11:24Z"
+  }
  },
  {
   "id": "gs5_fb",
@@ -5891,7 +5897,40 @@
   "file": "gc_p1_gs5.mp4",
   "at": "2026-12-06T01:00:00Z",
   "caption": "The Grand Canyon runs about 277 miles along the Colorado River.\n\nPhotos: NASA Johnson Space Center (public domain). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/scoizFsVLp8"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/scoizFsVLp8",
+  "done": {
+   "video_id": "1453414259839534",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1140737408725251"
+   },
+   "permalink": "https://www.facebook.com/reel/1453414259839534/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 13180973
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-06T01:12:06+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1453414259839534_1480615277693095"
+   },
+   "status_errors": null,
+   "at": "2026-12-06T01:11:24Z"
+  }
  },
  {
   "id": "gs6_ig",
