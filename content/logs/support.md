@@ -347,3 +347,6 @@ No new messages (list run 47763141404): answered 0, escalated 0, spam 0. Run too
 
 ## 2026-12-07 07:25 UTC ALERT
 Inbox NOT checked this run: answered 0, escalated 0, spam 0 (unknown). The Bash tool failed every attempt (about 6) with a transient auto-mode classifier error ("no verdict"), so the store-support list workflow could not be dispatched via gh. The Alphadog_Bridge github_trigger_workflow fallback returned 404 for store-support.yml (it targets a different repo). Timestamp approximate (clock unavailable). Any new messages stay unhandled until the next run.
+
+## 2026-12-07 08:24 UTC OK
+No new messages (list run 47779658389): answered 0, escalated 0, spam 0. Run took ~2.5 min and succeeded.
