@@ -83,3 +83,6 @@ Slate 2 games. P3 run_key 2026-12-05 stayed at status "claimed" from 13:16 PT th
 
 ## 2026-12-06T21:17Z OK
 Slate 7 games; P3 status success (run_key 2026-12-06, already success at the 13:16 PT check, so no polling needed). Pipeline text step delivered: rodo (20:39:52Z) and friend (20:39:48Z) rows present in text_alert_log, pipeline, no fallback needed. Slips exist (35 live, 9 Underdog, 19 Sleeper, 1 Betr, 12 Fliff). Friend snapshot present (5 rows). A jessi row also logged (20:42:29Z), outside this check. No fallback texts sent. Gmail not used (no send).
+
+## 2026-12-07T21:47Z OK
+Slate 4 games; P3 status success (first seen at 13:47 PT; the pipeline's rodo and friend text rows were already present at that check, so the 3-minute wait was not needed). Pipeline text step delivered: rodo (21:47:10Z) and friend (21:47:05Z) rows present in text_alert_log, pipeline, no fallback needed. Friend snapshot step not needed (friend row exists). No fallback texts sent. Gmail not used (no send).
