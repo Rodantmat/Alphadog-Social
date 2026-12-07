@@ -5995,7 +5995,13 @@
   "at": "2026-12-07T01:00:00Z",
   "caption": "Powell gave the canyon a map, the Kolb brothers gave it a face, and the Grand Canyon became a national park on 26 February 1919.\n\nPhotos: Grand Canyon National Park (CC BY 2.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/scoizFsVLp8",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18130721777319878",
+   "permalink": "https://www.instagram.com/reel/DgoOFIUTC57/",
+   "posted": "2026-12-07T01:12:21+0000",
+   "at": "2026-12-07T01:10:35Z"
+  }
  },
  {
   "id": "gs7_fb",
@@ -6003,7 +6009,40 @@
   "file": "gc_p1_gs7.mp4",
   "at": "2026-12-07T01:00:00Z",
   "caption": "Powell gave the canyon a map, the Kolb brothers gave it a face, and the Grand Canyon became a national park on 26 February 1919.\n\nPhotos: Grand Canyon National Park (CC BY 2.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/scoizFsVLp8"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/scoizFsVLp8",
+  "done": {
+   "video_id": "1839303370656877",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1141876825277976"
+   },
+   "permalink": "https://www.facebook.com/reel/1839303370656877/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 28196548
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-07T01:12:29+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1839303370656877_1842335390431945"
+   },
+   "status_errors": null,
+   "at": "2026-12-07T01:10:35Z"
+  }
  },
  {
   "id": "st1_ig",
