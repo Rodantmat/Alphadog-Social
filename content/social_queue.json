@@ -6223,14 +6223,29 @@
   "platform": "instagram_story",
   "file": "gc_p1_st7.mp4",
   "at": "2026-12-07T02:00:00Z",
-  "story_v2": "1.8 billion years old | grandcanyon1"
+  "story_v2": "1.8 billion years old | grandcanyon1",
+  "done": {
+   "media_id": "18124698808975949",
+   "story": true,
+   "at": "2026-12-07T02:12:14Z"
+  }
  },
  {
   "id": "st7_fb",
   "platform": "facebook_story",
   "file": "gc_p1_st7.mp4",
   "at": "2026-12-07T02:00:00Z",
-  "story_v2": "1.8 billion years old | grandcanyon1"
+  "story_v2": "1.8 billion years old | grandcanyon1",
+  "done": {
+   "video_id": "1160702023014665",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1831954531371011"
+   },
+   "story": true,
+   "at": "2026-12-07T02:12:14Z"
+  }
  },
  {
   "id": "gs11_ig",
