@@ -865,7 +865,12 @@
   "file": "gc_p3_gs22.mp4",
   "due": "2026-12-11T00:00:00Z",
   "service": "tiktok",
-  "text": "Below Glen Canyon Dam, the Colorado now runs year-round within a few degrees of 46 degrees Fahrenheit, once a warm, muddy river.\\n\\nPhotos: Bionik123 (CC BY-SA 4.0); Christian David (CC BY-SA 4.0). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Grand Canyon\\n\\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks"
+  "text": "Below Glen Canyon Dam, the Colorado now runs year-round within a few degrees of 46 degrees Fahrenheit, once a warm, muddy river.\\n\\nPhotos: Bionik123 (CC BY-SA 4.0); Christian David (CC BY-SA 4.0). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Grand Canyon\\n\\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
+  "scheduled": {
+   "buffer_id": "6b1606ac68318216fac2f531",
+   "at": "2026-12-07T01:06:49Z",
+   "due": "2026-12-11T00:00:00Z"
+  }
  },
  {
   "mode": "post",
