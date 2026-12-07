@@ -109,7 +109,7 @@
 ## 2026-11-25T23:00Z ALERT
 - Lead time: Stories last 11-28 02:00Z (2.1 d, under 5; 16th report). IG/FB Reels last 12-02 01:00Z (6.1 d OK), TikTok last 12-02 03:00Z (5 Part 5 items not yet in Buffer). Nothing exists for the Zion FILM (108 views) or after Part 5 (I29/I33, 11th report).
 - yt-link: 19:37Z cron skipped a 17th evening (I11); dispatched once 22:53Z (run 45717019811). Runs 03:22Z and 13:38Z OK.
-- 0 real failures (zion-p5-shorts one-off, re-run green), 0 missed posts, no duplicates, 13 pending comments none overdue, no viewer comments. Spotify ES for the film still blocked (I32, 5th report).
+- 0 real failures (zion-p5-shorts one-off, re-run green), 0 missed posts, no duplicates, 13 pending comments none overdue, no viewer comments. Spotify ES for film still blocked (I32, 5th report).
 - YouTube 29 subs (+6 in 7 d), 19,358 views (+9,700 in 7 d), long-form 74.5 h of 8,000 (+34.6 h in 7 d). RELATED_VIDEO 281 views/3,633 min. Median Short 85; 1.1 miles/6 windows 930, dog-on-wire 835; Part 3 Shorts at 44-47 s got 0 views (I35). IG median 200 (top 2,106), FB 152 flat, TikTok median 173 (top 8,396). .git 164 MB.
 - Details: content/metrics/health_2026-11-25.md. COMPASS rows I02, I06, I11, I20, I24b, I29, I32, I33 updated; I38 added.
 
@@ -189,3 +189,10 @@
 - 0 missed posts, no duplicates, no holds (no V52/V53), 8 pending comments none overdue, no new viewer comments. All other runs green.
 - YouTube 40 subs (+11 in 7 d), 35,932 views (+3,009 in 24 h; +14,215 in 7 d), long-form 93.7 h of 8,000 (1.2 %; +5.8 h in 7 d, ~0.8 h/day vs ~22 needed). Median Short 177; GC "They walked away and vanished" 1,519, "Three men walked out" 1,518, "rapid where the crew split" 1,516 (8.6x). IG 168 followers flat, median 187.5, newest Reels 133-143 (avg watch 5-10 s); FB 152 flat, 0 plays; TikTok median 187.5. Repo tree 771 MB flat.
 - Details: content/metrics/health_2026-12-06.md. COMPASS rows I11, I17, I18, I20, I25, I29 updated; growth-log entry added to EDITING_RULES.
+
+## 2026-12-07T22:50Z ALERT
+- yt-link is DOWN (11th report): run 47838381363 (14:08Z) failed in step "Link", exit 2, "status: login"; last good 11-29 23:11Z; 19:37Z cron did not run (27th skip). Not re-dispatched (ran today, cookies need the owner). OWNER must re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION (I17, I11). GC P1-P3 films get no Related link.
+- Lead UNDER 5 d: IG/FB Reels last 12-11 01:00Z (3.1 d), Stories 12-11 19:00Z (3.9 d), TikTok 12-11 03:00Z (3.2 d). All Grand Canyon P2/P3; nothing built for GC full film, Yosemite or Zion-film Shorts, posting stops after 12-11 (I29/I33, 5th report). Slot gap: no Story/Reel was queued for 12-07 19:00Z/20:00Z.
+- 0 missed posts, no duplicates, no holds (no V52/V53), 7 pending comments none overdue (earliest 12-10 20:06Z). All other workflows green (pages build cancelled = noise).
+- YouTube 43 subs (+3 in 24 h, +12 in 7 d), 39,310 views (+3,378 in 24 h; +16,305 in 7 d), long-form 96.4 h of 8,000 (1.2 %; +2.5 h in 24 h, +13.3 h in 7 d, ~1.9 h/day vs ~22 needed). RELATED_VIDEO 392 views/4,653 min (+13 views in 24 h). Public Shorts median 760; GC top 1,633 / 1,541 / 1,525, newest 1,436 at 22 h, no post >= 3x median. IG 168 followers flat, median 170 (top 943); FB 152 flat; TikTok median 196 (top 482).
+- Details: content/metrics/health_2026-12-07.md. COMPASS not rewritten (55 KB); deltas I05/I29/I33, I11/I17, I20, I23, I24b/I38, I25, I43 are in the report.
