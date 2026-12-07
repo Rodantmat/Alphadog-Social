@@ -605,3 +605,11 @@
 - TikTok backlog -> Buffer: "nothing to feed" (no new items due within 4 days).
 - Non-fatal: download-artifact "shorts" and "promo" not found (expired); job continued and concluded success.
 - Queue check: no past-due unposted items; nothing to catch up. Next due: gs6_ig/gs6_fb at 20:00Z (12:00 PT Dec 6).
+
+## 2026-12-07 20:07 UTC OK
+- Slot: 12:05 PT Reels. Run 47907341322 (social-post, success). Guard: "GUARD ok: nothing to hold" (no V52 holds).
+- Due check: no past-due unposted items; "Anything due?" returned due=no, so Post step skipped. Nothing posted this run.
+- TikTok backlog -> Buffer: "nothing to feed" (no items due within 4 days needed feeding).
+- Queue check: no past-due unposted items, no holds. Next due: gs11_ig/gs11_fb and st11 at 01:00Z/02:00Z Dec 8; st11 Stories slot at 02:00Z.
+- Non-fatal: download-artifact "shorts" and "promo" steps skipped (no posts to make).
+- Note: social_get_file could not return this file in-session (51 KB, over output limit); appended via git commit to main instead of social_put_file.
