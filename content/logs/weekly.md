@@ -40,3 +40,13 @@
 - Applied: none to queue/rules. COMPASS.md NOT rewritten (43 KB; direct gh write refused); tracker deltas and new I42 are listed in the weekly report for the next run to merge.
 - Next scripts: 6-10 film Shorts/Reels + 7 Stories, digit-first hook, payoff in 3 s, <= 30 s, no same-topic pair within a day, drop the "Zion National Park history:" caption prefix.
 - Report: content/metrics/weekly_2026-11-30.md
+
+## 2026-12-07 21:50 UTC WEEKLY (ALERT)
+- ESCALATED: queue ends 12-11 19:00Z (3.9 d, 30 items, no holds) and nothing built for GC full film, Yosemite or Zion-film Shorts (I29/I33, 4th report); yt-link DOWN since 11-30, owner must re-export Studio session (I17, 10th report); Zion film ES Spotify audio still missing (I32); YPP re-plan review 12-14 (I25).
+- YouTube: 43 subs (31 a week ago, +12), 39,310 views (+16,305, almost all Shorts). Long-form 96.3 h (5,775 min; +13.1 h vs +15.1 h) = 2.4 % of 4,000; ~1.9 h/day vs ~22 needed. RELATED_VIDEO 392 views / 4,653 min (11.9 min/view). Zion film 188 views / 1,313 min / 32 %; GC P1-P3 54/94/44 views, avg view 22-40 %.
+- YT Shorts top: "Almost 5 million visits" 1,633, "They walked away and vanished" 1,541, "rapid where the crew split" 1,525; bottom 75 horses 0, 8 ranchers 0 (44-48 s), Grafton photo Short 1. IG top: Kaibab rim 943, logger wire 561, 5 million visits 374; bottom 124-130. TikTok top: 8 ranchers 482, Howland/Dunn 391, 5 million visits 337; bottom 75 horses 8. FB 0-3 plays.
+- Worked: COMPOSITION - video-heavy builds (own D: clips + web/drone, since 12-02) median 1,430 YT views vs 36 for photo/still-heavy builds of 11-27..12-01 (all 20-31 s), ~40x on YT, TikTok 1.5x, IG none (new I44). Digits no longer decisive: GC fate hooks without numbers win. 36-50 s Shorts r 0.01 on YT (keep <= 30 s). IG median avg watch 6.9 s, 2 of 29 >= 10 s.
+- Slots: not enough data (YT 12:00 n=13 / 17:00 n=14, IG 13/16, TikTok 5/9/10, FB 13/16; need 30). TikTok 16:00 leads 19:00 by >30 % at 24 h and 72 h but n 3-6. No change applied. YT Shorts really publish 12:00/17:00 PT, schedule text says 10:00.
+- Applied: none to queue/rules. COMPASS.md NOT rewritten (55 KB, unsafe full round trip); tracker deltas incl. new I44 (composition) and I45 (composition_qa must log per-video shares) are in the weekly report.
+- Next scripts: 6-10 GC/Zion film Shorts + 7 Stories, video-heavy (<= 25 % stills, own clip first), 20-30 s, fate or number hook, payoff in 3 s, no photo-only Shorts.
+- Report: content/metrics/weekly_2026-12-07.md
