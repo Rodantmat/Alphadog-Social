@@ -187,3 +187,13 @@
 - social-post: the two visible in the last 10 runs, 47726771421 (01:06Z) and 47719366682 (2026-12-06 23:58Z), both success. The 4th-latest check is incomplete (bridge listing shows only 10 runs).
 - Run ids: yt-followup 47730117616 (dispatched, success); yt-link 47729278481 (failure); social-post 47726771421, 47719366682 (success).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
+
+## 2026-12-07 02:40 UTC ALERT
+- Posts missed: 0 queue posts. social_queue.json: 304 items; all 274 past-due items carry "done"; none with a "hold"; no V52 holds. Nothing forced, no only= overrides, queue not edited.
+- tiktok_backlog.json: every past-due item has "scheduled". Held per earlier logs, not V52: zion_p5 z5s4 and z5s5 (photos only, rule I37/I40).
+- yt-followup: not dispatched. 7 pending comment files, all with after-times in the future (earliest 2026-12-08T01:06Z); none overdue.
+- yt-link: 02:35Z backup slot. No yt-link success in the last 12 h (visible runs: 47729278481 at 01:28Z, failure, the only yt-link run in that window), none queued or in progress, so dispatched once: run 47736729045 (02:36Z) FAILED in the "Link" step, scripts/yt_studio_link.py exit 2, "status: login" (YouTube Studio session rejected; rolling copy from 2026-11-29 23:11 UTC). No linking happened. Owner action: manual YouTube Studio re-login (I17); until then every dispatch fails the same way.
+- social-post latest visible: 47733289081 (02:06Z), 47726771421 (01:06Z), 47719366682 (2026-12-06 23:58Z) all success. The 4th-latest run is outside the bridge listing, so that check is incomplete. No social-post failures visible.
+- Other failures seen in the listing: none beyond yt-link.
+- Run ids: yt-link 47736729045 (dispatched, failure), 47729278481 (failure); social-post 47733289081, 47726771421, 47719366682 (success).
+- Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
