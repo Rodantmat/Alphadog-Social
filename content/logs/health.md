@@ -196,3 +196,11 @@
 - 0 missed posts, no duplicates, no holds (no V52/V53), 7 pending comments none overdue (earliest 12-10 20:06Z). All other workflows green (pages build cancelled = noise).
 - YouTube 43 subs (+3 in 24 h, +12 in 7 d), 39,310 views (+3,378 in 24 h; +16,305 in 7 d), long-form 96.4 h of 8,000 (1.2 %; +2.5 h in 24 h, +13.3 h in 7 d, ~1.9 h/day vs ~22 needed). RELATED_VIDEO 392 views/4,653 min (+13 views in 24 h). Public Shorts median 760; GC top 1,633 / 1,541 / 1,525, newest 1,436 at 22 h, no post >= 3x median. IG 168 followers flat, median 170 (top 943); FB 152 flat; TikTok median 196 (top 482).
 - Details: content/metrics/health_2026-12-07.md. COMPASS not rewritten (55 KB); deltas I05/I29/I33, I11/I17, I20, I23, I24b/I38, I25, I43 are in the report.
+
+## 2026-12-08T23:05Z ALERT
+- yt-link is DOWN (12th report): run 48086411248 (14:51Z) failed in step "Link", "status: login", exit 2; last good 11-29; 19:37Z cron skipped (28th). Not re-dispatched. OWNER must re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION (I17, I11).
+- Lead UNDER 5 d: IG/FB Reels last 12-11 01:00Z (2.1 d), TikTok 12-11 03:00Z (2.1 d), Stories 12-11 19:00Z (2.8 d). Nothing built for GC film, Yosemite or Zion-film Shorts (I29/I33, 6th report): posting stops after 12-11.
+- 0 missed posts, no duplicates, no holds (no V52/V53), 5 pending comments none overdue. Other runs green; metrics-daily dispatched (latest was >20 h old) and succeeded.
+- YouTube 44 subs (+1), 40,380 views (+1,070), long-form 100.2 h of 8,000 (+3.8 h/day vs ~22 needed). Public Shorts median 792, no post >= 3x. IG 168 / FB 152 flat, TikTok median 202.5. Repo 771 MB.
+- Details: content/metrics/health_2026-12-08.md. COMPASS rows I11, I17, I20, I25, I29, I33 updated.
+
