@@ -6359,14 +6359,29 @@
   "platform": "instagram_story",
   "file": "gc_p2_st11.mp4",
   "at": "2026-12-08T02:00:00Z",
-  "story_v2": "September 17, 1901: the first train | grandcanyon2"
+  "story_v2": "September 17, 1901: the first train | grandcanyon2",
+  "done": {
+   "media_id": "18135665581775341",
+   "story": true,
+   "at": "2026-12-08T02:10:21Z"
+  }
  },
  {
   "id": "st11_fb",
   "platform": "facebook_story",
   "file": "gc_p2_st11.mp4",
   "at": "2026-12-08T02:00:00Z",
-  "story_v2": "September 17, 1901: the first train | grandcanyon2"
+  "story_v2": "September 17, 1901: the first train | grandcanyon2",
+  "done": {
+   "video_id": "1621123189327182",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2583955055423345"
+   },
+   "story": true,
+   "at": "2026-12-08T02:10:21Z"
+  }
  },
  {
   "id": "st12_ig",
