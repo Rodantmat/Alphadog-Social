@@ -613,3 +613,13 @@
 - Queue check: no past-due unposted items, no holds. Next due: gs11_ig/gs11_fb and st11 at 01:00Z/02:00Z Dec 8; st11 Stories slot at 02:00Z.
 - Non-fatal: download-artifact "shorts" and "promo" steps skipped (no posts to make).
 - Note: social_get_file could not return this file in-session (51 KB, over output limit); appended via git commit to main instead of social_put_file.
+
+## 2026-12-08 01:13 UTC OK
+- Slot: 17:05 PT Reels (Mon Dec 7). Run 47959626396 (social-post, success). Trigger: social_trigger_workflow, no inputs.
+- V52 guard: ran, no HELD lines. Duplicate guard: no DUPLICATE BLOCKED lines.
+- Posted gs11_ig https://www.instagram.com/reel/DgqywMNRHZF/ (IG OK on first try)
+- Posted gs11_fb https://www.facebook.com/reel/1181886110902720/ (FB publish complete)
+- TikTok backlog -> Buffer: "nothing to feed" (no items due within 4 days needed scheduling).
+- Queue check: no past-due unposted, unheld items after run. Next due: st11_ig/st11_fb 02:00Z (18:00 PT Stories), gs12_ig/gs12_fb 20:00Z.
+- Non-fatal: none in post job; all steps success.
+- Note: social_get_file returns this file over the output limit; appended via git commit to main (same method as the prior run).
