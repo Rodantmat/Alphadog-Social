@@ -6254,7 +6254,13 @@
   "at": "2026-12-08T01:00:00Z",
   "caption": "The oldest human artifacts found in the Grand Canyon area are nearly 12,000 years old, and eleven tribes are traditionally associated with the canyon today.\n\nPhotos: Don Graham from Redlands, CA, USA - God bless it! (CC BY-SA 2.0); Tomascastelazo (CC BY-SA 3.0); Pawan Singh (CC BY-SA 4.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/tVb-NHcaKPk",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18103832417426182",
+   "permalink": "https://www.instagram.com/reel/DgqywMNRHZF/",
+   "posted": "2026-12-08T01:11:18+0000",
+   "at": "2026-12-08T01:10:47Z"
+  }
  },
  {
   "id": "gs11_fb",
@@ -6262,7 +6268,40 @@
   "file": "gc_p2_gs11.mp4",
   "at": "2026-12-08T01:00:00Z",
   "caption": "The oldest human artifacts found in the Grand Canyon area are nearly 12,000 years old, and eleven tribes are traditionally associated with the canyon today.\n\nPhotos: Don Graham from Redlands, CA, USA - God bless it! (CC BY-SA 2.0); Tomascastelazo (CC BY-SA 3.0); Pawan Singh (CC BY-SA 4.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/tVb-NHcaKPk"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/tVb-NHcaKPk",
+  "done": {
+   "video_id": "1181886110902720",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1143032921829033"
+   },
+   "permalink": "https://www.facebook.com/reel/1181886110902720/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 33027786
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-08T01:11:29+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1181886110902720_1176400711842831"
+   },
+   "status_errors": null,
+   "at": "2026-12-08T01:10:47Z"
+  }
  },
  {
   "id": "gs12_ig",
