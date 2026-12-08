@@ -6388,14 +6388,29 @@
   "platform": "instagram_story",
   "file": "gc_p2_st12.mp4",
   "at": "2026-12-08T19:00:00Z",
-  "story_v2": "Hopi House, Hermit's Rest, the Watchtower | grandcanyon2"
+  "story_v2": "Hopi House, Hermit's Rest, the Watchtower | grandcanyon2",
+  "done": {
+   "media_id": "18378542008214791",
+   "story": true,
+   "at": "2026-12-08T19:14:02Z"
+  }
  },
  {
   "id": "st12_fb",
   "platform": "facebook_story",
   "file": "gc_p2_st12.mp4",
   "at": "2026-12-08T19:00:00Z",
-  "story_v2": "Hopi House, Hermit's Rest, the Watchtower | grandcanyon2"
+  "story_v2": "Hopi House, Hermit's Rest, the Watchtower | grandcanyon2",
+  "done": {
+   "video_id": "1858097495530280",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1478295424282774"
+   },
+   "story": true,
+   "at": "2026-12-08T19:14:02Z"
+  }
  },
  {
   "id": "st13_ig",
