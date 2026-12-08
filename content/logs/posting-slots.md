@@ -623,3 +623,13 @@
 - Queue check: no past-due unposted, unheld items after run. Next due: st11_ig/st11_fb 02:00Z (18:00 PT Stories), gs12_ig/gs12_fb 20:00Z.
 - Non-fatal: none in post job; all steps success.
 - Note: social_get_file returns this file over the output limit; appended via git commit to main (same method as the prior run).
+
+## 2026-12-08 02:12 UTC OK
+- Slot: 18:05 PT Stories (Mon Dec 7, due 02:00Z). Run 47968018441 (social-post, success). Trigger: social_trigger_workflow, no inputs.
+- Posted st11_ig (IG story, media_id 18135665581775341, OK first try).
+- Posted st11_fb (FB story, video_id 1621123189327182, post_id 2583955055423345, processing).
+- V52 guard: ran, no HELD lines. Duplicate guard: no DUPLICATE BLOCKED lines. No V52 holds.
+- TikTok backlog -> Buffer: "nothing to feed" (no items due within 4 days needed scheduling).
+- Queue check: no past-due unposted items after run. Next due: gs12_ig/gs12_fb 20:00Z.
+- Non-fatal: download-artifact steps logged "Artifact not found for name: shorts/promo" but steps concluded success; post step success.
+- Log written by git append to origin/main (social_put_file not used: file exceeds tool size limit).
