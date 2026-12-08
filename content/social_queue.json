@@ -6310,7 +6310,13 @@
   "at": "2026-12-08T20:00:00Z",
   "caption": "In 1882 the government set aside a Havasupai reservation of roughly 518 acres, for a people whose homeland spanned much of the canyon and plateau.\n\nPhotos: Gonzo fan2007 (CC BY-SA 3.0); Outdoor Craziness (CC BY-SA 3.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/tVb-NHcaKPk",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18019878482752110",
+   "permalink": "https://www.instagram.com/reel/Dgs1gjTo8oS/",
+   "posted": "2026-12-08T20:13:52+0000",
+   "at": "2026-12-08T20:13:16Z"
+  }
  },
  {
   "id": "gs12_fb",
@@ -6318,7 +6324,40 @@
   "file": "gc_p2_gs12.mp4",
   "at": "2026-12-08T20:00:00Z",
   "caption": "In 1882 the government set aside a Havasupai reservation of roughly 518 acres, for a people whose homeland spanned much of the canyon and plateau.\n\nPhotos: Gonzo fan2007 (CC BY-SA 3.0); Outdoor Craziness (CC BY-SA 3.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/tVb-NHcaKPk"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/tVb-NHcaKPk",
+  "done": {
+   "video_id": "3689282287914553",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1143959208403071"
+   },
+   "permalink": "https://www.facebook.com/reel/3689282287914553/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 50135068
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-08T20:14:03+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "3689282287914553_1512936244017331"
+   },
+   "status_errors": null,
+   "at": "2026-12-08T20:13:16Z"
+  }
  },
  {
   "id": "gs13_ig",
