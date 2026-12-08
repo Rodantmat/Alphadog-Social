@@ -194,3 +194,16 @@
   3. CHIRICAHUA (full film, public since 2026-10-26): no video release assets on the footage branch; EN status unconfirmed; ES audio only. Owner decision needed.
 - COMPASS: I30 updated (12-07).
 - Commit attribution: Co-Authored-By Claude Sonnet 5.5 (per the scheduled prompt).
+
+## 2026-12-08
+- Checked: full films public on YouTube vs Spotify. Yellowstone film nEf7KCM5Ors: on EN and ES since 11-17 (done). Zion film ugASzW14E9s: on EN since 11-21 (run 46177598945 on 11-28 confirmed Published); ES still missing. Chiricahua LfoM0KAi8Yo (public since 2026-10-26): no release folder on footage (no chiricahua-release, no zion-release folder either), so no assets to post. Grand Canyon: grandcanyon-release has p1-p3 only (Parts), not a full film.
+- Footage branch (GitHub contents API, ref footage, 2026-12-08): yellowstone-release/zionfilm still has NO film_es.m4a (files present: chapters.txt, desc_long.txt, film_cuts.json, meta_0_long.json, thumb.jpg, zion_film.en/es/pt.srt, zion_film_final.mp4.part00-part13, zion_film_final.mp4.sha256). Yellowstone's film folder does have film_es.m4a, so the Spanish audio was never built for Zion.
+- Spotify duplicate check: not run, because nothing is postable. Spotify session status not re-tested today; last check (12-05, spotify-stats 47555747237) found both show pages behind the Creators login, so the session is logged out.
+- Posted: nothing. EN: Zion film already Published. ES: blocked, no film_es.m4a. spotify-upload not dispatched.
+- Run ids: none dispatched (read-only contents API checks only).
+- Blockers:
+  1. ZION ES (OVERDUE, 19 days past the 11-19 YouTube due date; film public since 11-21): needed film_es.m4a in yellowstone-release/zionfilm; then content/zion/film_title_es.txt and film_desc_es.txt; then spotify-upload lang=es (base=yellowstone-release, film=zionfilm, mode=publish); then confirm Published on the ES show.
+  2. SPOTIFY SESSION LOGGED OUT (last seen 12-05): SPOTIFY_CREATORS_SESSION is not valid. Any upload will fail until the owner refreshes the session secret in GitHub. Not fixed here.
+  3. CHIRICAHUA (full film, public since 2026-10-26): no video release assets on the footage branch; EN status unconfirmed; ES audio only (audio-tracks/LfoM0KAi8Yo_es.m4a). Owner decision needed.
+- COMPASS: I30 and I32 updated (12-08).
+- Commit attribution: Co-Authored-By Claude Sonnet 5.5 (per the scheduled prompt).
