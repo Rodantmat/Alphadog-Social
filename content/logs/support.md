@@ -77,3 +77,6 @@ No new messages (list run 48028619306): answered 0, escalated 0, spam 0. Run suc
 
 ## 2026-12-08 10:27 UTC OK
 No new messages (list run 48038928379): answered 0, escalated 0, spam 0. Run succeeded (~2.5 min).
+
+## 2026-12-08 11:27 UTC OK
+1 new message (list run 48049023577): answered 0, escalated 0, spam 1 (message id 23, unsolicited domain-index marketing; done run 48049463876 ok).
