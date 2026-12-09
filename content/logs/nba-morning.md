@@ -269,3 +269,12 @@
 - Strategies: no state/cap changes vs live_state_history (diff empty). RED cap 0: A_core_3power (3 slips, +3u), A_regular_5power (2 slips, -2u), A_wrebounds_4flex (3 slips, 0u), A_wsteals_5flex (9 slips, +2.2u), all RED_CLEAN 6, B_demon_3flex/5flex (REQUAL HOLD 11-09). C_wstocks_4flex paper cap 2 (3 slips, -3u). _ROTATION normal cap 0 (steals ok 0.56, turnovers ok 0.563).
 - Edge monitors: PP z 2.31 (47 slates, RUNNING information only; look-30 z 2.83 UNDECIDED), UD z 1.67 (46 slates, RUNNING; look-30 z 1.95 UNDECIDED), no ALARM.
 - Boards 12-08 (2 games): PrizePicks 1,811, Underdog 1,283, Sleeper 1,242, Fliff 706. Betr 0 (P3 window only), sportsbooks 0 so far. No app empty except Betr (expected).
+
+## 2026-12-09 14:10 UTC ACTION
+- Market term: review revert (carried). audit_market_coverage dispatched OK (run 48317333916) but still in_progress after ~15 min of waiting; log 404 until the run ends, so VERDICT pending. Last verdict 12-07 (run 47835376626) NOT READY, 46 dates: coverage 21.2%, depth 2.56. 12-08 window rungs 629, avg 2.23 books (non-zero).
+- Pipelines: P2A 12-09 success (03:44-03:57 PT); P2A/P2B/P3 12-08 all success (P3 claimed 13:16 PT, finished 13:40 PT). No failed/missing pipeline. Scheduler tick 17s old. P3 12-08 soft-failed grep NOT done (P3 run outside visible run window). Outside the pipeline: one NBA Research Run failed 12-09 03:38 PT and a pages-build failure 03:50 PT (later runs success).
+- PP 12-08 (PLAY, k<100): 1 slip (graded), 1u staked, 2.8u returned, net +1.8u, ROI +180% (20 graded_shadow slips not PLAY). Season: 206 slips, 206u, 212.75u, +6.75u, ROI +3.3%.
+- UD 12-08 (stake>0, profit col): T 1 slip +2.17u; P4 shadow 2 slips +1.17u; H live 1 slip -1u; no P5 slips. Season P5 (profit col): 139 slips, 132u, +25.47u, ROI +19.3%; T 81 +19.78u; H 80 +19.96u; C 51 +3.37u; P4 143 +3.57u.
+- Strategies: no state/cap changes vs live_state_history (diff empty); RED cap 0 set (A_core_3power, A_regular_5power, A_wrebounds_4flex, A_wsteals_5flex, B_demon_3flex/5flex) unchanged.
+- Edge monitors: PP z 2.20 (48 slates, RUNNING information only; look-30 z 2.83 UNDECIDED), UD z 1.67 (46 slates, RUNNING; look-30 z 1.95 UNDECIDED), no ALARM.
+- Boards 12-09: no slate today (slate_games has 0 games 12-09; 13 games 12-10) - 0 rows expected, not a flag.
