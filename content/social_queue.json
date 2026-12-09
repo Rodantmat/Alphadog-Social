@@ -6422,7 +6422,13 @@
   "at": "2026-12-09T20:00:00Z",
   "caption": "Emery and Ellsworth Kolb filmed the Colorado River through the canyon, then were stopped from showing the film at their rim studio.\n\nPhotos: George Wharton James, 1858—1923 (public domain); OshPoshHosh (CC BY-SA 4.0); Dietmar Rabich (CC BY-SA 4.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/tVb-NHcaKPk",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18006502844798406",
+   "permalink": "https://www.instagram.com/reel/DgvaAznhmeP/",
+   "posted": "2026-12-09T20:11:19+0000",
+   "at": "2026-12-09T20:10:47Z"
+  }
  },
  {
   "id": "gs14_fb",
@@ -6430,7 +6436,40 @@
   "file": "gc_p2_gs14.mp4",
   "at": "2026-12-09T20:00:00Z",
   "caption": "Emery and Ellsworth Kolb filmed the Colorado River through the canyon, then were stopped from showing the film at their rim studio.\n\nPhotos: George Wharton James, 1858—1923 (public domain); OshPoshHosh (CC BY-SA 4.0); Dietmar Rabich (CC BY-SA 4.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/tVb-NHcaKPk"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/tVb-NHcaKPk",
+  "done": {
+   "video_id": "1988770555434699",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1145102054955453"
+   },
+   "permalink": "https://www.facebook.com/reel/1988770555434699/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 53243204
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-09T20:11:30+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1988770555434699_4431036007041449"
+   },
+   "status_errors": null,
+   "at": "2026-12-09T20:10:47Z"
+  }
  },
  {
   "id": "st11_ig",
