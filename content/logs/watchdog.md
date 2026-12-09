@@ -68,7 +68,7 @@
 ## 2026-12-03 20:40 UTC ALERT
 - Posts missed: 0. social_queue.json: 304 items; every past-due item carries "done"; none past due without done and without hold. Nothing forced, no only= overrides.
 - V52 HOLDS: none. Held, not posted (not V52): TikTok zion_p5 z5s4 and z5s5 (photos only, no own clips).
-- tiktok_backlog.json: every past-due non-held item has "scheduled".
+- tiktok_backlog.json: every past-due item has "scheduled".
 - yt-followup: dispatched once, run 47197812287 (20:36Z) success. Posted LsSYju3eoRE (128 chars). Still pending: 58d1HXTL4rE and LdC139z0nPY (both videos private, "stays pending"). Other 14 not yet due.
 - yt-link: latest 47194353255 (20:17Z) FAILED in the "Link" step, "status: login", exit 2 (YouTube Studio session rejected). No dispatch: not the 18:35 PT backup slot (02:35Z). Owner: manual YouTube Studio re-login (I17).
 - social-post: 47192304167 (20:06Z) success, 47181257734 (19:06Z) success, 47176217285 (18:39Z) success. The 4th-latest run is outside the bridge listing, so that check is incomplete.
@@ -217,3 +217,12 @@
 - Other failures in the listing: none besides yt-link.
 - Run ids: social-post 48141903160, 48137994573 (success); yt-link 48086411248 (failure), 48003092706 (failure).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
+
+## 2026-12-09 02:37 UTC ALERT
+- Posts missed: 0. social_queue.json: 304 items; every past-due item carries "done"; none with a "hold" (no V52 holds); no past-due item without done. Nothing posted, no only= overrides, no forced posts, queue not edited.
+- tiktok_backlog.json: every past-due item has "scheduled". Held, not V52: zion_p5 z5s4 and z5s5 (photos only, rule I37/I40).
+- yt-followup: not dispatched. 4 pending comment files, all with after-times in the future (earliest 2026-12-09 20:06Z, 46PosTaa_4E); none more than 30 min overdue.
+- yt-link: 02:35Z backup slot, no yt-link success in the last 12 h and none queued or in progress, so dispatched once: run 48214423636 (02:36Z) FAILED in the "Link" step, scripts/yt_studio_link.py exit 2, "status: login" (YouTube Studio session rejected). Every yt-link run since 2026-12-05 has failed with the same error (latest visible 48086411248, 2026-12-08 14:51Z). No linking happened. Owner action: manual YouTube Studio re-login (I17); until then every dispatch fails the same way.
+- social-post latest 4: 48210239212 (02:05Z), 48201885479 (01:06Z), 48149782176 (20:05Z), 48141903160 (19:25Z) all success. No failures.
+- Other failures seen, not investigated: none in this window.
+- Run ids: yt-link 48214423636 (dispatched, failure), 48086411248 (failure); social-post 48210239212, 48201885479, 48149782176, 48141903160 (success).
