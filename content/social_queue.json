@@ -6495,14 +6495,29 @@
   "platform": "instagram_story",
   "file": "gc_p2_st13.mp4",
   "at": "2026-12-09T02:00:00Z",
-  "story_v2": "A dollar a rider for the trail | grandcanyon2"
+  "story_v2": "A dollar a rider for the trail | grandcanyon2",
+  "done": {
+   "media_id": "18118013774148549",
+   "story": true,
+   "at": "2026-12-09T02:09:49Z"
+  }
  },
  {
   "id": "st13_fb",
   "platform": "facebook_story",
   "file": "gc_p2_st13.mp4",
   "at": "2026-12-09T02:00:00Z",
-  "story_v2": "A dollar a rider for the trail | grandcanyon2"
+  "story_v2": "A dollar a rider for the trail | grandcanyon2",
+  "done": {
+   "video_id": "27934639462901099",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2236049867328166"
+   },
+   "story": true,
+   "at": "2026-12-09T02:09:49Z"
+  }
  },
  {
   "id": "st14_ig",
