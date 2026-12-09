@@ -6366,7 +6366,13 @@
   "at": "2026-12-09T01:00:00Z",
   "caption": "The Santa Fe Railway partnered with the Fred Harvey Company, and El Tovar opened on the rim in 1905.\n\nPhotos: Patrick Montenegro (CC BY-SA 4.0); Tony Hisgett from Birmingham, UK (CC BY 2.0); Tony Hisgett from Birmingham, UK (CC BY 2.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/tVb-NHcaKPk",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18002157264047117",
+   "permalink": "https://www.instagram.com/reel/DgtXqK_o-sG/",
+   "posted": "2026-12-09T01:12:18+0000",
+   "at": "2026-12-09T01:11:43Z"
+  }
  },
  {
   "id": "gs13_fb",
@@ -6374,7 +6380,40 @@
   "file": "gc_p2_gs13.mp4",
   "at": "2026-12-09T01:00:00Z",
   "caption": "The Santa Fe Railway partnered with the Fred Harvey Company, and El Tovar opened on the rim in 1905.\n\nPhotos: Patrick Montenegro (CC BY-SA 4.0); Tony Hisgett from Birmingham, UK (CC BY 2.0); Tony Hisgett from Birmingham, UK (CC BY 2.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/tVb-NHcaKPk"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/tVb-NHcaKPk",
+  "done": {
+   "video_id": "1855272588932569",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1144159718383020"
+   },
+   "permalink": "https://www.facebook.com/reel/1855272588932569/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 37954321
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-09T01:12:29+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1855272588932569_1931295618039503"
+   },
+   "status_errors": null,
+   "at": "2026-12-09T01:11:43Z"
+  }
  },
  {
   "id": "gs14_ig",
