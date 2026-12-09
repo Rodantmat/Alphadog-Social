@@ -204,3 +204,10 @@
 - YouTube 44 subs (+1), 40,380 views (+1,070), long-form 100.2 h of 8,000 (+3.8 h/day vs ~22 needed). Public Shorts median 792, no post >= 3x. IG 168 / FB 152 flat, TikTok median 202.5. Repo 771 MB.
 - Details: content/metrics/health_2026-12-08.md. COMPASS rows I11, I17, I20, I25, I29, I33 updated.
 
+## 2026-12-09T23:05Z ALERT
+- yt-link is DOWN (13th report): run 48359962836 (17:18Z) failed in step "Link" (Studio session login, exit 2); last good 11-29; 19:37Z cron did not run (29th skip). Not re-dispatched. OWNER must re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION (I17, I11).
+- Lead nearly gone: IG/FB Reels last 12-11 01:00Z (~1.1 d, 3 pending each), Stories 12-11 19:00Z (~1.9 d, 4 each), TikTok 12-11 03:00Z (~1.1 d). Nothing built for GC film, Yosemite or Zion-film Shorts (I29/I33, 7th report): posting stops after 12-11.
+- 0 missed posts, no duplicates, no holds (no V52/V53). Other runs green (social-post x3, yt-followup x2, comment-sweep). metrics-daily dispatched (latest was ~22.7 h old), run 48425132349 in progress at write time.
+- YouTube 44 subs (flat), 40,380 views (snapshot 00:09Z), long-form ~100 h of 8,000. RELATED_VIDEO 406 views/4,881 min. Public Shorts median 233, top GC 1,654 / 1,550 / 1,529, no post >= 3x. IG 168 / FB 152 flat, TikTok newest 219 / 139. COMPASS not rewritten (57 KB).
+- Details: content/metrics/health_2026-12-09.md. Tracker deltas I11/I17/I25, I05/I29/I33, I20 in the report.
+
