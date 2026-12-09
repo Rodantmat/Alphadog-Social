@@ -653,3 +653,12 @@
 - Non-fatal: download-artifact "shorts" and "promo" not found (same as prior runs); the workflow steps still concluded success.
 - Log written by git append to origin/main (social_put_file not used: file is about 54K characters).
 - Run ids: 48201885479
+
+## 2026-12-09 19:15 UTC OK
+- Slot: 11:05 PT Stories (run dispatched by scheduled task). Run 48381760091 (social-post, success; all steps green).
+- Posted st14_ig https://www.instagram.com/ (IG story media 18144349198548140)
+- Posted st14_fb (FB story video 1561806922474104, status Processing)
+- Past-due and unposted: none. Next pending: gs14_ig/gs14_fb due 2026-12-09 20:00Z (12:00 PT), not yet due.
+- TikTok backlog -> Buffer step succeeded; no new TikTok lines in run log.
+- V52 HELD: none. V47 DUPLICATE BLOCKED: none.
+- No retries needed. Log written by git commit to main (social_put_file not used; file too large to round-trip).
