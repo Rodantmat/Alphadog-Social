@@ -214,7 +214,6 @@
 - yt-followup: not dispatched. 6 pending comment files in content/pending; earliest after-time 2026-12-08 20:06Z (Axme_jcjEDY); none overdue.
 - yt-link: not the 02:35Z backup slot, so no dispatch. Latest visible run 48086411248 (2026-12-08 14:51Z) FAILED in the "Link" step; the log tail shows only the artifact upload, so the cause is taken from earlier runs: YouTube Studio session rejected ("status: login"). Owner action: manual YouTube Studio re-login (I17).
 - social-post: 48141903160 (19:25Z) success, 48137994573 (19:05Z) success. The bridge listing (30 runs) shows only these two social-post runs, so the latest-4 check is incomplete. No social-post failure visible.
-- Other failures in the listing: none besides yt-link.
 - Run ids: social-post 48141903160, 48137994573 (success); yt-link 48086411248 (failure), 48003092706 (failure).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
 
@@ -226,3 +225,12 @@
 - social-post latest 4: 48210239212 (02:05Z), 48201885479 (01:06Z), 48149782176 (20:05Z), 48141903160 (19:25Z) all success. No failures.
 - Other failures seen, not investigated: none in this window.
 - Run ids: yt-link 48214423636 (dispatched, failure), 48086411248 (failure); social-post 48210239212, 48201885479, 48149782176, 48141903160 (success).
+
+## 2026-12-09 19:36 UTC ALERT
+- Posts missed: 0. social_queue.json: 304 items; all 288 past-due items carry "done" (no dry_run); none has a "hold"; no V52 holds. Nothing posted by this run, no only= overrides, no forced posts, queue not edited.
+- tiktok_backlog.json: every item carries "scheduled" (none past due unscheduled). Held per earlier logs, not V52: zion_p5 z5s4 and z5s5 (photos only, rule I37/I40).
+- yt-followup: not dispatched. 4 pending comment files; earliest after-time 2026-12-09 20:06Z (46PosTaa_4E), none overdue.
+- yt-link: 19:36Z is not the 02:35Z backup slot, so no dispatch. Latest run 48359962836 (2026-12-09 17:18Z) FAILED in the "Link" step: scripts/yt_studio_link.py exit 2, log "status: login" (YouTube Studio session rejected). Earlier 48227436496 (04:18Z) failed the same way. Owner action: manual YouTube Studio re-login (I17); until then every yt-link run fails.
+- social-post: 3 runs visible in the last 60-run listing, all success: 48381760091 (19:05Z), 48371758587 (18:16Z), 48227122347 (04:15Z). The 4th-latest run is outside the listing, so that check is incomplete. No social-post failure visible.
+- Run ids: social-post 48381760091, 48371758587, 48227122347 (success); yt-link 48359962836 (failure), 48227436496 (failure).
+- Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
