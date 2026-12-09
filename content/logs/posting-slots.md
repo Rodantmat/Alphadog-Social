@@ -643,3 +643,13 @@
 - Queue check: no past-due unposted items after run. Next due: gs12_ig/gs12_fb 20:00Z (12:05 PT Reels), st13 02:00Z.
 - Non-fatal: download-artifact "shorts" and "promo" not found; steps concluded success; post step success.
 - Log written by git append to origin/main (social_put_file not used: file exceeds tool size limit).
+
+## 2026-12-09 01:20 UTC OK
+- OK: social-post run 48201885479 finished success. Nothing failed, nothing missing, no ALERT.
+- Posted on time (due 01:00Z): gs13 Grand Canyon P2 Reel. IG https://www.instagram.com/reel/DgtXqK_o-sG/ and FB https://www.facebook.com/reel/1855272588932569/ (Stories were not due this slot).
+- Due-check after run: no past-due unposted item, so no only= retries. Next pending: st13 02:00Z, st14 19:00Z, gs14 20:00Z, then GC P3 items to 12-11.
+- TikTok backlog: nothing new scheduled this run (items due within 4 days already have Buffer ids).
+- V52 holds: none. Guard ran with no HELD lines and no hold fields in the queue. Duplicate guard: no DUPLICATE BLOCKED lines.
+- Non-fatal: download-artifact "shorts" and "promo" not found (same as prior runs); the workflow steps still concluded success.
+- Log written by git append to origin/main (social_put_file not used: file is about 54K characters).
+- Run ids: 48201885479
