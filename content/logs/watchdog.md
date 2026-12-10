@@ -243,3 +243,16 @@
 - social-post latest 4: 48445521123 (01:06Z), 48393671010 (20:06Z), 48381760091 (19:05Z), 48371758587 (18:16Z) all success. No failures.
 - Run ids: yt-followup 48449769719 (dispatched, success); social-post 48445521123, 48393671010, 48381760091, 48371758587 (success); yt-link 48359962836 (failure, from log).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
+
+## 2026-12-10 21:10 UTC ALERT
+- Posts missed: 2 (Instagram and Facebook, gs22, due 2026-12-10 20:00Z, Grand Canyon part 3). Neither is held.
+- gs22_ig POSTED now: run 48641854642 (dispatch 20:36Z, success, log "OK gs22_ig"), permalink https://www.instagram.com/reel/DgyCZGYPp7Y/
+- gs22_fb NOT POSTED: run 48643198780 (20:43Z) and retry 48644837526 (20:52Z) both FAILED at the step "ffmpeg (needed by the V46 silent-audio guard)"; Post was skipped. Retry error: "E: Unable to locate package ffmpeg" (exit 100). The first attempt's error was "E: Failed to fetch .../libsndfile1 ... 404 Not Found" (apt mirror). The step is broken on the runner (apt), not the post itself. Owner or ops action needed; the retry allowance is used up. gs22_fb must be posted once the runner's ffmpeg install works (social-post with only=gs22_fb).
+- V52 HELD: none. No queue hold mentions V52.
+- Other queue items: gs23, st23 and st24 are not yet due.
+- Latest 4 social-post runs: 48644837526 (20:52Z) FAILURE and 48643198780 (20:43Z) FAILURE, both at the apt ffmpeg step; 48641854642 (20:36Z) success; 48638686470 (20:20Z) FAILURE at the same apt ffmpeg step, error "E: Failed to fetch ... libsndfile1 ... 404 Not Found". Earlier failures 48624048793 (19:05Z), 48635883570 (20:05Z) and 48637186093 (20:12Z) had the same step.
+- yt-followup: dispatched once, run 48646269588 (20:59Z) success; log "comment posted T8kNy8MihKU". Posted now: T8kNy8MihKU (after 2026-12-10 20:06Z, 50+ min overdue). The other pending comment 01CzvRv6sns (after 2026-12-11 01:06Z) is not yet due.
+- yt-link: latest 48621384632 (2026-12-10 18:52Z) FAILED in the "Link" step, exit 2, "status: login" (YouTube Studio session rejected). No backup dispatch: this run is 12:36 PT, not the 02:35Z slot. Owner action: manual YouTube Studio re-login (I17).
+- Held, not posted (not V52): zion_p5 z5s4 and z5s5 (photos only, rule I37/I40); grand-canyon gs11-gs14 and gs21-gs23 under hold V53 (stills share over 25%).
+- Run ids: social-post 48641854642 (success, posted gs22_ig); 48643198780, 48644837526, 48638686470 (failure, apt ffmpeg step); yt-followup 48646269588 (success); yt-link 48621384632 (failure).
+- Log note: this entry was written with social_put_file (full file re-sent). The 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07.
