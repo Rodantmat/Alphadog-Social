@@ -6594,7 +6594,13 @@
   "at": "2026-12-10T01:00:00Z",
   "caption": "On 30 June 1956 a TWA Super Constellation and a United DC-7 collided over the Grand Canyon at about 21,000 feet. All 128 people aboard both planes died.\n\nPhotos: NASA Johnson Space Center (public domain); NASA (public domain); NASA Johnson Space Center (public domain). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/rM0Lx2rsEOA",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "17902863660681425",
+   "permalink": "https://www.instagram.com/reel/Dgv8iFjPiEC/",
+   "posted": "2026-12-10T01:12:57+0000",
+   "at": "2026-12-10T01:11:07Z"
+  }
  },
  {
   "id": "gs21_fb",
@@ -6602,7 +6608,40 @@
   "file": "gc_p3_gs21.mp4",
   "at": "2026-12-10T01:00:00Z",
   "caption": "On 30 June 1956 a TWA Super Constellation and a United DC-7 collided over the Grand Canyon at about 21,000 feet. All 128 people aboard both planes died.\n\nPhotos: NASA Johnson Space Center (public domain); NASA (public domain); NASA Johnson Space Center (public domain). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/rM0Lx2rsEOA"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/rM0Lx2rsEOA",
+  "done": {
+   "video_id": "1718289863244612",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1145309978267994"
+   },
+   "permalink": "https://www.facebook.com/reel/1718289863244612/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 46590769
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-10T01:13:06+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1718289863244612_2120097081961810"
+   },
+   "status_errors": null,
+   "at": "2026-12-10T01:11:07Z"
+  }
  },
  {
   "id": "gs22_ig",
