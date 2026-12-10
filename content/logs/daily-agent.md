@@ -18,3 +18,13 @@ LAST_OK_DATE=2026-12-09
 - 06:30-06:42Z: all 6 GC ES/PT audio tracks uploaded via PC runner (run_gc_audio1.bat), all "published"/Processing; recorded in audio_tracks.json (commit 442a4bb).
 - Spotify: Zion film ES episode published on the Spanish show (0Ylyy2y3qBkG0AUpAgGT7Q), "Parque Nacional Zion: la historia completa (documental completo)", 33:54. Upload route: PC runner served the m4a on localhost:8765 (run_serve1.bat), owner's Chrome fetched it into the Spotify wizard. Spanish description is short (no chapter list yet).
 - Open: Zion film EN on Spotify not checked; verify GC tracks finish processing in Studio; Chiricahua EN on Spotify; daily agent 21:23 run no log (fix prompt GC mapping scoizFsVLp8=p1, tVb-NHcaKPk=p2, rM0Lx2rsEOA=p3); footage zionfilm desc_long.txt part names; QA rule; make runner auto-start at logon.
+
+### 2026-12-10 afternoon/evening: YouTube "Falha no processamento" retries
+- Studio flagged some dub tracks "Falha no processamento": tVb pt, rM0 pt, ugAS es+pt (50 MB originals). The upload script treats any existing row (even failed) as "already", so failed rows must be deleted in Studio first, then re-uploaded.
+- Fixes: tVb pt re-upload -> Publicado (18:07Z). Zion film ES re-encoded 80k (~21 MB) -> Publicado (19:16Z). Zion film PT failed 3x (original, 80k, 80k); re-encoded 96k -1.5 dB (25 MB) uploaded 20:37Z, was "Processando" at 21:15Z. Grand Canyon p3 PT failed 2x; re-encoded 128k -1 dB (9 MB) -> Publicado (20:39Z).
+- Cause unknown (files decode clean, same-length ES passes): looks intermittent/server-side. Lesson: delete failed row first; large (>~25 MB) ES/PT files are more likely to fail, re-encode lower bitrate.
+- audio_tracks.json corrected with true times (commit 9790c68).
+- Metrics 12-10: subs 45, 28d views 38.1K, 28d watch hours 212.6, qualified long-form hours 88; Spotify EN 83 all-time plays, 0 followers.
+- Pending: confirm ugASzW14E9s pt final state (check-in 21:33Z).
+
+LAST_OK_DATE=2026-12-09
