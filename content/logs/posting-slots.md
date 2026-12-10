@@ -682,3 +682,13 @@
 - Not posted: nothing overdue. Next due: st21 stories 02:00Z (18:05 PT slot), then gs22 20:00Z.
 - Non-fatal: download-artifact "shorts" and "promo" not found (upstream artifacts missing); footage-branch fallback ran and the post step succeeded.
 - Run ids: 48445521123
+
+## 2026-12-10 19:28 UTC ALERT
+- ALERT: first run 48624048793 (dispatched 19:05Z, due slot st22 19:00Z) concluded failure. Failing step "ffmpeg (needed by the V46 silent-audio guard)" exit 100: `E: Failed to fetch mirror+file:/etc/apt/apt-mirrors.txt/pool/main/libs/libsndfile/libsndfile1_1.2.2-4ubuntu0.26.04.1_amd64v3.deb 404 Not Found`. Post step skipped, so st22_ig and st22_fb were NOT posted in that run.
+- Retry 1 (only=st22_ig), run 48625247549: success, ffmpeg installed. OK st22_ig media_id 18140074432678496 (Instagram story, no permalink).
+- Retry 2 (only=st22_fb), run 48626477453: success. OK st22_fb video_id 1492770208943380, post_id 29731080203170870 (Facebook story).
+- Overdue and unposted after the retries: none. Next due: gs22 ig/fb 20:00Z.
+- V52 holds: none (no hold entries in the queue); V52 guard step succeeded on every run. Per-item HELD lines were not visible in the fetched log tails.
+- TikTok backlog -> Buffer step succeeded on every run; no scheduled-item detail visible in the log tails.
+- Open risk: the apt ffmpeg install has no retry, so a mirror 404 can skip the Post step again. Workflow fix needed (apt-get update, or retry), not changed by this run.
+- Run ids: 48624048793 (failed), 48625247549 (ok), 48626477453 (ok).
