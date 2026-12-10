@@ -6711,7 +6711,12 @@
   "platform": "instagram_story",
   "file": "gc_p3_st22.mp4",
   "at": "2026-12-10T19:00:00Z",
-  "story_v2": "How a crash created the FAA | grandcanyon3"
+  "story_v2": "How a crash created the FAA | grandcanyon3",
+  "done": {
+   "media_id": "18140074432678496",
+   "story": true,
+   "at": "2026-12-10T19:17:13Z"
+  }
  },
  {
   "id": "st22_fb",
