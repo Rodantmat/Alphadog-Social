@@ -59,7 +59,7 @@ def chap(i):
     return out
 def mmss(t): t = int(t); h, r = divmod(t, 3600); m, s = divmod(r, 60); return f"{h}:{m:02d}:{s:02d}" if h else f"{m}:{s:02d}"
 lines = []
-for i, name in enumerate(["Part 1: What's Really Under Zion?", "Part 2: When the Cavalry Guarded the Geysers", "Part 3: 13 Days in Zion: The Nez Perce, 1877"]):
+for i, name in enumerate(["Part 1: Zion's Deadliest Day", "Part 2: The Day the Mountain Fell", "Part 3: The Impossible Tunnel"]):
     for k, (t, title) in enumerate(chap(i)):
         lines.append(f"{mmss(t)} {name.split(':')[0]} · {title}" if k else f"{mmss(t)} {name}")
 open("out/chapters.txt", "w", encoding="utf-8").write("\n".join(lines) + "\n")
