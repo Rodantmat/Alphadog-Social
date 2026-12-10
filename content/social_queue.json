@@ -6682,14 +6682,29 @@
   "platform": "instagram_story",
   "file": "gc_p3_st21.mp4",
   "at": "2026-12-10T02:00:00Z",
-  "story_v2": "70 aboard one plane, 58 on the other | grandcanyon3"
+  "story_v2": "70 aboard one plane, 58 on the other | grandcanyon3",
+  "done": {
+   "media_id": "17880450351581912",
+   "story": true,
+   "at": "2026-12-10T02:10:36Z"
+  }
  },
  {
   "id": "st21_fb",
   "platform": "facebook_story",
   "file": "gc_p3_st21.mp4",
   "at": "2026-12-10T02:00:00Z",
-  "story_v2": "70 aboard one plane, 58 on the other | grandcanyon3"
+  "story_v2": "70 aboard one plane, 58 on the other | grandcanyon3",
+  "done": {
+   "video_id": "29321921540810184",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1140009865566897"
+   },
+   "story": true,
+   "at": "2026-12-10T02:10:36Z"
+  }
  },
  {
   "id": "st22_ig",
