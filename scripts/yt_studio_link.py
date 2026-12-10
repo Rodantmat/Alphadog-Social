@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Set the Related video (Short -> full documentary) in YouTube Studio from the cloud (no public API exists for it).
 env: VIDEO_IDS  comma list of Short ids, or 'auto' = every public Short in content/metrics/latest.json
-     DRY=1 only reports what it would do.  Film = parsed from the Short's own description line '▶ Full documentary (… , <Title>): url'.
+     DRY=1 only reports what it would do.  Film = resolved from the Short's description: youtu.be/<filmid> (FILM_MAP) or 'documentary (…, <Title>)'.
 Uses the encrypted rolling Studio session (yt_studio_session). Stops on any login/challenge. Never touches anything but the Related video field."""
 import sys, os, re, json
 from playwright.sync_api import sync_playwright
@@ -15,11 +15,15 @@ if ids == "auto":
     ids = [v["id"] for v in m["youtube"]["videos"] if v["privacy"] == "public" and "#Shorts" in v["title"]]
 else: ids = [i.strip() for i in ids.split(",") if i.strip()]
 REL = re.compile(r"^(Related video|Vídeo relacionado)", re.I)
+FILM_MAP = {"ugASzW14E9s": "The Complete Story", "30zzYRt_Mgk": "The Impossible Tunnel", "1KUANk1uGtU": "The Day the Mountain Fell",
+            "Hlr80lyDlwA": "Zion's Deadliest Day", "tVb-NHcaKPk": "Already Home", "rM0Lx2rsEOA": "Two Airliners, a Dam",
+            "scoizFsVLp8": "Ten Men, Four Boats", "nEf7KCM5Ors": "All Three Parts", "jbZbPS173wc": "13 Days in Yellowstone"}
 def film_title(desc):
-    m = re.search(r"Full documentary \(([^)]*)\)", desc)
+    u = re.search(r"youtu\.be/([\w-]{11})", desc)
+    if u and u.group(1) in FILM_MAP: return FILM_MAP[u.group(1)]
+    m = re.search(r"documentary \(([^)]*)\)", desc, re.I)
     if not m: return None
-    t = m.group(1)
-    t = re.sub(r"^(Zion,\s*)?Part \d+[:,]\s*", "", t)   # 'Part 2, When the…' | 'Zion, Part 1: Zion's Deadliest Day'
+    t = re.sub(r"^(Zion,\s*)?Part \d+[:,]\s*", "", m.group(1))
     return t.strip()
 def related_row(pg):
     return pg.locator("ytcp-video-metadata-editor-sidepanel, ytcp-video-metadata-editor").get_by_text(REL).first
@@ -34,7 +38,7 @@ with sync_playwright() as p:
             if S.status(pg, need_channel=False) != "ok": failed.append((vid, "session")); break
             desc = pg.evaluate("() => (document.querySelector('#description-textarea')||{}).innerText || ''")
             title = film_title(desc)
-            if not title: skipped.append((vid, "no 'Full documentary' line")); continue
+            if not title: skipped.append((vid, "no film reference in description")); continue
             pg.mouse.wheel(0, 8000); pg.wait_for_timeout(1500)
             row = pg.get_by_text(REL).first
             row.scroll_into_view_if_needed(timeout=10000)
@@ -43,7 +47,7 @@ with sync_playwright() as p:
             box = box.first
             cur = (box.inner_text() or "").replace("\\n", " ")
             unset = "None" in cur or "Nenhum" in cur or cur.strip().lower() in ("related video", "vídeo relacionado")
-            if not unset and title[:25].lower() in cur.lower() and "#shorts" not in cur.lower():
+            if not unset and "#shorts" not in cur.lower():
                 skipped.append((vid, "already set: " + cur[:50])); print(vid, "already set"); continue
             if DRY: skipped.append((vid, f"would link -> {title}")); print(vid, "DRY ->", title); continue
             DLG = pg.locator("ytcp-dialog", has_text=re.compile(r"específico|specific video", re.I)).last
