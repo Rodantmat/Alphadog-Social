@@ -6664,7 +6664,40 @@
   "file": "gc_p3_gs22.mp4",
   "at": "2026-12-10T20:00:00Z",
   "caption": "Below Glen Canyon Dam, the Colorado now runs year-round within a few degrees of 46 degrees Fahrenheit, once a warm, muddy river.\n\nPhotos: Bionik123 (CC BY-SA 4.0); Christian David (CC BY-SA 4.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/rM0Lx2rsEOA"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/rM0Lx2rsEOA",
+  "done": {
+   "video_id": "1200109639118446",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1146331088165883"
+   },
+   "permalink": "https://www.facebook.com/reel/1200109639118446/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 26092880
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-10T22:59:06+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1200109639118446_1022007580346973"
+   },
+   "status_errors": null,
+   "at": "2026-12-10T22:59:05Z"
+  }
  },
  {
   "id": "gs23_ig",
