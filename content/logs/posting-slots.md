@@ -673,3 +673,12 @@
 - Non-fatal: none in this run's log.
 - Log written by git commit to origin/main (social_put_file not used: file is about 56K characters).
 - Run ids: 48393671010
+
+## 2026-12-10 01:14 UTC OK
+- Slot: 17:05 PT Reels (Wed Dec 9). Run 48445521123 (social-post, success).
+- Posted gs21_ig https://www.instagram.com/reel/Dgv8iFjPiEC/ (IG ProcessingFailedError on attempt 1, recovered on retry); gs21_fb https://www.facebook.com/reel/1718289863244612/
+- TikTok backlog -> Buffer: nothing to feed (no new items due within 4 days).
+- V52 holds: none seen in this run's log. No DUPLICATE BLOCKED lines.
+- Not posted: nothing overdue. Next due: st21 stories 02:00Z (18:05 PT slot), then gs22 20:00Z.
+- Non-fatal: download-artifact "shorts" and "promo" not found (upstream artifacts missing); footage-branch fallback ran and the post step succeeded.
+- Run ids: 48445521123
