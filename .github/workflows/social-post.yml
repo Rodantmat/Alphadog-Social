@@ -74,7 +74,7 @@ jobs:
         name: ffmpeg (needed by the V46 silent-audio guard)
         timeout-minutes: 6
         env: { DEBIAN_FRONTEND: noninteractive, NEEDRESTART_MODE: a }
-        run: which ffmpeg || (sudo -E apt-get install -y -qq --no-install-recommends ffmpeg </dev/null); ffmpeg -version | head -1
+        run: which ffmpeg || (sudo apt-get update -qq </dev/null && sudo -E apt-get install -y -qq --no-install-recommends ffmpeg </dev/null); ffmpeg -version | head -1
       - if: steps.due.outputs.due == 'yes'
         name: Post
         env:
