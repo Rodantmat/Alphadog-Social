@@ -1,0 +1,33 @@
+name: zion-p3-dub
+# Builds the ES + PT dub audio tracks for Zion Part 3 (YouTube 30zzYRt_Mgk) from the existing narration, same method as the Part 1/2 dubs.
+# Output -> footage branch audio-tracks/30zzYRt_Mgk_es.m4a, _pt.m4a (+ content/logs report). Upload to YouTube is done by yt-audio-track.
+on:
+  workflow_dispatch:
+    inputs:
+      video_seconds: { description: "published video length in seconds", default: "636.406" }
+permissions:
+  contents: write
+jobs:
+  dub:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null && pip -q install numpy
+      - name: Fetch narration
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
+          cd /tmp/fbs && git sparse-checkout set --no-cone /zion-narr/p3 /zion-narr/p3_es /zion-narr/p3_pt
+      - name: Build dubs
+        run: python3 scripts/zion_p3_dub.py /tmp/fbs /tmp/dubout "${{ inputs.video_seconds }}" | tee /tmp/dubout.log
+      - name: Push to footage
+        run: |
+          cd /tmp/fbs && git sparse-checkout add /audio-tracks && mkdir -p audio-tracks && cp /tmp/dubout/*.m4a audio-tracks/ && cp /tmp/dubout/dub_report.json /tmp/dub_report_p3.json
+          git config user.name "alphadog-bot"; git config user.email "bot@users.noreply.github.com"
+          git add audio-tracks/30zzYRt_Mgk_es.m4a audio-tracks/30zzYRt_Mgk_pt.m4a && git commit -qm "zion p3 dubs es/pt" || exit 0
+          for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase --depth 1 origin footage && git push -q origin HEAD:footage && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i*8)); done; exit 1
+      - uses: actions/upload-artifact@v4
+        with: { name: dub-report, path: /tmp/dubout/dub_report.json }
