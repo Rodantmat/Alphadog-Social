@@ -6818,14 +6818,29 @@
   "platform": "instagram_story",
   "file": "gc_p3_st23.mp4",
   "at": "2026-12-11T02:00:00Z",
-  "story_v2": "A nine-and-a-half-foot wingspan | grandcanyon3"
+  "story_v2": "A nine-and-a-half-foot wingspan | grandcanyon3",
+  "done": {
+   "media_id": "17966462978998358",
+   "story": true,
+   "at": "2026-12-11T02:10:52Z"
+  }
  },
  {
   "id": "st23_fb",
   "platform": "facebook_story",
   "file": "gc_p3_st23.mp4",
   "at": "2026-12-11T02:00:00Z",
-  "story_v2": "A nine-and-a-half-foot wingspan | grandcanyon3"
+  "story_v2": "A nine-and-a-half-foot wingspan | grandcanyon3",
+  "done": {
+   "video_id": "1030850646736183",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1488408089287332"
+   },
+   "story": true,
+   "at": "2026-12-11T02:10:52Z"
+  }
  },
  {
   "id": "st24_ig",
