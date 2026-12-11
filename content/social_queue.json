@@ -6847,14 +6847,29 @@
   "platform": "instagram_story",
   "file": "gc_p3_st24.mp4",
   "at": "2026-12-11T19:00:00Z",
-  "story_v2": "4 million pounds of uranium oxide | grandcanyon3"
+  "story_v2": "4 million pounds of uranium oxide | grandcanyon3",
+  "done": {
+   "media_id": "18116867531238795",
+   "story": true,
+   "at": "2026-12-11T19:13:56Z"
+  }
  },
  {
   "id": "st24_fb",
   "platform": "facebook_story",
   "file": "gc_p3_st24.mp4",
   "at": "2026-12-11T19:00:00Z",
-  "story_v2": "4 million pounds of uranium oxide | grandcanyon3"
+  "story_v2": "4 million pounds of uranium oxide | grandcanyon3",
+  "done": {
+   "video_id": "1891775911858782",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1114248111617886"
+   },
+   "story": true,
+   "at": "2026-12-11T19:13:56Z"
+  }
  },
  {
   "id": "z7s1_ig",
