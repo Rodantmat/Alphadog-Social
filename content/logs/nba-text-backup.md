@@ -95,3 +95,6 @@ No slate: nba_calendar.slate_games has 0 games for 2026-12-09 (PT), so no P3 wai
 
 ## 2026-12-10T21:55Z OK
 Slate 13 games; P3 status success (run_key 2026-12-10, seen at 13:50 PT, waited 3 min to ~13:53 PT). Pipeline text step delivered: rodo (21:51:19Z) and friend (21:51:15Z) rows present in text_alert_log, pipeline, no fallback needed. Slips exist (40 live, 9 Underdog, 21 Sleeper, 1 Betr, 18 Fliff). Friend snapshot step not needed (friend row exists). No fallback texts sent. Gmail not used (no send). Logging step succeeded.
+
+## 2026-12-11T21:15Z OK
+No slate: nba_calendar.slate_games has 0 games for 2026-12-11 (PT), so no P3 wait, no texts needed. Neighboring days have slates (12-10: 13 games, 12-12: 8 games). No text_alert_log rows checked beyond the slate query; no fallback texts sent. Gmail not used (no send).
