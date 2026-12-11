@@ -1,20 +1,40 @@
 {
- "at": "2026-12-10T04:17:01Z",
+ "at": "2026-12-11T05:27:28Z",
  "youtube": {
   "channel": {
-   "viewCount": "42549",
+   "viewCount": "43707",
    "subscriberCount": "45",
    "hiddenSubscriberCount": false,
-   "videoCount": "101"
+   "videoCount": "103"
   },
   "videos": [
+   {
+    "id": "01CzvRv6sns",
+    "title": "22 condors left in the world #Shorts",
+    "published": "2026-12-11T01:00:13Z",
+    "privacy": "public",
+    "duration": "PT30S",
+    "views": 1503,
+    "likes": 21,
+    "comments": 1
+   },
+   {
+    "id": "T8kNy8MihKU",
+    "title": "The river that went cold #Shorts",
+    "published": "2026-12-10T20:00:21Z",
+    "privacy": "public",
+    "duration": "PT22S",
+    "views": 459,
+    "likes": 4,
+    "comments": 1
+   },
    {
     "id": "y4Fa9S6DJ54",
     "title": "Two airliners. One canyon. 128 lives #Shorts",
     "published": "2026-12-10T01:00:01Z",
     "privacy": "public",
     "duration": "PT28S",
-    "views": 271,
+    "views": 497,
     "likes": 2,
     "comments": 1
    },
@@ -24,8 +44,8 @@
     "published": "2026-12-09T20:00:34Z",
     "privacy": "public",
     "duration": "PT29S",
-    "views": 316,
-    "likes": 7,
+    "views": 417,
+    "likes": 8,
     "comments": 1
    },
    {
@@ -34,7 +54,7 @@
     "published": "2026-12-09T01:00:39Z",
     "privacy": "public",
     "duration": "PT32S",
-    "views": 346,
+    "views": 350,
     "likes": 4,
     "comments": 3
    },
@@ -44,7 +64,7 @@
     "published": "2026-12-08T20:00:16Z",
     "privacy": "public",
     "duration": "PT22S",
-    "views": 1391,
+    "views": 1447,
     "likes": 19,
     "comments": 1
    },
@@ -54,7 +74,7 @@
     "published": "2026-12-08T01:00:26Z",
     "privacy": "public",
     "duration": "PT31S",
-    "views": 1405,
+    "views": 1417,
     "likes": 23,
     "comments": 1
    },
@@ -64,7 +84,7 @@
     "published": "2026-12-07T01:00:31Z",
     "privacy": "public",
     "duration": "PT30S",
-    "views": 1499,
+    "views": 1496,
     "likes": 10,
     "comments": 1
    },
@@ -74,7 +94,7 @@
     "published": "2026-12-06T20:00:12Z",
     "privacy": "public",
     "duration": "PT28S",
-    "views": 1703,
+    "views": 1718,
     "likes": 16,
     "comments": 1
    },
@@ -124,7 +144,7 @@
     "published": "2026-12-04T20:00:03Z",
     "privacy": "public",
     "duration": "PT27S",
-    "views": 1282,
+    "views": 1286,
     "likes": 18,
     "comments": 1
    },
@@ -134,7 +154,7 @@
     "published": "2026-12-04T05:47:58Z",
     "privacy": "public",
     "duration": "PT30S",
-    "views": 938,
+    "views": 939,
     "likes": 5,
     "comments": 1
    },
@@ -147,26 +167,6 @@
     "views": 1426,
     "likes": 9,
     "comments": 3
-   },
-   {
-    "id": "01CzvRv6sns",
-    "title": "22 condors left in the world #Shorts",
-    "published": "2026-12-04T05:46:35Z",
-    "privacy": "private",
-    "duration": "PT30S",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
-   },
-   {
-    "id": "T8kNy8MihKU",
-    "title": "The river that went cold #Shorts",
-    "published": "2026-12-04T05:46:33Z",
-    "privacy": "private",
-    "duration": "PT22S",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
    },
    {
     "id": "KHL0yC9n4OU",
@@ -184,7 +184,7 @@
     "published": "2026-12-03T20:00:00Z",
     "privacy": "public",
     "duration": "PT25S",
-    "views": 1124,
+    "views": 1132,
     "likes": 18,
     "comments": 1
    },
@@ -304,7 +304,7 @@
     "published": "2026-12-02T20:00:16Z",
     "privacy": "public",
     "duration": "PT27S",
-    "views": 1513,
+    "views": 1514,
     "likes": 12,
     "comments": 3
    },
@@ -354,7 +354,7 @@
     "published": "2026-11-29T01:00:19Z",
     "privacy": "public",
     "duration": "PT25S",
-    "views": 1116,
+    "views": 1118,
     "likes": 18,
     "comments": 1
    },
@@ -1244,7 +1244,7 @@
     "published": "2026-11-08T16:00:33Z",
     "privacy": "public",
     "duration": "PT10M53S",
-    "views": 141,
+    "views": 142,
     "likes": 2,
     "comments": 1
    },
@@ -1574,7 +1574,7 @@
     "published": "2026-10-30T00:30:36Z",
     "privacy": "public",
     "duration": "PT52S",
-    "views": 34,
+    "views": 35,
     "likes": 0,
     "comments": 0
    },
@@ -1669,7 +1669,7 @@
     "comments": 1
    }
   ],
-  "scopes": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube",
+  "scopes": "https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
   "analytics_by_video": {
    "columns": [
     "video",
@@ -1685,21 +1685,21 @@
    "rows": [
     [
      "jEeGZM93D5M",
-     1638,
-     443,
+     1672,
+     452,
      24,
-     88.56,
-     13,
+     88.72,
+     15,
      0,
      0,
      3
     ],
     [
      "bYX9vKEZYRI",
-     1543,
-     273,
+     1556,
+     274,
      18,
-     90.59,
+     90.33,
      10,
      1,
      0,
@@ -1707,10 +1707,10 @@
     ],
     [
      "mnWI2sG69YU",
-     1526,
+     1530,
      204,
      13,
-     50.32,
+     50.44,
      8,
      1,
      0,
@@ -1728,24 +1728,24 @@
      2
     ],
     [
-     "Sereu4zaxUU",
-     1511,
-     383,
-     22,
-     81.64,
-     12,
-     3,
+     "zRvnfbEpOdc",
+     1513,
+     202,
+     13,
+     45.81,
+     10,
+     0,
      0,
      1
     ],
     [
-     "zRvnfbEpOdc",
-     1441,
-     189,
-     13,
-     44.88,
-     8,
-     0,
+     "Sereu4zaxUU",
+     1512,
+     383,
+     22,
+     81.57,
+     12,
+     3,
      0,
      1
     ],
@@ -1761,6 +1761,17 @@
      0
     ],
     [
+     "Axme_jcjEDY",
+     1388,
+     216,
+     15,
+     68.65,
+     19,
+     1,
+     1,
+     0
+    ],
+    [
      "R-V4lG2dEfU",
      1329,
      526,
@@ -1772,8 +1783,19 @@
      5
     ],
     [
+     "EC0WSr5j72o",
+     1292,
+     281,
+     20,
+     66.24,
+     17,
+     0,
+     3,
+     1
+    ],
+    [
      "uWLZ8itX-rM",
-     1275,
+     1278,
      243,
      19,
      71.89,
@@ -1805,6 +1827,17 @@
      2
     ],
     [
+     "LsSYju3eoRE",
+     1119,
+     205,
+     17,
+     71.28,
+     18,
+     1,
+     0,
+     1
+    ],
+    [
      "zcv2grwSUyw",
      1116,
      183,
@@ -1816,22 +1849,11 @@
      0
     ],
     [
-     "LsSYju3eoRE",
-     1115,
-     204,
-     17,
-     71.36,
-     18,
-     1,
-     0,
-     1
-    ],
-    [
      "BuIp2REquPw",
-     1094,
+     1095,
      287,
      23,
-     67.76,
+     67.71,
      20,
      1,
      2,
@@ -1916,25 +1938,14 @@
     ],
     [
      "G3-diOgRqZ4",
-     933,
-     224,
+     934,
+     225,
      20,
-     49.76,
+     49.82,
      15,
      2,
      0,
      0
-    ],
-    [
-     "EC0WSr5j72o",
-     900,
-     173,
-     18,
-     58.550000000000004,
-     15,
-     0,
-     2,
-     1
     ],
     [
      "1AV0X6lkH34",
@@ -1982,10 +1993,10 @@
     ],
     [
      "rIThuclXBko",
-     708,
+     711,
      89,
      16,
-     80.83,
+     80.9,
      6,
      1,
      0,
@@ -2080,6 +2091,17 @@
      1
     ],
     [
+     "XoUUxcJuzms",
+     329,
+     51,
+     15,
+     49.7,
+     4,
+     1,
+     0,
+     1
+    ],
+    [
      "OaGTyy0wnak",
      301,
      31,
@@ -2136,10 +2158,10 @@
     ],
     [
      "XYvuD5a9tU8",
-     233,
+     234,
      26,
      15,
-     61.09,
+     60.95,
      1,
      1,
      0,
@@ -2147,7 +2169,7 @@
     ],
     [
      "ugASzW14E9s",
-     190,
+     191,
      1506,
      697,
      34.3,
@@ -2333,6 +2355,17 @@
      0
     ],
     [
+     "rxGpPtUx0h4",
+     73,
+     28,
+     42,
+     96.1,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
      "jfFx5yB_qFA",
      72,
      23,
@@ -2340,17 +2373,6 @@
      44.63,
      1,
      1,
-     0,
-     0
-    ],
-    [
-     "rxGpPtUx0h4",
-     72,
-     27,
-     43,
-     98,
-     0,
-     0,
      0,
      0
     ],
@@ -2366,22 +2388,22 @@
      0
     ],
     [
-     "scoizFsVLp8",
-     54,
-     113,
-     242,
-     41.28,
+     "rM0Lx2rsEOA",
+     57,
+     52,
+     128,
+     23.16,
      0,
      0,
      0,
      0
     ],
     [
-     "rM0Lx2rsEOA",
-     49,
-     50,
-     138,
-     24.86,
+     "scoizFsVLp8",
+     56,
+     118,
+     239,
+     40.65,
      0,
      0,
      0,
@@ -2826,8 +2848,8 @@
    ],
    [
     "SUBSCRIBER",
-    439,
-    328
+    450,
+    334
    ],
    [
     "YT_CHANNEL",
@@ -2836,18 +2858,18 @@
    ],
    [
     "YT_SEARCH",
-    763,
-    350
+    788,
+    355
    ],
    [
     "RELATED_VIDEO",
-    403,
-    4823
+    404,
+    4825
    ],
    [
     "YT_OTHER_PAGE",
-    271,
-    111
+    302,
+    118
    ],
    [
     "EXT_URL",
@@ -2856,8 +2878,8 @@
    ],
    [
     "NOTIFICATION",
-    2,
-    0
+    5,
+    1
    ],
    [
     "END_SCREEN",
@@ -2866,8 +2888,8 @@
    ],
    [
     "SHORTS",
-    38245,
-    7958
+    40394,
+    8344
    ],
    [
     "HASHTAGS",
@@ -2889,16 +2911,16 @@
    "reports": 14,
    "by_video": {
     "0fT1Q3iBt-M": {
-     "impressions": 23,
+     "impressions": 16,
      "ctr": 0.0
     },
     "0xmoyQ9hZsc": {
-     "impressions": 11,
+     "impressions": 10,
      "ctr": 0.0
     },
     "1AV0X6lkH34": {
-     "impressions": 68,
-     "ctr": 0.0294
+     "impressions": 55,
+     "ctr": 0.0182
     },
     "1KUANk1uGtU": {
      "impressions": 32,
@@ -2906,98 +2928,94 @@
     },
     "30zzYRt_Mgk": {
      "impressions": 120,
-     "ctr": 0.0333
+     "ctr": 0.0417
     },
     "3i2gQQ1wsXA": {
-     "impressions": 14,
+     "impressions": 13,
      "ctr": 0.0
     },
     "4X1O7pEr_FQ": {
-     "impressions": 39,
-     "ctr": 0.0769
+     "impressions": 40,
+     "ctr": 0.075
     },
     "5EbwZdHC9wg": {
-     "impressions": 16,
-     "ctr": 0.0
-    },
-    "6sIg9L_rgX4": {
-     "impressions": 9,
-     "ctr": 0.0
-    },
-    "AzJRwVa9nt8": {
-     "impressions": 11,
-     "ctr": 0.0
-    },
-    "BuIp2REquPw": {
-     "impressions": 42,
-     "ctr": 0.0476
-    },
-    "De9PfjL5DPY": {
-     "impressions": 37,
-     "ctr": 0.0
-    },
-    "FtSXblbpc3U": {
-     "impressions": 7,
-     "ctr": 0.0
-    },
-    "G03Sxe_dD9k": {
-     "impressions": 24,
-     "ctr": 0.0417
-    },
-    "G3-diOgRqZ4": {
-     "impressions": 12,
-     "ctr": 0.0
-    },
-    "LfoM0KAi8Yo": {
      "impressions": 14,
      "ctr": 0.0
     },
-    "NNK2KmB2RIg": {
+    "6sIg9L_rgX4": {
+     "impressions": 7,
+     "ctr": 0.0
+    },
+    "AzJRwVa9nt8": {
+     "impressions": 10,
+     "ctr": 0.0
+    },
+    "BuIp2REquPw": {
+     "impressions": 41,
+     "ctr": 0.0488
+    },
+    "De9PfjL5DPY": {
+     "impressions": 34,
+     "ctr": 0.0
+    },
+    "FtSXblbpc3U": {
      "impressions": 6,
      "ctr": 0.0
     },
-    "NtLVgTN1dKU": {
-     "impressions": 29,
+    "G03Sxe_dD9k": {
+     "impressions": 25,
+     "ctr": 0.04
+    },
+    "G3-diOgRqZ4": {
+     "impressions": 10,
      "ctr": 0.0
     },
-    "PeSqdBWNoz8": {
-     "impressions": 17,
-     "ctr": 0.0
-    },
-    "RWwPTGQF82o": {
+    "LfoM0KAi8Yo": {
      "impressions": 12,
      "ctr": 0.0
     },
-    "SQcoms6EFOU": {
+    "NNK2KmB2RIg": {
      "impressions": 5,
      "ctr": 0.0
     },
+    "NtLVgTN1dKU": {
+     "impressions": 28,
+     "ctr": 0.0
+    },
+    "PeSqdBWNoz8": {
+     "impressions": 12,
+     "ctr": 0.0
+    },
+    "RWwPTGQF82o": {
+     "impressions": 11,
+     "ctr": 0.0
+    },
+    "SQcoms6EFOU": {
+     "impressions": 4,
+     "ctr": 0.0
+    },
     "TGu4GdZ-ZbA": {
-     "impressions": 83,
-     "ctr": 0.0241
+     "impressions": 71,
+     "ctr": 0.0141
     },
     "V1kQP7DZLs8": {
-     "impressions": 46,
-     "ctr": 0.0435
+     "impressions": 48,
+     "ctr": 0.0417
     },
     "XYvuD5a9tU8": {
-     "impressions": 20,
+     "impressions": 17,
      "ctr": 0.0
     },
     "Y3ztJLv8Igg": {
-     "impressions": 130,
-     "ctr": 0.0308
-    },
-    "aNnsMZQJ3p8": {
-     "impressions": 15,
-     "ctr": 0.0
+     "impressions": 117,
+     "ctr": 0.0256
     },
     "cpWUzLRok5I": {
-     "impressions": 54,
+     "impressions": 49,
      "ctr": 0.0
     },
     "jbZbPS173wc": {
-     "impressions": 21,
+     "impressions": 20,
      "ctr": 0.0
     },
     "l3Wsfo7k-Lo": {
@@ -3005,7 +3023,7 @@
      "ctr": 0.0
     },
     "nEf7KCM5Ors": {
-     "impressions": 31,
+     "impressions": 28,
      "ctr": 0.0
     },
     "nWccTvDItMk": {
@@ -3013,31 +3031,31 @@
      "ctr": 0.0
     },
     "rxGpPtUx0h4": {
-     "impressions": 29,
-     "ctr": 0.0345
+     "impressions": 28,
+     "ctr": 0.0357
     },
     "tb-0953M_T8": {
-     "impressions": 17,
+     "impressions": 15,
      "ctr": 0.0
     },
     "ugASzW14E9s": {
-     "impressions": 721,
-     "ctr": 0.0291
+     "impressions": 658,
+     "ctr": 0.0243
     },
     "w7bg-vJ-qoc": {
      "impressions": 14,
      "ctr": 0.0
     },
     "wBQ0FKBps08": {
-     "impressions": 27,
+     "impressions": 26,
      "ctr": 0.0
     },
     "zcv2grwSUyw": {
-     "impressions": 95,
-     "ctr": 0.0105
+     "impressions": 77,
+     "ctr": 0.0
     },
     "zscU0YPpl_Y": {
-     "impressions": 21,
+     "impressions": 19,
      "ctr": 0.0
     },
     "-vkXqMrSljM": {
@@ -3057,8 +3075,8 @@
      "ctr": 0.0
     },
     "Hlr80lyDlwA": {
-     "impressions": 31,
-     "ctr": 0.0323
+     "impressions": 34,
+     "ctr": 0.0294
     },
     "J_uFe3-xCVQ": {
      "impressions": 17,
@@ -3073,19 +3091,23 @@
      "ctr": 0.0
     },
     "UIScDxTtq3k": {
-     "impressions": 10,
+     "impressions": 11,
      "ctr": 0.0
     },
     "YTQT_qQYGSQ": {
-     "impressions": 20,
+     "impressions": 21,
      "ctr": 0.0
     },
     "YWKXvmVLD18": {
-     "impressions": 27,
+     "impressions": 32,
+     "ctr": 0.0
+    },
+    "aNnsMZQJ3p8": {
+     "impressions": 14,
      "ctr": 0.0
     },
     "bWSnXlwtW04": {
-     "impressions": 13,
+     "impressions": 16,
      "ctr": 0.0
     },
     "eNV_qLTs2Js": {
@@ -3117,11 +3139,11 @@
      "ctr": 0.0
     },
     "tLN9SN6m6rs": {
-     "impressions": 3,
-     "ctr": 0.3333
+     "impressions": 4,
+     "ctr": 0.5
     },
     "HSrgGisF3Kw": {
-     "impressions": 13,
+     "impressions": 14,
      "ctr": 0.0
     },
     "IgQF68CMycI": {
@@ -3129,7 +3151,7 @@
      "ctr": 0.0
     },
     "Sereu4zaxUU": {
-     "impressions": 94,
+     "impressions": 96,
      "ctr": 0.0
     },
     "T5BjlD54g9Y": {
@@ -3137,8 +3159,8 @@
      "ctr": 0.0
     },
     "U2fo4PZtsoE": {
-     "impressions": 10,
-     "ctr": 0.1
+     "impressions": 12,
+     "ctr": 0.1667
     },
     "UENS_VxBS74": {
      "impressions": 80,
@@ -3153,12 +3175,12 @@
      "ctr": 0.0
     },
     "scoizFsVLp8": {
-     "impressions": 2265,
-     "ctr": 0.0119
+     "impressions": 2367,
+     "ctr": 0.0127
     },
     "tVb-NHcaKPk": {
-     "impressions": 3424,
-     "ctr": 0.0152
+     "impressions": 3529,
+     "ctr": 0.0153
     },
     "vfEdsxIDZZ0": {
      "impressions": 2,
@@ -3177,12 +3199,12 @@
      "ctr": 0.0
     },
     "KHL0yC9n4OU": {
-     "impressions": 136,
-     "ctr": 0.0294
+     "impressions": 142,
+     "ctr": 0.0282
     },
     "LsSYju3eoRE": {
-     "impressions": 84,
-     "ctr": 0.0238
+     "impressions": 85,
+     "ctr": 0.0235
     },
     "McdCi05pBzg": {
      "impressions": 3,
@@ -3193,7 +3215,7 @@
      "ctr": 0.0
     },
     "kcXKsniiWhA": {
-     "impressions": 25,
+     "impressions": 26,
      "ctr": 0.0
     },
     "EiuFtCXkB_I": {
@@ -3201,12 +3223,12 @@
      "ctr": 0.0625
     },
     "mnWI2sG69YU": {
-     "impressions": 48,
-     "ctr": 0.0208
+     "impressions": 57,
+     "ctr": 0.0175
     },
     "uWLZ8itX-rM": {
-     "impressions": 37,
-     "ctr": 0.1081
+     "impressions": 40,
+     "ctr": 0.1
     },
     "OaGTyy0wnak": {
      "impressions": 3,
@@ -3221,24 +3243,24 @@
      "ctr": 0.0
     },
     "bYX9vKEZYRI": {
-     "impressions": 25,
-     "ctr": 0.04
+     "impressions": 29,
+     "ctr": 0.0345
     },
     "rIThuclXBko": {
-     "impressions": 18,
+     "impressions": 24,
      "ctr": 0.0
     },
     "rM0Lx2rsEOA": {
-     "impressions": 752,
-     "ctr": 0.0226
+     "impressions": 967,
+     "ctr": 0.0259
     },
     "jEeGZM93D5M": {
-     "impressions": 49,
-     "ctr": 0.0408
+     "impressions": 85,
+     "ctr": 0.0471
     },
     "zRvnfbEpOdc": {
-     "impressions": 24,
-     "ctr": 0.0417
+     "impressions": 33,
+     "ctr": 0.0303
     },
     "EC0WSr5j72o": {
      "impressions": 14,
@@ -3267,35 +3289,61 @@
   "profile": {
    "username": "alphadog.studio",
    "followers_count": 168,
-   "media_count": 129,
+   "media_count": 131,
    "id": "28926959546914399"
   },
   "media": [
+   {
+    "id": "18100059158151142",
+    "at": "2026-12-11T01:10:56+0000",
+    "caption": "In 1987 only 22 California condors were left, and the last wild one was captured",
+    "likes": 1,
+    "comments": 1,
+    "views": 119,
+    "reach": 110,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 3,
+    "ig_reels_avg_watch_time": 7177
+   },
+   {
+    "id": "18104918054639269",
+    "at": "2026-12-10T20:42:38+0000",
+    "caption": "Below Glen Canyon Dam, the Colorado now runs year-round within a few degrees of ",
+    "likes": 3,
+    "comments": 1,
+    "views": 200,
+    "reach": 163,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 8764
+   },
    {
     "id": "17902863660681425",
     "at": "2026-12-10T01:12:57+0000",
     "caption": "On 30 June 1956 a TWA Super Constellation and a United DC-7 collided over the Gr",
     "likes": 0,
     "comments": 1,
-    "views": 229,
-    "reach": 196,
+    "views": 287,
+    "reach": 247,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 9947
+    "ig_reels_avg_watch_time": 11420
    },
    {
     "id": "18006502844798406",
     "at": "2026-12-09T20:11:19+0000",
     "caption": "Emery and Ellsworth Kolb filmed the Colorado River through the canyon, then were",
-    "likes": 4,
+    "likes": 5,
     "comments": 1,
-    "views": 238,
-    "reach": 215,
-    "saved": 0,
+    "views": 692,
+    "reach": 601,
+    "saved": 1,
     "shares": 0,
-    "total_interactions": 5,
-    "ig_reels_avg_watch_time": 9317
+    "total_interactions": 7,
+    "ig_reels_avg_watch_time": 12224
    },
    {
     "id": "18002157264047117",
@@ -3314,14 +3362,14 @@
     "id": "18019878482752110",
     "at": "2026-12-08T20:13:52+0000",
     "caption": "In 1882 the government set aside a Havasupai reservation of roughly 518 acres, f",
-    "likes": 2,
+    "likes": 3,
     "comments": 1,
-    "views": 206,
-    "reach": 187,
+    "views": 208,
+    "reach": 189,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 8307
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 8292
    },
    {
     "id": "18103832417426182",
@@ -3329,12 +3377,12 @@
     "caption": "The oldest human artifacts found in the Grand Canyon area are nearly 12,000 year",
     "likes": 10,
     "comments": 1,
-    "views": 1203,
-    "reach": 1083,
+    "views": 1206,
+    "reach": 1084,
     "saved": 1,
     "shares": 0,
     "total_interactions": 13,
-    "ig_reels_avg_watch_time": 9661
+    "ig_reels_avg_watch_time": 9688
    },
    {
     "id": "18130721777319878",
@@ -3342,12 +3390,12 @@
     "caption": "Powell gave the canyon a map, the Kolb brothers gave it a face, and the Grand Ca",
     "likes": 3,
     "comments": 1,
-    "views": 127,
-    "reach": 120,
+    "views": 129,
+    "reach": 121,
     "saved": 0,
     "shares": 0,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 6220
+    "ig_reels_avg_watch_time": 6227
    },
    {
     "id": "18094753676240531",
@@ -3355,12 +3403,12 @@
     "caption": "Grand Canyon National Park counted 4,919,163 recreation visits in 2024. Most of ",
     "likes": 2,
     "comments": 1,
-    "views": 376,
-    "reach": 337,
+    "views": 377,
+    "reach": 338,
     "saved": 1,
     "shares": 0,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 8226
+    "ig_reels_avg_watch_time": 8206
    },
    {
     "id": "18345709027302245",
@@ -3368,12 +3416,12 @@
     "caption": "The Grand Canyon runs about 277 miles along the Colorado River.\n\nPhotos: NASA Jo",
     "likes": 4,
     "comments": 1,
-    "views": 143,
-    "reach": 128,
+    "views": 145,
+    "reach": 130,
     "saved": 0,
     "shares": 0,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 5027
+    "ig_reels_avg_watch_time": 4969
    },
    {
     "id": "17959104411281529",
@@ -3381,12 +3429,12 @@
     "caption": "Oramel Howland, Seneca Howland and William Dunn were never seen again after leav",
     "likes": 2,
     "comments": 2,
-    "views": 145,
-    "reach": 119,
+    "views": 147,
+    "reach": 120,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 9064
+    "ig_reels_avg_watch_time": 9019
    },
    {
     "id": "18386270326241075",
@@ -3394,12 +3442,12 @@
     "caption": "On 28 August 1869 three of Powell's men left the river at what is now called Sep",
     "likes": 5,
     "comments": 1,
-    "views": 255,
-    "reach": 224,
+    "views": 256,
+    "reach": 225,
     "saved": 0,
     "shares": 0,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 9763
+    "ig_reels_avg_watch_time": 9760
    },
    {
     "id": "17901872136654785",
@@ -3407,12 +3455,12 @@
     "caption": "The Kaibab Limestone that forms the Grand Canyon's rim was laid down about 270 m",
     "likes": 14,
     "comments": 1,
-    "views": 943,
-    "reach": 813,
+    "views": 944,
+    "reach": 814,
     "saved": 2,
     "shares": 0,
     "total_interactions": 19,
-    "ig_reels_avg_watch_time": 11778
+    "ig_reels_avg_watch_time": 11766
    },
    {
     "id": "18128169532935039",
@@ -3420,12 +3468,12 @@
     "caption": "In 1869 ten men set out down the Green River into an unmapped Grand Canyon. Thre",
     "likes": 2,
     "comments": 1,
-    "views": 175,
-    "reach": 150,
+    "views": 176,
+    "reach": 151,
     "saved": 0,
     "shares": 0,
     "total_interactions": 4,
-    "ig_reels_avg_watch_time": 8994
+    "ig_reels_avg_watch_time": 8941
    },
    {
     "id": "17980062813156086",
@@ -3433,12 +3481,12 @@
     "caption": "The Narrows from the top down: 16 miles one way from Chamberlain's Ranch, walls ",
     "likes": 4,
     "comments": 1,
-    "views": 178,
-    "reach": 160,
+    "views": 183,
+    "reach": 161,
     "saved": 0,
     "shares": 0,
     "total_interactions": 7,
-    "ig_reels_avg_watch_time": 6783
+    "ig_reels_avg_watch_time": 7402
    },
    {
     "id": "17937514458161335",
@@ -3894,32 +3942,6 @@
     "shares": 1,
     "total_interactions": 14,
     "ig_reels_avg_watch_time": 14483
-   },
-   {
-    "id": "17957673990290808",
-    "at": "2026-11-15T20:10:04+0000",
-    "caption": "Since 2022 you need a lottery permit to climb Angels Landing. Nearly 400,000 wer",
-    "likes": 14,
-    "comments": 1,
-    "views": 661,
-    "reach": 582,
-    "saved": 2,
-    "shares": 0,
-    "total_interactions": 19,
-    "ig_reels_avg_watch_time": 8823
-   },
-   {
-    "id": "18451682179120205",
-    "at": "2026-11-15T01:12:21+0000",
-    "caption": "At least seventeen people have died at Angels Landing in Zion. The last half mil",
-    "likes": 31,
-    "comments": 1,
-    "views": 2124,
-    "reach": 1902,
-    "saved": 7,
-    "shares": 3,
-    "total_interactions": 45,
-    "ig_reels_avg_watch_time": 12269
    }
   ]
  },
@@ -3930,6 +3952,22 @@
    "id": "103210859154410"
   },
   "posts": [
+   {
+    "id": "103210859154410_1146413901490935",
+    "at": "2026-12-11T01:11:30+0000",
+    "text": "In 1987 only 22 California condors were left, and the last wild one was captured",
+    "reactions": 0,
+    "comments": 1,
+    "shares": 0
+   },
+   {
+    "id": "103210859154410_1146331088165883",
+    "at": "2026-12-10T22:59:37+0000",
+    "text": "Below Glen Canyon Dam, the Colorado now runs year-round within a few degrees of ",
+    "reactions": 1,
+    "comments": 1,
+    "shares": 0
+   },
    {
     "id": "103210859154410_1145309978267994",
     "at": "2026-12-10T01:13:32+0000",
@@ -4313,25 +4351,27 @@
     "reactions": 0,
     "comments": 1,
     "shares": 0
-   },
-   {
-    "id": "103210859154410_1119549354177390",
-    "at": "2026-11-15T20:10:37+0000",
-    "text": "Since 2022 you need a lottery permit to climb Angels Landing. Nearly 400,000 wer",
-    "reactions": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   {
-    "id": "103210859154410_1118732837592375",
-    "at": "2026-11-15T01:13:01+0000",
-    "text": "At least seventeen people have died at Angels Landing in Zion. The last half mil",
-    "reactions": 0,
-    "comments": 1,
-    "shares": 0
    }
   ],
   "reels": [
+   {
+    "id": "1179182425047853",
+    "at": "2026-12-11T01:11:06+0000",
+    "text": "In 1987 only 22 California condors were left, and the last wild one was captured",
+    "fb_reels_total_plays": 2,
+    "blue_reels_play_count": 1,
+    "post_video_avg_time_watched": 11427,
+    "post_video_followers": 0
+   },
+   {
+    "id": "1200109639118446",
+    "at": "2026-12-10T22:59:06+0000",
+    "text": "Below Glen Canyon Dam, the Colorado now runs year-round within a few degrees of ",
+    "fb_reels_total_plays": 1,
+    "blue_reels_play_count": 1,
+    "post_video_avg_time_watched": 2155,
+    "post_video_followers": 0
+   },
    {
     "id": "1718289863244612",
     "at": "2026-12-10T01:13:06+0000",
@@ -4372,9 +4412,9 @@
     "id": "1181886110902720",
     "at": "2026-12-08T01:11:29+0000",
     "text": "The oldest human artifacts found in the Grand Canyon area are nearly 12,000 year",
-    "fb_reels_total_plays": 0,
-    "blue_reels_play_count": 0,
-    "post_video_avg_time_watched": 0,
+    "fb_reels_total_plays": 1,
+    "blue_reels_play_count": 1,
+    "post_video_avg_time_watched": 2887,
     "post_video_followers": 0
    },
    {
@@ -4763,24 +4803,6 @@
     "blue_reels_play_count": 1,
     "post_video_avg_time_watched": 18921,
     "post_video_followers": 0
-   },
-   {
-    "id": "1162334756287807",
-    "at": "2026-11-15T20:10:15+0000",
-    "text": "Since 2022 you need a lottery permit to climb Angels Landing. Nearly 400,000 wer",
-    "fb_reels_total_plays": 2,
-    "blue_reels_play_count": 1,
-    "post_video_avg_time_watched": 2008,
-    "post_video_followers": 0
-   },
-   {
-    "id": "1663051768620145",
-    "at": "2026-11-15T01:12:29+0000",
-    "text": "At least seventeen people have died at Angels Landing in Zion. The last half mil",
-    "fb_reels_total_plays": 1,
-    "blue_reels_play_count": 1,
-    "post_video_avg_time_watched": 547,
-    "post_video_followers": 0
    }
   ]
  },
@@ -4788,12 +4810,32 @@
   "handle": "alphadogstudio",
   "videos": [
    {
+    "id": "7717876314375507214",
+    "at": "2026-12-11T03:01:57Z",
+    "title": "In 1987 only 22 California condors were left, and the last wild one w...",
+    "duration": 29,
+    "views": 84,
+    "likes": 0,
+    "comments": 0,
+    "shares": 1
+   },
+   {
+    "id": "7717830240424234270",
+    "at": "2026-12-11T00:03:01Z",
+    "title": "Below Glen Canyon Dam, the Colorado now runs year-round within a few ...",
+    "duration": 21,
+    "views": 122,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   {
     "id": "7717505182799629582",
     "at": "2026-12-10T03:01:55Z",
     "title": "On 30 June 1956 a TWA Super Constellation and a United DC-7 collided ...",
     "duration": 27,
-    "views": 94,
-    "likes": 0,
+    "views": 188,
+    "likes": 1,
     "comments": 0,
     "shares": 0
    },
@@ -4802,8 +4844,8 @@
     "at": "2026-12-10T00:04:14Z",
     "title": "Emery and Ellsworth Kolb filmed the Colorado River through the canyon...",
     "duration": 28,
-    "views": 113,
-    "likes": 0,
+    "views": 225,
+    "likes": 3,
     "comments": 0,
     "shares": 0
    },
@@ -4812,7 +4854,7 @@
     "at": "2026-12-09T03:01:50Z",
     "title": "The Santa Fe Railway partnered with the Fred Harvey Company, and El T...",
     "duration": 31,
-    "views": 123,
+    "views": 135,
     "likes": 2,
     "comments": 0,
     "shares": 0
@@ -4822,8 +4864,8 @@
     "at": "2026-12-09T00:04:03Z",
     "title": "In 1882 the government set aside a Havasupai reservation of roughly 5...",
     "duration": 21,
-    "views": 172,
-    "likes": 4,
+    "views": 186,
+    "likes": 5,
     "comments": 0,
     "shares": 0
    },
@@ -4832,7 +4874,7 @@
     "at": "2026-12-08T03:01:37Z",
     "title": "The oldest human artifacts found in the Grand Canyon area are nearly ...",
     "duration": 30,
-    "views": 258,
+    "views": 270,
     "likes": 7,
     "comments": 0,
     "shares": 0
@@ -4842,7 +4884,7 @@
     "at": "2026-12-07T03:01:19Z",
     "title": "Powell gave the canyon a map, the Kolb brothers gave it a face, and t...",
     "duration": 29,
-    "views": 142,
+    "views": 143,
     "likes": 5,
     "comments": 0,
     "shares": 0
@@ -4852,7 +4894,7 @@
     "at": "2026-12-07T00:03:16Z",
     "title": "Grand Canyon National Park counted 4,919,163 recreation visits in 202...",
     "duration": 27,
-    "views": 376,
+    "views": 378,
     "likes": 10,
     "comments": 0,
     "shares": 0
@@ -4862,7 +4904,7 @@
     "at": "2026-12-06T03:01:11Z",
     "title": "The Grand Canyon runs about 277 miles along the Colorado River. Photo...",
     "duration": 19,
-    "views": 207,
+    "views": 209,
     "likes": 7,
     "comments": 1,
     "shares": 0
@@ -4872,7 +4914,7 @@
     "at": "2026-12-06T00:02:40Z",
     "title": "Oramel Howland, Seneca Howland and William Dunn were never seen again...",
     "duration": 19,
-    "views": 397,
+    "views": 398,
     "likes": 5,
     "comments": 0,
     "shares": 0
@@ -4932,7 +4974,7 @@
     "at": "2026-12-03T22:02:48Z",
     "title": "The Narrows from the top down: 16 miles one way from Chamberlain's Ra...",
     "duration": 24,
-    "views": 305,
+    "views": 307,
     "likes": 8,
     "comments": 1,
     "shares": 0
@@ -4942,7 +4984,7 @@
     "at": "2026-12-03T05:01:08Z",
     "title": "Walter's Wiggles: 21 steep switchbacks cut into solid rock in 1926, n...",
     "duration": 24,
-    "views": 192,
+    "views": 193,
     "likes": 6,
     "comments": 0,
     "shares": 0
@@ -5172,7 +5214,7 @@
     "at": "2026-11-20T03:01:46Z",
     "title": "Fewer than eighty deer became six hundred. Two Oregon State ecologist...",
     "duration": 35,
-    "views": 124,
+    "views": 125,
     "likes": 4,
     "comments": 0,
     "shares": 0
@@ -5212,7 +5254,7 @@
     "at": "2026-11-18T03:01:40Z",
     "title": "About four hundred and thirty people cut off, and one road gone. On t...",
     "duration": 34,
-    "views": 122,
+    "views": 123,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -5262,7 +5304,7 @@
     "at": "2026-11-15T03:01:18Z",
     "title": "In 2021 park crews hauled almost five tons of human waste off the toi...",
     "duration": 21,
-    "views": 8820,
+    "views": 8829,
     "likes": 25,
     "comments": 0,
     "shares": 3
@@ -5292,7 +5334,7 @@
     "at": "2026-11-14T00:02:44Z",
     "title": "On July 4, 2020, a dog died about an hour after playing in the Virgin...",
     "duration": 22,
-    "views": 120,
+    "views": 122,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -5366,28 +5408,8 @@
     "likes": 4,
     "comments": 0,
     "shares": 1
-   },
-   {
-    "id": "7706372553404583181",
-    "at": "2026-11-10T03:01:30Z",
-    "title": "In the Bears Paw Mountains, about forty miles from Canada, Army force...",
-    "duration": 50,
-    "views": 178,
-    "likes": 5,
-    "comments": 0,
-    "shares": 0
-   },
-   {
-    "id": "7706326389913357581",
-    "at": "2026-11-10T00:02:25Z",
-    "title": "General Howard followed with about 600 men and never caught up. The N...",
-    "duration": 55,
-    "views": 246,
-    "likes": 11,
-    "comments": 0,
-    "shares": 0
    }
   ],
-  "listed": 105
+  "listed": 107
  }
 }
