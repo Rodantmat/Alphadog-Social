@@ -692,3 +692,13 @@
 - TikTok backlog -> Buffer step succeeded on every run; no scheduled-item detail visible in the log tails.
 - Open risk: the apt ffmpeg install has no retry, so a mirror 404 can skip the Post step again. Workflow fix needed (apt-get update, or retry), not changed by this run.
 - Run ids: 48624048793 (failed), 48625247549 (ok), 48626477453 (ok).
+
+## 2026-12-11 19:15 UTC OK
+- Slot: 11:05 PT Stories (Fri Dec 11). Run 48854567759 (social-post, success; all steps green).
+- Posted st24_ig story (media_id 18116867531238795; stories have no permalink)
+- Posted st24_fb story (video_id 1891775911858782, post_id 1114248111617886)
+- Overdue check after run: no other past-due item without done or hold. Retries: none needed.
+- TikTok backlog -> Buffer step succeeded (count not in the log tail read).
+- V52 HELD: none seen in the run log.
+- Non-fatal: download-artifact "shorts" and "promo" not found; footage-branch step succeeded.
+- Next due: z7t1 stories 02:00Z (Sat Dec 12). Queue has pending z7 items only after this run.
