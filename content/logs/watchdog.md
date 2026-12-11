@@ -275,3 +275,12 @@
 - social-post latest 4: 48695415963 (02:05Z) success, 48688443783 (01:14Z) success, 48687332409 (01:06Z) success, 48644837526 (20:52Z) FAILURE at the "ffmpeg (needed by the V46 silent-audio guard)" step, "E: Unable to locate package ffmpeg" (exit 100), Post skipped. Its item gs22_fb was posted later. Earlier 48643198780 (20:43Z) failed at the same step with an apt 404 on libsndfile1. The step passes in the later runs; the apt install on the runner is flaky.
 - Run ids: yt-link 48699410639 (dispatched, queued), 48621384632 (failure); social-post 48695415963, 48688443783, 48687332409 (success), 48644837526 (failure).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07.
+
+## 2026-12-11 20:37 UTC ALERT
+- Posts missed: 0. social_queue.json: 304 items; every past-due item carries "done"; none has a "hold" (no V52 holds); no past-due item without done. Nothing posted, no only= overrides, no forced posts, queue not edited.
+- tiktok_backlog.json: 78 items; all 68 past-due carry "scheduled"; no past-due unscheduled item; no holds.
+- yt-followup: not dispatched. 10 comment_*.json files in content/pending, all with after-times in the future; earliest BUdpUHJhU9E (after 2026-12-12 01:06Z), none overdue.
+- yt-link: 20:37Z is not the 02:35Z backup slot, so no dispatch. Latest failure 48864623558 (2026-12-11 20:02Z) FAILED in the "Link" step: scripts/yt_studio_link.py exit 2, "status: login" (YouTube Studio session rejected). Earlier 48758040409 (09:51Z) failed the same way. Owner action: manual YouTube Studio re-login (I17); until then every yt-link run fails.
+- social-post latest visible: 48865200467 (20:06Z), 48854567759 (19:06Z), 48830735228 (16:57Z) all success. The 4th-latest run is outside the 30-run listing, so that check is incomplete. No social-post failures visible.
+- Run ids: social-post 48865200467, 48854567759, 48830735228 (success); yt-link 48864623558 (failure), 48758040409 (failure).
+- Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07.
