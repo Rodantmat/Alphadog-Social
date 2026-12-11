@@ -17,3 +17,9 @@
 - Lead under 1 d: IG/FB Reels last 12-11 01:00Z, Stories 12-11 19:00Z (2 each), TikTok last 12-11 03:00Z. Nothing built for GC full film, Yosemite or Zion-film Shorts (I29/I33, 8th report): posting stops after 12-11. No holds (no V52/V53), no duplicates.
 - YouTube 45 subs (+12 in 7 d), 42,549 views (+18,946 in 7 d), long-form 101.1 h of 8,000 (+14.9 h in 7 d, ~2.1 h/day vs ~22 needed). RELATED_VIDEO 403 views/4,823 min. Public Shorts median 247.5, top 1,703 ("Almost 5 million visits"), newest 271-346, none >=3x median. IG 168 followers, median 198 (newest 1,203); FB 151; TikTok median 191.
 - Details: content/metrics/health_2026-12-10.md. COMPASS not rewritten (57 KB); deltas I11/I17, I29/I33, new I44 in the report.
+
+## 2026-12-11T22:55Z ALERT
+- yt-link still DOWN (15th report): run 48864623558 (20:02Z) step "Link", "status: login", exit 2; last good 11-29. Not retried. OWNER must re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION (I17, I11).
+- Queue extended: 40 Zion P7 items (z7s1-10 Reels, z7t1-10 Stories, IG+FB) to 12-16 20:00Z; TikTok to 12-17 00:00Z. Lead 4.8-4.9 d on IG/FB (just under 5 d), TikTok 5.05 d. Nothing built for GC film, Zion-film Shorts or Yosemite (I29/I33, 9th report). No missed posts, no holds, no duplicates; social-post green on 3 runs after the ffmpeg fix (I44 DONE).
+- YouTube 45 subs (flat vs 12-10), 43,707 views, long-form 101.0 h of 8,000 (~2 h/day; I25 re-plan review due 12-14). RELATED_VIDEO 404 views/4,825 min. Public Shorts median 260.5; new outlier "22 condors left in the world" 1,519 (5.8x, animal + number) but IG 120 / TikTok 86 for the same hook. Repo tree ~955 MB (166 MB on 11-21): prune large media (I18).
+- Details: content/metrics/health_2026-12-11.md. COMPASS not rewritten (57 KB); deltas in the report.
