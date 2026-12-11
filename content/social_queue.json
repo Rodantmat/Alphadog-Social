@@ -6706,7 +6706,13 @@
   "at": "2026-12-11T01:00:00Z",
   "caption": "In 1987 only 22 California condors were left, and the last wild one was captured that spring. Captive-bred condors were released at Vermilion Cliffs in December 1996.\n\nPhotos: Silent Paws (public domain); Grand Canyon National Park (CC BY 2.0); Grand Canyon National Park (CC BY 2.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/rM0Lx2rsEOA",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18100059158151142",
+   "permalink": "https://www.instagram.com/reel/DgyhGVDR431/",
+   "posted": "2026-12-11T01:10:56+0000",
+   "at": "2026-12-11T01:10:29Z"
+  }
  },
  {
   "id": "gs23_fb",
@@ -6714,7 +6720,40 @@
   "file": "gc_p3_gs23.mp4",
   "at": "2026-12-11T01:00:00Z",
   "caption": "In 1987 only 22 California condors were left, and the last wild one was captured that spring. Captive-bred condors were released at Vermilion Cliffs in December 1996.\n\nPhotos: Silent Paws (public domain); Grand Canyon National Park (CC BY 2.0); Grand Canyon National Park (CC BY 2.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Grand Canyon — link in the first comment 👇\n\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/rM0Lx2rsEOA"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/rM0Lx2rsEOA",
+  "done": {
+   "video_id": "1179182425047853",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1146413901490935"
+   },
+   "permalink": "https://www.facebook.com/reel/1179182425047853/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 30163918
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-11T01:11:06+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1179182425047853_2292441501322461"
+   },
+   "status_errors": null,
+   "at": "2026-12-11T01:10:29Z"
+  }
  },
  {
   "id": "st21_ig",
