@@ -28,3 +28,5 @@ LAST_OK_DATE=2026-12-09
 - Metrics 12-10: subs 45, 28d views 38.1K, 28d watch hours 212.6, qualified long-form hours 88; Spotify EN 83 all-time plays, 0 followers.
 
 LAST_OK_DATE=2026-12-09
+
+RUN START 2026-12-10 (scheduled catch-up agent, Pacific time not yet confirmed)
