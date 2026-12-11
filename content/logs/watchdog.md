@@ -266,3 +266,12 @@
 - yt-link: no yt-link run in the 30-run listing (back to 17:37Z); last recorded failure 48621384632 (2026-12-10 18:52Z, "status: login"). Not the 02:35Z slot, so no dispatch. Owner action: manual YouTube Studio re-login (I17).
 - Run ids: yt-followup 48691483974 (dispatched, success); social-post 48688443783, 48687332409, 48667183066 (success), 48644837526 (failure); yt-link 48621384632 (failure, from log).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07.
+
+## 2026-12-11 02:37 UTC OK
+- Posts missed: 0. social_queue.json: 304 items; every past-due item carries "done"; none has a "hold"; no V52 holds. Nothing posted, no only= overrides, no forced posts, queue not edited.
+- tiktok_backlog.json: every past-due item has "scheduled". zion_p5 z5s4 and z5s5 carry buffer schedule fields while COMPASS and earlier logs list them as held (photos only, rule I37/I40). Owner to confirm.
+- yt-followup: not dispatched. content/pending has no comment_*.json files (only ctext_*.txt comment texts, which carry no schedule field), so no overdue comment is visible to act on.
+- yt-link: 02:35Z backup slot. No yt-link success in the last 12 h and none queued or in progress, so dispatched once: run 48699410639 (02:36Z, queued). Recent yt-link runs all failed with "status: login" (YouTube Studio session rejected). Owner action: manual YouTube Studio re-login (I17); until then the dispatch will fail the same way.
+- social-post latest 4: 48695415963 (02:05Z) success, 48688443783 (01:14Z) success, 48687332409 (01:06Z) success, 48644837526 (20:52Z) FAILURE at the "ffmpeg (needed by the V46 silent-audio guard)" step, "E: Unable to locate package ffmpeg" (exit 100), Post skipped. Its item gs22_fb was posted later. Earlier 48643198780 (20:43Z) failed at the same step with an apt 404 on libsndfile1. The step passes in the later runs; the apt install on the runner is flaky.
+- Run ids: yt-link 48699410639 (dispatched, queued), 48621384632 (failure); social-post 48695415963, 48688443783, 48687332409 (success), 48644837526 (failure).
+- Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07.
