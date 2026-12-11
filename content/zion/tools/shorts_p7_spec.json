@@ -1,0 +1,455 @@
+{
+ "focus": {},
+ "trim": {},
+ "items": [
+  {
+   "id": "z7s1",
+   "kind": "short",
+   "segs": [
+    "p1_s016"
+   ],
+   "hook": "The hike where the trail is the river",
+   "imgs": [
+    "V:zxn_20211103134047@0.00",
+    "V:zxn_20211103134241@0.00",
+    "z2_usgs_narrows_1910",
+    "V:zxn_20211103135435@0.00",
+    "V:zxn_20211103140533@0.00",
+    "V:zxn_20211103140943@0.00"
+   ],
+   "file": "zion_p7_z7s1.mp4",
+   "key": 50,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "Geologist Grove Karl Gilbert, who came through in 1872 with the Wheeler Survey, is credited with naming the Narrows. In places the river between walls a thousand feet high is only 20 to 30 feet wide.",
+   "credit": "Video: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 0
+  },
+  {
+   "id": "z7s2",
+   "kind": "short",
+   "segs": [
+    "p1_s019",
+    "p1_s020"
+   ],
+   "hook": "A flood under a blue sky",
+   "imgs": [
+    "V:zxn_20211103143513@0.00",
+    "V:zxn_20211103144701@0.00",
+    "z1_nps_river_2019_b",
+    "V:zxn_20211103152900@0.00",
+    "V:zxn_20211103153039@0.00"
+   ],
+   "file": "zion_p7_z7s2.mp4",
+   "key": 51,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "The park closes the Narrows when the river runs above 150 cubic feet per second, and whenever a flash flood warning is in effect. Rain can fall miles away, out of sight, and the flood arrives under a blue sky.",
+   "credit": "Video: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 1
+  },
+  {
+   "id": "z7s3",
+   "kind": "short",
+   "segs": [
+    "p1_s032"
+   ],
+   "hook": "The microbe that builds the desert",
+   "imgs": [
+    "V:zxn_20211103153524@0.00",
+    "V:zxn_20211103154828@0.00",
+    "z1_nps_cyano_mat",
+    "V:zxn_20211103155009@0.00",
+    "V:zxn_20211103160019@0.00"
+   ],
+   "file": "zion_p7_z7s3.mp4",
+   "key": 52,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "Cyanobacteria help form the dark crust on Zion's soil, the living skin that holds the sand together. In the soil, they build the desert. In the river, in the wrong conditions, they turn toxic.",
+   "credit": "Video: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 2
+  },
+  {
+   "id": "z7s4",
+   "kind": "short",
+   "segs": [
+    "p2_s014",
+    "p2_s015"
+   ],
+   "hook": "A mountain fell at 112 miles per hour",
+   "imgs": [
+    "V:zxn_20211103162548@0.00",
+    "V:zxn_20211103184644@0.00",
+    "z2_npg_sentinel_slide_color_1",
+    "V:zxn_20211104132524@0.00",
+    "V:zxn_IMG4255@0.00",
+    "V:zxn_20211103134047@6.05"
+   ],
+   "file": "zion_p7_z7s4.mp4",
+   "key": 53,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "Models suggest the Zion rockslide averaged about 112 miles per hour. The main mass crossed the canyon in about 20 seconds, and left a dam about two miles long and, in places, about 650 feet thick.",
+   "credit": "Video: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 3
+  },
+  {
+   "id": "z7s5",
+   "kind": "short",
+   "segs": [
+    "p2_s036",
+    "p2_s037"
+   ],
+   "hook": "From 200 to 4,500 cubic feet per second",
+   "imgs": [
+    "V:zxn_20211103134241@6.05",
+    "V:zxn_20211103135435@6.05",
+    "z2_npg_flood_damage_wall_1963",
+    "V:zxn_20211103140533@6.05",
+    "V:zxn_20211103140943@6.05"
+   ],
+   "file": "zion_p7_z7s5.mp4",
+   "key": 54,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "In 1998 a flash flood sent the Virgin River from 200 to 4,500 cubic feet per second and damaged the scenic drive at the old slide. The dam from 4,800 years ago is still there, and the river is still cutting into it.",
+   "credit": "Video: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 0
+  },
+  {
+   "id": "z7s6",
+   "kind": "short",
+   "segs": [
+    "p2_s039"
+   ],
+   "hook": "Four ways a cliff lets go",
+   "imgs": [
+    "V:zxn_20211103143513@6.05",
+    "z2_nps_historic_rockfall_dust",
+    "V:zxn_20211103144701@6.05",
+    "V:zxn_20211103152900@6.05"
+   ],
+   "file": "zion_p7_z7s6.mp4",
+   "key": 55,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "Water seeps into cracks and freezes, wedging them apart. The sun heats the rock by day and it cools at night. Floods undercut the cliffs from below. And sometimes, as the park itself says, rocks just fall.",
+   "credit": "Video: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 1
+  },
+  {
+   "id": "z7s7",
+   "kind": "short",
+   "segs": [
+    "p2_s043"
+   ],
+   "hook": "The trail that closed twice",
+   "imgs": [
+    "V:zxn_20211103153039@6.05",
+    "z2_nps_weeping_rock_dust_2023",
+    "V:zxn_20211103153524@6.05",
+    "V:zxn_20211103155009@6.05"
+   ],
+   "file": "zion_p7_z7s7.mp4",
+   "key": 56,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "The Weeping Rock Trail stayed closed for three years after the 2019 rockfall and reopened in November 2022. A year later another slab fell near the same spot and it closed again, until September 2025.",
+   "credit": "Video: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 2
+  },
+  {
+   "id": "z7s8",
+   "kind": "short",
+   "segs": [
+    "p2_s021"
+   ],
+   "hook": "Creating paradise through cataclysm",
+   "imgs": [
+    "V:zxn_20211103160019@6.05",
+    "z2_npg_scenic_drive_1941",
+    "V:zxn_20211103162548@6.05",
+    "V:zxn_20211103184644@6.05"
+   ],
+   "file": "zion_p7_z7s8.mp4",
+   "key": 57,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "The meadows, the cottonwoods, the road and the lodge lawn of Zion Canyon all sit on a lake that filled itself in. Geologist Jeff Moore called it creating paradise through cataclysm.",
+   "credit": "Video: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 3
+  },
+  {
+   "id": "z7s9",
+   "kind": "short",
+   "segs": [
+    "p2_s011"
+   ],
+   "hook": "How scientists dated a mountain collapse",
+   "imgs": [
+    "V:zxn_20211104132524@6.05",
+    "z2_npg_sentinel_slide_color_2",
+    "V:zxn_20211103134047@12.10",
+    "V:zxn_20211103153039@12.10"
+   ],
+   "file": "zion_p7_z7s9.mp4",
+   "key": 58,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "University of Utah researchers dated the Zion slide using beryllium-10, a rare form of the element that builds up in rock exposed to cosmic rays. Boulders the slide left behind gave an age of about 4,800 years, give or take 400.",
+   "credit": "Video: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 0
+  },
+  {
+   "id": "z7s10",
+   "kind": "short",
+   "segs": [
+    "p2_s018"
+   ],
+   "hook": "The lake that cut through its own dam",
+   "imgs": [
+    "V:zxn_IMG4255@6.05",
+    "z2_npg_sinawava_area_1963",
+    "V:zxn_20211103153524@12.10",
+    "V:zxn_20211103155009@12.10"
+   ],
+   "file": "zion_p7_z7s10.mp4",
+   "key": 59,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "The lake cut into the crest of its dam and dropped to a lower, steadier level. It shrank to about 1.2 square miles, but still reached more than four miles up the canyon, to the Temple of Sinawava.",
+   "credit": "Video: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 1
+  },
+  {
+   "id": "z7t1",
+   "kind": "story",
+   "segs": [
+    "p1_s013"
+   ],
+   "hook": "Rappelling into the Narrows",
+   "imgs": [
+    "V:myst_a@6.10",
+    "commons_f1187fcb0f",
+    "V:myst_d@6.10"
+   ],
+   "file": "zion_p7_z7t1.mp4",
+   "key": 60,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "Side canyons like Mystery Canyon drop straight into the Narrows over waterfalls. Canyoneers rappel down them with ropes.",
+   "credit": "Video: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 2
+  },
+  {
+   "id": "z7t2",
+   "kind": "story",
+   "segs": [
+    "p1_s031"
+   ],
+   "hook": "Never let a dog drink from the river",
+   "imgs": [
+    "V:zxn_20211103144701@12.12",
+    "z1_nps_cyano_rock",
+    "V:zxn_20211103134241@12.15",
+    "V:zxn_20211103140533@12.15"
+   ],
+   "file": "zion_p7_z7t2.mp4",
+   "key": 61,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "The park monitors its streams for toxic cyanobacteria, from the Narrows and the Emerald Pools to the Subway. Don't drink the water untreated, don't touch or swallow the algae, and never let a dog drink from the river.",
+   "credit": "Video: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 3
+  },
+  {
+   "id": "z7t3",
+   "kind": "story",
+   "segs": [
+    "p2_s009"
+   ],
+   "hook": "Among the highest sandstone cliffs on Earth",
+   "imgs": [
+    "V:narrows_a@6.10",
+    "z2_usgs_cable_lumber_wall_1910",
+    "V:narrows_g@6.10",
+    "V:zxn_20211103154828@6.05"
+   ],
+   "file": "zion_p7_z7t3.mp4",
+   "key": 62,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "The walls of Zion Canyon rise two to three thousand feet above the canyon floor. The Park Service counts them among the highest sandstone cliffs on Earth.",
+   "credit": "Video: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 0
+  },
+  {
+   "id": "z7t4",
+   "kind": "story",
+   "segs": [
+    "p2_s035"
+   ],
+   "hook": "22 hours to carve a way out",
+   "imgs": [
+    "V:zxn_20211104132524@12.29",
+    "z2_npg_road_rockslide_1979_a",
+    "V:zxn_20211103162548@12.30",
+    "V:zxn_20211103184644@12.30"
+   ],
+   "file": "zion_p7_z7t4.mp4",
+   "key": 63,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "After the 1995 slide, crews carved an emergency detour road out of the canyon's east wall in about 22 hours. On the night of April 13 the people stuck at the lodge were finally able to leave.",
+   "credit": "Video: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 1
+  },
+  {
+   "id": "z7t5",
+   "kind": "story",
+   "segs": [
+    "p2_s016"
+   ],
+   "hook": "A lake filled the canyon",
+   "imgs": [
+    "V:zxn_20211103143513@12.12",
+    "z2_npg_canyon_floor_patriarchs_1928",
+    "V:zxn_20211103153524@18.15",
+    "V:zxn_20211103155009@18.15"
+   ],
+   "file": "zion_p7_z7t5.mp4",
+   "key": 64,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "The Virgin River backed up behind the rubble and the canyon began to fill. Researchers estimate the lake reached its first high point within about five to ten years.",
+   "credit": "Video: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 2
+  },
+  {
+   "id": "z7t6",
+   "kind": "story",
+   "segs": [
+    "p2_s024"
+   ],
+   "hook": "Ten tent cabins where the lodge stands",
+   "imgs": [
+    "V:zxn_20211103134047@18.34",
+    "z2_npg_utah_parks_bus_1950",
+    "V:zxn_20211103153039@18.34",
+    "V:zxn_20211104132524@18.34"
+   ],
+   "file": "zion_p7_z7t6.mp4",
+   "key": 65,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "In 1917 the first road for cars reached deep into Zion Canyon, and a tent camp opened on the old lakebed. It had ten tent cabins, right where the lodge stands today.",
+   "credit": "Video: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 3
+  },
+  {
+   "id": "z7t7",
+   "kind": "story",
+   "segs": [
+    "p2_s044"
+   ],
+   "hook": "Rockfall can happen at any time",
+   "imgs": [
+    "V:zxn_20211103135435@12.15",
+    "z2_nps_weeping_rock_rockfall_2019",
+    "V:zxn_20211103140943@12.15",
+    "V:zxn_20211103162548@18.35"
+   ],
+   "file": "zion_p7_z7t7.mp4",
+   "key": 66,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "After the second fall at Weeping Rock, superintendent Jeff Bradybaugh said rockfall can happen at any time in this highly erosive landscape.",
+   "credit": "Video: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 0
+  },
+  {
+   "id": "z7t8",
+   "kind": "story",
+   "segs": [
+    "p2_s022"
+   ],
+   "hook": "Almost half the dam is already gone",
+   "imgs": [
+    "V:zxn_20211103184644@18.35",
+    "z2_npg_slide_area_wall_1942",
+    "V:zxn_20211103153524@24.20",
+    "V:zxn_20211103155009@24.20"
+   ],
+   "file": "zion_p7_z7t8.mp4",
+   "key": 67,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "The researchers estimate that about 45 percent of the slide's debris is already gone, carried off by the Virgin River.",
+   "credit": "Video: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 1
+  },
+  {
+   "id": "z7t9",
+   "kind": "story",
+   "segs": [
+    "p2_s038"
+   ],
+   "hook": "Impossible to predict",
+   "imgs": [
+    "V:zxn_20211103153039@24.39",
+    "z2_npg_rockfall_residence_1969",
+    "V:zxn_20211104132524@24.39",
+    "V:zxn_20211103162548@24.40"
+   ],
+   "file": "zion_p7_z7t9.mp4",
+   "key": 68,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "The Park Service puts it plainly: in Zion, rocks fall, frequently, and it is impossible to predict when or where the next one will happen.",
+   "credit": "Video: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 2
+  },
+  {
+   "id": "z7t10",
+   "kind": "story",
+   "segs": [
+    "p1_s034"
+   ],
+   "hook": "Only an angel could land there",
+   "imgs": [
+    "V:al_deerA@6.10",
+    "commons_b2e77e39e1",
+    "V:al_deerB@6.10",
+    "V:zxn_20211103184644@24.40"
+   ],
+   "file": "zion_p7_z7t10.mp4",
+   "key": 69,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "In 1916 a visiting minister named a narrow fin of rock standing high above the canyon. Only an angel, the story goes, could land on it. The name stuck: Angels Landing.",
+   "credit": "Video: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 3
+  }
+ ]
+}
