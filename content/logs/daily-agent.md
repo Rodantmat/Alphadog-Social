@@ -29,4 +29,13 @@ LAST_OK_DATE=2026-12-09
 
 LAST_OK_DATE=2026-12-09
 
-RUN START 2026-12-10 (scheduled catch-up agent, Pacific time not yet confirmed)
+RUN START 2026-12-10 (scheduled catch-up agent, 21:26 PT)
+
+### Daily agent run 2026-12-10 21:26-21:35 PT (day NOT marked OK)
+1. POSTS: all 12-10 PT queue items done (st22 IG/FB story, gs22 IG/FB reel, gs23 IG/FB reel, st23 IG/FB story); latest YT Shorts public 12-10 20:00Z and 12-11 01:00Z; TikTok latest 12-11 03:01Z. Queue ends 2026-12-11 19:00Z (st24 pending) = under 5 days ahead -> ALERT.
+2. SHORTS -> FILM LINKS: BLOCKED. Folder D:\_Organizer not connected to the session; folder access prompt unanswered (unattended). Not run. Cloud yt-link run 48699410639 failed 02:36Z (known Studio login-dead). Metrics-daily refreshed 05:27Z.
+3. AUDIO/SPOTIFY: not attempted (needs PC runner). Zion film PT still failing; no new films.
+4. METRICS (05:27Z refresh): subs 45; channel views 43,707 total, 103 videos; analytics_by_video sum 42,574 views / 243.4 hours (per-video analytics window, not the Studio 28d figure); IG followers 168 (131 media); FB followers 151; qualified long-form hours and Spotify plays need Studio/Spotify (not read).
+5. HEALTH: only failure in last 24h is yt-link (login dead); other runs success.
+
+LAST_OK_DATE=2026-12-09
