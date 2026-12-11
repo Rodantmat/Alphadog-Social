@@ -12,12 +12,11 @@ LAST_OK_DATE=2026-12-09
 
 ## 2026-12-10 (manual, PC runner)
 - Zion Part 3 (30zzYRt_Mgk) ES+PT dub tracks and Zion film (ugASzW14E9s) ES+PT dub tracks uploaded via persistent PC Chrome profile; Studio shows "Processing". Recorded in audio_tracks.json.
-- Zion film description chapter labels fixed on YouTube (were Yellowstone part names); script scripts/zion_film_build.py fixed. QA-analyzer rule to add: chapter part names must match the film's own parts.
+- Zion film description chapter labels fixed on YouTube (were Yellowstone part names); script scripts/zion_film_build.py fixed. QA rule V54 added 2026-12-11 (content/qa/RULES_ADDED.md).
 - 21:23 PT daily agent: no log commit seen yet at 21:45 PT check-in.
 - 2026-12-10 06:25Z: Grand Canyon ES/PT narration (content/grandcanyon/p{1,2,3}_segments_{es,pt}.json) built; dubs via scripts/gc_dub.py pushed to footage audio-tracks/ (scoizFsVLp8 p1, tVb-NHcaKPk p2, rM0Lx2rsEOA p3). PC job runner had died (stalled since 19:35 PT); restarted by Claude via File Explorer at 22:29 PT.
 - 06:30-06:42Z: all 6 GC ES/PT audio tracks uploaded via PC runner (run_gc_audio1.bat), all "published"/Processing; recorded in audio_tracks.json (commit 442a4bb).
 - Spotify: Zion film ES episode published on the Spanish show (0Ylyy2y3qBkG0AUpAgGT7Q), "Parque Nacional Zion: la historia completa (documental completo)", 33:54. Upload route: PC runner served the m4a on localhost:8765 (run_serve1.bat), owner's Chrome fetched it into the Spotify wizard. Spanish description is short (no chapter list yet).
-- Open: Zion film EN on Spotify not checked; Chiricahua EN on Spotify; daily agent 21:23 run no log (fix prompt GC mapping scoizFsVLp8=p1, tVb-NHcaKPk=p2, rM0Lx2rsEOA=p3); footage zionfilm desc_long.txt part names; QA rule; make runner auto-start at logon.
 
 ### 2026-12-10 afternoon/evening: YouTube "Falha no processamento" retries
 - Studio flagged some dub tracks "Falha no processamento": tVb pt, rM0 pt, ugAS es+pt (50 MB originals). The upload script treats any existing row (even failed) as "already", so failed rows must be deleted in Studio first, then re-uploaded.
@@ -35,7 +34,14 @@ RUN START 2026-12-10 (scheduled catch-up agent, 21:26 PT)
 1. POSTS: all 12-10 PT queue items done (st22 IG/FB story, gs22 IG/FB reel, gs23 IG/FB reel, st23 IG/FB story); latest YT Shorts public 12-10 20:00Z and 12-11 01:00Z; TikTok latest 12-11 03:01Z. Queue ends 2026-12-11 19:00Z (st24 pending) = under 5 days ahead -> ALERT.
 2. SHORTS -> FILM LINKS: BLOCKED. Folder D:\_Organizer not connected to the session; folder access prompt unanswered (unattended). Not run. Cloud yt-link run 48699410639 failed 02:36Z (known Studio login-dead). Metrics-daily refreshed 05:27Z.
 3. AUDIO/SPOTIFY: not attempted (needs PC runner). Zion film PT still failing; no new films.
-4. METRICS (05:27Z refresh): subs 45; channel views 43,707 total, 103 videos; analytics_by_video sum 42,574 views / 243.4 hours (per-video analytics window, not the Studio 28d figure); IG followers 168 (131 media); FB followers 151; qualified long-form hours and Spotify plays need Studio/Spotify (not read).
+4. METRICS (05:27Z refresh): subs 45; channel views 43,707 total, 103 videos; IG followers 168 (131 media); FB followers 151.
 5. HEALTH: only failure in last 24h is yt-link (login dead); other runs success.
+
+### 2026-12-11 09:30-09:50 PT manual catch-up (interactive session)
+- Lesson: the unattended agent has no D: access (folder prompt unanswered). Interactive session has it. TODO: make the daily agent's link step independent of folder prompts (e.g. runner auto-polls a repo-served todo, or request access once persistently).
+- SHORTS -> FILM LINKS done via PC runner (yt_run_20261211_0935.bat, 92 public Shorts): 81 ALREADY, 6 newly LINKED (3 Grand Canyon p3, 3 Impossible Tunnel), 4 NODESC (l3Wsfo7k-Lo, G03Sxe_dD9k, eNV_qLTs2Js, 4X1O7pEr_FQ: no film URL in description; old items, left).
+- SPOTIFY verified in owner's Chrome: EN show has Zion film, Yellowstone film, Chiricahua published (Yellowstone drafts left untouched); ES show has Zion film, Yellowstone, Chiricahua published. Nothing missing.
+- QA rules V54 (chapter part names must match film's own parts) and V55 (Short length <=30 s) added to content/qa/RULES_ADDED.md.
+- Queue lead: ends 12-11 19:00Z. A builder agent is producing new GC/Zion-film Shorts+Stories (see its section below if it finishes).
 
 LAST_OK_DATE=2026-12-09
