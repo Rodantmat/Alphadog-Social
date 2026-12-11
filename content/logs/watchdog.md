@@ -55,7 +55,7 @@
 - Run ids: yt-followup 47021184617 (dispatched, success), 47013103173 (success); yt-link 47021190347 (dispatched, failure), 46918627124 (failure); social-post 47017039919, 47008796782, 47008379260 (success).
 
 ## 2026-12-03 19:40 UTC ALERT
-- Posts: 0 missed. social_queue.json: 304 items; none past due without "done", none with "hold". Nothing posted by this run, no only= overrides, no forced posts.
+- Posts: 0 missed. social_queue.json: 304 items; none past due without "done", none with "hold". Nothing posted by this run, no only= overrides, no forced posts, queue not edited.
 - V52 HELD: none.
 - Held, not posted (not V52): TikTok backlog zion_p5 z5s4 and z5s5, hold "photos only, no own clips (rule I37/I40)". Owner: rebuild with own D: clips or release.
 - tiktok_backlog.json: every past-due non-held item has "scheduled".
@@ -256,3 +256,13 @@
 - Held, not posted (not V52): zion_p5 z5s4 and z5s5 (photos only, rule I37/I40); grand-canyon gs11-gs14 and gs21-gs23 under hold V53 (stills share over 25%).
 - Run ids: social-post 48641854642 (success, posted gs22_ig); 48643198780, 48644837526, 48638686470 (failure, apt ffmpeg step); yt-followup 48646269588 (success); yt-link 48621384632 (failure).
 - Log note: this entry was written with social_put_file (full file re-sent). The 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07.
+
+## 2026-12-11 01:40 UTC ALERT
+- Posts missed: 0 unposted queue items at 01:35Z. One missed item was found in the 21:10 window and has since been posted: gs22_fb (Facebook, Grand Canyon part 3), permalink https://www.facebook.com/reel/1200109639118446/. social_queue.json: 304 items; every past-due item carries "done"; none with a "hold"; no V52 holds. Nothing forced, no only= overrides, queue not edited.
+- Posted now: YouTube comment 01CzvRv6sns (after 2026-12-11 01:06Z, 30+ min overdue). yt-followup run 48691483974 (dispatched 01:36Z, success; log "comment posted 01CzvRv6sns 114 chars").
+- social-post latest 4: 48688443783 (01:14Z) success, 48687332409 (01:06Z) success, 48667183066 (22:54Z) success, 48644837526 (20:52Z) FAILURE: step "ffmpeg (needed by the V46 silent-audio guard)", error "E: Unable to locate package ffmpeg" (exit 100); Post skipped. Its item gs22_fb was later posted; the step passes in the 01:06Z and 01:14Z runs.
+- V52 HELD: none.
+- tiktok_backlog.json: every past-due item has "scheduled". Owner to confirm: zion_p5 z5s4 and z5s5 carry buffer schedule fields in tiktok_backlog.json while COMPASS status lists them as held (photos only, rule I37/I40).
+- yt-link: no yt-link run in the 30-run listing (back to 17:37Z); last recorded failure 48621384632 (2026-12-10 18:52Z, "status: login"). Not the 02:35Z slot, so no dispatch. Owner action: manual YouTube Studio re-login (I17).
+- Run ids: yt-followup 48691483974 (dispatched, success); social-post 48688443783, 48687332409, 48667183066 (success), 48644837526 (failure); yt-link 48621384632 (failure, from log).
+- Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07.
