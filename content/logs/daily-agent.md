@@ -45,3 +45,10 @@ RUN START 2026-12-10 (scheduled catch-up agent, 21:26 PT)
 - Queue lead: ends 12-11 19:00Z. A builder agent is producing new GC/Zion-film Shorts+Stories (see its section below if it finishes).
 
 LAST_OK_DATE=2026-12-09
+
+## 2026-12-11 (PT) queue lead extension (builder agent)
+- Grand Canyon own footage is exhausted: all real GC clips already proxied and their windows used; newly staged IMG_/timestamp-named MOVs proved to be copies of existing proxies (same footage, different filename). gc-shorts / gc-p1-shorts were NOT dispatched because they would fail own_mix_qa. No gate was relaxed.
+- Built Zion Part 7 instead (full film https://youtu.be/ugASzW14E9s): 17 new unique Narrows proxies (content/zion/own/clips/zxn_*), 10 Shorts z7s1-10 + 10 Stories z7t1-10, footage branch yellowstone-shorts/zion7. Gates passed: own_mix, xvideo_dup (real pictures), motion, colour-mix. publish_guard now covers p7.
+- Queued: IG/FB reels + YT Shorts + TikTok 01:00Z/20:00Z (TikTok +2h/+4h) 12-12..12-16; stories 02:00Z/19:00Z 12-12..12-16. YT uploaded via yt-publish-list.yml (private, publish_at set).
+- Lead: about 5 days (through 12-16 20:00Z). 12-17 not reached: needs more unmined clips (Zion D: footage remains; Page-trip footage for GC dam/river items).
+- Lesson: check duplicates by thumbnail signature before proxying; IMG_xxxx and timestamp MOVs are often the same clip.
