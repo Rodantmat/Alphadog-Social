@@ -52,3 +52,9 @@ LAST_OK_DATE=2026-12-09
 - Queued: IG/FB reels + YT Shorts + TikTok 01:00Z/20:00Z (TikTok +2h/+4h) 12-12..12-16; stories 02:00Z/19:00Z 12-12..12-16. YT uploaded via yt-publish-list.yml (private, publish_at set).
 - Lead: about 5 days (through 12-16 20:00Z). 12-17 not reached: needs more unmined clips (Zion D: footage remains; Page-trip footage for GC dam/river items).
 - Lesson: check duplicates by thumbnail signature before proxying; IMG_xxxx and timestamp MOVs are often the same clip.
+
+## 2026-12-11/12 (PT) queue lead extension, batch 2 (builder agent)
+- Built Zion Part 8: 6 Shorts z8s1-6 + 6 Stories z8t1-6 (film segments p1/p2/p3 not yet covered), own footage from Kanarraville Falls and Babylon Arch (15 unique clips cropped 16:9 to 9:16, content/zion/own/clips/zk_*, zb_*). Duplicate copies (IMG_ vs timestamp MOV, same duration) were dropped before proxying; slow-mo 2-3 s clips skipped. Gates passed: own_mix, xvideo_dup, motion, colour-mix. Shorts 20-26 s.
+- Queued 12-17 01:00Z through 12-19 20:00Z (reels/YT/TikTok) and stories 12-17 02:00Z through 12-19 19:00Z. publish_guard covers p8.
+- Page-trip (Horseshoe Bend/Antelope/Glen Canyon Dam) GC items not built: not needed to reach 12-19; clips remain unmined on D:.
+- Note: batch 1 first slots (12-12 01:00Z/02:00Z) passed before queueing finished; social-post posts overdue items on its next run.
