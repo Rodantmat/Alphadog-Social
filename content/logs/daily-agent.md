@@ -58,3 +58,5 @@ LAST_OK_DATE=2026-12-09
 - Queued 12-17 01:00Z through 12-19 20:00Z (reels/YT/TikTok) and stories 12-17 02:00Z through 12-19 19:00Z. publish_guard covers p8.
 - Page-trip (Horseshoe Bend/Antelope/Glen Canyon Dam) GC items not built: not needed to reach 12-19; clips remain unmined on D:.
 - Note: batch 1 first slots (12-12 01:00Z/02:00Z) passed before queueing finished; social-post posts overdue items on its next run.
+
+RUN START 2026-12-11 21:23 PT (scheduled catch-up agent)
