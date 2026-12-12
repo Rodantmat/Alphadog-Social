@@ -7113,14 +7113,29 @@
   "platform": "instagram_story",
   "file": "zion_p7_z7t2.mp4",
   "at": "2026-12-12T19:00:00Z",
-  "story_v2": "Never let a dog drink from the river | zion7"
+  "story_v2": "Never let a dog drink from the river | zion7",
+  "done": {
+   "media_id": "18096829736696142",
+   "story": true,
+   "at": "2026-12-12T19:12:26Z"
+  }
  },
  {
   "id": "z7t2_fb",
   "platform": "facebook_story",
   "file": "zion_p7_z7t2.mp4",
   "at": "2026-12-12T19:00:00Z",
-  "story_v2": "Never let a dog drink from the river | zion7"
+  "story_v2": "Never let a dog drink from the river | zion7",
+  "done": {
+   "video_id": "1058047623971443",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1679055047246775"
+   },
+   "story": true,
+   "at": "2026-12-12T19:12:26Z"
+  }
  },
  {
   "id": "z7t3_ig",
