@@ -5,7 +5,7 @@ For every PENDING Zion short/story (not done / not scheduled, not already held) 
 An item that fails is HELD (field "hold") in content/social_queue.json and content/tiktok_backlog.json and the reason is logged,
 so a look-alike / photos-only video can never go out, whichever scheduled task or workflow tries to post it. Held items are never un-held automatically."""
 import json, re, subprocess, sys, os
-T="content/zion/tools/"; specs=[T+f"shorts_p{n}_spec.json" for n in (3,4,5,6,7)]+["content/grandcanyon/shorts_p1_spec.json","content/grandcanyon/shorts_p2_spec.json","content/grandcanyon/shorts_p3_spec.json"]
+T="content/zion/tools/"; specs=[T+f"shorts_p{n}_spec.json" for n in (3,4,5,6,7,8)]+["content/grandcanyon/shorts_p1_spec.json","content/grandcanyon/shorts_p2_spec.json","content/grandcanyon/shorts_p3_spec.json"]
 def run(cmd): r=subprocess.run(cmd,capture_output=True,text=True); return r.stdout+r.stderr
 bad={}
 for l in run(["python3",T+"xvideo_dup_qa.py","/nonexistent"]+specs).splitlines():

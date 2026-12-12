@@ -1,0 +1,61 @@
+name: zion-p8-shorts
+# Zion Part 8: new Shorts + Stories from film segments (p1/p2/p3/p6 narration), own Narrows clips; gates V52 (own mix, cross-video duplicates), motion, colour. -> footage yellowstone-shorts/zion8
+on:
+  workflow_dispatch:
+    inputs:
+      only: { description: "optional space-separated item ids; empty = all", default: "" }
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg fonts-dejavu-core >/dev/null && pip -q install numpy pillow opencv-python-headless
+      - name: Fetch media
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
+          cd /tmp/fbs && git sparse-checkout set --no-cone /zion-narr/p1/am_michael /zion-narr/p2/am_michael /zion-narr/p3/am_michael /zion-narr/p6/am_michael /yellowstone-media/zion1/img /yellowstone-media/zion2/img /yellowstone-media/zion3/img /zion4/img /zion4b/img /zion5/img /zion6/img /yellowstone-shorts/zion8
+          mkdir -p /tmp/img /tmp/narr
+          for d in yellowstone-media/zion1 yellowstone-media/zion2 yellowstone-media/zion3 zion4 zion4b zion5 zion6; do cp -f $d/img/* /tmp/img/ 2>/dev/null || true; done
+          python3 - <<'PY'
+          import glob,os,json
+          from PIL import Image
+          for f in glob.glob('/tmp/img/*'):
+              if f.lower().endswith(('.png','.jpeg')):
+                  try: Image.open(f).convert('RGB').save(os.path.splitext(f)[0]+'.jpg',quality=95)
+                  except Exception as e: print('skip',f,e)
+          import shutil
+          for s in json.load(open(os.environ['GITHUB_WORKSPACE']+'/content/zion/p8_segments.json')):
+              p,sid=s['id'].split('_',1); shutil.copy(f'/tmp/fbs/zion-narr/{p}/am_michael/{sid}.m4a','/tmp/narr/'+s['id']+'.m4a')
+          print(len(glob.glob('/tmp/img/*.jpg')),'imgs',len(glob.glob('/tmp/narr/*')),'narr')
+          PY
+      - name: Film thumbnail for the end card (CTA to the full film)
+        run: curl -sL -o /tmp/film_thumb.jpg https://i.ytimg.com/vi/ugASzW14E9s/maxresdefault.jpg && python3 -c "from PIL import Image;i=Image.open('/tmp/film_thumb.jpg');assert i.width>=640;print('thumb',i.size)" || cp content/zion/p3_thumb.jpg /tmp/film_thumb.jpg
+      - name: Own-footage mix gate (V52 / I37)
+        run: python3 content/zion/tools/own_mix_qa.py content/zion/tools/shorts_p8_spec.json
+      - name: Cross-video duplicate gate (V52, real pictures hashed)
+        run: |
+          ONLY="${{ inputs.only }}"; T=content/zion/tools; python3 $T/xvideo_dup_qa.py /tmp/img $T/shorts_p3_spec.json $T/shorts_p4_spec.json $T/shorts_p5_spec.json $T/shorts_p6_spec.json $T/shorts_p7_spec.json $T/shorts_p8_spec.json content/grandcanyon/shorts_p1_spec.json content/grandcanyon/shorts_p2_spec.json content/grandcanyon/shorts_p3_spec.json $( [ -n "$ONLY" ] && echo "--only $(echo $ONLY | tr ' ' ',')" )
+      - name: Build
+        run: |
+          mkdir -p /tmp/fbs/yellowstone-shorts/zion8
+          MOTION=2 NARR=/tmp/narr IMG=/tmp/img AI=/nonexistent SEGS=content/zion/p8_segments.json SPEC=content/zion/tools/shorts_p8_spec.json OUT=/tmp/fbs/yellowstone-shorts/zion8 OWN=content/zion/own/clips CAPSZ=52 THUMB=/tmp/film_thumb.jpg python3 content/zion/tools/build_shorts_p3.py ${{ inputs.only }}
+      - name: Metas + QA
+        run: |
+          cd /tmp/fbs/yellowstone-shorts/zion8 && rm -rf _z8* && cd - >/dev/null
+          python3 content/zion/tools/p8_pack.py --metas /tmp/fbs/yellowstone-shorts/zion8
+          cd /tmp/fbs/yellowstone-shorts/zion8 && for f in zion_p8_*.mp4; do ffprobe -v error -show_entries stream=codec_type,width,height:format=duration -of compact $f | tr '\n' ' '; echo $f; done; ls | wc -l
+      - name: Motion QA gate
+        run: python3 content/zion/tools/motion_qa.py /tmp/fbs/yellowstone-shorts/zion8
+      - name: Colour-mix QA gate
+        run: |
+          cd /tmp/fbs/yellowstone-shorts/zion8; ONLY="${{ inputs.only }}"; if [ -n "$ONLY" ]; then F=$(for i in $ONLY; do echo zion_p8_$i.mp4; done); else F=$(ls zion_p8_*.mp4); fi; cd - >/dev/null; python3 content/zion/tools/color_mix_qa.py $(for x in $F; do echo /tmp/fbs/yellowstone-shorts/zion8/$x; done)
+      - name: Commit to footage
+        run: |
+          cd /tmp/fbs && git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com
+          git add yellowstone-shorts/zion8 && git commit -qm "zion8: shorts + stories" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && break; sleep $((i*5)); done

@@ -1,0 +1,277 @@
+{
+ "focus": {},
+ "trim": {},
+ "items": [
+  {
+   "id": "z8s1",
+   "kind": "short",
+   "segs": [
+    "p1_s003",
+    "p1_s004"
+   ],
+   "hook": "Half an inch of rain, seven lives",
+   "imgs": [
+    "V:zb_20211105172656@0.00",
+    "z1_nps_river_2019_a",
+    "V:zb_20211105173117@0.00",
+    "V:zb_20211105173222@0.00"
+   ],
+   "file": "zion_p8_z8s1.mp4",
+   "key": 70,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "In September 2015, barely more than half an inch of rain fell in about an hour. The North Fork of the Virgin River surged, and none of the seven canyoneers came out alive.",
+   "credit": "Video: the channel's own footage from Zion, Kanarraville Falls and Babylon Arch (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 0
+  },
+  {
+   "id": "z8s2",
+   "kind": "short",
+   "segs": [
+    "p1_s011"
+   ],
+   "hook": "Why Zion floods the way it does",
+   "imgs": [
+    "V:zb_20211105173653@0.00",
+    "z2_usgs_down_canyon_1925",
+    "V:zb_20211105173721@0.00",
+    "V:zb_IMG4660@0.00"
+   ],
+   "file": "zion_p8_z8s2.mp4",
+   "key": 71,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "Zion's cliffs are Navajo Sandstone, petrified dunes more than two thousand feet thick. Bare rock does not soak up a sudden storm. It sheds it.",
+   "credit": "Video: the channel's own footage from Zion, Kanarraville Falls and Babylon Arch (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 1
+  },
+  {
+   "id": "z8s3",
+   "kind": "short",
+   "segs": [
+    "p1_s012"
+   ],
+   "hook": "The river that drops 71 feet a mile",
+   "imgs": [
+    "V:zk_20211108145617@0.00",
+    "z1_npg_sinawava_1949",
+    "V:zk_20211108145806@0.00",
+    "V:zk_20211108150356@0.00"
+   ],
+   "file": "zion_p8_z8s3.mp4",
+   "key": 72,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "The Virgin River drops 71 feet for every mile it runs through Zion. The Mississippi drops about an inch.",
+   "credit": "Video: the channel's own footage from Zion, Kanarraville Falls and Babylon Arch (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 2
+  },
+  {
+   "id": "z8s4",
+   "kind": "short",
+   "segs": [
+    "p1_s023",
+    "p1_s025"
+   ],
+   "hook": "Four nights on a ledge above the torrent",
+   "imgs": [
+    "V:zk_20211108151008@0.00",
+    "V:zk_20211108152836@0.00",
+    "z2_npg_kolob_rockslide_hist",
+    "V:zk_20211108153115@0.00",
+    "V:zk_20211108153428@0.00"
+   ],
+   "file": "zion_p8_z8s4.mp4",
+   "key": 73,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "In July 1993 a church group set out to descend Kolob Creek. The last adult and the five boys climbed onto a ledge above the torrent, and waited there four nights.",
+   "credit": "Video: the channel's own footage from Zion, Kanarraville Falls and Babylon Arch (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 3
+  },
+  {
+   "id": "z8s5",
+   "kind": "short",
+   "segs": [
+    "p2_s001",
+    "p2_s002",
+    "p2_s003"
+   ],
+   "hook": "The hotel on the bottom of a lake",
+   "imgs": [
+    "V:zk_20211108153446@0.00",
+    "V:zk_20211108153731@0.00",
+    "z2_npg_lodge_main_building_1975",
+    "V:zb_20211105172656@6.05",
+    "V:zb_20211105173117@6.05"
+   ],
+   "file": "zion_p8_z8s5.mp4",
+   "key": 74,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "The hotel in the middle of Zion Canyon sits on the bottom of a lake that vanished more than four thousand years ago. Where the lawn is now, the water stood 350 to 380 feet deep.",
+   "credit": "Video: the channel's own footage from Zion, Kanarraville Falls and Babylon Arch (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 0
+  },
+  {
+   "id": "z8s6",
+   "kind": "short",
+   "segs": [
+    "p2_s004"
+   ],
+   "hook": "The day the Sentinel fell",
+   "imgs": [
+    "V:zb_20211105173222@6.05",
+    "V:zk_20211108145617@6.05",
+    "z2_npg_sentinel_slide_color_3",
+    "V:zk_20211108145806@6.05",
+    "V:zk_20211108150356@6.05"
+   ],
+   "file": "zion_p8_z8s6.mp4",
+   "key": 75,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "About 4,800 years ago a huge part of the canyon wall near a peak called the Sentinel broke loose and fell into Zion Canyon.",
+   "credit": "Video: the channel's own footage from Zion, Kanarraville Falls and Babylon Arch (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 1
+  },
+  {
+   "id": "z8t1",
+   "kind": "story",
+   "segs": [
+    "p1_s036"
+   ],
+   "hook": "The last half mile of Angels Landing",
+   "imgs": [
+    "V:zk_20211108151008@6.05",
+    "z1_npg_angels_east_rim_1969",
+    "V:zk_20211108152836@6.05",
+    "V:zk_20211108153115@6.05"
+   ],
+   "file": "zion_p8_z8t1.mp4",
+   "key": 76,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "The last half mile follows a spine of rock with sheer drops on both sides. For much of it, the only thing to hold on to is a chain bolted into the stone.",
+   "credit": "Video: the channel's own footage from Zion, Kanarraville Falls and Babylon Arch (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 2
+  },
+  {
+   "id": "z8t2",
+   "kind": "story",
+   "segs": [
+    "p1_s042"
+   ],
+   "hook": "Five tons of waste off one saddle",
+   "imgs": [
+    "V:zk_20211108153428@6.05",
+    "z1_npg_angels_1969b",
+    "V:zk_20211108153446@6.05",
+    "V:zk_20211108153731@6.05"
+   ],
+   "file": "zion_p8_z8t2.mp4",
+   "key": 77,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "In 2021 park crews hauled almost five tons of human waste off the toilets at Scout Lookout, the saddle below Angels Landing.",
+   "credit": "Video: the channel's own footage from Zion, Kanarraville Falls and Babylon Arch (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 3
+  },
+  {
+   "id": "z8t3",
+   "kind": "story",
+   "segs": [
+    "p2_s007"
+   ],
+   "hook": "The mountain isn't finished",
+   "imgs": [
+    "V:zb_20211105173653@6.07",
+    "z2_npg_road_rockslide_1979_b",
+    "V:zb_20211105173721@6.07",
+    "V:zb_IMG4660@6.07"
+   ],
+   "file": "zion_p8_z8t3.mp4",
+   "key": 78,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "In 1995 part of that ancient slide moved again, and about 430 people were cut off at Zion Lodge.",
+   "credit": "Video: the channel's own footage from Zion, Kanarraville Falls and Babylon Arch (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 0
+  },
+  {
+   "id": "z8t4",
+   "kind": "story",
+   "segs": [
+    "p2_s034"
+   ],
+   "hook": "600 feet of road, gone",
+   "imgs": [
+    "V:zb_20211105173117@12.10",
+    "z2_npg_storm_damage_road_1932",
+    "V:zk_20211108153115@12.10",
+    "V:zk_20211108153446@12.10"
+   ],
+   "file": "zion_p8_z8t4.mp4",
+   "key": 79,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "Rangers estimated 600 feet of road was destroyed in 1995. It was the only road in and out of the canyon.",
+   "credit": "Video: the channel's own footage from Zion, Kanarraville Falls and Babylon Arch (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 1
+  },
+  {
+   "id": "z8t5",
+   "kind": "story",
+   "segs": [
+    "p2_s041"
+   ],
+   "hook": "A slab fell off Cable Mountain",
+   "imgs": [
+    "V:zb_IMG4660@12.12",
+    "z2_npg_cable_mtn_east_rim_1963",
+    "V:zb_20211105173117@18.15",
+    "V:zk_20211108153115@18.15"
+   ],
+   "file": "zion_p8_z8t5.mp4",
+   "key": 80,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "On the evening of August 24, 2019, a huge slab of sandstone broke off Cable Mountain, about three thousand feet above Weeping Rock.",
+   "credit": "Video: the channel's own footage from Zion, Kanarraville Falls and Babylon Arch (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 2
+  },
+  {
+   "id": "z8t6",
+   "kind": "story",
+   "segs": [
+    "p3_s036"
+   ],
+   "hook": "Too big for the Zion tunnel",
+   "imgs": [
+    "V:zk_20211108153446@18.15",
+    "z3_commons_zmc_tunnel_2",
+    "V:zb_IMG4660@18.17",
+    "V:zk_20211108153115@24.20"
+   ],
+   "file": "zion_p8_z8t6.mp4",
+   "key": 81,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "Because the tunnel was built for 1920s cars, today's biggest vehicles can't squeeze through alongside traffic.",
+   "credit": "Video: the channel's own footage from Zion, Kanarraville Falls and Babylon Arch (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 3
+  }
+ ]
+}
