@@ -47,7 +47,7 @@
 - UD P5 (shadow) 11-13: 4 slips, 4u, 2.25u returned, -1.75u, ROI -43.8%. Season P5 (stake>0): 80 slips, 74u, 99.2u, +25.2u, ROI +34.1%.
 - UD live 11-13: C 2 slips, 2u, 0 returned, -2u (T was shadow, 2 slips, +1.03u). Season T+C live: 51 slips, 51u, 71.36u, +20.36u, ROI +39.9%.
 - Units: per_app flat from 11-13 (owner): PP/Sleeper $10, UD/Fliff/Betr $5.
-- Strategies: no state/cap changes vs 11-12; CLEAN 10->11 on A_core_3power, A_regular_5power, A_wrebounds_4flex, A_wsteals_5flex, C_wstocks_4flex. B_demon_3flex / B_demon_5flex still red (REQUAL HOLD 11-09). Rotation steals ewma 0.696 -> 0.628 (ok).
+- Strategies: no state/cap changes vs 11-13; CLEAN 10->11 on A_core_3power, A_regular_5power, A_wrebounds_4flex, A_wsteals_5flex, C_wstocks_4flex. B_demon_3flex / B_demon_5flex still red (REQUAL HOLD 11-09). Rotation steals ewma 0.696 -> 0.628 (ok).
 - Edge monitors: PP z 2.70, UD z 1.96, both RUNNING (24 slates), no ALARM.
 - Boards 11-14 (5 games): 0 rows for every app so far (latest board date in table 11-13). Prior mornings had a routine PP/UD snapshot by now - watch P2B ~08:06 PT.
 
@@ -287,3 +287,12 @@
 - Edge monitors: PP z 2.20 (48 slates, RUNNING information only; look-30 z 2.83 UNDECIDED), UD z 1.67 (46 slates, RUNNING; look-30 UNDECIDED), no ALARM.
 - Boards 12-10 (13 games): betr 2,065, fliff 1,100, prizepicks 3,815, sleeper 2,215, underdog 3,998. No app empty; sportsbooks 0 so far.
 - LOG NOTE: an earlier write this run accidentally replaced the log with a stub; the full history above was restored from the version read at the start of the run.
+
+## 2026-12-12 13:59 UTC ACTION
+- Market term: review revert (carried). audit_market_coverage dispatched OK (run 48982167907) but still in_progress at report time (log 404 until finish), VERDICT pending. Last verdict 12-10 (run 48561214272) NOT READY, 48 dates: coverage 21.3%, depth 2.56. 12-11 window rungs 236, avg 2.44 books (non-zero; 12-11 had no slate_games rows).
+- Pipelines: no failures. P2A 12-12 success (03:31-03:44 PT); P2A/P2B/P3 12-11 all success (P3 claimed 13:16 PT, finished 13:24 PT). Scheduler tick 10s old. No 12-11 morning log entry exists (12-11 run missing), so the 12-10 slate result is reported here. P3 soft-failed grep skipped (12-11 not a slate day).
+- Yesterday (12-11): no slate (slate_games: 13 games 12-10, 8 games today 12-12). Latest slate 12-10 results: PP PLAY 6 slips (graded), 6u staked, 0 returned, net -6u, ROI -100% (11 graded_backup 4.65u payout, 23 graded_shadow, not PLAY). Season PP: 212 slips, 212u, 212.75u, +0.75u, ROI +0.4%.
+- UD P5 12-10 (stake>0): 3 slips, 3u, 0 returned, -3u, ROI -100%. Season P5 (payout-based, payout not null): 142 slips, 135u staked, 173.15u payout (payout overstates half-stake rows). UD live T/C/H not queried.
+- Strategies: A_core_3power, A_regular_5power, A_wrebounds_4flex RED -> yellow cap 1 (RED_RELEASED_CLEAN 12-11; already in 12-11 history, no change vs latest history row). A_wsteals_5flex red cap 0 (RED_STICKY 1, 9 slips +2.2u, H1 yellow z 2.08). C_wstocks_4flex paper cap 2 (3 slips, -3u). _ROTATION normal cap 0 (steals ok 0.536, turnovers ok 0.569). B_demon_3flex/5flex red (REQUAL HOLD 11-09).
+- Edge monitors: PP z 1.76 (49 slates, RUNNING information only; look-30 z 2.83 UNDECIDED), UD z 1.63 (47 slates, RUNNING; look-30 z 1.95 UNDECIDED), no ALARM.
+- Boards 12-12 (8 games): 0 rows for every app and sportsbook at 05:52 PT - empty-board flag; same early-morning pattern as prior days (apps fill after P2B ~08:06 PT; Betr in P3 window).
