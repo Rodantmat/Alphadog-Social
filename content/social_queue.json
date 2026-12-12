@@ -6878,7 +6878,13 @@
   "at": "2026-12-12T01:00:00Z",
   "caption": "Geologist Grove Karl Gilbert, who came through in 1872 with the Wheeler Survey, is credited with naming the Narrows. In places the river between walls a thousand feet high is only 20 to 30 feet wide.\n\nVideo: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18120386414110606",
+   "permalink": "https://www.instagram.com/reel/Dg1GIxFTv7n/",
+   "posted": "2026-12-12T01:13:06+0000",
+   "at": "2026-12-12T01:12:34Z"
+  }
  },
  {
   "id": "z7s1_fb",
@@ -6886,7 +6892,39 @@
   "file": "zion_p7_z7s1.mp4",
   "at": "2026-12-12T01:00:00Z",
   "caption": "Geologist Grove Karl Gilbert, who came through in 1872 with the Wheeler Survey, is credited with naming the Narrows. In places the river between walls a thousand feet high is only 20 to 30 feet wide.\n\nVideo: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
+  "done": {
+   "video_id": "2381008892718331",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1147516554714003"
+   },
+   "permalink": "https://www.facebook.com/reel/2381008892718331/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 41836054
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-12T01:13:14+0000"
+    },
+    "copyright_check_status": {
+     "status": "in_progress"
+    }
+   },
+   "comment": {
+    "id": "2381008892718331_1140656268973858"
+   },
+   "status_errors": null,
+   "at": "2026-12-12T01:12:34Z"
+  }
  },
  {
   "id": "z7s2_ig",
