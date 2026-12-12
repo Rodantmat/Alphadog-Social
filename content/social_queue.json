@@ -6933,7 +6933,13 @@
   "at": "2026-12-12T20:00:00Z",
   "caption": "The park closes the Narrows when the river runs above 150 cubic feet per second, and whenever a flash flood warning is in effect. Rain can fall miles away, out of sight, and the flood arrives under a blue sky.\n\nVideo: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "17999583422844555",
+   "permalink": "https://www.instagram.com/reel/Dg3IxBVgwRc/",
+   "posted": "2026-12-12T20:14:31+0000",
+   "at": "2026-12-12T20:14:02Z"
+  }
  },
  {
   "id": "z7s2_fb",
@@ -6941,7 +6947,40 @@
   "file": "zion_p7_z7s2.mp4",
   "at": "2026-12-12T20:00:00Z",
   "caption": "The park closes the Narrows when the river runs above 150 cubic feet per second, and whenever a flash flood warning is in effect. Rain can fall miles away, out of sight, and the flood arrives under a blue sky.\n\nVideo: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
+  "done": {
+   "video_id": "1701257848332752",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1148478877951104"
+   },
+   "permalink": "https://www.facebook.com/reel/1701257848332752/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 29374356
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-12T20:14:42+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1701257848332752_1868659841143222"
+   },
+   "status_errors": null,
+   "at": "2026-12-12T20:14:02Z"
+  }
  },
  {
   "id": "z7s3_ig",
