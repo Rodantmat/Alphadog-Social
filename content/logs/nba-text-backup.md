@@ -98,3 +98,6 @@ Slate 13 games; P3 status success (run_key 2026-12-10, seen at 13:50 PT, waited 
 
 ## 2026-12-11T21:15Z OK
 No slate: nba_calendar.slate_games has 0 games for 2026-12-11 (PT), so no P3 wait, no texts needed. Neighboring days have slates (12-10: 13 games, 12-12: 8 games). No text_alert_log rows checked beyond the slate query; no fallback texts sent. Gmail not used (no send).
+
+## 2026-12-12T21:52Z FALLBACK
+Slate 8 games; P3 status success (seen at ~13:42 PT, waited 3 min to ~13:45 PT). At 13:45 PT the log had no rodo row and no sent Voice text today, so the fallback "AlphaDog Slips are ready 🔥" was sent to rodo at ~13:46 PT. The pipeline then logged rodo (21:47:38Z) and friend (21:47:36Z) rows, so rodo received a DUPLICATE. This is the same timing mistake as 2026-12-08: I sent without re-checking the log after the pipeline text step ran. Friend: pipeline text only, no fallback; friend snapshot present. Slips exist (42 live, 17 Underdog, 18 Sleeper, 1 Betr, 15 Fliff). Gmail account confirmed as rodolfoaamattos@gmail.com. Pipeline text job log not inspected. Logging step succeeded.
