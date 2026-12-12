@@ -60,3 +60,13 @@ LAST_OK_DATE=2026-12-09
 - Note: batch 1 first slots (12-12 01:00Z/02:00Z) passed before queueing finished; social-post posts overdue items on its next run.
 
 RUN START 2026-12-11 21:23 PT (scheduled catch-up agent)
+
+### Daily agent run 2026-12-11 21:23-21:40 PT (days 12-10 and 12-11 NOT marked OK)
+1. POSTS: nothing overdue. social_queue.json: 60 pending items, next 12-12 19:00Z, last 12-19 20:00Z = about 7 days ahead (ALERT cleared). social-post runs at 12-12 01:06Z and 02:06Z succeeded (12-11 PT slots posted). I did not independently re-verify each live platform page (no browser check); rely on social-post success + post-run logs.
+2. SHORTS -> FILM LINKS: BLOCKED again. get_device_info shows connectedFolders empty (D:\_Organizer not connected, unattended). Last full link pass was 12-11 09:35 PT (92 Shorts, 81 ALREADY, 6 LINKED, 4 NODESC). Any Shorts published since then (12-12 01:00Z reels/Shorts) still unlinked.
+3. AUDIO/SPOTIFY: not attempted (needs PC runner). Zion film PT (ugASzW14E9s) still failed/missing. No new public films.
+4. METRICS (metrics-daily 05:25Z): subs 45; channel views 45,881 total; 104 videos; IG followers 168; FB followers 151. Studio-only numbers (28d views/hours, qualified hours) and Spotify plays not collectable unattended.
+5. HEALTH: only failure in last 24h: yt-link (run 48920208528, 02:36Z, known Studio login-dead). Everything else success/cancelled-superseded.
+- Owner action needed: connect D:\_Organizer folder (or make the runner poll a repo-served todo) so unattended runs can do the link step.
+
+LAST_OK_DATE=2026-12-09
