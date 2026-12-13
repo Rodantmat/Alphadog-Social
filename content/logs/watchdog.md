@@ -312,3 +312,11 @@
 - social-post: 49020126180 (20:05Z), 49013985148 (19:05Z), 48953228116 (08:37Z) all success. The bridge listing shows only these three social-post runs, so the 4th-latest check is incomplete. No social-post failure visible.
 - Run ids: yt-followup 49023229214 (dispatched, success); yt-link 49012663263 (failure), 48962291607 (failure); social-post 49020126180, 49013985148, 48953228116 (success); comment-sweep 49013172247 (success).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
+
+## 2026-12-13 02:45 UTC ALERT
+- Posts missed: 0 queue posts. social_queue.json: 368 items; all 316 past-due items carry "done"; none has a "hold" (so no V52 holds); no past-due item without done. Nothing forced, no only= overrides, queue not edited.
+- Posted now: YouTube comment FJSzAZG_B78 (after 2026-12-13 01:06Z, about 90 min overdue). yt-followup run 49057203256 (dispatched 02:36Z, success; log "comment posted FJSzAZG_B78 128 chars"). The other 13 pending comments are not yet due (earliest rhLUZNJEqFo, after 2026-12-13 20:06Z).
+- tiktok_backlog.json: 84 items; 70 past-due, all carry "scheduled"; 0 held, 0 past-due unscheduled.
+- yt-link: 02:35Z backup slot. No yt-link success in the last 12 h and none queued or in progress, so dispatched once: run 49057206019 (02:36Z) FAILED in the "Link" step, scripts/yt_studio_link.py exit 2, "status: login" (YouTube Studio session rejected; rolling copy from 2026-11-29 23:11 UTC). No linking happened. Owner action: manual YouTube Studio re-login (I17); until then every yt-link run fails.
+- social-post latest 4: 49054552975 (02:06Z), 49049217523 (01:05Z), 49048500399 (00:58Z), 49020126180 (2026-12-12 20:05Z) all success. No failures.
+- Run ids: yt-followup 49057203256 (dispatched, success); yt-link 49057206019 (dispatched, failure), 48920208528 (failure); social-post 49054552975, 49049217523, 49048500399, 49020126180 (success).
