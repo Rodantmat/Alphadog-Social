@@ -7249,14 +7249,29 @@
   "platform": "instagram_story",
   "file": "zion_p7_z7t4.mp4",
   "at": "2026-12-13T19:00:00Z",
-  "story_v2": "22 hours to carve a way out | zion7"
+  "story_v2": "22 hours to carve a way out | zion7",
+  "done": {
+   "media_id": "18222865219348845",
+   "story": true,
+   "at": "2026-12-13T19:12:03Z"
+  }
  },
  {
   "id": "z7t4_fb",
   "platform": "facebook_story",
   "file": "zion_p7_z7t4.mp4",
   "at": "2026-12-13T19:00:00Z",
-  "story_v2": "22 hours to carve a way out | zion7"
+  "story_v2": "22 hours to carve a way out | zion7",
+  "done": {
+   "video_id": "1681660093362990",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2030885304275002"
+   },
+   "story": true,
+   "at": "2026-12-13T19:12:03Z"
+  }
  },
  {
   "id": "z7t5_ig",
