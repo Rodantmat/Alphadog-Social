@@ -247,3 +247,17 @@
 - COMPASS: I30 and I32 updated (12-12).
 - Repo access: the gh CLI token is invalid in this session (gh auth status), so the checkout was synced with git fetch; GitHub REST API reads worked.
 - Commit attribution: Co-Authored-By Claude Sonnet 5.5 (per the scheduled prompt).
+
+## 2026-12-13
+- Checked: full films public on YouTube vs Spotify. Yellowstone film nEf7KCM5Ors: on EN and ES since 11-17 (done). Zion film ugASzW14E9s: on EN since 11-21 (run 44937536102, confirmed 11-28 run 46177598945); ES still missing. Chiricahua LfoM0KAi8Yo: no video release folder on footage, ES audio only, EN unconfirmed. Grand Canyon: grandcanyon-release has p1, p2, p3 only (Parts). No new full film to sync.
+- Footage branch (GitHub contents API, ref footage, 2026-12-13): yellowstone-release/zionfilm still has NO film_es.m4a (files present: chapters.txt, desc_long.txt, film_cuts.json, meta_0_long.json, thumb.jpg, zion_film.en/es/pt.srt, zion_film_final.mp4.part00-part13, zion_film_final.mp4.sha256). Footage root has no zion-release, chiricahua-release or other new full-film folder.
+- Spotify duplicate check: spotify-stats run 49149093419 (completed, success). Both show URLs (EN 5K5ZytGhBYz2xJ8Iwvf8ss and ES 0Ylyy2y3qBkG0AUpAgGT7Q) redirected to the Spotify Creators login page ("Welcome back"). Session rolled from 2026-12-05; earliest cookie expiry 2026-12-13. Episode lists could not be read.
+- Posted: nothing. EN: Zion film already Published 11-21. ES: blocked (no film_es.m4a), so no Spanish title/desc files were written. spotify-upload not dispatched, because no film is pending and the Spotify session is logged out.
+- Run ids: spotify-stats 49149093419 (success, logged-out session).
+- Blockers:
+  1. ZION ES (OVERDUE): public on YouTube 2026-11-21 against a 2026-11-19 due date, now 24 days past the due date. Needed: film_es.m4a in yellowstone-release/zionfilm; then content/zion/film_title_es.txt and film_desc_es.txt; then spotify-upload lang=es (base=yellowstone-release, film=zionfilm, mode=publish); then confirm Published on the ES show.
+  2. SPOTIFY SESSION LOGGED OUT (last seen 12-13): SPOTIFY_CREATORS_SESSION is not valid, so any upload would fail. Owner must refresh the session secret in GitHub. Not fixed here.
+  3. CHIRICAHUA (full film, public since 2026-10-26): no video release assets on the footage branch; EN status unconfirmed; ES audio only. Owner decision needed.
+- COMPASS: I30 updated (12-13).
+- Tooling note: gh repo clone was refused (GraphQL) and the first plain git clone timed out; a shallow git clone with a longer timeout worked, and this run committed and pushed from it.
+- Commit attribution: Co-Authored-By Claude Haiku 5.5 (per the session attribution reminder; the scheduled prompt named Sonnet 5.5).
