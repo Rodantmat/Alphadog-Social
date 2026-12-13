@@ -6989,7 +6989,13 @@
   "at": "2026-12-13T01:00:00Z",
   "caption": "Cyanobacteria help form the dark crust on Zion's soil, the living skin that holds the sand together. In the soil, they build the desert. In the river, in the wrong conditions, they turn toxic.\n\nVideo: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18101207279691418",
+   "permalink": "https://www.instagram.com/reel/Dg3rQGXhdWM/",
+   "posted": "2026-12-13T01:15:54+0000",
+   "at": "2026-12-13T01:15:24Z"
+  }
  },
  {
   "id": "z7s3_fb",
@@ -6997,7 +7003,40 @@
   "file": "zion_p7_z7s3.mp4",
   "at": "2026-12-13T01:00:00Z",
   "caption": "Cyanobacteria help form the dark crust on Zion's soil, the living skin that holds the sand together. In the soil, they build the desert. In the river, in the wrong conditions, they turn toxic.\n\nVideo: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
+  "done": {
+   "video_id": "1210388491376268",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1148668677932124"
+   },
+   "permalink": "https://www.facebook.com/reel/1210388491376268/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 26271890
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-13T01:16:06+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1210388491376268_1239883311735821"
+   },
+   "status_errors": null,
+   "at": "2026-12-13T01:15:24Z"
+  }
  },
  {
   "id": "z7s4_ig",
