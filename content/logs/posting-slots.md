@@ -702,3 +702,14 @@
 - V52 HELD: none seen in the run log.
 - Non-fatal: download-artifact "shorts" and "promo" not found; footage-branch step succeeded.
 - Next due: z7t1 stories 02:00Z (Sat Dec 12). Queue has pending z7 items only after this run.
+
+## 2026-12-13 02:12 UTC OK
+- Slot: 18:05 PT Stories (Sat Dec 12). Run 49054552975 (social-post, success).
+- Posted z7t3_ig story (media_id 17970059444984432; stories have no permalink).
+- Posted z7t3_fb story (video_id 1700345218285020, post_id 1784585145937783).
+- Retry not needed. Nothing overdue or missing after the run (only z7t3 was due).
+- TikTok backlog -> Buffer: nothing to feed (no items due within 4 days).
+- V52 HELD: none (guard step succeeded, no HELD lines in the run log).
+- Non-fatal: download-artifact "shorts" and "promo" not found; footage-branch step succeeded.
+- Next due: z7t4 ig/fb 2026-12-13T19:00Z (11:00 PT Stories).
+- Log write: social_put_file would need the full 59 KB file echoed; the entry was committed to content/logs/posting-slots.md on origin/main by git instead.
