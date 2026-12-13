@@ -7045,7 +7045,13 @@
   "at": "2026-12-13T20:00:00Z",
   "caption": "Models suggest the Zion rockslide averaged about 112 miles per hour. The main mass crossed the canyon in about 20 seconds, and left a dam about two miles long and, in places, about 650 feet thick.\n\nVideo: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "17999622120099371",
+   "permalink": "https://www.instagram.com/reel/Dg5tKBNhCR_/",
+   "posted": "2026-12-13T20:11:00+0000",
+   "at": "2026-12-13T20:09:10Z"
+  }
  },
  {
   "id": "z7s4_fb",
@@ -7053,7 +7059,40 @@
   "file": "zion_p7_z7s4.mp4",
   "at": "2026-12-13T20:00:00Z",
   "caption": "Models suggest the Zion rockslide averaged about 112 miles per hour. The main mass crossed the canyon in about 20 seconds, and left a dam about two miles long and, in places, about 650 feet thick.\n\nVideo: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
+  "done": {
+   "video_id": "2669653653514747",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1149618421170483"
+   },
+   "permalink": "https://www.facebook.com/reel/2669653653514747/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 28328537
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-13T20:11:09+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "2669653653514747_1172821618662220"
+   },
+   "status_errors": null,
+   "at": "2026-12-13T20:09:10Z"
+  }
  },
  {
   "id": "z7s5_ig",
