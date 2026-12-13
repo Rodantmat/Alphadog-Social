@@ -713,3 +713,14 @@
 - Non-fatal: download-artifact "shorts" and "promo" not found; footage-branch step succeeded.
 - Next due: z7t4 ig/fb 2026-12-13T19:00Z (11:00 PT Stories).
 - Log write: social_put_file would need the full 59 KB file echoed; the entry was committed to content/logs/posting-slots.md on origin/main by git instead.
+
+## 2026-12-13 19:20 UTC OK
+- Slot: 11:05 PT Stories (Sun Dec 13). Run 49150986716 (social-post, success; dispatched 19:05:52Z, triggered with no inputs).
+- Posted z7t4_ig story (media_id 18222865219348845; stories have no permalink).
+- Posted z7t4_fb story (video_id 1681660093362990, post_id 2030885304275002; FB reports video still processing).
+- TikTok backlog -> Buffer: step succeeded; no TikTok scheduling lines in the run log.
+- Queue check: 0 past-due items without done/hold after the run; no retries needed. V52 HELD: none. No DUPLICATE BLOCKED lines.
+- Non-fatal: download-artifact "shorts"/"promo" not found (expired); footage-branch step succeeded.
+- Next due: z7s4 ig/fb 2026-12-13 20:00Z (12:00 PT Reels).
+- Log write: social_put_file cannot take the ~60 KB file, so this entry was appended to content/logs/posting-slots.md on origin/main via git.
+- Run ids used: 49150986716.
