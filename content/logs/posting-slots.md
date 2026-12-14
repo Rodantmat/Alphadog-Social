@@ -745,3 +745,13 @@
 - Queue after run: 0 past-due items without done/hold; next due z7s6 ig/fb 20:00Z (12:00 PT Reels).
 - Non-fatal: download-artifact "shorts"/"promo" not found (expired); footage-branch and post steps succeeded.
 - Run ids used: 49196045873.
+
+## 2026-12-14 19:16 UTC OK
+- Slot: 11:05 PT Stories (Mon Dec 14). Run 49368291552 (social-post, success).
+- Posted z7t6_ig story (media_id 17950072788370155; stories have no permalink)
+- Posted z7t6_fb story (video_id 990170934177354, post_id 2215922006005362)
+- TikTok backlog -> Buffer: step succeeded; no per-item TikTok line in the log.
+- V52 HELD: none (no hold fields in queue, no HELD lines in run).
+- Queue after run: 0 past-due items without done/hold; no retries needed. Next due: z7s6 ig/fb 20:00Z (12:00 PT Reels), z7t7 stories 02:00Z Dec 15.
+- Non-fatal: download-artifact "shorts"/"promo" not found (expired); footage-branch and post steps succeeded.
+- Run ids used: 49368291552.
