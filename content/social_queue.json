@@ -7101,7 +7101,13 @@
   "at": "2026-12-14T01:00:00Z",
   "caption": "In 1998 a flash flood sent the Virgin River from 200 to 4,500 cubic feet per second and damaged the scenic drive at the old slide. The dam from 4,800 years ago is still there, and the river is still cutting into it.\n\nVideo: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "17879142987593366",
+   "permalink": "https://www.instagram.com/reel/Dg6PsGLTP94/",
+   "posted": "2026-12-14T01:12:43+0000",
+   "at": "2026-12-14T01:12:15Z"
+  }
  },
  {
   "id": "z7s5_fb",
@@ -7109,7 +7115,40 @@
   "file": "zion_p7_z7s5.mp4",
   "at": "2026-12-14T01:00:00Z",
   "caption": "In 1998 a flash flood sent the Virgin River from 200 to 4,500 cubic feet per second and damaged the scenic drive at the old slide. The dam from 4,800 years ago is still there, and the river is still cutting into it.\n\nVideo: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
+  "done": {
+   "video_id": "2308974056344056",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1149802374485421"
+   },
+   "permalink": "https://www.facebook.com/reel/2308974056344056/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 30688761
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-14T01:12:57+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "2308974056344056_1693249865614535"
+   },
+   "status_errors": null,
+   "at": "2026-12-14T01:12:15Z"
+  }
  },
  {
   "id": "z7s6_ig",
