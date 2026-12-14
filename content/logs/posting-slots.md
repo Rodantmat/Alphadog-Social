@@ -724,3 +724,14 @@
 - Next due: z7s4 ig/fb 2026-12-13 20:00Z (12:00 PT Reels).
 - Log write: social_put_file cannot take the ~60 KB file, so this entry was appended to content/logs/posting-slots.md on origin/main via git.
 - Run ids used: 49150986716.
+
+## 2026-12-14 01:14 UTC OK
+- Slot: 17:05 PT Reels (Sun Dec 13). Run 49189349277 (social-post, success; V52 guard and V48 gate steps succeeded).
+- Posted z7s5_ig https://www.instagram.com/reel/Dg6PsGLTP94/ (media 17879142987593366)
+- Posted z7s5_fb https://www.facebook.com/reel/2308974056344056/ (video 2308974056344056, publish_status published)
+- TikTok backlog -> Buffer: step succeeded; no TikTok scheduling lines confirmed in the run log.
+- Queue check: 0 past-due items without done/hold after the run; no retries needed. V52 HELD: none (no hold fields in queue). No DUPLICATE BLOCKED lines seen.
+- Non-fatal: download-artifact "shorts"/"promo" not found (expired); footage-branch step succeeded.
+- Next due: z7s6 ig/fb (pending, not yet due).
+- Log write: social_put_file cannot take the ~60 KB file, so this entry was appended to content/logs/posting-slots.md on origin/main via git.
+- Run ids used: 49189349277.
