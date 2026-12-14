@@ -7157,7 +7157,13 @@
   "at": "2026-12-14T20:00:00Z",
   "caption": "Water seeps into cracks and freezes, wedging them apart. The sun heats the rock by day and it cools at night. Floods undercut the cliffs from below. And sometimes, as the park itself says, rocks just fall.\n\nVideo: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "17955318402056799",
+   "permalink": "https://www.instagram.com/reel/Dg8SPVQBPBj/",
+   "posted": "2026-12-14T20:13:26+0000",
+   "at": "2026-12-14T20:13:02Z"
+  }
  },
  {
   "id": "z7s6_fb",
@@ -7165,7 +7171,40 @@
   "file": "zion_p7_z7s6.mp4",
   "at": "2026-12-14T20:00:00Z",
   "caption": "Water seeps into cracks and freezes, wedging them apart. The sun heats the rock by day and it cools at night. Floods undercut the cliffs from below. And sometimes, as the park itself says, rocks just fall.\n\nVideo: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
+  "done": {
+   "video_id": "2308873949675710",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1150673184398340"
+   },
+   "permalink": "https://www.facebook.com/reel/2308873949675710/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 24030343
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-14T20:13:39+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "2308873949675710_2222258685041481"
+   },
+   "status_errors": null,
+   "at": "2026-12-14T20:13:02Z"
+  }
  },
  {
   "id": "z7s7_ig",
