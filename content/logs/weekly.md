@@ -50,3 +50,13 @@
 - Applied: none to queue/rules. COMPASS.md NOT rewritten (55 KB, unsafe full round trip); tracker deltas incl. new I44 (composition) and I45 (composition_qa must log per-video shares) are in the weekly report.
 - Next scripts: 6-10 GC/Zion film Shorts + 7 Stories, video-heavy (<= 25 % stills, own clip first), 20-30 s, fate or number hook, payoff in 3 s, no photo-only Shorts.
 - Report: content/metrics/weekly_2026-12-07.md
+
+## 2026-12-14 21:55 UTC WEEKLY (ALERT)
+- ESCALATED: yt-link DOWN since 11-30, owner must re-export Studio session (I17, 11th report; RELATED +16 views in 7 d); queue ends 12-19 20:00Z (4.9 d, 40 items, no holds) and nothing built for GC full film, Yosemite or film Shorts (I29/I33, 5th report); composition shares still not logged (I45, 2nd report); Zion film ES Spotify audio missing (I32).
+- YouTube: 50 subs (43 a week ago, +7), 51,860 views (+12,550, almost all Shorts). Long-form 102.0 h (6,118 min; +5.6 h, ~0.8 h/day vs ~22 needed) = 2.5 % of 4,000 h. YPP re-plan review done (I25): ad-revenue YPP not realistic before 2028 on the current trend; levers = fix Short->film link, long compilations, GC full film. RELATED_VIDEO 408 views / 4,855 min.
+- YT Shorts top: "200 to 4,500 cubic feet per second" 1,870, "Almost 5 million visits" 1,756, "mountain fell at 112 mph" 1,683; bottom Grafton photo Short 1, microbe 311, hike 333. IG top flood 1,431, oldest artifacts 1,206, cyanobacteria 1,175; bottom 130-132. TikTok top Howland/Dunn 398, 4.9M visits 378, rockslide 345; bottom 135-143. FB 1-2 plays.
+- Worked: COMPOSITION - video-heavy builds (12-03+) median 1,428 YT views vs 166 still-heavy (8.6x), IG 1.8x, TikTok 1.0x, same 19-31 s length (new I46, per-video shares needed: I45). Number + physical event hooks win; IG avg watch >= 9 s = 4x reach (median 8.2 s). All YT Shorts < 36 s now.
+- Slots: not enough data (YT 12:00 n=10 / 17:00 n=13, IG 10/15, TikTok 16:00 n=9 / 19:00 n=11, FB flat; need 30). Earlier slot leads by >30 % at 24 h and 72 h on YT, IG and TikTok but n 9-15. No change applied.
+- Applied: EDITING_RULES Hook playbook line (composition + number-event); COMPASS rows I02, I05, I06, I11, I14, I17, I20, I23, I25, I28, I29, I33 updated, I44 (ffmpeg, DONE), I45, I46 added, Last reviewed 12-14.
+- Next scripts: 6-10 GC/Zion film Shorts + 7 Stories NOW, video-heavy (<= 25 % stills, own clip first), 20-30 s, number + physical event or fate hook, payoff in 3 s, motion in first 3 s on IG, no photo-only Shorts.
+- Report: content/metrics/weekly_2026-12-14.md
