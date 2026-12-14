@@ -7385,14 +7385,29 @@
   "platform": "instagram_story",
   "file": "zion_p7_z7t6.mp4",
   "at": "2026-12-14T19:00:00Z",
-  "story_v2": "Ten tent cabins where the lodge stands | zion7"
+  "story_v2": "Ten tent cabins where the lodge stands | zion7",
+  "done": {
+   "media_id": "17950072788370155",
+   "story": true,
+   "at": "2026-12-14T19:13:35Z"
+  }
  },
  {
   "id": "z7t6_fb",
   "platform": "facebook_story",
   "file": "zion_p7_z7t6.mp4",
   "at": "2026-12-14T19:00:00Z",
-  "story_v2": "Ten tent cabins where the lodge stands | zion7"
+  "story_v2": "Ten tent cabins where the lodge stands | zion7",
+  "done": {
+   "video_id": "990170934177354",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2215922006005362"
+   },
+   "story": true,
+   "at": "2026-12-14T19:13:35Z"
+  }
  },
  {
   "id": "z7t7_ig",
