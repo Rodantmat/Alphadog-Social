@@ -70,3 +70,5 @@ RUN START 2026-12-11 21:23 PT (scheduled catch-up agent)
 - Owner action needed: connect D:\_Organizer folder (or make the runner poll a repo-served todo) so unattended runs can do the link step.
 
 LAST_OK_DATE=2026-12-09
+
+RUN START 2026-12-14 15:18 PT (scheduled catch-up agent)
