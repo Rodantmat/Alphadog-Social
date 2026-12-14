@@ -755,3 +755,14 @@
 - Queue after run: 0 past-due items without done/hold; no retries needed. Next due: z7s6 ig/fb 20:00Z (12:00 PT Reels), z7t7 stories 02:00Z Dec 15.
 - Non-fatal: download-artifact "shorts"/"promo" not found (expired); footage-branch and post steps succeeded.
 - Run ids used: 49368291552.
+
+## 2026-12-14 20:16 UTC OK
+- Slot: 12:05 PT Reels (Mon Dec 14). Run 49380528474 (social-post, success).
+- Posted z7s6_ig reel https://www.instagram.com/reel/Dg8SPVQBPBj/ (media_id 17955318402056799)
+- Posted z7s6_fb reel https://www.facebook.com/reel/2308873949675710/ (FB publish_status published)
+- TikTok backlog -> Buffer: step succeeded; no per-item TikTok line in the log.
+- V52 HELD: none (no hold fields in queue, no HELD lines in run).
+- Queue after run: 0 past-due items without done/hold; no retries needed. Next due: z7s7 ig/fb 2026-12-15 01:00Z.
+- Non-fatal: download-artifact "shorts"/"promo" not found (expired); footage-branch and post steps succeeded.
+- Logging: social_put_file cannot take the ~63 KB file, so this entry was appended to content/logs/posting-slots.md on origin/main via git.
+- Run ids used: 49380528474.
