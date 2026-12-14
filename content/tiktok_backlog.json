@@ -1047,7 +1047,12 @@
   "file": "zion_p8_z8s3.mp4",
   "due": "2026-12-18T03:00:00Z",
   "service": "tiktok",
-  "text": "The Virgin River drops 71 feet for every mile it runs through Zion. The Mississippi drops about an inch.\\n\\nVideo: the channel's own footage from Zion, Kanarraville Falls and Babylon Arch (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Zion\\n\\n#Zion #ZionNationalPark #History #NationalParks"
+  "text": "The Virgin River drops 71 feet for every mile it runs through Zion. The Mississippi drops about an inch.\\n\\nVideo: the channel's own footage from Zion, Kanarraville Falls and Babylon Arch (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Zion\\n\\n#Zion #ZionNationalPark #History #NationalParks",
+  "scheduled": {
+   "buffer_id": "6b1f7b8d5f81751efe4d1b86",
+   "at": "2026-12-14T05:15:53Z",
+   "due": "2026-12-18T03:00:00Z"
+  }
  },
  {
   "mode": "post",
