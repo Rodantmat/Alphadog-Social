@@ -7356,14 +7356,29 @@
   "platform": "instagram_story",
   "file": "zion_p7_z7t5.mp4",
   "at": "2026-12-14T02:00:00Z",
-  "story_v2": "A lake filled the canyon | zion7"
+  "story_v2": "A lake filled the canyon | zion7",
+  "done": {
+   "media_id": "18255970354313600",
+   "story": true,
+   "at": "2026-12-14T02:12:05Z"
+  }
  },
  {
   "id": "z7t5_fb",
   "platform": "facebook_story",
   "file": "zion_p7_z7t5.mp4",
   "at": "2026-12-14T02:00:00Z",
-  "story_v2": "A lake filled the canyon | zion7"
+  "story_v2": "A lake filled the canyon | zion7",
+  "done": {
+   "video_id": "2288039532128184",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1515244410481985"
+   },
+   "story": true,
+   "at": "2026-12-14T02:12:05Z"
+  }
  },
  {
   "id": "z7t6_ig",
