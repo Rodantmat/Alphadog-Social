@@ -735,3 +735,13 @@
 - Next due: z7s6 ig/fb (pending, not yet due).
 - Log write: social_put_file cannot take the ~60 KB file, so this entry was appended to content/logs/posting-slots.md on origin/main via git.
 - Run ids used: 49189349277.
+
+## 2026-12-14 02:15 UTC OK
+- Slot: 18:05 PT Stories (Sun Dec 13). Run 49196045873 (social-post, success).
+- Posted z7t5_ig story (media_id 18255970354313600; stories have no permalink)
+- Posted z7t5_fb story (video_id 2288039532128184, post_id 1515244410481985)
+- TikTok backlog -> Buffer: nothing to feed (no items due within 4 days).
+- V52 HELD: none in this run (no HELD lines, no hold fields on pending items).
+- Queue after run: 0 past-due items without done/hold; next due z7s6 ig/fb 20:00Z (12:00 PT Reels).
+- Non-fatal: download-artifact "shorts"/"promo" not found (expired); footage-branch and post steps succeeded.
+- Run ids used: 49196045873.
