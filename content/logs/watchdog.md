@@ -23,7 +23,7 @@
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Commit 59bbf07 is not reachable from this run.
 
 ## 2026-12-02 20:40 UTC ALERT
-- Posts: 0 missed without hold (246 queue items checked). Past-due HELD items, not posted: z5s4_ig, z5s4_fb (due 2026-12-01 20:00Z), z5s5_ig, z5s5_fb (due 2026-12-02 01:00Z). Hold text: "photos only, no own clips (rule I37/I40)". TikTok z5s4 and z5s5 also held. No only= overrides, nothing forced.
+- Posts missed: 0 without hold (246 queue items checked). Past-due HELD items, not posted: z5s4_ig, z5s4_fb (due 2026-12-01 20:00Z), z5s5_ig, z5s5_fb (due 2026-12-02 01:00Z). Hold text: "photos only, no own clips (rule I37/I40)". TikTok z5s4 and z5s5 also held. No only= overrides, nothing forced.
 - V52 HELD: none. No queue hold contains V52.
 - tiktok_backlog.json: every past-due non-held item has "scheduled".
 - yt-followup: dispatched once, run 46965191641. Posted Sereu4zaxUU (128 chars). 58d1HXTL4rE and LdC139z0nPY still FAIL with 403 "insufficient permissions" on youtube.commentThread (same since 2026-11-30; see I22). Owner action: check YouTube OAuth grant and commentThread permission.
@@ -329,3 +329,13 @@
 - yt-link FAILED: 49146430141 (18:22Z) and 49085604100 (08:10Z), both in the "Link" step: scripts/yt_studio_link.py exit 2, "status: login" (YouTube Studio session rejected). The 02:35Z backup slot has passed and no yt-link run is queued or in progress, so no dispatch. Owner action: manual YouTube Studio re-login (I17).
 - yt-followup: not dispatched. All 13 pending comments have "after" in the future (earliest rhLUZNJEqFo, after 2026-12-13 20:06Z).
 - Run ids: social-post 49150986716, 49120060593; yt-link 49146430141 (failure), 49085604100 (failure).
+
+## 2026-12-14 02:38 UTC OK
+- Posts missed: 0. social_queue.json: 368 items; no item past due without "done" and without "hold"; no dry_run. Nothing posted by this run, no only= overrides, no forced posts, queue not edited. No V52 holds. Held, not V52: none in queue.
+- tiktok_backlog.json: 84 items; 0 past-due unscheduled, 0 held.
+- yt-followup: due comment hyXmhbcr1OI (after 2026-12-14 01:06Z, about 90 min overdue) was dispatched once: run 49199562145 (02:36Z) success; log "comment posted hyXmhbcr1OI 128 chars". The other 11 pending are not yet due (earliest L1mWMoJvt60, after 2026-12-15 01:06Z).
+- yt-link: 02:35Z backup slot. No yt-link success in the visible window (run list reaches back only to 18:30Z), none queued or in progress, so dispatched once: run 49199571709 (02:36Z) FAILED in the "Link" step, scripts/yt_studio_link.py exit 2, log "status: login" (YouTube Studio session rejected). No linking happened. Owner action: manual YouTube Studio re-login (I17); until then every yt-link run fails.
+- social-post latest 4: 49196045873 (02:05Z), 49189349277 (01:05Z), 49157366190 (20:05Z), 49150986716 (19:05Z) all success. No failures.
+- Other failure seen, not investigated: pages build and deployment 49159377557 (2026-12-13 20:24Z) failure.
+- Run ids: yt-followup 49199562145 (dispatched, success); yt-link 49199571709 (dispatched, failure), 49146430141 (failure); social-post 49196045873, 49189349277, 49157366190, 49150986716 (success).
+- Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
