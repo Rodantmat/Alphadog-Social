@@ -7269,7 +7269,13 @@
   "at": "2026-12-15T20:00:00Z",
   "caption": "The meadows, the cottonwoods, the road and the lodge lawn of Zion Canyon all sit on a lake that filled itself in. Geologist Jeff Moore called it creating paradise through cataclysm.\n\nVideo: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18114817388265802",
+   "permalink": "https://www.instagram.com/reel/Dg-3WrFvI5K/",
+   "posted": "2026-12-15T20:16:18+0000",
+   "at": "2026-12-15T20:15:51Z"
+  }
  },
  {
   "id": "z7s8_fb",
@@ -7277,7 +7283,40 @@
   "file": "zion_p7_z7s8.mp4",
   "at": "2026-12-15T20:00:00Z",
   "caption": "The meadows, the cottonwoods, the road and the lodge lawn of Zion Canyon all sit on a lake that filled itself in. Geologist Jeff Moore called it creating paradise through cataclysm.\n\nVideo: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
+  "done": {
+   "video_id": "2104791373699320",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1151765954289063"
+   },
+   "permalink": "https://www.facebook.com/reel/2104791373699320/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 24300486
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-15T20:16:28+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "2104791373699320_1736576451164516"
+   },
+   "status_errors": null,
+   "at": "2026-12-15T20:15:51Z"
+  }
  },
  {
   "id": "z7s9_ig",
