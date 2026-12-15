@@ -350,3 +350,13 @@
 - Other failure seen, not investigated: none beyond yt-link.
 - Run ids: social-post 49622968593, 49595837969 (success); yt-link 49567437637 (failure).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
+
+## 2026-12-15 20:36 UTC OK
+- Posts: 0 missed. social_queue.json: 368 items checked; no item past its "at" time without done/hold. Nothing posted, no only= overrides.
+- V52 HELD: none in the queue.
+- tiktok_backlog.json: every past-due non-held item has "scheduled".
+- yt-followup: dispatched once (run 49641430262, success). Comment posted: xQYyW_gWogk (128 chars). Other pending comments not yet due.
+- social-post, latest 3 runs: 49635298398 (20:06Z) success; 49622968593 (19:05Z) success; 49595837969 (16:56Z) success.
+- yt-link: latest 49567437637 (2026-12-15 14:48Z) FAILED in the "Link" step, log "studio status: login" (exit 2, YouTube Studio session rejected). Not the 02:35Z backup slot, so no dispatch this run. Manual YouTube Studio re-login needed.
+- Not social-post, FYI: spotify-keepalive 49551002385 (13:27Z) failed.
+- Logging: watchdog.md updated via local commit and push to main (social_put_file not used; full-file rewrite judged too large).
