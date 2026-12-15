@@ -7521,14 +7521,29 @@
   "platform": "instagram_story",
   "file": "zion_p7_z7t8.mp4",
   "at": "2026-12-15T19:00:00Z",
-  "story_v2": "Almost half the dam is already gone | zion7"
+  "story_v2": "Almost half the dam is already gone | zion7",
+  "done": {
+   "media_id": "18510133891096620",
+   "story": true,
+   "at": "2026-12-15T19:08:53Z"
+  }
  },
  {
   "id": "z7t8_fb",
   "platform": "facebook_story",
   "file": "zion_p7_z7t8.mp4",
   "at": "2026-12-15T19:00:00Z",
-  "story_v2": "Almost half the dam is already gone | zion7"
+  "story_v2": "Almost half the dam is already gone | zion7",
+  "done": {
+   "video_id": "1193774533214877",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "4718051531760354"
+   },
+   "story": true,
+   "at": "2026-12-15T19:08:53Z"
+  }
  },
  {
   "id": "z7t9_ig",
