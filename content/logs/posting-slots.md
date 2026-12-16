@@ -710,3 +710,16 @@
 - Not posted: none past due. Still queued, not yet due (not forced early): z7s10_ig/_fb (12:00 PT Reel), z8s1 onward.
 - Run ids used: 49880019208 (only one run; the poll of the run log returned 404 while in progress, then succeeded).
 - Log append: done (this entry).
+
+## 2026-12-16 20:10 UTC OK
+
+- OK: social-post run 49892548050 completed success (dispatched 20:05Z, posts logged 20:08Z). Every post due at dispatch went out.
+- Posted: z7s10_ig (Instagram Reel, media 18117016946138431, https://www.instagram.com/reel/DhBbNOaQq7-/); z7s10_fb (Facebook Reel, https://www.facebook.com/reel/1495090236087386/, published).
+- Queue check after the run: 0 due items without done or hold. No retries needed.
+- TikTok backlog -> Buffer: nothing to feed this run (0 items due within 4 days were unscheduled).
+- V52 HELD: none (guard output: GUARD ok, nothing to hold).
+- Duplicates blocked (V47): none.
+- Warnings, not failures: download-artifact could not find artifacts 'shorts' (run 40389484496) and 'promo' (run 40643777226); the Yellowstone footage step and post step still succeeded.
+- Not posted: none past due. Next queued: z8s1_ig/_fb (17:00 PT Reel), not yet due, not forced.
+- Run ids used: 49892548050 (only one run).
+- Log append: done (this entry).
