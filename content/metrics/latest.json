@@ -1,21 +1,41 @@
 {
- "at": "2026-12-15T10:52:48Z",
+ "at": "2026-12-16T06:38:59Z",
  "youtube": {
   "channel": {
-   "viewCount": "52019",
-   "subscriberCount": "50",
+   "viewCount": "52931",
+   "subscriberCount": "52",
    "hiddenSubscriberCount": false,
-   "videoCount": "110"
+   "videoCount": "112"
   },
   "videos": [
+   {
+    "id": "8ewnkK3_Pik",
+    "title": "How scientists dated a mountain collapse #Shorts",
+    "published": "2026-12-16T01:00:30Z",
+    "privacy": "public",
+    "duration": "PT23S",
+    "views": 122,
+    "likes": 1,
+    "comments": 1
+   },
+   {
+    "id": "xQYyW_gWogk",
+    "title": "Creating paradise through cataclysm #Shorts",
+    "published": "2026-12-15T20:00:16Z",
+    "privacy": "public",
+    "duration": "PT23S",
+    "views": 54,
+    "likes": 0,
+    "comments": 1
+   },
    {
     "id": "L1mWMoJvt60",
     "title": "The trail that closed twice #Shorts",
     "published": "2026-12-15T01:00:27Z",
     "privacy": "public",
     "duration": "PT21S",
-    "views": 718,
-    "likes": 3,
+    "views": 820,
+    "likes": 4,
     "comments": 1
    },
    {
@@ -24,7 +44,7 @@
     "published": "2026-12-14T20:00:07Z",
     "privacy": "public",
     "duration": "PT23S",
-    "views": 28,
+    "views": 30,
     "likes": 1,
     "comments": 1
    },
@@ -34,8 +54,8 @@
     "published": "2026-12-14T01:00:17Z",
     "privacy": "public",
     "duration": "PT28S",
-    "views": 1891,
-    "likes": 6,
+    "views": 1895,
+    "likes": 7,
     "comments": 1
    },
    {
@@ -44,7 +64,7 @@
     "published": "2026-12-13T20:00:07Z",
     "privacy": "public",
     "duration": "PT28S",
-    "views": 1695,
+    "views": 1696,
     "likes": 12,
     "comments": 1
    },
@@ -54,7 +74,7 @@
     "published": "2026-12-13T01:00:39Z",
     "privacy": "public",
     "duration": "PT27S",
-    "views": 369,
+    "views": 370,
     "likes": 1,
     "comments": 1
    },
@@ -64,7 +84,7 @@
     "published": "2026-12-12T20:00:07Z",
     "privacy": "public",
     "duration": "PT25S",
-    "views": 1576,
+    "views": 1579,
     "likes": 22,
     "comments": 1
    },
@@ -149,32 +169,12 @@
     "comments": 0
    },
    {
-    "id": "8ewnkK3_Pik",
-    "title": "How scientists dated a mountain collapse #Shorts",
-    "published": "2026-12-11T18:47:51Z",
-    "privacy": "private",
-    "duration": "PT23S",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
-   },
-   {
-    "id": "xQYyW_gWogk",
-    "title": "Creating paradise through cataclysm #Shorts",
-    "published": "2026-12-11T18:47:48Z",
-    "privacy": "private",
-    "duration": "PT23S",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
-   },
-   {
     "id": "01CzvRv6sns",
     "title": "22 condors left in the world #Shorts",
     "published": "2026-12-11T01:00:13Z",
     "privacy": "public",
     "duration": "PT30S",
-    "views": 1614,
+    "views": 1615,
     "likes": 25,
     "comments": 1
    },
@@ -184,7 +184,7 @@
     "published": "2026-12-10T20:00:21Z",
     "privacy": "public",
     "duration": "PT22S",
-    "views": 601,
+    "views": 604,
     "likes": 5,
     "comments": 1
    },
@@ -204,7 +204,7 @@
     "published": "2026-12-09T20:00:34Z",
     "privacy": "public",
     "duration": "PT29S",
-    "views": 457,
+    "views": 460,
     "likes": 9,
     "comments": 1
    },
@@ -224,7 +224,7 @@
     "published": "2026-12-08T20:00:16Z",
     "privacy": "public",
     "duration": "PT22S",
-    "views": 1472,
+    "views": 1477,
     "likes": 20,
     "comments": 1
    },
@@ -234,7 +234,7 @@
     "published": "2026-12-08T01:00:26Z",
     "privacy": "public",
     "duration": "PT31S",
-    "views": 1430,
+    "views": 1432,
     "likes": 23,
     "comments": 1
    },
@@ -254,8 +254,8 @@
     "published": "2026-12-06T20:00:12Z",
     "privacy": "public",
     "duration": "PT28S",
-    "views": 1758,
-    "likes": 16,
+    "views": 1763,
+    "likes": 17,
     "comments": 1
    },
    {
@@ -304,7 +304,7 @@
     "published": "2026-12-04T20:00:03Z",
     "privacy": "public",
     "duration": "PT27S",
-    "views": 1302,
+    "views": 1309,
     "likes": 18,
     "comments": 1
    },
@@ -344,7 +344,7 @@
     "published": "2026-12-03T20:00:00Z",
     "privacy": "public",
     "duration": "PT25S",
-    "views": 1153,
+    "views": 1155,
     "likes": 18,
     "comments": 1
    },
@@ -454,7 +454,7 @@
     "published": "2026-12-02T20:36:52Z",
     "privacy": "public",
     "duration": "PT9M48S",
-    "views": 71,
+    "views": 73,
     "likes": 0,
     "comments": 0
    },
@@ -514,7 +514,7 @@
     "published": "2026-12-03T20:00:00Z",
     "privacy": "public",
     "duration": "PT25S",
-    "views": 1154,
+    "views": 1155,
     "likes": 18,
     "comments": 1
    },
@@ -1404,7 +1404,7 @@
     "published": "2026-11-08T16:00:33Z",
     "privacy": "public",
     "duration": "PT10M53S",
-    "views": 142,
+    "views": 143,
     "likes": 2,
     "comments": 1
    },
@@ -1574,7 +1574,7 @@
     "published": "2026-11-02T01:00:09Z",
     "privacy": "public",
     "duration": "PT44S",
-    "views": 188,
+    "views": 189,
     "likes": 6,
     "comments": 1
    },
@@ -1844,31 +1844,64 @@
    ],
    "rows": [
     [
+     "hyXmhbcr1OI",
+     1809,
+     294,
+     15,
+     53.89000000000001,
+     6,
+     0,
+     0,
+     3
+    ],
+    [
      "jEeGZM93D5M",
-     1747,
-     467,
+     1752,
+     469,
      24,
-     87.12,
+     87.08,
      16,
      1,
      0,
      3
     ],
     [
+     "rhLUZNJEqFo",
+     1617,
+     338,
+     19,
+     70.04,
+     11,
+     0,
+     0,
+     1
+    ],
+    [
      "01CzvRv6sns",
-     1603,
-     331,
+     1613,
+     334,
      21,
-     70.17,
+     70.11,
      25,
      1,
      2,
      1
     ],
     [
+     "wL6AU_k6grM",
+     1568,
+     293,
+     17,
+     71.87,
+     22,
+     0,
+     3,
+     3
+    ],
+    [
      "bYX9vKEZYRI",
-     1562,
-     275,
+     1564,
+     276,
      18,
      90.32,
      10,
@@ -1899,22 +1932,11 @@
      2
     ],
     [
-     "wL6AU_k6grM",
-     1519,
-     284,
-     18,
-     72.08,
-     22,
-     0,
-     3,
-     3
-    ],
-    [
      "Sereu4zaxUU",
-     1516,
-     384,
+     1522,
+     385,
      21,
-     81.44,
+     81.34,
      12,
      3,
      0,
@@ -1933,10 +1955,10 @@
     ],
     [
      "Axme_jcjEDY",
-     1467,
+     1468,
      228,
      15,
-     68.44,
+     68.46,
      20,
      1,
      3,
@@ -1944,10 +1966,10 @@
     ],
     [
      "EC0WSr5j72o",
-     1426,
-     310,
+     1429,
+     312,
      20,
-     65.91,
+     65.97,
      23,
      1,
      3,
@@ -1977,10 +1999,10 @@
     ],
     [
      "uWLZ8itX-rM",
-     1291,
-     246,
+     1297,
+     247,
      19,
-     71.98,
+     71.93,
      18,
      1,
      2,
@@ -1998,6 +2020,17 @@
      2
     ],
     [
+     "LsSYju3eoRE",
+     1151,
+     213,
+     17,
+     71.93,
+     18,
+     1,
+     0,
+     1
+    ],
+    [
      "HSrgGisF3Kw",
      1146,
      217,
@@ -2007,17 +2040,6 @@
      1,
      1,
      2
-    ],
-    [
-     "LsSYju3eoRE",
-     1135,
-     208,
-     17,
-     71.36,
-     18,
-     1,
-     0,
-     1
     ],
     [
      "zcv2grwSUyw",
@@ -2208,10 +2230,10 @@
     ],
     [
      "T8kNy8MihKU",
-     577,
-     129,
+     595,
+     132,
      30,
-     139.83,
+     137.27,
      5,
      1,
      0,
@@ -2230,10 +2252,10 @@
     ],
     [
      "y4Fa9S6DJ54",
-     538,
-     92,
+     542,
+     93,
      16,
-     58.29,
+     58.34,
      2,
      1,
      0,
@@ -2274,8 +2296,8 @@
     ],
     [
      "46PosTaa_4E",
-     442,
-     81,
+     448,
+     82,
      16,
      56.46,
      9,
@@ -2296,10 +2318,10 @@
     ],
     [
      "XoUUxcJuzms",
-     365,
-     58,
+     370,
+     60,
      16,
-     51.18000000000001,
+     51.49,
      4,
      2,
      0,
@@ -2307,10 +2329,10 @@
     ],
     [
      "BUdpUHJhU9E",
-     332,
-     68,
+     334,
+     69,
      16,
-     54.89000000000001,
+     55.32,
      1,
      1,
      2,
@@ -2346,6 +2368,17 @@
      61.33,
      2,
      1,
+     0,
+     0
+    ],
+    [
+     "FJSzAZG_B78",
+     286,
+     38,
+     12,
+     44.83,
+     1,
+     0,
      0,
      0
     ],
@@ -2604,10 +2637,10 @@
     ],
     [
      "scoizFsVLp8",
-     65,
-     150,
-     260,
-     44.29,
+     70,
+     170,
+     273,
+     46.45,
      0,
      0,
      0,
@@ -2630,17 +2663,6 @@
      52,
      128,
      23.16,
-     0,
-     0,
-     0,
-     0
-    ],
-    [
-     "FJSzAZG_B78",
-     56,
-     8,
-     13,
-     50.74999999999999,
      0,
      0,
      0,
@@ -2702,22 +2724,22 @@
      0
     ],
     [
-     "eNV_qLTs2Js",
+     "G03Sxe_dD9k",
      25,
-     4,
-     27,
-     87.2,
+     2,
+     18,
+     54.339999999999996,
      0,
      0,
      0,
      0
     ],
     [
-     "G03Sxe_dD9k",
-     24,
-     2,
-     18,
-     54.339999999999996,
+     "eNV_qLTs2Js",
+     25,
+     4,
+     27,
+     87.2,
      0,
      0,
      0,
@@ -3085,28 +3107,28 @@
    ],
    [
     "SUBSCRIBER",
-    478,
-    339
+    489,
+    342
    ],
    [
     "YT_CHANNEL",
-    131,
+    132,
     172
    ],
    [
     "YT_SEARCH",
-    866,
-    366
+    884,
+    368
    ],
    [
     "RELATED_VIDEO",
-    408,
-    4855
+    410,
+    4874
    ],
    [
     "YT_OTHER_PAGE",
-    340,
-    122
+    371,
+    127
    ],
    [
     "EXT_URL",
@@ -3115,7 +3137,7 @@
    ],
    [
     "NOTIFICATION",
-    6,
+    7,
     1
    ],
    [
@@ -3125,8 +3147,8 @@
    ],
    [
     "SHORTS",
-    45715,
-    9398
+    49444,
+    10077
    ],
    [
     "HASHTAGS",
@@ -3147,172 +3169,92 @@
   "reach_14d": {
    "reports": 14,
    "by_video": {
-    "0c8WvCxQWHY": {
-     "impressions": 3,
-     "ctr": 0.0
-    },
-    "0xmoyQ9hZsc": {
-     "impressions": 4,
-     "ctr": 0.0
-    },
-    "1AV0X6lkH34": {
-     "impressions": 4,
-     "ctr": 0.0
-    },
     "1KUANk1uGtU": {
-     "impressions": 15,
+     "impressions": 13,
      "ctr": 0.0
     },
     "30zzYRt_Mgk": {
-     "impressions": 37,
-     "ctr": 0.1081
+     "impressions": 35,
+     "ctr": 0.1143
     },
     "4X1O7pEr_FQ": {
-     "impressions": 39,
-     "ctr": 0.0513
-    },
-    "50XkGgJ5nNQ": {
-     "impressions": 6,
-     "ctr": 0.0
-    },
-    "5EbwZdHC9wg": {
-     "impressions": 8,
-     "ctr": 0.0
-    },
-    "6sIg9L_rgX4": {
-     "impressions": 16,
-     "ctr": 0.0
-    },
-    "Ay2qGG6UjqI": {
-     "impressions": 1,
-     "ctr": 0.0
+     "impressions": 37,
+     "ctr": 0.0541
     },
     "BuIp2REquPw": {
-     "impressions": 34,
-     "ctr": 0.0882
-    },
-    "C8TXhVDX4TU": {
-     "impressions": 14,
-     "ctr": 0.0
+     "impressions": 30,
+     "ctr": 0.0667
     },
     "De9PfjL5DPY": {
-     "impressions": 14,
+     "impressions": 15,
      "ctr": 0.0
     },
-    "EiuFtCXkB_I": {
-     "impressions": 21,
+    "G03Sxe_dD9k": {
+     "impressions": 18,
      "ctr": 0.0
-    },
-    "FtSXblbpc3U": {
-     "impressions": 12,
-     "ctr": 0.0
-    },
-    "G3-diOgRqZ4": {
-     "impressions": 7,
-     "ctr": 0.0
-    },
-    "GBtH7GfGO3o": {
-     "impressions": 19,
-     "ctr": 0.0
-    },
-    "GRAWb3Xymmw": {
-     "impressions": 11,
-     "ctr": 0.0909
     },
     "HSrgGisF3Kw": {
      "impressions": 4,
      "ctr": 0.0
     },
     "Hlr80lyDlwA": {
-     "impressions": 17,
-     "ctr": 0.1176
-    },
-    "J_uFe3-xCVQ": {
-     "impressions": 6,
-     "ctr": 0.0
+     "impressions": 16,
+     "ctr": 0.125
     },
     "KHL0yC9n4OU": {
-     "impressions": 42,
-     "ctr": 0.0
-    },
-    "LfoM0KAi8Yo": {
-     "impressions": 3,
+     "impressions": 33,
      "ctr": 0.0
     },
     "LsSYju3eoRE": {
-     "impressions": 43,
-     "ctr": 0.0698
-    },
-    "NtLVgTN1dKU": {
-     "impressions": 25,
-     "ctr": 0.0
-    },
-    "OaGTyy0wnak": {
-     "impressions": 4,
-     "ctr": 0.0
-    },
-    "SSC66rbZrHo": {
-     "impressions": 4,
-     "ctr": 0.0
+     "impressions": 36,
+     "ctr": 0.0833
     },
     "Sereu4zaxUU": {
-     "impressions": 25,
+     "impressions": 21,
      "ctr": 0.0
     },
     "TGu4GdZ-ZbA": {
-     "impressions": 20,
+     "impressions": 15,
      "ctr": 0.0
     },
     "U2fo4PZtsoE": {
      "impressions": 20,
      "ctr": 0.1
     },
-    "UENS_VxBS74": {
-     "impressions": 13,
+    "UIScDxTtq3k": {
+     "impressions": 8,
      "ctr": 0.0
     },
     "V1kQP7DZLs8": {
-     "impressions": 29,
-     "ctr": 0.0
-    },
-    "VrWOyOk0urw": {
-     "impressions": 10,
+     "impressions": 24,
      "ctr": 0.0
     },
     "Y3ztJLv8Igg": {
-     "impressions": 55,
-     "ctr": 0.0364
+     "impressions": 54,
+     "ctr": 0.037
     },
     "YTQT_qQYGSQ": {
-     "impressions": 15,
+     "impressions": 18,
      "ctr": 0.0
     },
     "YWKXvmVLD18": {
-     "impressions": 35,
+     "impressions": 34,
      "ctr": 0.0
     },
-    "aNnsMZQJ3p8": {
-     "impressions": 15,
+    "bWSnXlwtW04": {
+     "impressions": 18,
      "ctr": 0.0
     },
     "bYX9vKEZYRI": {
-     "impressions": 47,
-     "ctr": 0.0426
+     "impressions": 34,
+     "ctr": 0.0294
     },
-    "cpWUzLRok5I": {
-     "impressions": 22,
-     "ctr": 0.0
-    },
-    "hjctJRYvXwY": {
-     "impressions": 1,
-     "ctr": 0.0
-    },
-    "jfFx5yB_qFA": {
-     "impressions": 2,
-     "ctr": 0.0
+    "jEeGZM93D5M": {
+     "impressions": 118,
+     "ctr": 0.0424
     },
     "kcXKsniiWhA": {
-     "impressions": 19,
+     "impressions": 18,
      "ctr": 0.0
     },
     "l3Wsfo7k-Lo": {
@@ -3320,87 +3262,47 @@
      "ctr": 0.0
     },
     "mnWI2sG69YU": {
-     "impressions": 58,
-     "ctr": 0.0172
-    },
-    "naMTvf4CXt0": {
-     "impressions": 5,
+     "impressions": 46,
      "ctr": 0.0
-    },
-    "rIThuclXBko": {
-     "impressions": 38,
-     "ctr": 0.0
-    },
-    "rM0Lx2rsEOA": {
-     "impressions": 1156,
-     "ctr": 0.0242
-    },
-    "rxGpPtUx0h4": {
-     "impressions": 20,
-     "ctr": 0.1
-    },
-    "scoizFsVLp8": {
-     "impressions": 513,
-     "ctr": 0.0175
-    },
-    "tLN9SN6m6rs": {
-     "impressions": 9,
-     "ctr": 0.2222
-    },
-    "tVb-NHcaKPk": {
-     "impressions": 611,
-     "ctr": 0.0098
-    },
-    "tb-0953M_T8": {
-     "impressions": 15,
-     "ctr": 0.0
-    },
-    "uWLZ8itX-rM": {
-     "impressions": 25,
-     "ctr": 0.0
-    },
-    "ugASzW14E9s": {
-     "impressions": 204,
-     "ctr": 0.0196
-    },
-    "w7bg-vJ-qoc": {
-     "impressions": 7,
-     "ctr": 0.0
-    },
-    "x1PAl5B-IeI": {
-     "impressions": 4,
-     "ctr": 0.0
-    },
-    "xEqDcOZYHMA": {
-     "impressions": 18,
-     "ctr": 0.0
-    },
-    "zcv2grwSUyw": {
-     "impressions": 24,
-     "ctr": 0.0
-    },
-    "zscU0YPpl_Y": {
-     "impressions": 13,
-     "ctr": 0.0
-    },
-    "G03Sxe_dD9k": {
-     "impressions": 18,
-     "ctr": 0.0
-    },
-    "UIScDxTtq3k": {
-     "impressions": 8,
-     "ctr": 0.0
-    },
-    "bWSnXlwtW04": {
-     "impressions": 18,
-     "ctr": 0.0
-    },
-    "jEeGZM93D5M": {
-     "impressions": 118,
-     "ctr": 0.0424
     },
     "nWccTvDItMk": {
      "impressions": 6,
+     "ctr": 0.0
+    },
+    "rIThuclXBko": {
+     "impressions": 32,
+     "ctr": 0.0
+    },
+    "rM0Lx2rsEOA": {
+     "impressions": 771,
+     "ctr": 0.0285
+    },
+    "rxGpPtUx0h4": {
+     "impressions": 15,
+     "ctr": 0.1333
+    },
+    "scoizFsVLp8": {
+     "impressions": 447,
+     "ctr": 0.0179
+    },
+    "tLN9SN6m6rs": {
+     "impressions": 8,
+     "ctr": 0.25
+    },
+    "tVb-NHcaKPk": {
+     "impressions": 476,
+     "ctr": 0.0084
+    },
+    "uWLZ8itX-rM": {
+     "impressions": 24,
+     "ctr": 0.0
+    },
+    "ugASzW14E9s": {
+     "impressions": 163,
+     "ctr": 0.0245
+    },
+    "w7bg-vJ-qoc": {
+     "impressions": 7,
      "ctr": 0.0
     },
     "wBQ0FKBps08": {
@@ -3408,14 +3310,46 @@
      "ctr": 0.0
     },
     "zRvnfbEpOdc": {
-     "impressions": 69,
-     "ctr": 0.029
+     "impressions": 71,
+     "ctr": 0.0282
+    },
+    "zcv2grwSUyw": {
+     "impressions": 21,
+     "ctr": 0.0
+    },
+    "5EbwZdHC9wg": {
+     "impressions": 8,
+     "ctr": 0.0
+    },
+    "C8TXhVDX4TU": {
+     "impressions": 13,
+     "ctr": 0.0
     },
     "EC0WSr5j72o": {
      "impressions": 43,
      "ctr": 0.093
     },
+    "EiuFtCXkB_I": {
+     "impressions": 19,
+     "ctr": 0.0
+    },
+    "FtSXblbpc3U": {
+     "impressions": 11,
+     "ctr": 0.0
+    },
+    "G3-diOgRqZ4": {
+     "impressions": 6,
+     "ctr": 0.0
+    },
     "TPB5_pBj50U": {
+     "impressions": 9,
+     "ctr": 0.0
+    },
+    "UENS_VxBS74": {
+     "impressions": 13,
+     "ctr": 0.0
+    },
+    "VrWOyOk0urw": {
      "impressions": 9,
      "ctr": 0.0
     },
@@ -3427,6 +3361,10 @@
      "impressions": 5,
      "ctr": 0.0
     },
+    "cpWUzLRok5I": {
+     "impressions": 17,
+     "ctr": 0.0
+    },
     "eNV_qLTs2Js": {
      "impressions": 2,
      "ctr": 0.0
@@ -3435,7 +3373,19 @@
      "impressions": 8,
      "ctr": 0.0
     },
+    "tb-0953M_T8": {
+     "impressions": 12,
+     "ctr": 0.0833
+    },
+    "zscU0YPpl_Y": {
+     "impressions": 13,
+     "ctr": 0.0
+    },
     "0fT1Q3iBt-M": {
+     "impressions": 3,
+     "ctr": 0.0
+    },
+    "1AV0X6lkH34": {
      "impressions": 3,
      "ctr": 0.0
     },
@@ -3443,12 +3393,32 @@
      "impressions": 2,
      "ctr": 0.0
     },
+    "6sIg9L_rgX4": {
+     "impressions": 16,
+     "ctr": 0.0
+    },
     "Axme_jcjEDY": {
-     "impressions": 42,
+     "impressions": 46,
      "ctr": 0.0
     },
     "AzJRwVa9nt8": {
      "impressions": 3,
+     "ctr": 0.0
+    },
+    "GBtH7GfGO3o": {
+     "impressions": 21,
+     "ctr": 0.0476
+    },
+    "GRAWb3Xymmw": {
+     "impressions": 8,
+     "ctr": 0.125
+    },
+    "J_uFe3-xCVQ": {
+     "impressions": 6,
+     "ctr": 0.0
+    },
+    "LfoM0KAi8Yo": {
+     "impressions": 2,
      "ctr": 0.0
     },
     "McdCi05pBzg": {
@@ -3457,6 +3427,10 @@
     },
     "NNK2KmB2RIg": {
      "impressions": 4,
+     "ctr": 0.0
+    },
+    "NtLVgTN1dKU": {
+     "impressions": 25,
      "ctr": 0.0
     },
     "PeSqdBWNoz8": {
@@ -3472,39 +3446,67 @@
      "ctr": 0.0
     },
     "XoUUxcJuzms": {
-     "impressions": 69,
-     "ctr": 0.0145
+     "impressions": 76,
+     "ctr": 0.0263
+    },
+    "aNnsMZQJ3p8": {
+     "impressions": 14,
+     "ctr": 0.0
+    },
+    "xEqDcOZYHMA": {
+     "impressions": 15,
+     "ctr": 0.0
     },
     "46PosTaa_4E": {
-     "impressions": 259,
-     "ctr": 0.0154
+     "impressions": 274,
+     "ctr": 0.0146
+    },
+    "50XkGgJ5nNQ": {
+     "impressions": 7,
+     "ctr": 0.0
     },
     "y4Fa9S6DJ54": {
-     "impressions": 54,
-     "ctr": 0.0185
+     "impressions": 56,
+     "ctr": 0.0179
     },
     "01CzvRv6sns": {
-     "impressions": 124,
-     "ctr": 0.0242
+     "impressions": 129,
+     "ctr": 0.0233
     },
     "IgQF68CMycI": {
      "impressions": 2,
      "ctr": 0.0
     },
+    "SSC66rbZrHo": {
+     "impressions": 2,
+     "ctr": 0.0
+    },
     "T8kNy8MihKU": {
-     "impressions": 23,
+     "impressions": 27,
      "ctr": 0.0
     },
     "jbZbPS173wc": {
+     "impressions": 4,
+     "ctr": 0.0
+    },
+    "x1PAl5B-IeI": {
      "impressions": 3,
      "ctr": 0.0
     },
     "BUdpUHJhU9E": {
-     "impressions": 25,
+     "impressions": 28,
      "ctr": 0.0
     },
     "nEf7KCM5Ors": {
      "impressions": 3,
+     "ctr": 0.0
+    },
+    "0c8WvCxQWHY": {
+     "impressions": 2,
+     "ctr": 0.0
+    },
+    "0xmoyQ9hZsc": {
+     "impressions": 1,
      "ctr": 0.0
     },
     "75qUKWJzcX0": {
@@ -3512,24 +3514,52 @@
      "ctr": 0.0
     },
     "FJSzAZG_B78": {
-     "impressions": 18,
+     "impressions": 19,
+     "ctr": 0.0
+    },
+    "OaGTyy0wnak": {
+     "impressions": 2,
+     "ctr": 0.0
+    },
+    "naMTvf4CXt0": {
+     "impressions": 3,
      "ctr": 0.0
     },
     "wL6AU_k6grM": {
-     "impressions": 53,
-     "ctr": 0.0189
+     "impressions": 59,
+     "ctr": 0.0169
     },
     "hyXmhbcr1OI": {
-     "impressions": 13,
-     "ctr": 0.0769
+     "impressions": 22,
+     "ctr": 0.0455
     },
     "rhLUZNJEqFo": {
-     "impressions": 22,
+     "impressions": 26,
      "ctr": 0.0
     },
     "vfEdsxIDZZ0": {
      "impressions": 1,
      "ctr": 0.0
+    },
+    "L1mWMoJvt60": {
+     "impressions": 7,
+     "ctr": 0.0
+    },
+    "RWwPTGQF82o": {
+     "impressions": 2,
+     "ctr": 0.0
+    },
+    "hjctJRYvXwY": {
+     "impressions": 1,
+     "ctr": 0.0
+    },
+    "uTzcrqnoa4I": {
+     "impressions": 2,
+     "ctr": 0.0
+    },
+    "wHS5lDl-rdI": {
+     "impressions": 13,
+     "ctr": 0.0769
     }
    }
   }
@@ -3538,22 +3568,48 @@
   "profile": {
    "username": "alphadog.studio",
    "followers_count": 168,
-   "media_count": 138,
+   "media_count": 140,
    "id": "28926959546914399"
   },
   "media": [
+   {
+    "id": "18115398116264812",
+    "at": "2026-12-16T01:08:10+0000",
+    "caption": "University of Utah researchers dated the Zion slide using beryllium-10, a rare f",
+    "likes": 1,
+    "comments": 1,
+    "views": 246,
+    "reach": 222,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 6976
+   },
+   {
+    "id": "18114817388265802",
+    "at": "2026-12-15T20:16:18+0000",
+    "caption": "The meadows, the cottonwoods, the road and the lodge lawn of Zion Canyon all sit",
+    "likes": 1,
+    "comments": 1,
+    "views": 166,
+    "reach": 152,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 7661
+   },
    {
     "id": "18139186588743278",
     "at": "2026-12-15T01:15:19+0000",
     "caption": "The Weeping Rock Trail stayed closed for three years after the 2019 rockfall and",
     "likes": 0,
     "comments": 1,
-    "views": 203,
-    "reach": 177,
+    "views": 243,
+    "reach": 215,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1,
-    "ig_reels_avg_watch_time": 7970
+    "ig_reels_avg_watch_time": 7790
    },
    {
     "id": "17955318402056799",
@@ -3561,12 +3617,12 @@
     "caption": "Water seeps into cracks and freezes, wedging them apart. The sun heats the rock ",
     "likes": 1,
     "comments": 1,
-    "views": 128,
-    "reach": 119,
+    "views": 132,
+    "reach": 122,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 6258
+    "ig_reels_avg_watch_time": 6145
    },
    {
     "id": "17879142987593366",
@@ -3574,12 +3630,12 @@
     "caption": "In 1998 a flash flood sent the Virgin River from 200 to 4,500 cubic feet per sec",
     "likes": 3,
     "comments": 1,
-    "views": 1435,
-    "reach": 1300,
+    "views": 1436,
+    "reach": 1301,
     "saved": 1,
     "shares": 0,
     "total_interactions": 6,
-    "ig_reels_avg_watch_time": 8899
+    "ig_reels_avg_watch_time": 8893
    },
    {
     "id": "17999622120099371",
@@ -3600,12 +3656,12 @@
     "caption": "Cyanobacteria help form the dark crust on Zion's soil, the living skin that hold",
     "likes": 14,
     "comments": 1,
-    "views": 1175,
-    "reach": 1063,
+    "views": 1177,
+    "reach": 1064,
     "saved": 1,
     "shares": 0,
     "total_interactions": 16,
-    "ig_reels_avg_watch_time": 13192
+    "ig_reels_avg_watch_time": 13194
    },
    {
     "id": "17999583422844555",
@@ -3639,12 +3695,12 @@
     "caption": "In 1987 only 22 California condors were left, and the last wild one was captured",
     "likes": 1,
     "comments": 1,
-    "views": 132,
-    "reach": 119,
+    "views": 133,
+    "reach": 120,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 7071
+    "ig_reels_avg_watch_time": 7030
    },
    {
     "id": "18104918054639269",
@@ -4165,32 +4221,6 @@
     "shares": 0,
     "total_interactions": 10,
     "ig_reels_avg_watch_time": 10186
-   },
-   {
-    "id": "18135357649700925",
-    "at": "2026-11-20T01:10:59+0000",
-    "caption": "A hundred and eight days. On January twenty-sixth, nineteen sixty-six, the main ",
-    "likes": 3,
-    "comments": 1,
-    "views": 139,
-    "reach": 130,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 5,
-    "ig_reels_avg_watch_time": 6564
-   },
-   {
-    "id": "17923730592242292",
-    "at": "2026-11-19T20:11:34+0000",
-    "caption": "Three thousand feet up, a slab of sandstone let go. August twenty-fourth, twenty",
-    "likes": 8,
-    "comments": 1,
-    "views": 1548,
-    "reach": 1438,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 11,
-    "ig_reels_avg_watch_time": 13272
    }
   ]
  },
@@ -4201,6 +4231,22 @@
    "id": "103210859154410"
   },
   "posts": [
+   {
+    "id": "103210859154410_1151941164271542",
+    "at": "2026-12-16T01:08:52+0000",
+    "text": "University of Utah researchers dated the Zion slide using beryllium-10, a rare f",
+    "reactions": 0,
+    "comments": 1,
+    "shares": 0
+   },
+   {
+    "id": "103210859154410_1151765954289063",
+    "at": "2026-12-15T20:17:02+0000",
+    "text": "The meadows, the cottonwoods, the road and the lodge lawn of Zion Canyon all sit",
+    "reactions": 0,
+    "comments": 1,
+    "shares": 0
+   },
    {
     "id": "103210859154410_1150861487712843",
     "at": "2026-12-15T01:15:54+0000",
@@ -4584,25 +4630,27 @@
     "reactions": 0,
     "comments": 1,
     "shares": 0
-   },
-   {
-    "id": "103210859154410_1123638853768440",
-    "at": "2026-11-20T01:11:44+0000",
-    "text": "A hundred and eight days. On January twenty-sixth, nineteen sixty-six, the main ",
-    "reactions": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   {
-    "id": "103210859154410_1123447423787583",
-    "at": "2026-11-19T20:12:19+0000",
-    "text": "Three thousand feet up, a slab of sandstone let go. August twenty-fourth, twenty",
-    "reactions": 0,
-    "comments": 1,
-    "shares": 0
    }
   ],
   "reels": [
+   {
+    "id": "1478214323863469",
+    "at": "2026-12-16T01:08:21+0000",
+    "text": "University of Utah researchers dated the Zion slide using beryllium-10, a rare f",
+    "fb_reels_total_plays": 1,
+    "blue_reels_play_count": 1,
+    "post_video_avg_time_watched": 975,
+    "post_video_followers": 0
+   },
+   {
+    "id": "2104791373699320",
+    "at": "2026-12-15T20:16:28+0000",
+    "text": "The meadows, the cottonwoods, the road and the lodge lawn of Zion Canyon all sit",
+    "fb_reels_total_plays": 0,
+    "blue_reels_play_count": 0,
+    "post_video_avg_time_watched": 0,
+    "post_video_followers": 0
+   },
    {
     "id": "1464243035917724",
     "at": "2026-12-15T01:15:30+0000",
@@ -5034,24 +5082,6 @@
     "blue_reels_play_count": 2,
     "post_video_avg_time_watched": 1792,
     "post_video_followers": 0
-   },
-   {
-    "id": "1703552571231390",
-    "at": "2026-11-20T01:11:11+0000",
-    "text": "A hundred and eight days. On January twenty-sixth, nineteen sixty-six, the main ",
-    "fb_reels_total_plays": 2,
-    "blue_reels_play_count": 2,
-    "post_video_avg_time_watched": 1414,
-    "post_video_followers": 0
-   },
-   {
-    "id": "2329646414273888",
-    "at": "2026-11-19T20:11:46+0000",
-    "text": "Three thousand feet up, a slab of sandstone let go. August twenty-fourth, twenty",
-    "fb_reels_total_plays": 1,
-    "blue_reels_play_count": 1,
-    "post_video_avg_time_watched": 1320,
-    "post_video_followers": 0
    }
   ]
  },
@@ -5059,12 +5089,32 @@
   "handle": "alphadogstudio",
   "videos": [
    {
+    "id": "7719731821579078926",
+    "at": "2026-12-16T03:02:07Z",
+    "title": "University of Utah researchers dated the Zion slide using beryllium-1...",
+    "duration": 22,
+    "views": 84,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   {
+    "id": "7719685710055279903",
+    "at": "2026-12-16T00:03:36Z",
+    "title": "The meadows, the cottonwoods, the road and the lodge lawn of Zion Can...",
+    "duration": 22,
+    "views": 126,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0
+   },
+   {
     "id": "7719360607371152654",
     "at": "2026-12-15T03:01:49Z",
     "title": "The Weeping Rock Trail stayed closed for three years after the 2019 r...",
     "duration": 20,
-    "views": 137,
-    "likes": 2,
+    "views": 228,
+    "likes": 6,
     "comments": 0,
     "shares": 0
    },
@@ -5073,8 +5123,8 @@
     "at": "2026-12-15T00:03:08Z",
     "title": "Water seeps into cracks and freezes, wedging them apart. The sun heat...",
     "duration": 22,
-    "views": 160,
-    "likes": 4,
+    "views": 192,
+    "likes": 5,
     "comments": 0,
     "shares": 0
    },
@@ -5083,7 +5133,7 @@
     "at": "2026-12-14T03:01:32Z",
     "title": "In 1998 a flash flood sent the Virgin River from 200 to 4,500 cubic f...",
     "duration": 27,
-    "views": 299,
+    "views": 309,
     "likes": 2,
     "comments": 0,
     "shares": 0
@@ -5093,7 +5143,7 @@
     "at": "2026-12-14T00:02:05Z",
     "title": "Models suggest the Zion rockslide averaged about 112 miles per hour. ...",
     "duration": 27,
-    "views": 532,
+    "views": 567,
     "likes": 8,
     "comments": 0,
     "shares": 0
@@ -5103,7 +5153,7 @@
     "at": "2026-12-13T03:01:33Z",
     "title": "Cyanobacteria help form the dark crust on Zion's soil, the living ski...",
     "duration": 26,
-    "views": 137,
+    "views": 138,
     "likes": 4,
     "comments": 0,
     "shares": 0
@@ -5123,7 +5173,7 @@
     "at": "2026-12-12T03:00:57Z",
     "title": "Geologist Grove Karl Gilbert, who came through in 1872 with the Wheel...",
     "duration": 29,
-    "views": 155,
+    "views": 157,
     "likes": 6,
     "comments": 0,
     "shares": 0
@@ -5243,7 +5293,7 @@
     "at": "2026-12-05T03:01:12Z",
     "title": "On 28 August 1869 three of Powell's men left the river at what is now...",
     "duration": 25,
-    "views": 196,
+    "views": 197,
     "likes": 3,
     "comments": 0,
     "shares": 0
@@ -5293,7 +5343,7 @@
     "at": "2026-12-03T22:02:48Z",
     "title": "The Narrows from the top down: 16 miles one way from Chamberlain's Ra...",
     "duration": 24,
-    "views": 321,
+    "views": 322,
     "likes": 8,
     "comments": 1,
     "shares": 0
@@ -5483,7 +5533,7 @@
     "at": "2026-11-23T03:00:43Z",
     "title": "A logger strung fifty thousand feet of wire up Zion's east rim, and a...",
     "duration": 37,
-    "views": 140,
+    "views": 141,
     "likes": 4,
     "comments": 0,
     "shares": 0
@@ -5553,7 +5603,7 @@
     "at": "2026-11-19T03:01:30Z",
     "title": "Three thousand feet up, a slab of sandstone let go. August twenty-fou...",
     "duration": 35,
-    "views": 407,
+    "views": 408,
     "likes": 7,
     "comments": 0,
     "shares": 0
@@ -5623,7 +5673,7 @@
     "at": "2026-11-15T03:01:18Z",
     "title": "In 2021 park crews hauled almost five tons of human waste off the toi...",
     "duration": 21,
-    "views": 8853,
+    "views": 8858,
     "likes": 25,
     "comments": 0,
     "shares": 3
@@ -5637,28 +5687,8 @@
     "likes": 12,
     "comments": 0,
     "shares": 0
-   },
-   {
-    "id": "7707856828377451789",
-    "at": "2026-11-14T03:01:22Z",
-    "title": "At least seventeen people have died at Angels Landing in Zion. The la...",
-    "duration": 32,
-    "views": 451,
-    "likes": 7,
-    "comments": 0,
-    "shares": 0
-   },
-   {
-    "id": "7707810772281330957",
-    "at": "2026-11-14T00:02:44Z",
-    "title": "On July 4, 2020, a dog died about an hour after playing in the Virgin...",
-    "duration": 22,
-    "views": 126,
-    "likes": 1,
-    "comments": 0,
-    "shares": 0
    }
   ],
-  "listed": 114
+  "listed": 116
  }
 }
