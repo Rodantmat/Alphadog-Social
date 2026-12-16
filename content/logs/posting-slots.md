@@ -777,3 +777,13 @@
 - Non-fatal: download-artifact "shorts"/"promo" not found (expired); footage-branch and post steps succeeded.
 - Run took about 17 minutes wall clock (footage clone step was slow), not a failure.
 - Run ids used: 49435177652.
+
+## 2026-12-16 01:10 UTC OK
+- Slot: 17:05 PT Reels (Tue Dec 15). Run 49689575984 (social-post, success).
+- Posted z7s9_ig reel https://www.instagram.com/reel/Dg_YwWrtCnX/ (media_id 18115398116264812)
+- Posted z7s9_fb reel https://www.facebook.com/reel/1478214323863469/ (FB publish_status published)
+- TikTok backlog -> Buffer: step succeeded; no per-item TikTok line in the log.
+- V52 HELD: none (no HELD lines in run log; V52 publish guard step succeeded).
+- Queue after run: 0 past-due items without done/hold; no retries needed. Next due: z7t9 ig/fb 2026-12-16 02:00Z.
+- Non-fatal: download-artifact "shorts"/"promo" not found (expired); footage-branch, ffmpeg and Post steps succeeded.
+- Run ids used: 49689575984.
