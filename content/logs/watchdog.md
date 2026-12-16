@@ -369,3 +369,12 @@
 - yt-link backup dispatch: not due (runs only on the 18:35 PT check); not dispatched.
 - yt-followup: 7 content/pending/comment_*.json files, all "after" times in the future (earliest 2026-12-16T20:06Z); not dispatched.
 - Run ids used: 49880019208, 49875016819, 49824367294 (plus run list of 15).
+## 2026-12-16 20:36 UTC ALERT
+- Missed posts: 0. social_queue.json: 368 items; 344 done, 24 not yet due, 0 past-due without done/hold. Nothing posted, no only= dispatch.
+- V52 HELD: none (no past-due item carries a hold).
+- TikTok backlog: every past-due item has a "scheduled" field.
+- social-post.yml, latest 4 runs: 49892548050 (20:05Z), 49880019208 (19:05Z), 49875016819 (18:41Z), 49747824177 (07:53Z): all success.
+- yt-link.yml FAILED, 2 runs: 49824367294 (2026-12-16 14:49Z) and 49758758752 (08:58Z). Step "Link" exit code 2; log says "studio status: login", i.e. the rolling YouTube Studio session no longer logs in. Needs a fresh Studio session login; this run did not fix it. No yt-link success in the last 30 runs.
+- yt-link backup dispatch: not applicable (this is not the 18:35 PT run); not dispatched.
+- yt-followup: 7 content/pending/comment_*.json. Earliest "after" is 2026-12-16T20:06Z, 29 min past at check (threshold is 30 min); the rest are later. Not dispatched; re-check on the next run.
+- Run ids used: 49892548050, 49880019208, 49875016819, 49747824177, 49824367294, 49758758752 (read only, no dispatches).
