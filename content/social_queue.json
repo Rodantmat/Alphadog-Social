@@ -7628,14 +7628,27 @@
   "platform": "instagram_story",
   "file": "zion_p7_z7t9.mp4",
   "at": "2026-12-16T02:00:00Z",
-  "story_v2": "Impossible to predict | zion7"
+  "story_v2": "Impossible to predict | zion7",
+  "errors": [
+   "2026-12-16T02:08Z HTTP 400 https://graph.facebook.com/v26.0/17841454164749684/media_publish: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"The media is not ready for publishing, please wait for a moment\",\"error_user_t"
+  ]
  },
  {
   "id": "z7t9_fb",
   "platform": "facebook_story",
   "file": "zion_p7_z7t9.mp4",
   "at": "2026-12-16T02:00:00Z",
-  "story_v2": "Impossible to predict | zion7"
+  "story_v2": "Impossible to predict | zion7",
+  "done": {
+   "video_id": "2549915258864201",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1473885100955563"
+   },
+   "story": true,
+   "at": "2026-12-16T02:08:38Z"
+  }
  },
  {
   "id": "z7t10_ig",
