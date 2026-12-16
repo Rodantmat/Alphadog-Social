@@ -360,3 +360,12 @@
 - yt-link: latest 49567437637 (2026-12-15 14:48Z) FAILED in the "Link" step, log "studio status: login" (exit 2, YouTube Studio session rejected). Not the 02:35Z backup slot, so no dispatch this run. Manual YouTube Studio re-login needed.
 - Not social-post, FYI: spotify-keepalive 49551002385 (13:27Z) failed.
 - Logging: watchdog.md updated via local commit and push to main (social_put_file not used; full-file rewrite judged too large).
+
+## 2026-12-16 19:35 UTC ALERT
+- Missed posts: none. Queue (368 items) has no past-due item without a done field or hold; TikTok backlog has no past-due unscheduled item. Nothing posted by this run.
+- V52 holds hit: none.
+- social-post runs: latest two (49880019208, 49875016819) success; no social-post failure in the last 15 runs.
+- FAILED yt-link run 49824367294 (2026-12-16 14:49 UTC, job "go"): step "Link" (xvfb-run python3 scripts/yt_studio_link.py) exit 2; log "studio status: login" (rolling session copy from 2026-11-29 has expired). Needs a fresh YT Studio session login; not fixed by this run.
+- yt-link backup dispatch: not due (runs only on the 18:35 PT check); not dispatched.
+- yt-followup: 7 content/pending/comment_*.json files, all "after" times in the future (earliest 2026-12-16T20:06Z); not dispatched.
+- Run ids used: 49880019208, 49875016819, 49824367294 (plus run list of 15).
