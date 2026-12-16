@@ -288,3 +288,15 @@
 - COMPASS: I30 and I32 updated (12-15).
 - Tooling note: gh api reads work, but gh auth reports an invalid token; this run used a shallow git clone for the write.
 - Commit attribution: Co-Authored-By Claude Sonnet 5.5 (per the scheduled prompt).
+
+## 2026-12-16
+- Checked: full films public on YouTube vs Spotify. content/metrics/latest.json (2026-12-16 06:38Z snapshot) and YouTube video list: full films = Zion ugASzW14E9s (public 11-21), Yellowstone nEf7KCM5Ors (public 11-05), Yellowstone is on EN and ES. No Chiricahua or Grand Canyon full film is public. No new full film is public that is missing from Spotify. Parts are excluded.
+- Footage branch (GitHub contents API, ref footage, 2026-12-16): yellowstone-release/zionfilm still has NO film_es.m4a (files: chapters.txt, desc_long.txt, film_cuts.json, meta_0_long.json, thumb.jpg, zion_film.en/es/pt.srt, zion_film_final.mp4.part00-part13, .sha256). Root has no zion-release, chiricahua-release or new full-film folder.
+- Spotify duplicate check: not re-run, because nothing is postable. Last check: spotify-stats 49149093419 (2026-12-13), where the Spotify Creators session was logged out.
+- Posted: nothing. EN: Zion film already Published 11-21. ES: blocked (no film_es.m4a), so no Spanish title/desc files were written and no spotify-upload was dispatched.
+- Run ids: none dispatched (read-only checks only).
+- Blockers:
+  1. ZION ES (OVERDUE): public on YouTube 2026-11-21 against a 2026-11-19 due date, now 27 days past the due date. Needed: film_es.m4a in yellowstone-release/zionfilm; then content/zion/film_title_es.txt and film_desc_es.txt; then spotify-upload lang=es (base=yellowstone-release, film=zionfilm, mode=publish); then confirm Published on the ES show.
+  2. SPOTIFY SESSION LOGGED OUT (last seen 12-13): SPOTIFY_CREATORS_SESSION appears invalid, so any upload would fail. Owner must refresh the session secret in GitHub. Not fixed here.
+  3. CHIRICAHUA (full film, public since 2026-10-26): no video release assets on the footage branch; EN status unconfirmed; ES audio only. Owner decision needed.
+- COMPASS: I30 and I32 updated 12-16.
