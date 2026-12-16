@@ -7325,7 +7325,13 @@
   "at": "2026-12-16T01:00:00Z",
   "caption": "University of Utah researchers dated the Zion slide using beryllium-10, a rare form of the element that builds up in rock exposed to cosmic rays. Boulders the slide left behind gave an age of about 4,800 years, give or take 400.\n\nVideo: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18115398116264812",
+   "permalink": "https://www.instagram.com/reel/Dg_YwWrtCnX/",
+   "posted": "2026-12-16T01:08:10+0000",
+   "at": "2026-12-16T01:07:41Z"
+  }
  },
  {
   "id": "z7s9_fb",
@@ -7333,7 +7339,40 @@
   "file": "zion_p7_z7s9.mp4",
   "at": "2026-12-16T01:00:00Z",
   "caption": "University of Utah researchers dated the Zion slide using beryllium-10, a rare form of the element that builds up in rock exposed to cosmic rays. Boulders the slide left behind gave an age of about 4,800 years, give or take 400.\n\nVideo: the channel's own footage from Zion (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
+  "done": {
+   "video_id": "1478214323863469",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1151941164271542"
+   },
+   "permalink": "https://www.facebook.com/reel/1478214323863469/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 31186719
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-16T01:08:21+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1478214323863469_1665693588131268"
+   },
+   "status_errors": null,
+   "at": "2026-12-16T01:07:41Z"
+  }
  },
  {
   "id": "z7s10_ig",
