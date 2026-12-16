@@ -7631,7 +7631,12 @@
   "story_v2": "Impossible to predict | zion7",
   "errors": [
    "2026-12-16T02:08Z HTTP 400 https://graph.facebook.com/v26.0/17841454164749684/media_publish: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"The media is not ready for publishing, please wait for a moment\",\"error_user_t"
-  ]
+  ],
+  "done": {
+   "media_id": "17915736282308991",
+   "story": true,
+   "at": "2026-12-16T02:16:44Z"
+  }
  },
  {
   "id": "z7t9_fb",
