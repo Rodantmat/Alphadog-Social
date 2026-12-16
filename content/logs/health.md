@@ -20,3 +20,8 @@
 - yt-link still DOWN (19th report): run 49567437637 (14:48Z) step "Link", Studio login; last good 11-29. Not retried. OWNER must re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION (I17). NEW: spotify-keepalive 49551002385 failed NOT_LOGGED_IN (Spotify session expired; I47), blocks Spotify film uploads.
 - Lead 3.9 d (IG/FB Reels+Stories to 12-19 20:00Z, TikTok to 12-20): under 5 d; GC full film, film Shorts, Yosemite not built (I29/I33, 13th report). No missed posts, no holds, no duplicates, no overdue comments.
 - YouTube 50 subs (+6/7 d), 52,019 views, long-form 102.0 h (+1.8 h in 7 d, ~0.25 h/day vs ~22 needed). Best recent Shorts: number/event hooks 1.5-1.9k; "Four ways a cliff lets go" 28 views. Repo .git 975 MB (I18). Details: content/metrics/health_2026-12-15.md.
+
+## 2026-12-16T23:00Z ALERT
+- yt-link still DOWN (20th report): runs 49758758752 (08:58Z) and 49824367294 (14:49Z) failed at step "Link", Studio login; last good 11-29. Not retried. OWNER must re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION (I17).
+- Lead 2.9 d (IG/FB Reels+Stories to 12-19 20:00Z, TikTok to 12-20): under 5 d; GC film Shorts, GC full film, Yosemite not built (I29/I33, 14th report). No missed posts, no holds, no duplicates, no overdue comments.
+- YouTube 52 subs (+7/7 d), 53,223 views, long-form 102.3 h (+1.2 h/7 d vs ~22 h/day needed). Outliers: "200 to 4,500 cfs" 1,897, "112 mph" 1,716; abstract titles 30-92. Repo 989 MB (I18). Details: content/metrics/health_2026-12-16.md.
