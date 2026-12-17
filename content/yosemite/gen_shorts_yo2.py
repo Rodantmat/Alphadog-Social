@@ -98,6 +98,47 @@ def credit(imgs):
         i=POOL[x]; a=re.sub(r"<[^>]+>","",(i.get("artist") or "")).replace("<","").strip()[:60]; lic=i.get("license","")
         L.append(f"{a} ({lic})" if lic and "public" not in lic.lower() and "LoC" not in lic else f"{a or 'Library of Congress'} (public domain)")
     return ("Photo: "+"; ".join(L)+". " if L else "")+"Video: the creator's own footage."
+
+# ---- exact scene lengths, replicating build_shorts_p3.py (caption chunks, segment starts, boundary snapping, 0.5 s dissolve)
+def sents(x): return [p.strip() for p in re.split(r'(?<=[.!?])(?<!St\.)(?<!Mr\.)(?<!Dr\.)(?<!U\.S\.)\s+',x) if p.strip()]
+def chunk(ss,mx=88):
+    out=[]; bad={'a','an','the','of','with','to','and','in','on','at','for','by','from','as','or','its','their','his','her','is','was','that','than','into','over','but','where','who','which'}
+    for x in ss:
+        while len(x)>mx:
+            cands=[m.end() for m in re.finditer(r'[,:;] ',x)]
+            cands+=[m.start() for m in re.finditer(r'\s(?=(?:and|but|to|that|where|with|because|which)\s)',x)]
+            cands=[c for c in cands if 25<=c<=len(x)-20 and c<=mx]
+            if not cands:
+                cands=[m.start() for m in re.finditer(r' ',x) if 25<=m.start()<=len(x)-20 and m.start()<=mx and x[:m.start()].split()[-1].lower().strip(',.') not in bad]
+            if not cands: break
+            c=min(cands,key=lambda k:abs(k-len(x)/2)); out.append(x[:c].strip()); x=x[c:].strip()
+        out.append(x)
+    return out
+def scene_lens(ids_,n,texts):
+    t=0.5; segst=[]; starts=[]
+    for s in ids_:
+        d=DUR[s]; segst.append(t); ss=chunk(sents(texts[s]),88); L=sum(len(x) for x in ss); tt=t
+        for x in ss: starts.append(tt); tt+=d*len(x)/L
+        t+=d+0.25
+    narr=t; b=[]; prev=0.0
+    for k in range(1,n):
+        tgt=k*narr/n; sl=narr/n
+        def pk_(L,tol):
+            ok=[c for c in L if c-prev>=2.6 and narr-c>=2.6 and abs(c-tgt)<=tol*sl]; return min(ok,key=lambda c:abs(c-tgt)) if ok else None
+        pk=pk_(segst,0.45)
+        if pk is None: pk=pk_(starts,0.35)
+        if pk is None: pk=tgt
+        b.append(pk); prev=pk
+    B=[0.0]+b+[narr]; D=0.5
+    return narr,[(B[k+1]+D/2)-((B[k]-D/2) if k>0 else 0.0) for k in range(n)]
+SEG1={}
+for p in ("p1","p2","p3"):
+    for s_ in json.load(open(f"{H}/{p}_segments.json")): SEG1[f"{p}_{s_['id']}"]=s_["text"]
+for it in P1:   # Part 1 windows: advance each clip's cursor past the REAL end of the scene that used it
+    _,SL=scene_lens([f"p1_{x}" for x in it["segs"]],len(it["imgs"]),SEG1)
+    for k,x in enumerate(it["imgs"]):
+        p_=parse(x)
+        if p_: cur[p_[0]]=max(cur[p_[0]],p_[1]+SL[k]+0.8)
 I=json.load(open(f"{H}/yo2_items.json"))
 SEG={}
 for p in ("p1","p2","p3"):
@@ -107,8 +148,8 @@ specs={p:[] for p in PN}; key=40
 for p,iid,kind,segs,hook,order,kws,cap in I:
     ids_=[(s if p=="p4" else f"{p}_{s}") for s in segs]
     tot=0.5+sum(DUR[s]+0.25 for s in ids_); n=max(4,min(5,round(tot/4.2))) if kind=="short" else 4
-    need=(tot-0.5)/n+0.7; inrow.clear(); still=pick_ovr(iid) if iid in OVR else pick(kws); imgs=[]
-    for k in range(n): imgs.append(still if k==2 else win(order,need))
+    narr,SL=scene_lens(ids_,n,SEG); inrow.clear(); still=pick_ovr(iid) if iid in OVR else pick(kws); imgs=[]
+    for k in range(n): imgs.append(still if k==2 else win(order,SL[k]+0.4))
     specs[p].append({"id":iid,"kind":kind,"segs":segs,"hook":hook,"imgs":imgs,"file":f"yo_{p}_{iid}.mp4","key":key,"end1":PN[p],"end2":"Full documentary on YouTube","caption":cap,"url":"","credit":credit(imgs),"style":len(specs[p])%4})
     key+=1; print(p,iid,round(tot+(2.5 if kind=="story" else 3.0),1),imgs)
 for p in PN: json.dump({"focus":{},"items":specs[p]},open(f"{H}/shorts_{p}_spec.json","w"),indent=1,ensure_ascii=False)

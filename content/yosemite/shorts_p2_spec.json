@@ -61,8 +61,8 @@
     "V:yo_j_maderacounty_20231005101904@0.0",
     "V:yo_j_maderacounty_20231005105217@0.0",
     "commons_33e286dd3f",
-    "V:yo_j_maderacounty_20231005120129@0.0",
-    "V:yo_j_maderacounty_20231005131958@0.0"
+    "V:yo_j_maderacounty_20231005131958@0.0",
+    "V:yo_j_maderacounty_20231005120129@0.0"
    ],
    "file": "yo_p2_yos10.mp4",
    "key": 42,
@@ -86,7 +86,7 @@
     "V:yo_j_vernalfall_20201126113714_t@0.0",
     "commons_586134bc99",
     "V:yo_j_wapamafalls_20231012150352@0.0",
-    "V:yo_j_oshaughnessyda_20231012140820@0.0"
+    "V:yo_j_maderacounty_20231006094849@0.0"
    ],
    "file": "yo_p2_yos11.mp4",
    "key": 43,
@@ -106,11 +106,11 @@
    ],
    "hook": "11 June 1906: the valley goes federal",
    "imgs": [
+    "V:yo_j_oshaughnessyda_20231012140820@0.0",
     "V:yo_j_wapamafalls_20231012151139@0.0",
-    "V:yo_j_oshaughnessyda_20231012141125@0.0",
     "commons_d5c5bebaec",
-    "V:yo_j_maderacounty_20231006094035@0.0",
-    "V:yo_j_maderacounty_20231006094849@0.0"
+    "V:yo_j_oshaughnessyda_20231012141125@0.0",
+    "V:yo_j_maderacounty_20231006174001@0.0"
    ],
    "file": "yo_p2_yos12.mp4",
    "key": 44,
@@ -130,10 +130,10 @@
    ],
    "hook": "The Raker Act passed 43 to 25",
    "imgs": [
-    "V:yo_j_maderacounty_20231006174001@0.0",
     "V:yo_j_maderacounty_20231007085229@0.0",
-    "commons_6921d69921",
     "V:yo_j_maderacounty_20231007085415@0.0",
+    "commons_6921d69921",
+    "V:yo_j_maderacounty_20231006094035@0.0",
     "V:yo_j_maderacounty_20231007092105@0.0"
    ],
    "file": "yo_p2_yos13.mp4",
@@ -222,7 +222,7 @@
    "hook": "Many geologists mocked it",
    "imgs": [
     "V:yo_j_halfdome_20231008130029@6.1",
-    "V:yo_j_halfdome_20231008130402@6.1",
+    "V:yo_j_halfdome_20231008130402@6.4",
     "commons_225c3794f8",
     "V:yo_j_halfdome_20231008130612@6.1"
    ],
@@ -310,9 +310,9 @@
    "hook": "1916: the National Park Service is born",
    "imgs": [
     "V:yo_j_happyisles_20201126131539@6.1",
-    "V:yo_j_happyisles_20231008163534@6.1",
+    "V:yo_j_tunnelview_20201126141145@7.1",
     "commons_5d0ca03e01",
-    "V:yo_j_tunnelview_20201126141145@6.1"
+    "V:yo_j_happyisles_20231008163534@6.1"
    ],
    "file": "yo_p2_yot14.mp4",
    "key": 53,
