@@ -1,0 +1,42 @@
+name: yosemite-media
+on:
+  workflow_dispatch:
+    inputs:
+      label:
+        description: "Folder label on footage branch"
+        required: true
+        default: "yosemite1"
+      config:
+        description: "JSON config"
+        required: false
+        default: "{}"
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -y && sudo apt-get install -y ffmpeg
+      - run: pip install -U curl-cffi
+      - name: Collect
+        env:
+          CFG: ${{ inputs.config }}
+        run: python scripts/collect_yosemite_media.py "/tmp/out/${{ inputs.label }}" "$CFG"
+      - name: Size guard
+        if: always()
+        run: |
+          cd /tmp/out/${{ inputs.label }} || exit 0
+          du -sh .; find . -type f -size +60M -print -delete
+      - name: Push to footage branch
+        if: always()
+        run: |
+          git config user.name "alphadog-bot"; git config user.email "bot@users.noreply.github.com"
+          git fetch origin footage && git checkout footage
+          mkdir -p "${{ inputs.label }}" && cp -r /tmp/out/${{ inputs.label }}/. "${{ inputs.label }}/"
+          git add "${{ inputs.label }}" && git commit -m "media: ${{ inputs.label }}"
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i*7)); done; exit 1
