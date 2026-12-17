@@ -18,6 +18,7 @@ for pf in ("shorts_p1_spec.json","shorts_p2_spec.json","shorts_p3_spec.json","sh
         for x in it["imgs"]:
             if x.startswith("commons_"): USED.add(x[8:])
 HAVE={k[8:] for k in IDX}
+BAD={'800450e9a6'}
 def pick(p,seg):
     pools=json.load(open(f"{H}/{p}_pools.json")); ch=SEG[p][seg]["chapter"].upper(); c=[]
     for k,v in pools["chapters"].items():
@@ -26,7 +27,7 @@ def pick(p,seg):
     for k,v in pools["chapters"].items():
         c+=[re.sub(r"^I:commons_|\.jpg$","",x) for x in v if x.startswith("I:commons_")]
     for x in dict.fromkeys(c):
-        if x in USED or x not in HAVE: continue
+        if x in USED or x not in HAVE or x in BAD: continue
         USED.add(x); return x
     raise SystemExit(f"no free still for {p} {seg}")
 RIV=["n_mc1","n_mc3","n_gcd","n_hb2","n_wah","n_mc2","n_hb3","n_hb4"]; RIM=["n_aw","n_dv2","n_gv3","n_dd1","n_gv2","n_lc","n_dv1","n_hr","n_gv1","n_dd2","n_dd3","A","B","D","E","L","S","Q"]; WALK=["n_bk1","n_bk2","n_wp3","n_bk3","n_an4","n_wp1","n_wp2","n_an6","n_an2","n_an5","n_jf","I","J","N","F","K","P"]
