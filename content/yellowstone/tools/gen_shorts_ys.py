@@ -37,7 +37,7 @@ P3 = ("y3", "c3", [
  ("s5", "short", ["s033"], "More than 400 Nez Perce surrendered on October 5, 1877", "ch3_commons_nelson_miles_1", ["grandloop", "norrisback", "bridgebay"]),
  ("s6", "short", ["s038", "s039"], "There's no future without forgiveness", "ch3_loc_joseph_2002722462", ["madison", "mudvolcano", "fountain"]),
  ("s7", "short", ["s016"], "Poker Joe tried to protect the tourists", "ch3_commons_yellow_wolf_1", ["fountain", "grandprismatic", "madison"]),
- ("t1", "story", ["s004"], "Possibly the only war fought inside a national park", "ch3_nps_people_02960", ["westyellowstone", "madison"]),
+ ("t1", "story", ["s004"], "Possibly the only war fought inside a national park", "ch3_commons_oo_howard_1", ["westyellowstone", "madison"]),
  ("t2", "story", ["s022"], "Hundreds of people and 2,000 horses crossed the river", "ch3_nps_indians_02725", ["mudvolcano", "madison"]),
  ("t3", "story", ["s012"], "Poker Joe guided them through the park", "ch3_commons_looking_glass_b_1", ["madison", "fountain"]),
  ("t4", "story", ["s030"], "They traveled 1,170 miles", "ch3_commons_white_bird_1", ["grandloop", "norrisback"]),
