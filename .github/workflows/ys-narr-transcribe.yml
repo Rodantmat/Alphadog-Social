@@ -25,4 +25,4 @@ jobs:
         run: |
           cd /tmp/fbs && git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com
           for c in 1 2 3; do mkdir -p transcripts-ys-narr/ch$c && cp /tmp/out/ch$c/*.transcript.txt transcripts-ys-narr/ch$c/; done
-          git add transcripts-ys-narr && git commit -qm "ys narration transcripts" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && break; sleep $((i*5)); done
+          git add --sparse transcripts-ys-narr && git commit -qm "ys narration transcripts" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && break; sleep $((i*5)); done
