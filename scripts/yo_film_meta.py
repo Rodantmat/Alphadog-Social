@@ -13,7 +13,7 @@ EN = {"Part 1: The Valley Ice Made": ("Parte 1: El valle que hizo el hielo", "Pa
       "Part 3: Firefall, El Capitan and the Crowds": ("Parte 3: La cascada de fuego, El Capitan y las multitudes", "Parte 3: A cascata de fogo, El Capitan e as multidões"),
       "Stone": ("La roca", "A rocha"), "Ice": ("El hielo", "O gelo"), "Ahwahnee": ("Ahwahnee", "Ahwahnee"), "March 1851": ("Marzo de 1851", "Março de 1851"),
       "The Valley Goes Public": ("El valle se vuelve público", "O vale se torna público"), "The Guardian": ("El guardián", "O guardião"), "Coming Next": ("Lo que sigue", "A seguir"),
-      "A Man with a Notebook": ("Un hombre con un cuaderno", "Um homem com um caderno"), "The Editor": ("El editor", "O editor"), "Two Yosemites": ("Dos Yosemites", "Dois Yosemites"),
+      "A Man With a Notebook": ("Un hombre con un cuaderno", "Um homem com um caderno"), "A Man with a Notebook": ("Un hombre con un cuaderno", "Um homem com um caderno"), "The Editor": ("El editor", "O editor"), "Two Yosemites": ("Dos Yosemites", "Dois Yosemites"),
       "Hetch Hetchy": ("Hetch Hetchy", "Hetch Hetchy"), "The Service": ("El Servicio", "O Serviço"), "The Car Age": ("La era del automóvil", "A era do automóvel"),
       "The Firefall": ("La cascada de fuego", "A cascata de fogo"), "The Wall": ("El muro", "A parede"), "When the River Rose": ("Cuando el río creció", "Quando o rio subiu"),
       "Too Many?": ("¿Demasiados?", "Gente demais?"), "What Yosemite Asks": ("Lo que pide Yosemite", "O que Yosemite pede"), "Thanks for watching": ("Gracias por ver", "Obrigado por assistir")}
