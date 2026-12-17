@@ -101,60 +101,72 @@ for p in pages:
 for u, m in vids: save_video(u, "commons", m)
 for u, m in imgs[:MAXI]: save_img(u, "commons", m)
 
-# ---------------- NPS pages ----------------
-nps_pages = CFG.get("nps_pages", ["https://www.nps.gov/yose/learn/photosmultimedia/videos.htm", "https://www.nps.gov/yose/learn/photosmultimedia/index.htm", "https://www.nps.gov/yose/learn/photosmultimedia/virtualtours.htm", "https://www.nps.gov/yose/learn/photosmultimedia/yosemite-in-motion.htm", "https://www.nps.gov/media/video/gallery.htm?pg=0&id=0&q=yosemite"])
-for page in nps_pages:
-    r = get(page)
-    if not ok(r): log["probes"][page] = str(r)[:80] if isinstance(r, Exception) else r.status_code; continue
-    html = r.text; mp4 = set(re.findall(r'(https?://[^"\'\s>]+\.mp4|/[^"\'\s>]+\.mp4)', html))
-    links = set(re.findall(r'href="(/yose/learn/photosmultimedia/[^"#]+|/media/video/view\.htm\?id=[^"]+|/[a-z]+/learn/photosmultimedia/[^"#]*video[^"#]*)"', html))
-    log["probes"][page] = {"mp4": len(mp4), "links": len(links)}
-    for u in mp4: save_video(urllib.parse.urljoin(page, u), "nps", {"source": "nps", "page": page, "license": "NPS (public domain unless noted)"})
-    for l in list(links)[:60]:
-        sub = urllib.parse.urljoin(page, l); r2 = get(sub)
-        if not ok(r2): continue
-        ts = set(re.findall(r'(https?://[^"\'\s>]+\.mp4|/[^"\'\s>]+\.mp4)', r2.text))
-        for u in ts: save_video(urllib.parse.urljoin(sub, u), "nps", {"source": "nps", "page": sub, "license": "NPS (public domain unless noted)"})
-        for u in set(re.findall(r'(https?://www\.nps\.gov/common/uploads/[^"\'\s>]+\.(?:jpg|jpeg))', r2.text, re.I))[:3]: save_img(u, "nps", {"source": "nps", "page": sub, "license": "NPS (public domain)"})
+try:
+    # ---------------- NPS pages ----------------
+    nps_pages = CFG.get("nps_pages", ["https://www.nps.gov/yose/learn/photosmultimedia/videos.htm", "https://www.nps.gov/yose/learn/photosmultimedia/index.htm", "https://www.nps.gov/yose/learn/photosmultimedia/virtualtours.htm", "https://www.nps.gov/yose/learn/photosmultimedia/yosemite-in-motion.htm", "https://www.nps.gov/media/video/gallery.htm?pg=0&id=0&q=yosemite"])
+    for page in nps_pages:
+        r = get(page)
+        if not ok(r): log["probes"][page] = str(r)[:80] if isinstance(r, Exception) else r.status_code; continue
+        html = r.text; mp4 = set(re.findall(r'(https?://[^"\'\s>]+\.mp4|/[^"\'\s>]+\.mp4)', html))
+        links = set(re.findall(r'href="(/yose/learn/photosmultimedia/[^"#]+|/media/video/view\.htm\?id=[^"]+|/[a-z]+/learn/photosmultimedia/[^"#]*video[^"#]*)"', html))
+        log["probes"][page] = {"mp4": len(mp4), "links": len(links)}
+        for u in mp4: save_video(urllib.parse.urljoin(page, u), "nps", {"source": "nps", "page": page, "license": "NPS (public domain unless noted)"})
+        for l in list(links)[:60]:
+            sub = urllib.parse.urljoin(page, l); r2 = get(sub)
+            if not ok(r2): continue
+            ts = set(re.findall(r'(https?://[^"\'\s>]+\.mp4|/[^"\'\s>]+\.mp4)', r2.text))
+            for u in ts: save_video(urllib.parse.urljoin(sub, u), "nps", {"source": "nps", "page": sub, "license": "NPS (public domain unless noted)"})
+            for u in list(set(re.findall(r'(https?://www\.nps\.gov/common/uploads/[^"\'\s>]+\.(?:jpg|jpeg))', r2.text, re.I)))[:3]: save_img(u, "nps", {"source": "nps", "page": sub, "license": "NPS (public domain)"})
 
-# ---------------- archive.org (PD / govt / Prelinger) ----------------
-aq = CFG.get("archive", ["yosemite", "yosemite valley", "half dome", "yosemite national park", "john muir sierra", "hetch hetchy", "el capitan climb"])
-for q in aq:
-    url = "https://archive.org/advancedsearch.php?" + urllib.parse.urlencode({"q": f'({q}) AND mediatype:movies AND (collection:prelinger OR collection:nasa OR licenseurl:*publicdomain* OR licenseurl:*creativecommons* OR collection:usgs OR collection:nationalparkservice OR collection:us_government)', "fl[]": ["identifier", "title", "licenseurl", "year", "collection"], "rows": "30", "output": "json"}, doseq=True)
-    r = get(url)
-    if not ok(r): log["probes"][f"archive:{q}"] = "fail"; continue
-    docs = r.json().get("response", {}).get("docs", []); log["probes"][f"archive:{q}"] = [(d.get("identifier"), d.get("title"), d.get("year")) for d in docs]
-    for d in docs:
-        tt = (d.get("title") or "") + " " + d["identifier"]
-        if not re.search(r"yosemite|half dome|el capitan|hetch|sierra|muir|merced|glacier point|tuolumne", tt, re.I): continue
-        m = get(f"https://archive.org/metadata/{d['identifier']}")
+
+except Exception as e:
+    log['probes']['section_err_'+' pages -----------']=repr(e)[:200]
+try:
+    # ---------------- archive.org (PD / govt / Prelinger) ----------------
+    aq = CFG.get("archive", ["yosemite", "yosemite valley", "half dome", "yosemite national park", "john muir sierra", "hetch hetchy", "el capitan climb"])
+    for q in aq:
+        url = "https://archive.org/advancedsearch.php?" + urllib.parse.urlencode({"q": f'({q}) AND mediatype:movies AND (collection:prelinger OR collection:nasa OR licenseurl:*publicdomain* OR licenseurl:*creativecommons* OR collection:usgs OR collection:nationalparkservice OR collection:us_government)', "fl[]": ["identifier", "title", "licenseurl", "year", "collection"], "rows": "30", "output": "json"}, doseq=True)
+        r = get(url)
+        if not ok(r): log["probes"][f"archive:{q}"] = "fail"; continue
+        docs = r.json().get("response", {}).get("docs", []); log["probes"][f"archive:{q}"] = [(d.get("identifier"), d.get("title"), d.get("year")) for d in docs]
+        for d in docs:
+            tt = (d.get("title") or "") + " " + d["identifier"]
+            if not re.search(r"yosemite|half dome|el capitan|hetch|sierra|muir|merced|glacier point|tuolumne", tt, re.I): continue
+            m = get(f"https://archive.org/metadata/{d['identifier']}")
+            if not ok(m): continue
+            fs = [f for f in m.json().get("files", []) if f.get("name", "").lower().endswith((".mp4", ".mpeg4")) and 0 < int(f.get("size", 0)) < 150_000_000]
+            if fs:
+                f = sorted(fs, key=lambda f: int(f.get("size", 0)))[-1]
+                save_video(f"https://archive.org/download/{d['identifier']}/{urllib.parse.quote(f['name'])}", "archive", {"source": "archive.org", "id": d["identifier"], "title": d.get("title"), "license": d.get("licenseurl") or "collection: " + str(d.get("collection")), "year": d.get("year")})
+    for ident in CFG.get("archive_ids", []):
+        m = get(f"https://archive.org/metadata/{ident}")
         if not ok(m): continue
-        fs = [f for f in m.json().get("files", []) if f.get("name", "").lower().endswith((".mp4", ".mpeg4")) and 0 < int(f.get("size", 0)) < 150_000_000]
+        mj = m.json(); fs = [f for f in mj.get("files", []) if f.get("name", "").lower().endswith(".mp4") and 0 < int(f.get("size", 0)) < 150_000_000]
         if fs:
-            f = sorted(fs, key=lambda f: int(f.get("size", 0)))[-1]
-            save_video(f"https://archive.org/download/{d['identifier']}/{urllib.parse.quote(f['name'])}", "archive", {"source": "archive.org", "id": d["identifier"], "title": d.get("title"), "license": d.get("licenseurl") or "collection: " + str(d.get("collection")), "year": d.get("year")})
-for ident in CFG.get("archive_ids", []):
-    m = get(f"https://archive.org/metadata/{ident}")
-    if not ok(m): continue
-    mj = m.json(); fs = [f for f in mj.get("files", []) if f.get("name", "").lower().endswith(".mp4") and 0 < int(f.get("size", 0)) < 150_000_000]
-    if fs:
-        f = sorted(fs, key=lambda f: int(f.get("size", 0)))[-1]; md = mj.get("metadata", {})
-        save_video(f"https://archive.org/download/{ident}/{urllib.parse.quote(f['name'])}", "archive", {"source": "archive.org", "id": ident, "title": md.get("title"), "license": md.get("licenseurl") or "see item", "year": md.get("year")})
+            f = sorted(fs, key=lambda f: int(f.get("size", 0)))[-1]; md = mj.get("metadata", {})
+            save_video(f"https://archive.org/download/{ident}/{urllib.parse.quote(f['name'])}", "archive", {"source": "archive.org", "id": ident, "title": md.get("title"), "license": md.get("licenseurl") or "see item", "year": md.get("year")})
 
-# ---------------- Library of Congress ----------------
-for q in CFG.get("loc", ["yosemite", "yosemite valley", "half dome"]):
-    r = get("https://www.loc.gov/film-and-videos/?" + urllib.parse.urlencode({"q": q, "fo": "json", "c": "40"}))
-    if not ok(r): log["probes"][f"loc:{q}"] = "fail"; continue
-    try: res = r.json().get("results", [])
-    except Exception: res = []
-    log["probes"][f"loc:{q}"] = [(x.get("title"), x.get("url")) for x in res[:15]]
-    for x in res:
-        for rs in x.get("resources", []) if isinstance(x.get("resources"), list) else []:
-            pass
-        for f in x.get("resources", [{}])[0].get("files", []) if x.get("resources") else []:
-            for ff in (f if isinstance(f, list) else [f]):
-                u = ff.get("url", "") if isinstance(ff, dict) else ""
-                if u.endswith(".mp4"): save_video(u, "loc", {"source": "loc", "title": x.get("title"), "page": x.get("url"), "license": "LoC (check rights; PD pre-1929/US govt)"})
 
+except Exception as e:
+    log['probes']['section_err_'+'hive.org (PD / gov']=repr(e)[:200]
+try:
+    # ---------------- Library of Congress ----------------
+    for q in CFG.get("loc", ["yosemite", "yosemite valley", "half dome"]):
+        r = get("https://www.loc.gov/film-and-videos/?" + urllib.parse.urlencode({"q": q, "fo": "json", "c": "40"}))
+        if not ok(r): log["probes"][f"loc:{q}"] = "fail"; continue
+        try: res = r.json().get("results", [])
+        except Exception: res = []
+        log["probes"][f"loc:{q}"] = [(x.get("title"), x.get("url")) for x in res[:15]]
+        for x in res:
+            for rs in x.get("resources", []) if isinstance(x.get("resources"), list) else []:
+                pass
+            for f in x.get("resources", [{}])[0].get("files", []) if x.get("resources") else []:
+                for ff in (f if isinstance(f, list) else [f]):
+                    u = ff.get("url", "") if isinstance(ff, dict) else ""
+                    if u.endswith(".mp4"): save_video(u, "loc", {"source": "loc", "title": x.get("title"), "page": x.get("url"), "license": "LoC (check rights; PD pre-1929/US govt)"})
+
+
+except Exception as e:
+    log['probes']['section_err_'+'rary of Congress -']=repr(e)[:200]
 json.dump(log, open(f"{OUT}/index.json", "w"), indent=1)
 print(json.dumps({k: (len(v) if isinstance(v, list) else v) for k, v in log.items() if k != "probes"}), json.dumps({k: v for k, v in log["probes"].items() if not isinstance(v, list)}))
