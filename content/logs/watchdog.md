@@ -378,3 +378,13 @@
 - yt-link backup dispatch: not applicable (this is not the 18:35 PT run); not dispatched.
 - yt-followup: 7 content/pending/comment_*.json. Earliest "after" is 2026-12-16T20:06Z, 29 min past at check (threshold is 30 min); the rest are later. Not dispatched; re-check on the next run.
 - Run ids used: 49892548050, 49880019208, 49875016819, 49747824177, 49824367294, 49758758752 (read only, no dispatches).
+## 2026-12-17 01:35 UTC ALERT
+- Missed posts: none. Queue checked (368 items): no past-due item without a done record and without a hold. Latest posted: z8s1_ig/z8s1_fb at 01:10Z.
+- Posted now: none. V52 holds: none found among past-due items.
+- tiktok_backlog.json: 78 past-due items, all have a "scheduled" field.
+- social-post.yml, latest 4 runs: 49947477807, 49944429510, 49892548050, 49880019208 all success.
+- yt-link.yml run 49946786527 (01:01Z) FAILED at step "Link" (exit code 2, studio status: login): the rolling YouTube Studio session (copy from 2026-11-29) was rejected. Upload artifact was empty. Owner needs to refresh the YT Studio session secret.
+- yt-followup: no comment_*.json past its after time by more than 30 min (nearest OhEaLZNcnOE, after 01:06Z). Not dispatched.
+- yt-link backup dispatch: not due (runs only on the 02:35Z check). Not dispatched.
+- Run ids used: 49947477807, 49944429510, 49892548050, 49880019208, 49946786527.
+- Log write: pending until social_put_file returns ok.
