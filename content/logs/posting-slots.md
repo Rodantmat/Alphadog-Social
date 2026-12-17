@@ -733,3 +733,11 @@
 - Note: the two download-artifact steps logged 'Artifact not found' (shorts, promo) but concluded success; posting was unaffected. Worth a look.
 - FYI (other workflow): yt-link run 49946786527 concluded failure at 01:01 UTC.
 - Logging: this entry written by the 17:05 PT routine.
+
+## 2026-12-17 02:09 UTC OK
+- Slot: 18:05 PT Stories (due 02:00 UTC). Run 49956310249 (social-post, success; ~4 min). Triggered by this routine.
+- Posted z8t1_ig (IG story, media 17885251413546651) and z8t1_fb (FB story, video 3279358508931377, post 2562502620942495; FB reports 'Video is Processing').
+- Queue after run: no past-due item left undone or held, so no only= forcing was needed. Next due: z8t2 (11:00 PT Dec 17, IG+FB stories), then z8s2 (12:00 PT Dec 17).
+- TikTok backlog step succeeded: nothing to feed (0 items scheduled to Buffer).
+- V52 holds: none (guard reported 'nothing to hold'). DUPLICATE BLOCKED: none.
+- Note: the two download-artifact steps logged 'Artifact not found' (shorts, promo) but concluded success; posting was unaffected.
