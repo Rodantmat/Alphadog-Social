@@ -4,6 +4,12 @@ env: OUT (build_p3 output dir), REL (release dir), IMG (still dir), SEGS, PUBLIS
 import json, os, re, subprocess, hashlib, glob, textwrap
 from PIL import Image, ImageDraw, ImageFont
 OUT=os.environ["OUT"]; REL=os.environ["REL"]; IMG=os.environ["IMG"]; SEGS=os.environ.get("SEGS","content/yosemite/p1_segments.json"); MIDX=os.environ["MIDX"]; PART=os.environ.get("PART","1")
+PARTS={
+"1":{"thumb":"NO ROPE. 3,600 FEET.","cold":"Cold open: no rope","title":"Yosemite: The Valley Ice Made, and the People Who Called It Ahwahnee","summary":"Yosemite Valley is a flat-floored valley, about a mile wide, walled by granite and shaped by ice and human history. Part 1 follows the rock that cooled a hundred million years ago, the glaciers that carved the valley, the Ahwahneechee people who lived here, the 1851 Mariposa Battalion, and the 1864 Yosemite Grant that Abraham Lincoln signed in the middle of the Civil War."},
+"2":{"thumb":"HOOFED LOCUSTS","cold":"Cold open: sheep","title":"Yosemite, Part 2: John Muir, Hetch Hetchy and the Fight to Protect the Valley","summary":"A young Scottish wanderer herds sheep into the Sierra, argues with the state geologist, and starts a movement. Part 2 covers John Muir, the Century magazine campaign, the 1890 national park, the Sierra Club, the Hetch Hetchy dam fight, and the creation of the National Park Service."},
+"3":{"thumb":"LET THE FIRE FALL","cold":"Cold open: fire","title":"Yosemite, Part 3: Firefall, El Capitan and the Crowds","summary":"How a national park learned to welcome the world. Part 3 covers the Tioga Road and Ahwahnee Hotel, the Glacier Point firefall, the first ascent of El Capitan, the Dawn Wall and Free Solo, the 1997 flood, the Rim Fire, the Mariposa Grove restoration and the question of how many visitors the valley can hold."},
+}
+PI=PARTS[PART]
 os.makedirs(REL,exist_ok=True)
 tl=json.load(open(f"{OUT}/timeline.json")); segs={s["id"]:s for s in json.load(open(SEGS))}
 lead=0.6; import os.path
@@ -21,12 +27,12 @@ def srt(lang,path):
         for x in ss:
             d=span*len(x)/tot; out.append(f"{n}\n{ts(t)} --> {ts(t+d-0.05)}\n{textwrap.fill(x,42)}\n"); n+=1; t+=d
     open(path,"w",encoding="utf-8").write("\n".join(out))
-for l in ("en","es","pt"): srt(l,f"{REL}/yo_p1.{l}.srt")
+for l in ("en","es","pt"): srt(l,f"{REL}/yo_p{PART}.{l}.srt")
 # video re-encode (<=100 MB per git file -> 95 MB parts)
-final=f"{REL}/yo_p1_final.mp4"
+final=f"{REL}/yo_p{PART}_final.mp4"
 subprocess.run(["ffmpeg","-v","error","-y","-i",f"{OUT}/yo_video.mp4","-c:v","libx264","-preset","medium","-crf","26","-maxrate","1800k","-bufsize","3600k","-pix_fmt","yuv420p","-c:a","aac","-b:a","160k","-movflags","+faststart",final],check=True)
 sz=os.path.getsize(final); print("final MB",sz/1e6)
-h=hashlib.sha256(open(final,"rb").read()).hexdigest(); open(final+".sha256","w").write(f"{h}  yo_p1_final.mp4\n")
+h=hashlib.sha256(open(final,"rb").read()).hexdigest(); open(final+".sha256","w").write(f"{h}  yo_p{PART}_final.mp4\n")
 with open(final,"rb") as f:
     i=0
     while True:
@@ -45,21 +51,21 @@ def font(sz):
 def fit(txt,sz,maxw):
     while sz>20 and d.textbbox((0,0),txt,font=font(sz))[2]>maxw: sz-=2
     return font(sz)
-d.text((60,H-235),"NO ROPE. 3,600 FEET.",font=fit("NO ROPE. 3,600 FEET.",96,W-120),fill=(255,255,255)); d.text((64,H-110),"Yosemite · Part 1",font=fit("Yosemite · Part 1",48,W-120),fill=(240,190,80))
+TT=PI["thumb"]; d.text((60,H-235),TT,font=fit(TT,96,W-120),fill=(255,255,255)); d.text((64,H-110),f"Yosemite · Part {PART}",font=fit(f"Yosemite · Part {PART}",48,W-120),fill=(240,190,80))
 im.save(f"{REL}/thumb.jpg",quality=92)
 # chapters
-chap=[("0:00","Cold open: no rope")]
+chap=[("0:00",PI["cold"])]
 for e in tl:
     if e["kind"]=="card":
         t=e["start"]+lead; chap.append((f"{int(t//60)}:{int(t%60):02d}",e["text"].title()))
 chaps="\n".join(f"{a} {b}" for a,b in chap)
-TITLE="Yosemite: The Valley Ice Made, and the People Who Called It Ahwahnee"
-desc=f"""Yosemite Valley is a flat-floored valley, about a mile wide, walled by granite and shaped by ice and human history. Part 1 follows the rock that cooled a hundred million years ago, the glaciers that carved the valley, the Ahwahneechee people who lived here, the 1851 Mariposa Battalion, and the 1864 Yosemite Grant that Abraham Lincoln signed in the middle of the Civil War.
+TITLE=PI["title"]
+desc=f"""{PI["summary"]}
 
 CHAPTERS
 {chaps}
 
-GRAND TETON: PART 1
+YOSEMITE: PART {PART}
 All episodes: playlist "America's National Parks: The Hidden History".
 
 LISTEN AS A PODCAST
@@ -88,8 +94,8 @@ for u in used:
     if "public" not in f.get("license","").lower() and "cc0" not in f.get("license","").lower(): nonpd.append((u,f.get("license")))
 print("NON-PD LICENSES:",nonpd)
 open(f"{REL}/credits_comment.txt","w").write(f'Full credits for "{TITLE}" (AlphaDog Studio, Yosemite Part 1). Licenses as published; CC BY / CC BY-SA authors credited below.\n\n'+"\n".join(lines)+"\n\nNarration is AI-generated (disclosed).\n")
-meta={"file":"yo_p1_final.mp4","title":TITLE,"description_file":"desc_long.txt","tags":["yosemite","yosemite national park","yosemite valley","half dome","el capitan","ahwahnee","national parks","national parks history","yosemite documentary","history","documentary"],"category":"27","privacy":"public","thumbnail":"thumb.jpg","made_for_kids":False,"synthetic":False,"language":"en",
-"captions":[{"file":"yo_p1.en.srt","language":"en","name":"English"}]}
+meta={"file":f"yo_p{PART}_final.mp4","title":TITLE,"description_file":"desc_long.txt","tags":["yosemite","yosemite national park","yosemite valley","half dome","el capitan","ahwahnee","national parks","national parks history","yosemite documentary","history","documentary"],"category":"27","privacy":"public","thumbnail":"thumb.jpg","made_for_kids":False,"synthetic":False,"language":"en",
+"captions":[{"file":f"yo_p{PART}.en.srt","language":"en","name":"English"}]}
 if os.environ.get("PUBLISH_AT"): meta["privacy"]="private"; meta["publish_at"]=os.environ["PUBLISH_AT"]
 json.dump(meta,open(f"{REL}/meta_0_long.json","w"),ensure_ascii=False,indent=1)
 print("release ready",os.listdir(REL))

@@ -1,0 +1,53 @@
+name: yo-build
+# Yosemite film part: narration + web/drone/own-horizontal video + own vertical + stills (V53 plan, composition-gated) -> footage branch yosemite-release/p<part>
+on:
+  workflow_dispatch:
+    inputs:
+      part: { description: "1, 2 or 3", default: "1" }
+      dirs: { description: "space-separated footage dirs", default: "yosemite1" }
+      publish_at: { description: "optional ISO UTC premiere", default: "" }
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg fonts-dejavu-core >/dev/null && pip -q install numpy pillow
+      - name: Fetch media
+        env: { GH_TOKEN: "${{ github.token }}", DIRS: "${{ inputs.dirs }}", PART: "${{ inputs.part }}" }
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
+          cd /tmp/fbs && git sparse-checkout set --no-cone $(for d in $DIRS; do echo /$d; done) /yosemite-narr/p$PART /yosemite-release /yosemite-review
+          mkdir -p /tmp/vid /tmp/img; for d in $DIRS; do cp -f $d/video/*.mp4 /tmp/vid/ 2>/dev/null || true; cp -f $d/img/*.* /tmp/img/ 2>/dev/null || true; done
+          DIRS="$DIRS" python3 - <<'P'
+          import json,os
+          m={}
+          for d in os.environ["DIRS"].split():
+              ix=json.load(open(f"/tmp/fbs/{d}/index.json"))
+              for k in ("img","video"):
+                  for i in ix.get(k,[]): m[i["file"].split("/")[-1].rsplit(".",1)[0]]=i
+          json.dump(m,open("/tmp/midx.json","w")); print(len(m))
+          P
+          ls /tmp/vid | wc -l; ls /tmp/img | wc -l; ls yosemite-narr/p$PART/am_michael | wc -l
+      - name: Plan (V53 composition gate)
+        run: SEGS=content/yosemite/p${{ inputs.part }}_segments.json NARR=/tmp/fbs/yosemite-narr/p${{ inputs.part }}/am_michael POOLS=content/yosemite/p${{ inputs.part }}_pools.json OUT_PLAN=/tmp/plan.txt OUT_MANIFEST=/tmp/man.json python3 content/yosemite/gen_plan_yo.py
+      - name: Build
+        run: NARR=/tmp/fbs/yosemite-narr/p${{ inputs.part }}/am_michael IMG=/tmp/img VID=/tmp/vid OWN=content/yosemite/own/clips OWNH=content/yosemite/own/clips_h SEGS=content/yosemite/p${{ inputs.part }}_segments.json PLAN=/tmp/plan.txt OUT=/tmp/yo python3 content/yosemite/build_yo.py
+      - name: Package
+        env: { PUBLISH_AT: "${{ inputs.publish_at }}", PART: "${{ inputs.part }}" }
+        run: OUT=/tmp/yo REL=/tmp/fbs/yosemite-release/p${{ inputs.part }} IMG=/tmp/img MIDX=/tmp/midx.json THUMB_SRC=$(cat /tmp/thumb_src.txt 2>/dev/null || ls /tmp/img/*.jpg | head -1) SEGS=content/yosemite/p${{ inputs.part }}_segments.json python3 content/yosemite/yo_release.py
+      - name: QA gate
+        run: |
+          P=${{ inputs.part }}; cd /tmp/fbs/yosemite-release/p$P && cat yo_p${P}_final.mp4.part* > /tmp/f.mp4 && ffprobe -v error -show_entries format=duration:stream=codec_type,width,height -of compact /tmp/f.mp4
+          python3 -c "import subprocess;d=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0','/tmp/f.mp4'],capture_output=True,text=True).stdout);print(d);assert 300<d<780,d"
+          ffmpeg -hide_banner -i /tmp/f.mp4 -af volumedetect -f null - 2>&1 | grep -i mean_volume || true
+          ffmpeg -i /tmp/f.mp4 -vf blackdetect=d=1:pix_th=0.12 -an -f null - 2>&1 | grep black_start | tee /tmp/black.txt || true; echo "black segments: $(wc -l < /tmp/black.txt)"
+          mkdir -p /tmp/cs && for t in 20 60 120 180 240 300 360 420 480; do ffmpeg -v error -y -ss $t -i /tmp/f.mp4 -frames:v 1 -vf scale=320:-1 /tmp/cs/f$t.jpg; done; mkdir -p /tmp/fbs/yosemite-review/p$P && rm -rf /tmp/fbs/yosemite-review/p$P/contact && cp -r /tmp/cs /tmp/fbs/yosemite-review/p$P/contact; cp /tmp/man.json /tmp/plan.txt /tmp/black.txt /tmp/fbs/yosemite-release/p$P/
+      - name: Commit to footage
+        run: |
+          cd /tmp/fbs && git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com
+          git add yosemite-release yosemite-review && git commit -qm "yosemite p${{ inputs.part }}: release package" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && break; sleep $((i*5)); done
