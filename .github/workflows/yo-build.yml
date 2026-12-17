@@ -39,7 +39,7 @@ jobs:
         run: NARR=/tmp/fbs/yosemite-narr/p${{ inputs.part }}/am_michael IMG=/tmp/img VID=/tmp/vid OWN=content/yosemite/own/clips OWNH=content/yosemite/own/clips_h SEGS=content/yosemite/p${{ inputs.part }}_segments.json PLAN=/tmp/plan.txt OUT=/tmp/yo python3 content/yosemite/build_yo.py
       - name: Package
         env: { PUBLISH_AT: "${{ inputs.publish_at }}", PART: "${{ inputs.part }}" }
-        run: OUT=/tmp/yo REL=/tmp/fbs/yosemite-release/p${{ inputs.part }} IMG=/tmp/img MIDX=/tmp/midx.json THUMB_SRC=$(cat /tmp/thumb_src.txt 2>/dev/null || ls /tmp/img/*.jpg | head -1) SEGS=content/yosemite/p${{ inputs.part }}_segments.json python3 content/yosemite/yo_release.py
+        run: OUT=/tmp/yo REL=/tmp/fbs/yosemite-release/p${{ inputs.part }} IMG=/tmp/img MIDX=/tmp/midx.json THUMB_SRC=${THUMB_SRC:-/tmp/img/commons_d5d83981d8.jpg} SEGS=content/yosemite/p${{ inputs.part }}_segments.json python3 content/yosemite/yo_release.py
       - name: QA gate
         run: |
           P=${{ inputs.part }}; cd /tmp/fbs/yosemite-release/p$P && cat yo_p${P}_final.mp4.part* > /tmp/f.mp4 && ffprobe -v error -show_entries format=duration:stream=codec_type,width,height -of compact /tmp/f.mp4

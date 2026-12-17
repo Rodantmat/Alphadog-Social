@@ -1,0 +1,323 @@
+{
+ "clips": {
+  "A_LAKE": {
+   "file": "nps_1e07a6b330",
+   "layer": "web_video",
+   "dur": 16,
+   "ss0": 0,
+   "orient": "h"
+  },
+  "A_RAIN": {
+   "file": "nps_1e07a6b330",
+   "layer": "web_video",
+   "dur": 46,
+   "ss0": 28,
+   "orient": "h"
+  },
+  "A_FLORA": {
+   "file": "nps_1e07a6b330",
+   "layer": "web_video",
+   "dur": 62,
+   "ss0": 46,
+   "orient": "h"
+  },
+  "A_DOMES": {
+   "file": "nps_1e07a6b330",
+   "layer": "web_video",
+   "dur": 84,
+   "ss0": 62,
+   "orient": "h"
+  },
+  "A_RIVER": {
+   "file": "nps_1e07a6b330",
+   "layer": "web_video",
+   "dur": 96,
+   "ss0": 78,
+   "orient": "h"
+  },
+  "A_FALLS": {
+   "file": "nps_1e07a6b330",
+   "layer": "web_video",
+   "dur": 126,
+   "ss0": 94,
+   "orient": "h"
+  },
+  "A_ROAD": {
+   "file": "nps_1e07a6b330",
+   "layer": "web_video",
+   "dur": 152,
+   "ss0": 134,
+   "orient": "h"
+  },
+  "A_GLPT": {
+   "file": "nps_1e07a6b330",
+   "layer": "web_video",
+   "dur": 168,
+   "ss0": 150,
+   "orient": "h"
+  },
+  "A_SEQ": {
+   "file": "nps_1e07a6b330",
+   "layer": "web_video",
+   "dur": 224,
+   "ss0": 166,
+   "orient": "h"
+  },
+  "A_TIOGA": {
+   "file": "nps_1e07a6b330",
+   "layer": "web_video",
+   "dur": 240,
+   "ss0": 222,
+   "orient": "h"
+  },
+  "A_ALL": {
+   "file": "nps_1e07a6b330",
+   "layer": "web_video",
+   "dur": 240,
+   "ss0": 0,
+   "orient": "h"
+  },
+  "B_VALLEY": {
+   "file": "nps_e5831d3895",
+   "layer": "web_video",
+   "dur": 36,
+   "ss0": 0,
+   "orient": "h"
+  },
+  "B_FALL": {
+   "file": "nps_e5831d3895",
+   "layer": "web_video",
+   "dur": 60,
+   "ss0": 36,
+   "orient": "h"
+  },
+  "B_BEAR": {
+   "file": "nps_e5831d3895",
+   "layer": "web_video",
+   "dur": 70,
+   "ss0": 57,
+   "orient": "h"
+  },
+  "B_COYOTE": {
+   "file": "nps_e5831d3895",
+   "layer": "web_video",
+   "dur": 94,
+   "ss0": 68,
+   "orient": "h"
+  },
+  "B_MEADOW": {
+   "file": "nps_e5831d3895",
+   "layer": "web_video",
+   "dur": 108,
+   "ss0": 92,
+   "orient": "h"
+  },
+  "B_SPRING": {
+   "file": "nps_e5831d3895",
+   "layer": "web_video",
+   "dur": 142,
+   "ss0": 106,
+   "orient": "h"
+  },
+  "B_SEQ": {
+   "file": "nps_e5831d3895",
+   "layer": "web_video",
+   "dur": 196,
+   "ss0": 140,
+   "orient": "h"
+  },
+  "H_BEAR1": {
+   "file": "yo_j_tiogaroad_20231014091927",
+   "layer": "own_h",
+   "dur": 24.6,
+   "orient": "h"
+  },
+  "H_BEAR2": {
+   "file": "yo_j_tiogaroad_20231014092155",
+   "layer": "own_h",
+   "dur": 26.8,
+   "orient": "h"
+  },
+  "H_BEAR3": {
+   "file": "yo_j_tiogaroad_20231014092301",
+   "layer": "own_h",
+   "dur": 25.9,
+   "orient": "h"
+  },
+  "H_BEAR4": {
+   "file": "yo_j_tiogaroad_20231014092023",
+   "layer": "own_h",
+   "dur": 60,
+   "orient": "h"
+  },
+  "H_BEAR5": {
+   "file": "yo_j_tiogaroad_20231014092346",
+   "layer": "own_h",
+   "dur": 60,
+   "orient": "h"
+  },
+  "H_BEAR6": {
+   "file": "yo_j_tiogaroad_20231014091810",
+   "layer": "own_h",
+   "dur": 27.4,
+   "orient": "h"
+  },
+  "O_HD": {
+   "file": "yo_j_halfdome_20231008130029",
+   "layer": "own",
+   "dur": 20.4,
+   "orient": "v"
+  },
+  "O_HD2": {
+   "file": "yo_j_halfdome_20231008130612",
+   "layer": "own",
+   "dur": 27.2,
+   "orient": "v"
+  },
+  "O_TUN": {
+   "file": "yo_j_tunnelview_20231010141604",
+   "layer": "own",
+   "dur": 21.7,
+   "orient": "v"
+  },
+  "O_VERNAL": {
+   "file": "yo_j_vernalfall_20201126113714",
+   "layer": "own",
+   "dur": 30,
+   "orient": "v"
+  },
+  "O_HAPPY": {
+   "file": "yo_j_happyisles_20201126131539",
+   "layer": "own",
+   "dur": 30,
+   "orient": "v"
+  },
+  "O_BUNNELL": {
+   "file": "yo_j_bunnellcascade_20231007151825",
+   "layer": "own",
+   "dur": 15.1,
+   "orient": "v"
+  },
+  "O_CURRY": {
+   "file": "yo_j_curryvillage_20231004100312",
+   "layer": "own",
+   "dur": 30,
+   "orient": "v"
+  },
+  "O_VALLEY": {
+   "file": "yo_j_yosemitevalley_20201126092145",
+   "layer": "own",
+   "dur": 26.9,
+   "orient": "v"
+  }
+ },
+ "chapters": {
+  "No Rope": [
+   "V:B_VALLEY",
+   "I:commons_d5d83981d8.jpg",
+   "V:A_DOMES",
+   "V:A_GLPT",
+   "V:B_VALLEY",
+   "V:A_DOMES",
+   "I:commons_f26d4db314.jpg",
+   "V:A_ALL",
+   "V:A_GLPT"
+  ],
+  "STONE": [
+   "V:A_DOMES",
+   "V:B_VALLEY",
+   "I:commons_ef5fd5c258.jpg",
+   "V:A_GLPT",
+   "O:O_HD",
+   "V:A_DOMES",
+   "V:A_LAKE",
+   "I:commons_c1d29de82e.jpg",
+   "V:B_VALLEY"
+  ],
+  "ICE": [
+   "V:A_GLPT",
+   "V:A_FALLS",
+   "I:commons_2b8d905b07.jpg",
+   "V:A_TIOGA",
+   "V:B_VALLEY",
+   "O:O_TUN",
+   "V:A_RIVER",
+   "V:B_SPRING",
+   "V:A_TIOGA",
+   "V:A_FALLS"
+  ],
+  "AHWAHNEE": [
+   "V:A_RAIN",
+   "V:B_MEADOW",
+   "V:A_FLORA",
+   "V:H_BEAR1",
+   "V:B_COYOTE",
+   "V:H_BEAR2",
+   "I:commons_d42ebab054.jpg",
+   "V:A_RIVER",
+   "V:B_BEAR",
+   "V:A_LAKE",
+   "O:O_HAPPY",
+   "V:H_BEAR3"
+  ],
+  "MARCH 1851": [
+   "V:A_RIVER",
+   "I:commons_d42ebab054.jpg",
+   "V:A_RAIN",
+   "V:B_FALL",
+   "V:A_LAKE",
+   "O:O_BUNNELL",
+   "V:B_MEADOW",
+   "V:A_FALLS",
+   "V:H_BEAR4",
+   "V:A_GLPT",
+   "V:B_SPRING"
+  ],
+  "THE VALLEY GOES PUBLIC": [
+   "V:A_ROAD",
+   "V:B_SEQ",
+   "I:commons_db9ba6b785.jpg",
+   "V:A_SEQ",
+   "V:B_FALL",
+   "O:O_CURRY",
+   "V:A_ALL",
+   "V:B_VALLEY",
+   "I:commons_f26d4db314.jpg",
+   "V:A_ROAD",
+   "V:B_SPRING"
+  ],
+  "THE GUARDIAN": [
+   "V:A_RIVER",
+   "V:A_SEQ",
+   "V:B_SPRING",
+   "O:O_VERNAL",
+   "V:A_ROAD",
+   "V:B_SEQ",
+   "V:H_BEAR5",
+   "V:A_FLORA"
+  ],
+  "COMING NEXT": [
+   "V:A_TIOGA",
+   "I:commons_9efd16947f.jpg",
+   "V:A_GLPT",
+   "V:B_VALLEY",
+   "V:A_DOMES"
+  ],
+  "_default": [
+   "V:A_DOMES",
+   "V:B_VALLEY",
+   "I:commons_ef5fd5c258.jpg",
+   "V:A_GLPT",
+   "O:O_HD",
+   "V:A_DOMES",
+   "V:A_LAKE",
+   "I:commons_c1d29de82e.jpg",
+   "V:B_VALLEY"
+  ]
+ },
+ "archival": [
+  "35f4257b61",
+  "9efd16947f",
+  "d42ebab054"
+ ]
+}
