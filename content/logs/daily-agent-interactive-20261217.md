@@ -1,0 +1,8 @@
+### Interactive check 2026-12-17 05:20Z (12-16 21:20 PT) (days 12-10..12-16 NOT marked OK)
+1. SHORTS -> FILM LINKS: NOT RUN. Laptop reconnected (D:\Jessi, D:\Rodo, D:\_Organizer). todo.json (104 public Shorts) + yt_run_20261216_2120.bat committed to D:\_Organizer 02:15Z, but the PC job runner is NOT running (last runner_log entry END yt_run_20261211_0935.bat 12-11 09:45 PT), so the bat was never picked up; reports\yt_link_result.json unchanged (12-11). Starting the runner needs "Start organizer runner.bat" via File Explorer (click-only tier); the attempt was interrupted by the owner, so it was not started. Cloud yt-link 49960696051 failed 02:36Z (known Studio login-dead).
+2. grandcanyon5 collect-media (run 49954232142, success): footage branch grandcanyon5/ has 9 Commons videos + ~49 images (not yet frame-reviewed; commons_e298be9790 is a known reject). Review pending.
+3. Page-trip own-clip proxy agent: stopped by the owner; nothing committed (content/grandcanyon/own/clips still the 50 gc_* proxies). Not restarted.
+4. POSTS: 344 of 344 due IG/FB reel+story slots done, none missed. QUEUE LEAD ALERT: last IG/FB reel 12-19 20:00Z, stories 12-19 19:00Z = about 2.6 days ahead at 05:21Z (below the 5-day minimum). Only Zion p8 items (10 zs + 10 zt) remain pending. Needs a new batch (GC web footage review, Page-trip own clips, or a new park from own 2021 footage: Grand Teton, Badlands/Black Hills, Bighorn, Yellowstone).
+5. METRICS (12-16 21:49Z snapshot): subs 50, channel views 52,019, 110 videos; 28d views about 48.0K, watch hours about 262, long-form about 104 h.
+
+LAST_OK_DATE=2026-12-09
