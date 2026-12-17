@@ -25,24 +25,24 @@ P2 = ("y2", "c2", [
  ("t2", "story", ["s016"], "The captain who cleared out Yellowstone's rule-breakers", "ch2_nps_military_02993", ["mammoth", "madison"]),
  ("t3", "story", ["s026"], "The bison photos were not Howell's kills", "ch2_commons_bison_skull_pile_1892", ["moose", "grandloop"]),
  ("t4", "story", ["s010"], "Yellowstone's first superintendent was never paid", "ch2_nps_military_02938", ["westyellowstone", "mammoth"]),
- ("t5", "story", ["s039"], "800 Nez Perce crossed Yellowstone in 1877", "ch3_nps_indians_02727", ["westyellowstone", "madison", "mudvolcano"]),
- ("t6", "story", ["s025"], "A magazine story that sparked a national outrage", "ch2_ia_forest_and_stream_vol42_cover", ["bridgebay", "grandcanyon"]),
+ ("t5", "story", ["s039"], "800 Nez Perce crossed Yellowstone in 1877", "ch3_commons_chief_joseph_1877", ["westyellowstone", "madison", "mudvolcano"]),
+ ("t6", "story", ["s025"], "A magazine story that sparked a national outrage", "ch2_nps_people_02927", ["bridgebay", "grandcanyon"]),
  ("t7", "story", ["s037"], "The Army saved Yellowstone from people", "ch2_nps_military_09192", ["mammoth", "grandloop"]),
 ], "P99Gu3GCZVw", "Yellowstone, Part 2", "When the Cavalry Guarded the Geysers")
 P3 = ("y3", "c3", [
  ("s1", "short", ["s009"], "A dawn attack at the Big Hole sent the Nez Perce toward Yellowstone", "ch3_nps_people_02995", ["henrys", "westyellowstone", "madison"]),
  ("s2", "short", ["s019", "s020"], "They let the captives go near Mud Volcano", "ch3_loc_joseph_00650888", ["mudvolcano", "fountain", "grandprismatic"]),
- ("s3", "short", ["s023"], "Not every encounter in Yellowstone ended peacefully", "ch3_nps_people_02949", ["grandcanyon", "undine", "mammoth"]),
- ("s4", "short", ["s007"], "Joseph's band refused to give up its home", "ch3_usgs_chief_joseph_1877", ["henrys", "westyellowstone", "capefalls"]),
+ ("s3", "short", ["s023"], "Not every encounter in Yellowstone ended peacefully", "ch3_usgs_route_nez_perce_1877", ["grandcanyon", "undine", "mammoth"]),
+ ("s4", "short", ["s007"], "Joseph's band refused to give up its home", "ch3_usgs_chief_joseph_1877", ["henrys", "westyellowstone", "cavefalls"]),
  ("s5", "short", ["s033"], "More than 400 Nez Perce surrendered on October 5, 1877", "ch3_commons_nelson_miles_1", ["grandloop", "norrisback", "bridgebay"]),
  ("s6", "short", ["s038", "s039"], "There's no future without forgiveness", "ch3_loc_joseph_2002722462", ["madison", "mudvolcano", "fountain"]),
- ("s7", "short", ["s015", "s016"], "Poker Joe tried to protect the tourists", "ch3_commons_looking_glass_b_1", ["fountain", "grandprismatic", "madison"]),
+ ("s7", "short", ["s015", "s016"], "Poker Joe tried to protect the tourists", "ch3_commons_yellow_wolf_1", ["fountain", "grandprismatic", "madison"]),
  ("t1", "story", ["s004"], "Possibly the only war fought inside a national park", "ch3_nps_people_02960", ["westyellowstone", "madison"]),
  ("t2", "story", ["s022"], "Hundreds of people and 2,000 horses crossed the river", "ch3_nps_indians_02725", ["mudvolcano", "madison"]),
- ("t3", "story", ["s012"], "Poker Joe guided them through the park", "ch3_usgs_route_nez_perce_1877", ["madison", "fountain"]),
+ ("t3", "story", ["s012"], "Poker Joe guided them through the park", "ch3_commons_looking_glass_b_1", ["madison", "fountain"]),
  ("t4", "story", ["s030"], "They traveled 1,170 miles", "ch3_commons_white_bird_1", ["grandloop", "norrisback"]),
  ("t5", "story", ["s008"], "So five bands of Nez Perce ran", "ch3_nps_indians_02736", ["henrys", "westyellowstone"]),
- ("t6", "story", ["s005"], "The Nez Perce call themselves the people", "ch3_commons_yellow_wolf_1", ["capefalls", "mesafalls"]),
+ ("t6", "story", ["s005"], "The Nez Perce call themselves the people", "ch3_nps_indians_02727", ["cavefalls", "mesafalls"]),
  ("t7", "story", ["s032"], "Three Nez Perce leaders died at Bear Paw", "ch3_commons_ollokot_1", ["bridgebay", "grandloop"]),
 ], "jbZbPS173wc", "Yellowstone, Part 3", "13 Days in Yellowstone: The Nez Perce, 1877")
 USED = {}  # clip -> [offsets]
@@ -52,13 +52,13 @@ for f in sorted(os.listdir(CLIPS)):
 for f in [x for x in sys.argv[3:]]: pass
 STEP = 6.05
 cur = {k: 0.0 for k in L}; uses = {k: 0 for k in L}
+def spot(k): return k.split("_")[2]
 def win(need, inrow, prefs):
-    cand = [k for k in L if k not in inrow and cur[k] + need <= L[k] - 0.4]
+    """one clip per spot inside a video; least-used clips first (max 3 windows per clip), preferred spots first among equals"""
+    cand = [k for k in L if spot(k) not in inrow and cur[k] + need <= L[k] - 0.4 and uses[k] < 3]
     if not cand: raise SystemExit(f"no window for need {need:.1f}")
-    pref = [k for k in cand if any(p in k for p in prefs)]
-    pool = pref if pref and min(uses[k] for k in pref) <= min(uses[k] for k in cand) + 1 else cand
-    k = min(pool, key=lambda k: (uses[k], -(L[k] - cur[k])))
-    o = cur[k]; cur[k] += max(need + 0.25, STEP); uses[k] += 1; inrow.clear(); inrow.add(k); return f"V:{k}@{o:.2f}"
+    k = min(cand, key=lambda k: (uses[k], not any(p in k for p in prefs), -(L[k] - cur[k])))
+    o = cur[k]; cur[k] += max(need + 0.25, STEP); uses[k] += 1; inrow.add(spot(k)); return f"V:{k}@{o:.2f}"
 def trim(t):
     if len(t) <= 300: return t
     c = t[:300]; i = max(c.rfind(". "), c.rfind("? ")); return c[:i + 1] if i > 80 else c.rsplit(" ", 1)[0] + "."
