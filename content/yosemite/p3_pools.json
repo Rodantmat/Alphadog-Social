@@ -1,0 +1,344 @@
+{
+ "clips": {
+  "A_LAKE": {
+   "file": "nps_1e07a6b330",
+   "layer": "web_video",
+   "dur": 16,
+   "ss0": 0,
+   "orient": "h"
+  },
+  "A_RAIN": {
+   "file": "nps_1e07a6b330",
+   "layer": "web_video",
+   "dur": 46,
+   "ss0": 28,
+   "orient": "h"
+  },
+  "A_FLORA": {
+   "file": "nps_1e07a6b330",
+   "layer": "web_video",
+   "dur": 62,
+   "ss0": 46,
+   "orient": "h"
+  },
+  "A_DOMES": {
+   "file": "nps_1e07a6b330",
+   "layer": "web_video",
+   "dur": 84,
+   "ss0": 62,
+   "orient": "h"
+  },
+  "A_RIVER": {
+   "file": "nps_1e07a6b330",
+   "layer": "web_video",
+   "dur": 96,
+   "ss0": 78,
+   "orient": "h"
+  },
+  "A_FALLS": {
+   "file": "nps_1e07a6b330",
+   "layer": "web_video",
+   "dur": 126,
+   "ss0": 94,
+   "orient": "h"
+  },
+  "A_ROAD": {
+   "file": "nps_1e07a6b330",
+   "layer": "web_video",
+   "dur": 152,
+   "ss0": 134,
+   "orient": "h"
+  },
+  "A_GLPT": {
+   "file": "nps_1e07a6b330",
+   "layer": "web_video",
+   "dur": 168,
+   "ss0": 150,
+   "orient": "h"
+  },
+  "A_SEQ": {
+   "file": "nps_1e07a6b330",
+   "layer": "web_video",
+   "dur": 224,
+   "ss0": 166,
+   "orient": "h"
+  },
+  "A_TIOGA": {
+   "file": "nps_1e07a6b330",
+   "layer": "web_video",
+   "dur": 240,
+   "ss0": 222,
+   "orient": "h"
+  },
+  "A_ALL": {
+   "file": "nps_1e07a6b330",
+   "layer": "web_video",
+   "dur": 240,
+   "ss0": 0,
+   "orient": "h"
+  },
+  "B_VALLEY": {
+   "file": "nps_e5831d3895",
+   "layer": "web_video",
+   "dur": 36,
+   "ss0": 0,
+   "orient": "h"
+  },
+  "B_FALL": {
+   "file": "nps_e5831d3895",
+   "layer": "web_video",
+   "dur": 60,
+   "ss0": 36,
+   "orient": "h"
+  },
+  "B_BEAR": {
+   "file": "nps_e5831d3895",
+   "layer": "web_video",
+   "dur": 70,
+   "ss0": 57,
+   "orient": "h"
+  },
+  "B_COYOTE": {
+   "file": "nps_e5831d3895",
+   "layer": "web_video",
+   "dur": 94,
+   "ss0": 68,
+   "orient": "h"
+  },
+  "B_MEADOW": {
+   "file": "nps_e5831d3895",
+   "layer": "web_video",
+   "dur": 108,
+   "ss0": 92,
+   "orient": "h"
+  },
+  "B_SPRING": {
+   "file": "nps_e5831d3895",
+   "layer": "web_video",
+   "dur": 142,
+   "ss0": 106,
+   "orient": "h"
+  },
+  "B_SEQ": {
+   "file": "nps_e5831d3895",
+   "layer": "web_video",
+   "dur": 196,
+   "ss0": 140,
+   "orient": "h"
+  },
+  "H_BEAR1": {
+   "file": "yo_j_tiogaroad_20231014091927",
+   "layer": "own_h",
+   "dur": 24.6,
+   "orient": "h"
+  },
+  "H_BEAR2": {
+   "file": "yo_j_tiogaroad_20231014092155",
+   "layer": "own_h",
+   "dur": 26.8,
+   "orient": "h"
+  },
+  "H_BEAR3": {
+   "file": "yo_j_tiogaroad_20231014092301",
+   "layer": "own_h",
+   "dur": 25.9,
+   "orient": "h"
+  },
+  "H_BEAR4": {
+   "file": "yo_j_tiogaroad_20231014092023",
+   "layer": "own_h",
+   "dur": 60,
+   "orient": "h"
+  },
+  "H_BEAR5": {
+   "file": "yo_j_tiogaroad_20231014092346",
+   "layer": "own_h",
+   "dur": 60,
+   "orient": "h"
+  },
+  "H_BEAR6": {
+   "file": "yo_j_tiogaroad_20231014091810",
+   "layer": "own_h",
+   "dur": 27.4,
+   "orient": "h"
+  },
+  "O_HD": {
+   "file": "yo_j_halfdome_20231008130029",
+   "layer": "own",
+   "dur": 20.4,
+   "orient": "v"
+  },
+  "O_HD2": {
+   "file": "yo_j_halfdome_20231008130612",
+   "layer": "own",
+   "dur": 27.2,
+   "orient": "v"
+  },
+  "O_TUN": {
+   "file": "yo_j_tunnelview_20231010141604",
+   "layer": "own",
+   "dur": 21.7,
+   "orient": "v"
+  },
+  "O_VERNAL": {
+   "file": "yo_j_vernalfall_20201126113714",
+   "layer": "own",
+   "dur": 30,
+   "orient": "v"
+  },
+  "O_HAPPY": {
+   "file": "yo_j_happyisles_20201126131539",
+   "layer": "own",
+   "dur": 30,
+   "orient": "v"
+  },
+  "O_BUNNELL": {
+   "file": "yo_j_bunnellcascade_20231007151825",
+   "layer": "own",
+   "dur": 15.1,
+   "orient": "v"
+  },
+  "O_CURRY": {
+   "file": "yo_j_curryvillage_20231004100312",
+   "layer": "own",
+   "dur": 30,
+   "orient": "v"
+  },
+  "O_VALLEY": {
+   "file": "yo_j_yosemitevalley_20201126092145",
+   "layer": "own",
+   "dur": 26.9,
+   "orient": "v"
+  },
+  "O_DAM1": {
+   "file": "yo_j_oshaughnessyda_20231012141615",
+   "layer": "own",
+   "dur": 24.2,
+   "orient": "v"
+  },
+  "O_DAM2": {
+   "file": "yo_j_oshaughnessyda_20231012141742",
+   "layer": "own",
+   "dur": 15.7,
+   "orient": "v"
+  },
+  "O_WAPAMA": {
+   "file": "yo_j_wapamafalls_20231012151535",
+   "layer": "own",
+   "dur": 17.4,
+   "orient": "v"
+  },
+  "O_WAPAMA2": {
+   "file": "yo_j_wapamafalls_20231012150711",
+   "layer": "own",
+   "dur": 8.6,
+   "orient": "v"
+  },
+  "O_TIOGA": {
+   "file": "yo_j_tiogaroad_20231014095445",
+   "layer": "own",
+   "dur": 26.6,
+   "orient": "v"
+  },
+  "O_GLPT": {
+   "file": "yo_j_glacierpointro_20231004092911",
+   "layer": "own",
+   "dur": 16.7,
+   "orient": "v"
+  },
+  "O_TUN20": {
+   "file": "yo_j_tunnelview_20201126141145",
+   "layer": "own",
+   "dur": 24.2,
+   "orient": "v"
+  },
+  "O_TUNNEL": {
+   "file": "yo_j_yosemitetunnel_20231003150111",
+   "layer": "own",
+   "dur": 30,
+   "orient": "v"
+  }
+ },
+ "chapters": {
+  "Fire": [
+   "V:A_GLPT",
+   "I:commons_bc5f6a8ed8.jpg",
+   "V:B_VALLEY",
+   "V:A_DOMES",
+   "V:A_FALLS"
+  ],
+  "THE CAR AGE": [
+   "V:A_ROAD",
+   "O:O_TIOGA",
+   "V:A_TIOGA",
+   "V:A_ROAD",
+   "V:B_SEQ",
+   "I:commons_f26d4db314.jpg",
+   "V:A_SEQ",
+   "O:O_TUNNEL",
+   "V:B_VALLEY"
+  ],
+  "THE FIREFALL": [
+   "V:A_GLPT",
+   "V:B_VALLEY",
+   "I:commons_e9897fff06.jpg",
+   "V:A_DOMES",
+   "O:O_GLPT",
+   "V:A_ALL",
+   "V:A_FALLS"
+  ],
+  "THE WALL": [
+   "V:A_DOMES",
+   "I:commons_c526bb58c4.jpg",
+   "V:B_VALLEY",
+   "I:commons_d5d83981d8.jpg",
+   "V:A_ALL",
+   "V:A_DOMES",
+   "I:commons_e7448b01bb.jpg",
+   "V:B_VALLEY",
+   "V:A_GLPT"
+  ],
+  "WHEN THE RIVER ROSE": [
+   "V:A_RIVER",
+   "V:B_FALL",
+   "V:A_FALLS",
+   "V:B_SPRING",
+   "O:O_HAPPY",
+   "V:A_LAKE",
+   "V:A_RAIN"
+  ],
+  "TOO MANY?": [
+   "V:A_ROAD",
+   "V:B_FALL",
+   "O:O_CURRY",
+   "V:A_ROAD",
+   "V:B_SEQ",
+   "V:A_TIOGA",
+   "V:A_SEQ",
+   "V:B_VALLEY"
+  ],
+  "WHAT YOSEMITE ASKS": [
+   "V:A_DOMES",
+   "V:A_GLPT",
+   "V:B_MEADOW",
+   "V:H_BEAR2",
+   "V:A_TIOGA",
+   "V:B_VALLEY"
+  ],
+  "_default": [
+   "V:A_ROAD",
+   "V:B_FALL",
+   "O:O_CURRY",
+   "V:A_ROAD",
+   "V:B_SEQ",
+   "V:A_TIOGA",
+   "V:A_SEQ",
+   "V:B_VALLEY"
+  ]
+ },
+ "archival": [
+  "35f4257b61",
+  "9efd16947f",
+  "d42ebab054"
+ ]
+}
