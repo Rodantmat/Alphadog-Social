@@ -23,6 +23,8 @@ def pick(p,seg):
     for k,v in pools["chapters"].items():
         if k.upper() in ch: c+=[re.sub(r"^I:commons_|\.jpg$","",x) for x in v if x.startswith("I:commons_")]
     c+=pools.get("archival",[])
+    for k,v in pools["chapters"].items():
+        c+=[re.sub(r"^I:commons_|\.jpg$","",x) for x in v if x.startswith("I:commons_")]
     for x in dict.fromkeys(c):
         if x in USED or x not in HAVE: continue
         USED.add(x); return x
