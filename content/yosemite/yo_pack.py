@@ -3,7 +3,7 @@
 import json, sys, os, datetime as dt
 PART=os.environ.get("PART","p1"); PN=PART[1]; SUB={"p1":"The Valley Ice Made","p2":"The Man With the Notebook","p3":"Let the Fire Fall"}[PART]; QID={"p1":"yosemite1","p2":"yosemite2","p3":"yosemite3"}[PART]
 SPEC=json.load(open(f"content/yosemite/shorts_{PART}_spec.json"))["items"]; Y=os.environ.get("YT_URL","").strip()
-START=dt.datetime(2026,12,27,1,0,tzinfo=dt.timezone.utc)+dt.timedelta(days={"p1":0,"p2":4,"p3":6}[PART])
+START=dt.datetime(2026,12,23,1,0,tzinfo=dt.timezone.utc)+dt.timedelta(days={"p1":0,"p2":4,"p3":6}[PART])
 shorts=[i for i in SPEC if i["kind"]=="short"]; stories=[i for i in SPEC if i["kind"]=="story"]
 def z(d): return d.strftime("%Y-%m-%dT%H:%M:%SZ")
 def slot(n): d=START+dt.timedelta(days=n//2); return d if n%2==0 else d.replace(hour=20)
