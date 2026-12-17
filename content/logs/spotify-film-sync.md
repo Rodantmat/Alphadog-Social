@@ -300,3 +300,18 @@
   2. SPOTIFY SESSION LOGGED OUT (last seen 12-13): SPOTIFY_CREATORS_SESSION appears invalid, so any upload would fail. Owner must refresh the session secret in GitHub. Not fixed here.
   3. CHIRICAHUA (full film, public since 2026-10-26): no video release assets on the footage branch; EN status unconfirmed; ES audio only. Owner decision needed.
 - COMPASS: I30 and I32 updated 12-16.
+
+## 2026-12-17
+- Checked: full films public on YouTube vs Spotify. Zion full film ugASzW14E9s (public 2026-11-21, due 2026-11-19). Yellowstone already on EN + ES. No Chiricahua or Grand Canyon full film folder on footage (Grand Canyon p1-p3 only). Parts excluded.
+- Footage branch (checked 2026-12-17, head 18:42Z): yellowstone-release/zionfilm now HAS film_es.m4a (49,757,628 bytes, sha 4dc0ffb1). It was absent on every check from 11-21 to 12-16. Other Zion assets present: meta_0_long.json, desc_long.txt, thumb.jpg, chapters.txt, zion_film.en/es/pt.srt, zion_film_final.mp4.part00-part13, .sha256.
+- Spanish title/desc: content/zion/film_title_es.txt and film_desc_es.txt already on main (commit 296e620e, 2026-12-17 17:05Z). Checked: title is a faithful translation of meta_0_long.json; chapter timestamps match desc_long.txt (0:00 to 33:17). No new files written today.
+- Spotify duplicate check: spotify-stats run 50130338169 (18:48Z, completed success) hit the Spotify Creators login page on both shows. A later commit on main, 8afab4c "spotify: session refreshed" (alphadog-bot, 18:51Z, changed content/private/spotify_session.enc), did not fix it: spotify-stats re-run 50131276326 (18:55Z, completed success) still shows the login page on both shows (/home and /episodes). Last readable episode lists: run 46718557693 (12-01).
+- Posted: NOTHING. spotify-upload was not dispatched. Without the duplicate check I cannot rule out a second Zion post on the ES show, and any upload would fail on the same login.
+- EN Zion: COMPASS and the 11-21 record (spotify-upload run 44937536102) say Published. Not re-verified today because the stats read failed.
+- Run ids: spotify-stats 50130338169 and 50131276326 (both completed success, both logged out).
+- Blockers:
+  1. SPOTIFY SESSION LOGGED OUT (since 12-13; still out at 18:55Z on 12-17 after the session-refresh commit): owner must refresh the SPOTIFY_CREATORS_SESSION secret in GitHub so it logs in. Nothing can be checked or posted until this is done.
+  2. ZION ES IS OVERDUE, 28 days past the 2026-11-19 YouTube due date (public 11-21). The asset blocker is cleared (film_es.m4a now present; title/desc files on main). Remaining steps once the session works: run spotify-stats and confirm ES has no Zion film, then dispatch spotify-upload with lang=es, base=yellowstone-release, film=zionfilm, mode=publish, es_title_file=content/zion/film_title_es.txt, es_desc_file=content/zion/film_desc_es.txt. Then confirm Published on the ES show.
+  3. CHIRICAHUA (full film, public since 2026-10-26): still no video release folder on footage; EN status unconfirmed; ES audio only. Owner decision needed.
+- COMPASS: I30 and I32 updated 12-17.
+- Commit attribution: Co-Authored-By Claude Sonnet 5.5 (per the scheduled prompt).
