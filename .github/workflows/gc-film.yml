@@ -65,7 +65,16 @@ jobs:
           CUT=$(ffprobe -v error -select_streams v -skip_frame nokey -show_entries frame=pts_time -of csv=p=0 old.mp4 | python3 -c "import sys;o=float('$OLD');k=[float(x) for x in sys.stdin.read().split() if x.strip()];c=[t for t in k if t>=o-10.3];print(c[0])")
           echo "old $OLD cut at keyframe $CUT new endcard $NEW"
           ffmpeg -v error -y -i old.mp4 -t $CUT -c copy cut.mp4; printf "file 'cut.mp4'\nfile 'c4.mp4'\n" > l2.txt
-          ffmpeg -v error -y -f concat -safe 0 -i l2.txt -c copy -movflags +faststart film.mp4
+          ffmpeg -v error -y -f concat -safe 0 -i l2.txt -c copy -movflags +faststart film_raw.mp4
+          # loudness fix (A2: -14 LUFS integrated, true peak <= -1 dB): two-pass loudnorm on the audio only, video stream copied
+          ffmpeg -hide_banner -i film_raw.mp4 -vn -af loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json -f null - 2> ln1.txt || true
+          python3 - <<'PY'
+          import json,re
+          t=open("ln1.txt").read(); j=json.loads(t[t.rindex("{"):t.rindex("}")+1]); print("pass1", j)
+          open("ln.args","w").write("loudnorm=I=-14:TP=-1.5:LRA=11:measured_I=%s:measured_TP=%s:measured_LRA=%s:measured_thresh=%s:offset=%s:linear=true"%(j["input_i"],j["input_tp"],j["input_lra"],j["input_thresh"],j["target_offset"]))
+          PY
+          ffmpeg -v error -y -i film_raw.mp4 -map 0:v -map 0:a -c:v copy -af "$(cat ln.args)" -c:a aac -b:a 192k -ar 48000 -movflags +faststart film.mp4
+          ffmpeg -hide_banner -i film.mp4 -af ebur128=peak=true -vn -f null - 2>&1 | grep -E "I:|LRA:|Peak:" | tail -4
           ffprobe -v error -show_entries format=duration -of csv=p=0 film.mp4
           python3 - <<'PY'
           import json; c=json.load(open("/tmp/fbs/grandcanyon-release/film/film_cuts.json")); import subprocess
@@ -73,7 +82,7 @@ jobs:
           print("film duration was", c["film"], "now", d); assert abs(d-c["film"])<0.6
           PY
           cd /tmp/fbs/grandcanyon-release/film && rm -f gc_film_final.mp4.part* && split -b 95m -d -a 2 /tmp/w/film.mp4 gc_film_final.mp4.part && sha256sum /tmp/w/film.mp4 | sed 's#/tmp/w/film.mp4#gc_film_final.mp4#' > gc_film_final.mp4.sha256 && cp /tmp/fbs/gc-film-endcard.mp4 .
-          cd /tmp/fbs && git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com && git add grandcanyon-release/film && git commit -qm "gcfilm: new end card (re-splice)" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && break; sleep $((i*5)); done
+          cd /tmp/fbs && git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com && git add grandcanyon-release/film && git commit -qm "gcfilm: new end card (re-splice) + loudness -14 LUFS" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && break; sleep $((i*5)); done
       - name: QA (blackdetect, loudness, join frames)
         if: inputs.mode == 'qa'
         run: |
