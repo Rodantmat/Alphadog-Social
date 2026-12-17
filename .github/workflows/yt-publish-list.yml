@@ -20,7 +20,7 @@ jobs:
         run: |
           mkdir -p /tmp/rel
           git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
-          cd /tmp/fbs && git sparse-checkout set --no-cone "/${{ inputs.footage_dir }}" && cp ${{ inputs.footage_dir }}/* /tmp/rel/
+          cd /tmp/fbs && git sparse-checkout set --no-cone "/${{ inputs.footage_dir }}" && cp -r ${{ inputs.footage_dir }}/* /tmp/rel/
       - name: Upload
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
