@@ -75,7 +75,7 @@ RUN START 2026-12-14 15:18 PT (scheduled catch-up agent)
 
 ### Daily agent run 2026-12-14 15:18-15:30 PT (days 12-10..12-14 NOT marked OK)
 1. POSTS: nothing overdue. social_queue.json: 40 pending, next 12-15 01:00Z (z7s7), last 12-19 20:00Z (z8s6_fb) = about 5 days ahead (OK). Latest done: stories z7t6 IG/FB 12-14 19:12Z; social-post runs 12-14 19:05Z, 20:05Z, 23:10Z all success. YT Short wHS5lDl-rdI public 12-14 20:00Z. No per-platform live page check (no browser session).
-2. SHORTS -> FILM LINKS: BLOCKED. connectedFolders empty; device_request_folder_access for D:\_Organizer was refused ("can't be granted"). Not run. Last full pass 12-11 09:35 PT; all Shorts since then (12-12..12-14) unlinked. Cloud yt-link run 49378958585 (12-14 19:58Z) failed (Studio login dead).
+2. SHORTS -> FILM LINKS: BLOCKED. connectedFolders empty; device_request_folder_access for D:\_Organizer was refused ("can't be granted"). Not run. Cloud yt-link run 49378958585 (12-14 19:58Z) failed (Studio login dead).
 3. AUDIO/SPOTIFY: not attempted (needs PC runner). No new public films. Zion film PT still failed.
 4. METRICS (metrics-daily 12-14 21:24Z): subs 50; channel views 51,860 total; 109 videos; IG followers 168 (137 media); FB followers 151. Studio-only numbers (28d views/hours, qualified hours) and Spotify plays not collectable unattended.
 5. HEALTH: failures in last 24h: yt-link (49378958585, known login-dead). Other runs success/cancelled-superseded (pages build).
@@ -83,4 +83,8 @@ RUN START 2026-12-14 15:18 PT (scheduled catch-up agent)
 
 LAST_OK_DATE=2026-12-09
 
+RUN START 2026-12-14 15:18 PT (scheduled catch-up agent)
+
 RUN START 2026-12-16 16:43 PT (scheduled catch-up agent)
+
+RUN START 2026-12-16 21:23 PT (scheduled catch-up agent)
