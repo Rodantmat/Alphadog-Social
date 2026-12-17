@@ -1,0 +1,32 @@
+name: yosemite-stills
+# Topical Yosemite stills (Commons, PD/CC) for the Part 2/3/film Shorts+Stories -> footage branch <label>/
+on:
+  workflow_dispatch:
+    inputs:
+      label: { description: "Folder label on footage branch", required: true, default: "yosemite4" }
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -U curl-cffi
+      - name: Existing indexes (exclude already collected titles)
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
+          cd /tmp/fbs && git sparse-checkout set --no-cone /yosemite1/index.json /yosemite3/index.json
+      - name: Collect
+        run: python scripts/collect_yosemite_stills.py "/tmp/out/${{ inputs.label }}" /tmp/fbs/yosemite1/index.json /tmp/fbs/yosemite3/index.json
+      - name: Push to footage branch
+        if: always()
+        run: |
+          git config user.name "alphadog-bot"; git config user.email "bot@users.noreply.github.com"
+          git fetch origin footage && git checkout footage
+          mkdir -p "${{ inputs.label }}" && cp -r /tmp/out/${{ inputs.label }}/. "${{ inputs.label }}/"
+          git add "${{ inputs.label }}" && git commit -m "media: ${{ inputs.label }}"
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i*7)); done; exit 1
