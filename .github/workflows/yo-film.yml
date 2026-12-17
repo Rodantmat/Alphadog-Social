@@ -1,0 +1,106 @@
+name: yo-film
+# Complete Yosemite film (Part 1 + 2 + 3) from the released part finals on the footage branch (same method as zion-film / yt-film).
+# mode=preview: frames around each part's start/end -> footage review/yofilm
+# mode=build: cut each part at its trim (0 = full; negative = cut |t| s off the end), concat, EN/ES/PT subtitles + chapters, ES/PT dub tracks, thumbnail, meta -> footage yosemite-release/film (95 MB parts)
+on:
+  workflow_dispatch:
+    inputs:
+      ids: { description: "YouTube ids of Part 1,2,3 (comma list)", default: "7DlePjGTv80,PART2ID,2dYBfdbyqs4" }
+      mode: { description: "preview | build | qa", default: "preview" }
+      trims: { description: "seconds to keep per part, comma list (0 = full, -N = cut N s off the end)", default: "0,0,0" }
+permissions:
+  contents: write
+jobs:
+  film:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg fonts-dejavu-core >/dev/null && pip -q install pillow numpy
+      - name: Fetch finals
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
+          cd /tmp/fbs && git sparse-checkout set --no-cone /yosemite-release/p1 /yosemite-release/p2 /yosemite-release/p3 /yosemite-narr /yellowstone-release/film_endcard.mp4 /grandcanyon-release/film/thumb.jpg $(for v in $(echo "${{ inputs.ids }}" | tr "," " "); do echo /audio-tracks/${v}_es.m4a /audio-tracks/${v}_pt.m4a; done) /yosemite1/img/commons_d5d83981d8.jpg
+          mkdir -p /tmp/w && cd /tmp/w
+          for c in 1 2 3; do
+            cat /tmp/fbs/yosemite-release/p$c/yo_p${c}_final.mp4.part* > p$c.mp4
+            want=$(cut -d' ' -f1 /tmp/fbs/yosemite-release/p$c/yo_p${c}_final.mp4.sha256); got=$(sha256sum p$c.mp4 | cut -d' ' -f1)
+            [ "$want" = "$got" ] && echo "SHA OK $c" || { echo "SHA MISMATCH $c"; exit 1; }
+            ffprobe -v error -show_entries format=duration:stream=codec_type,codec_name,width,height,r_frame_rate,sample_rate,channels -of compact p$c.mp4
+          done
+      - name: Preview
+        if: inputs.mode == 'preview'
+        run: |
+          cd /tmp/w && mkdir -p /tmp/fbs/review/yofilm && rm -f /tmp/fbs/review/yofilm/*
+          for c in 1 2 3; do
+            d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 p$c.mp4)
+            for k in 24 20 17 14 12 10 8 6 4 2 1; do t=$(python3 -c "print(max(0,$d-$k))"); ffmpeg -v error -y -ss $t -i p$c.mp4 -frames:v 1 -vf scale=480:-2 /tmp/fbs/review/yofilm/ch${c}_end-$(printf %02d $k).jpg; done
+            for k in 1 3 6; do ffmpeg -v error -y -ss $k -i p$c.mp4 -frames:v 1 -vf scale=480:-2 /tmp/fbs/review/yofilm/ch${c}_start+$k.jpg; done
+            ffmpeg -hide_banner -ss $(python3 -c "print(max(0,$d-30))") -i p$c.mp4 -af silencedetect=n=-45dB:d=0.4 -vn -f null - 2>&1 | grep -E "silence_(start|end)" | sed "s/^/ch$c tail30: /" || true
+          done
+          cd /tmp/fbs && git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com
+          git sparse-checkout add /review/yofilm && git add review/yofilm && git commit -qm "yofilm: preview frames" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && break; sleep $((i*5)); done
+      - name: Build
+        if: inputs.mode == 'build'
+        env: { TRIMS: "${{ inputs.trims }}", YO_IDS: "${{ inputs.ids }}" }
+        run: |
+          cd /tmp/fbs && f=yosemite1/img/commons_d5d83981d8.jpg; echo "thumb src: $f"; mkdir -p /tmp/thumbsrc && cp "$f" /tmp/thumbsrc/
+          cd /tmp/w && python3 $GITHUB_WORKSPACE/scripts/yo_endcard.py p3.mp4 /tmp/fbs /tmp/fbs/yo-film-endcard.mp4
+          python3 $GITHUB_WORKSPACE/scripts/yo_film_build.py "$TRIMS" /tmp/fbs
+          python3 $GITHUB_WORKSPACE/scripts/yo_film_meta.py
+          mkdir -p /tmp/fbs/yosemite-release/film && cd /tmp/fbs/yosemite-release/film && rm -f *
+          split -b 95m -d -a 2 /tmp/w/film.mp4 yo_film_final.mp4.part && sha256sum /tmp/w/film.mp4 | sed 's#/tmp/w/film.mp4#yo_film_final.mp4#' > yo_film_final.mp4.sha256
+          cp /tmp/w/out/* . && cp /tmp/fbs/yo-film-endcard.mp4 . && ls -la
+          cd /tmp/fbs && git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com
+          git sparse-checkout add /yosemite-release/film && git add yosemite-release/film && git commit -qm "yofilm: complete cut" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && break; sleep $((i*5)); done
+      - name: Replace end card only (re-splice, no re-encode of the film body)
+        if: inputs.mode == 'endcard'
+        run: |
+          cd /tmp/fbs && git sparse-checkout add /yosemite-release/film && cd yosemite-release/film && cat yo_film_final.mp4.part* > /tmp/w/old.mp4 && cd /tmp/w
+          python3 $GITHUB_WORKSPACE/scripts/yo_endcard.py p3.mp4 /tmp/fbs /tmp/fbs/yo-film-endcard.mp4
+          ffmpeg -v error -y -i /tmp/fbs/yo-film-endcard.mp4 -vf "scale=1920:1080,fps=30,format=yuv420p,fade=t=in:st=0:d=0.4" -af "aresample=48000,aformat=channel_layouts=stereo" -c:v libx264 -preset medium -crf 18 -c:a aac -b:a 192k -ar 48000 -movflags +faststart c4.mp4
+          OLD=$(ffprobe -v error -show_entries format=duration -of csv=p=0 old.mp4); NEW=$(ffprobe -v error -show_entries format=duration -of csv=p=0 c4.mp4)
+          CUT=$(ffprobe -v error -select_streams v -skip_frame nokey -show_entries frame=pts_time -of csv=p=0 old.mp4 | python3 -c "import sys;o=float('$OLD');k=[float(x.strip(',')) for x in sys.stdin.read().split() if x.strip(',')];c=[t for t in k if t>=o-10.3];print(c[0])")
+          echo "old $OLD cut at keyframe $CUT new endcard $NEW"
+          ffmpeg -v error -y -i old.mp4 -t $CUT -c copy cut.mp4; printf "file 'cut.mp4'\nfile 'c4.mp4'\n" > l2.txt
+          ffmpeg -v error -y -f concat -safe 0 -i l2.txt -c copy -movflags +faststart film_raw.mp4
+          # loudness fix (A2: -14 LUFS integrated, true peak <= -1 dB): two-pass loudnorm on the audio only, video stream copied
+          ffmpeg -hide_banner -i film_raw.mp4 -vn -af loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json -f null - 2> ln1.txt || true
+          python3 - <<'PY'
+          import json,re
+          t=open("ln1.txt").read(); j=json.loads(t[t.rindex("{"):t.rindex("}")+1]); print("pass1", j)
+          open("ln.args","w").write("loudnorm=I=-14:TP=-1.5:LRA=11:measured_I=%s:measured_TP=%s:measured_LRA=%s:measured_thresh=%s:offset=%s:linear=true"%(j["input_i"],j["input_tp"],j["input_lra"],j["input_thresh"],j["target_offset"]))
+          PY
+          ffmpeg -v error -y -i film_raw.mp4 -map 0:v -map 0:a -c:v copy -af "$(cat ln.args)" -c:a aac -b:a 192k -ar 48000 -movflags +faststart film.mp4
+          ffmpeg -hide_banner -i film.mp4 -af ebur128=peak=true -vn -f null - 2>&1 | grep -E "I:|LRA:|Peak:" | tail -4
+          ffprobe -v error -show_entries format=duration -of csv=p=0 film.mp4
+          python3 - <<'PY'
+          import json; c=json.load(open("/tmp/fbs/yosemite-release/film/film_cuts.json")); import subprocess
+          d=float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0","film.mp4"],capture_output=True,text=True).stdout)
+          print("film duration was", c["film"], "now", d); assert abs(d-c["film"])<0.6
+          PY
+          cd /tmp/fbs/yosemite-release/film && rm -f yo_film_final.mp4.part* && split -b 95m -d -a 2 /tmp/w/film.mp4 yo_film_final.mp4.part && sha256sum /tmp/w/film.mp4 | sed 's#/tmp/w/film.mp4#yo_film_final.mp4#' > yo_film_final.mp4.sha256 && cp /tmp/fbs/yo-film-endcard.mp4 .
+          cd /tmp/fbs && git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com && git add yosemite-release/film && git commit -qm "yofilm: new end card (re-splice) + loudness -14 LUFS" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && break; sleep $((i*5)); done
+      - name: QA (blackdetect, loudness, join frames)
+        if: inputs.mode == 'qa'
+        run: |
+          cd /tmp/fbs && git sparse-checkout add /yosemite-release/film && cd yosemite-release/film && cat yo_film_final.mp4.part* > /tmp/film.mp4 && sha256sum /tmp/film.mp4 | cut -c1-16 && cut -c1-16 yo_film_final.mp4.sha256
+          cat film_cuts.json; ffprobe -v error -show_entries format=duration:stream=codec_type,codec_name,width,height,r_frame_rate -of compact /tmp/film.mp4
+          echo "--- blackdetect d=1 pix_th=0.12 (only chapter cards may be black)"; ffmpeg -hide_banner -i /tmp/film.mp4 -vf blackdetect=d=1:pix_th=0.12 -an -f null - 2>&1 | grep black_start || echo none
+          echo "--- blackdetect d=0.5 pix_th=0.12"; ffmpeg -hide_banner -i /tmp/film.mp4 -vf blackdetect=d=0.5:pix_th=0.12 -an -f null - 2>&1 | grep black_start || echo none
+          ffmpeg -hide_banner -i /tmp/film.mp4 -af ebur128 -f null - 2>&1 | tail -12
+          python3 - <<'PY'
+          import json, subprocess
+          c = json.load(open("film_cuts.json")); joins = [c["offsets"][1], c["offsets"][2]]
+          for j, t0 in enumerate(joins):
+              for d in (-1, -0.3, 0.3, 1):
+                  subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t0 + d:.2f}", "-i", "/tmp/film.mp4", "-frames:v", "1", "-vf", "scale=480:-2", f"/tmp/join{j+1}_{d:+.1f}.jpg"])
+          PY
+          mkdir -p /tmp/fbs/review/yofilm && rm -f /tmp/fbs/review/yofilm/* && cp /tmp/join*.jpg /tmp/fbs/review/yofilm/
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 /tmp/film.mp4); for k in $(seq 60 60 $(python3 -c "print(int($D))")); do ffmpeg -v error -y -ss $k -i /tmp/film.mp4 -frames:v 1 -vf scale=320:-2 /tmp/fbs/review/yofilm/t$(printf %04d $k).jpg; done
+          for k in 20 12 8 4 1; do ffmpeg -v error -y -ss $(python3 -c "print($D-$k)") -i /tmp/film.mp4 -frames:v 1 -vf scale=480:-2 /tmp/fbs/review/yofilm/end-$(printf %02d $k).jpg; done
+          cd /tmp/fbs && git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com
+          git sparse-checkout add /review/yofilm && git add review/yofilm && git commit -qm "yofilm: QA frames" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && break; sleep $((i*5)); done
