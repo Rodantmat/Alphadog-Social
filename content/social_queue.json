@@ -7869,14 +7869,29 @@
   "platform": "instagram_story",
   "file": "zion_p8_z8t1.mp4",
   "at": "2026-12-17T02:00:00Z",
-  "story_v2": "The last half mile of Angels Landing | zion8"
+  "story_v2": "The last half mile of Angels Landing | zion8",
+  "done": {
+   "media_id": "17885251413546651",
+   "story": true,
+   "at": "2026-12-17T02:07:29Z"
+  }
  },
  {
   "id": "z8t1_fb",
   "platform": "facebook_story",
   "file": "zion_p8_z8t1.mp4",
   "at": "2026-12-17T02:00:00Z",
-  "story_v2": "The last half mile of Angels Landing | zion8"
+  "story_v2": "The last half mile of Angels Landing | zion8",
+  "done": {
+   "video_id": "3279358508931377",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2562502620942495"
+   },
+   "story": true,
+   "at": "2026-12-17T02:07:29Z"
+  }
  },
  {
   "id": "z8t2_ig",
