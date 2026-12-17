@@ -7786,7 +7786,13 @@
   "at": "2026-12-17T20:00:00Z",
   "caption": "Zion's cliffs are Navajo Sandstone, petrified dunes more than two thousand feet thick. Bare rock does not soak up a sudden storm. It sheds it.\n\nVideo: the channel's own footage from Zion, Kanarraville Falls and Babylon Arch (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18135172441694863",
+   "permalink": "https://www.instagram.com/reel/DhEA86cRT8r/",
+   "posted": "2026-12-17T20:16:23+0000",
+   "at": "2026-12-17T20:15:55Z"
+  }
  },
  {
   "id": "z8s2_fb",
@@ -7794,7 +7800,40 @@
   "file": "zion_p8_z8s2.mp4",
   "at": "2026-12-17T20:00:00Z",
   "caption": "Zion's cliffs are Navajo Sandstone, petrified dunes more than two thousand feet thick. Bare rock does not soak up a sudden storm. It sheds it.\n\nVideo: the channel's own footage from Zion, Kanarraville Falls and Babylon Arch (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
+  "done": {
+   "video_id": "1066598823116007",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1153875047411487"
+   },
+   "permalink": "https://www.facebook.com/reel/1066598823116007/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 8748747
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-17T20:16:34+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1066598823116007_1165934782697642"
+   },
+   "status_errors": null,
+   "at": "2026-12-17T20:15:55Z"
+  }
  },
  {
   "id": "z8s3_ig",
