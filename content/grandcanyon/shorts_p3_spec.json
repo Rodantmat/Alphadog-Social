@@ -245,12 +245,12 @@
    ],
    "hook": "The dam sits outside the park, but it changed the canyon",
    "imgs": [
-    "V:gc_j23_wahweapoverloo_20230715081929@13.4",
-    "V:gc_j21_glencanyondamo_20211208153249@12.2",
-    "commons_6145d587a1",
+    "V:gc_j23_wahweapoverloo_20230715081929@22.9",
     "V:gc_j21_marblecanyon_20211207195143@12.2",
+    "commons_6145d587a1",
     "V:gc_j21_monumentvalley_20211210155916@12.2",
-    "V:gc_j21_page_20211208182809@12.3"
+    "V:gc_j21_page_20211208182809@12.3",
+    "V:gc_j21_studhorsepoint_20211206124925@12.2"
    ],
    "file": "gc_p3_gs27.mp4",
    "key": 30,
@@ -269,9 +269,9 @@
    ],
    "hook": "A million acres withdrawn from new mining claims",
    "imgs": [
-    "V:gc_j21_glencanyondamo_20211208155606@13.4",
-    "V:gc_j21_studhorsepoint_20211206124925@12.2",
     "V:gc_j21_studhorsepoint_20211206133814@12.3",
+    "V:gc_j21_monumentvalley_20211210150649@12.2",
+    "V:gc_j21_buckskingulch_20211207150602@20.7",
     "commons_a665f89459"
    ],
    "file": "gc_p3_st25.mp4",
@@ -293,7 +293,7 @@
    "imgs": [
     "V:gc_j23_grandcanyondes_20230713134745@6.1",
     "V:gc_j23_johnfordspoint_20230714160356@6.1",
-    "V:gc_j23_coconinocounty_20230714082807@13.4",
+    "V:gc_j21_glencanyondamo_20211208155606@14.3",
     "commons_ed3631f0e7"
    ],
    "file": "gc_p3_st26.mp4",
