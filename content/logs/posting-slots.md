@@ -741,3 +741,13 @@
 - TikTok backlog step succeeded: nothing to feed (0 items scheduled to Buffer).
 - V52 holds: none (guard reported 'nothing to hold'). DUPLICATE BLOCKED: none.
 - Note: the two download-artifact steps logged 'Artifact not found' (shorts, promo) but concluded success; posting was unaffected.
+
+## 2026-12-17 19:16 UTC OK
+- Run social-post 50134036205 (11:05 PT Stories slot): success. V52 guard: no HELD lines, no V52 holds. DUPLICATE BLOCKED: none.
+- Posted: z8t2_ig media 18136618789764729 (IG story); z8t2_fb video 1743350610710240 (FB story, processing).
+- Past-due queue items without done/hold: none, so no forced only= runs or retries.
+- Still pending, future due: z8s2-z8s6, z8t3-z8t6, z9 slots (not due yet).
+- TikTok backlog -> Buffer: 87 of 89 items scheduled; the 2 unscheduled are outside the 4-day window.
+- Note: the Yellowstone shorts download steps logged 'Artifact not found' (shorts, promo) but concluded success; Post step ran fine.
+- Separate workflow yellowstone-ys23-shorts run 50133219576 concluded failure at 19:02Z (not social-post; not investigated).
+- Runs used: 50134036205
