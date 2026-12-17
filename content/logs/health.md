@@ -25,3 +25,8 @@
 - yt-link still DOWN (20th report): runs 49758758752 (08:58Z) and 49824367294 (14:49Z) failed at step "Link", Studio login; last good 11-29. Not retried. OWNER must re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION (I17).
 - Lead 2.9 d (IG/FB Reels+Stories to 12-19 20:00Z, TikTok to 12-20): under 5 d; GC film Shorts, GC full film, Yosemite not built (I29/I33, 14th report). No missed posts, no holds, no duplicates, no overdue comments.
 - YouTube 52 subs (+7/7 d), 53,223 views, long-form 102.3 h (+1.2 h/7 d vs ~22 h/day needed). Outliers: "200 to 4,500 cfs" 1,897, "112 mph" 1,716; abstract titles 30-92. Repo 989 MB (I18). Details: content/metrics/health_2026-12-16.md.
+
+## 2026-12-17T23:05Z ALERT
+- Cloud yt-link still not renewed (21st report; no cloud entry in log since 11-29); a PC-runner pass linked 10 Shorts today. Spotify keepalive 50161811974 failed NOT_LOGGED_IN again. OWNER: re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION and SPOTIFY_CREATORS_SESSION.
+- Lead RECOVERED: IG/FB Reels + Stories to 2027-01-09 (~22 d), TikTok to 01-10. No missed posts, holds, duplicates or overdue comments. yo-shorts (Yosemite) build 50177246273 failed: own clip yo_j_tiogaroad_20231014092008 too short (frame 377 of 377); nothing published.
+- YouTube 53 subs, 55,886 views (+13.3k in 7 d), long-form ~99 h (flat vs 12-10) vs ~22 h/day needed. Best: "200 to 4,500 cfs" 1,908, "112 mph" 1,725; abstract titles 30-170. Details: content/metrics/health_2026-12-17.md.
