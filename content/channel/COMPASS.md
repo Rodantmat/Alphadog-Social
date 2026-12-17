@@ -115,3 +115,5 @@ Status: DONE · IN-PROGRESS · OPEN · WAIT-DATA · MONITOR. "Backed" = evidence
 - NEXT: Yosemite batch; complete Grand Canyon full-film concat; Spotify EN/ES.
 
 - 2026-12-03 (late PT): V53 holds cleared. gen_shorts_gc.py now places ONE still per item (<=25%) + 0.9 s clip-window margin; GC P2/P3 Shorts/Stories rebuilt (gc-shorts runs 47273919745/47273926592) with 9 more own clips (Ribbon Falls/Rim-to-Rim/Point Imperial); Zion z5s4/z5s5 rebuilt with own clips. YouTube replacements recorded in content/published/zion_p5_shorts_replaced.txt (old P2/P3 ids unscheduled -> private/unlisted). Lesson: never add a clip proxy whose source is already in the dict under another name (gc_moran_195447, gc_r2r_164440 duplicates tripped own_mix_qa). OPEN: yt-link needs owner Studio cookie re-export (I17).
+
+- 2026-12-17 GC FULL FILM: YouTube 58XEQ2pWgXo scheduled Thu 12:00 PT (20:00Z), built by gc-film.yml (see content/logs/gc-film-20261217.md). Blocked: Studio + Spotify sessions logged out (ES/PT dubs, end screen, Spotify EN/ES); film/P2/P3 Shorts blocked by exhausted unique own GC clips (the staged extras were RV Christmas-tree clips or duplicates).
