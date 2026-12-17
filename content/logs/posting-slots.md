@@ -751,3 +751,15 @@
 - Note: the Yellowstone shorts download steps logged 'Artifact not found' (shorts, promo) but concluded success; Post step ran fine.
 - Separate workflow yellowstone-ys23-shorts run 50133219576 concluded failure at 19:02Z (not social-post; not investigated).
 - Runs used: 50134036205
+
+## 2026-12-17 20:30 UTC OK
+- Slot: 12:05 PT Reels (due 20:05 UTC). Run 50145874369 (social-post, conclusion success, about 12 min). Dispatched by this routine.
+- Posted z8s2_ig: https://www.instagram.com/reel/DhEA86cRT8r/ (media 18135172441694863). Posted z8s2_fb: https://www.facebook.com/reel/1066598823116007/ (FB reports publish_status published).
+- Retries: none needed. Queue check after the run: no past-due item without done or hold.
+- V52 guard: ran, no HELD lines, no V52 holds. DUPLICATE BLOCKED: none. Forced only= runs: none.
+- TikTok backlog -> Buffer step: nothing to feed (0 items scheduled).
+- All workflow steps concluded success. Nothing ALERT.
+- Next due: z8t3 stories (IG+FB) at 02:00 UTC Dec 18 (18:05 PT); z8s3 Reels (IG+FB) at 01:00 UTC Dec 18 (17:05 PT).
+- Log step: appended by this routine.
+- Runs used: 50145874369.
+
