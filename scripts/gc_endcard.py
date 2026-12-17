@@ -9,11 +9,13 @@ d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=dur
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{d-1.5:.2f}", "-i", P3, "-frames:v", "1", "-vf", "scale=1920:1080", "/tmp/ec_bg.png"], check=True)
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "3", "-i", EC, "-frames:v", "1", "/tmp/ec_base.png"], check=True)
 base = Image.open("/tmp/ec_base.png").convert("RGB"); bg = Image.open("/tmp/ec_bg.png").convert("RGB").filter(ImageFilter.GaussianBlur(38))
-bg = Image.eval(bg, lambda v: int(v * 0.42))
+bg = Image.eval(bg, lambda v: int(v * 0.26))
 # left block (logo, name, subscribe, tagline) pasted with a feathered mask so the old blurred background does not show
-L = (170, 330, 700, 980); mask = Image.new("L", base.size, 0); ImageDraw.Draw(mask).rectangle(L, fill=255); mask = mask.filter(ImageFilter.GaussianBlur(28))
+L = (170, 330, 700, 980); mask = Image.new("L", base.size, 0); ImageDraw.Draw(mask).rectangle(L, fill=255); mask = mask.filter(ImageFilter.GaussianBlur(70))
 im = Image.composite(base, bg, mask)
+im.paste(bg.crop((236, 884, 624, 940)), (236, 884))   # old tagline line is replaced below
 F = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"; g = ImageDraw.Draw(im)
+g.text((256, 896), "A new documentary every week", font=ImageFont.truetype(F, 24), fill=(232, 168, 56))
 g.text((931, 240), "WATCH NEXT", font=ImageFont.truetype(F, 30), fill=(232, 168, 56))
 z = Image.open(ZT).convert("RGB").resize((848, 477)); g.rectangle((926, 296, 1784, 782), fill=(232, 168, 56)); im.paste(z, (931, 301))
 g.text((931, 800), "Zion National Park", font=ImageFont.truetype(F, 44), fill=(245, 245, 245)); g.text((931, 856), "The complete story", font=ImageFont.truetype(F, 44), fill=(245, 245, 245))
