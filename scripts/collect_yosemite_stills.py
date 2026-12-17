@@ -16,12 +16,19 @@ def get(url, **kw):
 def ok(r): return not isinstance(r, Exception) and r.status_code == 200
 API = "https://commons.wikimedia.org/w/api.php?"
 def capi(p):
-    r = get(API + urllib.parse.urlencode({**p, "format": "json"}))
-    return r.json() if ok(r) else {}
-have_titles = set()
+    for wait in (0, 8, 25, 60):
+        time.sleep(wait)
+        r = get(API + urllib.parse.urlencode({**p, "format": "json"}))
+        if ok(r):
+            try: return r.json()
+            except Exception: pass
+    return {}
+have_titles = set(); have_terms = {}
 for f in EXC:
     try:
-        for i in json.load(open(f)).get("img", []): have_titles.add(i.get("title"))
+        for i in json.load(open(f)).get("img", []):
+            have_titles.add(i.get("title"))
+            if i.get("term"): have_terms[i["term"]] = have_terms.get(i["term"], 0) + 1
     except Exception: pass
 # (term, keyword that must occur in title/description, max images)
 TERMS = [
@@ -45,6 +52,9 @@ TERMS = [
 MAXI = 140
 seen = set(have_titles); cand = []
 for term, kw, cap in TERMS:
+    if have_terms.get(term, 0) >= cap: continue
+    cap -= have_terms.get(term, 0)
+    time.sleep(1.5)
     d = capi({"action": "query", "list": "search", "srsearch": f"{term} filetype:bitmap", "srnamespace": "6", "srlimit": "20"})
     titles = [m["title"] for m in d.get("query", {}).get("search", []) if m["title"] not in seen]
     if not titles: continue

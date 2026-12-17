@@ -19,9 +19,9 @@ jobs:
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
-          cd /tmp/fbs && git sparse-checkout set --no-cone /yosemite1/index.json /yosemite3/index.json
+          cd /tmp/fbs && git sparse-checkout set --no-cone /yosemite1/index.json /yosemite3/index.json /yosemite4/index.json
       - name: Collect
-        run: python scripts/collect_yosemite_stills.py "/tmp/out/${{ inputs.label }}" /tmp/fbs/yosemite1/index.json /tmp/fbs/yosemite3/index.json
+        run: python scripts/collect_yosemite_stills.py "/tmp/out/${{ inputs.label }}" /tmp/fbs/yosemite1/index.json /tmp/fbs/yosemite3/index.json /yosemite4/index.json
       - name: Push to footage branch
         if: always()
         run: |

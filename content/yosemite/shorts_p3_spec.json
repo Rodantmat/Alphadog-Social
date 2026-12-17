@@ -1,0 +1,327 @@
+{
+ "focus": {},
+ "items": [
+  {
+   "id": "yos15",
+   "kind": "short",
+   "segs": [
+    "s001",
+    "s002"
+   ],
+   "hook": "\"Let the fire fall\"",
+   "imgs": [
+    "V:yo_j_glacierpointro_20231004092741@6.5",
+    "V:yo_j_glacierpointro_20231004092911@6.1",
+    "commons_bc5f6a8ed8",
+    "V:yo_j_washburnpoint_20231004094552@6.1",
+    "V:yo_j_yosemitevalley_20201126092145@6.1"
+   ],
+   "file": "yo_p3_yos15.mp4",
+   "key": 54,
+   "end1": "Yosemite, Part 3",
+   "end2": "Full documentary on YouTube",
+   "caption": "Every summer evening for nearly a century a crowd gathered in Yosemite Valley and looked up at a cliff, waiting for one phrase: let the fire fall. High above at Glacier Point, a huge pile of glowing red embers would be pushed over the edge.",
+   "url": "",
+   "credit": "Photo: G. Edward Johnson (CC BY 4.0). Video: the creator's own footage.",
+   "style": 0
+  },
+  {
+   "id": "yos16",
+   "kind": "short",
+   "segs": [
+    "s004",
+    "s005"
+   ],
+   "hook": "The road across the high country",
+   "imgs": [
+    "V:yo_j_tiogaroad_20231014091810@6.1",
+    "V:yo_j_tiogaroad_20231014091927@6.1",
+    "commons_df677af2a1",
+    "V:yo_j_tiogaroad_20231014092008@6.1",
+    "V:yo_j_tiogaroad_20231014092020@6.1"
+   ],
+   "file": "yo_p3_yos16.mp4",
+   "key": 55,
+   "end1": "Yosemite, Part 3",
+   "end2": "Full documentary on YouTube",
+   "caption": "After the National Park Service took charge, Stephen Mather wanted visitors, and the roads brought them. The Tioga Road across the high country was dedicated by Mather himself on 28 July 1915. The reconstructed central section reopened in 1961.",
+   "url": "",
+   "credit": "Photo: EF5 (CC0). Video: the creator's own footage.",
+   "style": 1
+  },
+  {
+   "id": "yos17",
+   "kind": "short",
+   "segs": [
+    "s006",
+    "s007"
+   ],
+   "hook": "Concrete stained to look like redwood",
+   "imgs": [
+    "V:yo_j_maderacounty_20231006103933@6.1",
+    "V:yo_j_maderacounty_20231006174001@6.7",
+    "commons_ce5b444107",
+    "V:yo_j_maderacounty_20231007091952@6.1",
+    "V:yo_j_maderacounty_20231007110137@6.1"
+   ],
+   "file": "yo_p3_yos17.mp4",
+   "key": 56,
+   "end1": "Yosemite, Part 3",
+   "end2": "Full documentary on YouTube",
+   "caption": "In 1927 the Ahwahnee Hotel opened in the valley, built from granite, timber, and concrete stained to look like redwood. In 1933 the Wawona Tunnel opened, 4,233 feet long. At its east end is the viewpoint called Tunnel View.",
+   "url": "",
+   "credit": "Photo: EF5 (CC0). Video: the creator's own footage.",
+   "style": 2
+  },
+  {
+   "id": "yos18",
+   "kind": "short",
+   "segs": [
+    "s009",
+    "s010"
+   ],
+   "hook": "The fire fell 3,000 feet every night at nine",
+   "imgs": [
+    "V:yo_j_subdome_20231008132412@6.1",
+    "V:yo_j_subdome_20231008132412_t@6.6",
+    "commons_9244bb11cb",
+    "V:yo_j_subdome_20231008132800@6.1",
+    "V:yo_j_tunnelview_20231010141604@6.1"
+   ],
+   "file": "yo_p3_yos18.mp4",
+   "key": 57,
+   "end1": "Yosemite, Part 3",
+   "end2": "Full documentary on YouTube",
+   "caption": "The firefall began in the 1870s, started by hotel owner James McCauley; accounts disagree on the exact year. Every evening at nine o'clock the fire was pushed off Glacier Point and fell about three thousand feet in a long glowing stream while crowds cheered.",
+   "url": "",
+   "credit": "Photo: CADetourDan (CC BY-SA 4.0). Video: the creator's own footage.",
+   "style": 3
+  },
+  {
+   "id": "yos19",
+   "kind": "short",
+   "segs": [
+    "s015",
+    "s016"
+   ],
+   "hook": "19 days on the Dawn Wall. 3 h 56 min with no rope.",
+   "imgs": [
+    "V:yo_j_yosemitelodge_20201126093408@6.1",
+    "V:yo_j_bunnellcascade_20231007151825@6.1",
+    "commons_ece76724a1",
+    "V:yo_j_bunnellcascade_20231007152904@6.1",
+    "V:yo_j_vernalfall_20201126113714@6.1"
+   ],
+   "file": "yo_p3_yos19.mp4",
+   "key": 58,
+   "end1": "Yosemite, Part 3",
+   "end2": "Full documentary on YouTube",
+   "caption": "In January 2015 Tommy Caldwell and Kevin Jorgeson free climbed the Dawn Wall with hands and feet only, spending 19 days on the wall. On 3 June 2017 Alex Honnold free soloed Freerider with no rope, in 3 hours and 56 minutes.",
+   "url": "",
+   "credit": "Photo: Charles Ng (CC BY 2.0). Video: the creator's own footage.",
+   "style": 0
+  },
+  {
+   "id": "yos20",
+   "kind": "short",
+   "segs": [
+    "s018",
+    "s019"
+   ],
+   "hook": "A warm rainstorm flooded the whole valley",
+   "imgs": [
+    "V:yo_j_vernalfall_20201126113714_t@6.5",
+    "V:yo_j_wapamafalls_20231012151535@6.1",
+    "commons_7f265f63cd",
+    "V:yo_j_tiogaroad_20231014092023@6.1",
+    "V:yo_j_tiogaroad_20231014092155@6.6"
+   ],
+   "file": "yo_p3_yos20.mp4",
+   "key": 59,
+   "end1": "Yosemite, Part 3",
+   "end2": "Full documentary on YouTube",
+   "caption": "In early January 1997 a warm rainstorm fell on the mountain snow and the Merced River flooded the valley. The flood caused enormous damage, closed much of the valley, and left the park with a long argument about what should be rebuilt, and where.",
+   "url": "",
+   "credit": "Photo: EF5 (CC0). Video: the creator's own footage.",
+   "style": 1
+  },
+  {
+   "id": "yos21",
+   "kind": "short",
+   "segs": [
+    "s022",
+    "s023"
+   ],
+   "hook": "More than four million visits a year",
+   "imgs": [
+    "V:yo_j_maderacounty_20231007085229@6.7",
+    "V:yo_j_maderacounty_20231014144511@6.1",
+    "commons_eb60f4ab48",
+    "V:yo_j_maderacounty_20231014145300@6.1",
+    "V:yo_j_mariposacounty_20231004135015@6.1"
+   ],
+   "file": "yo_p3_yos21.mp4",
+   "key": 60,
+   "end1": "Yosemite, Part 3",
+   "end2": "Full documentary on YouTube",
+   "caption": "Yosemite now receives more than four million visits in a year, and in the summer the valley can feel like a small city. In 2020 the Park Service tried an entry reservation system, from 11 June to 1 November.",
+   "url": "",
+   "credit": "Photo: EF5 (CC0). Video: the creator's own footage.",
+   "style": 2
+  },
+  {
+   "id": "yot15",
+   "kind": "story",
+   "segs": [
+    "s011"
+   ],
+   "hook": "The last firefall: 25 January 1968",
+   "imgs": [
+    "V:yo_j_tiogaroad_20231014092301@6.6",
+    "V:yo_j_tiogaroad_20231014092323@6.1",
+    "commons_c41a3408c0",
+    "V:yo_j_tiogaroad_20231014092346@6.6"
+   ],
+   "file": "yo_p3_yot15.mp4",
+   "key": 61,
+   "end1": "Yosemite, Part 3",
+   "end2": "Full documentary on YouTube",
+   "caption": "The tradition lasted until the 1960s. The Park Service ended it, and the last firefall was on 25 January 1968. The agency decided that spectacles like that did not belong in a national park.",
+   "url": "",
+   "credit": "Photo: CADetourDan (CC BY-SA 4.0). Video: the creator's own footage.",
+   "style": 3
+  },
+  {
+   "id": "yot16",
+   "kind": "story",
+   "segs": [
+    "s012"
+   ],
+   "hook": "Nature's own firefall, every February",
+   "imgs": [
+    "V:yo_j_tiogaroad_20231014095445@6.1",
+    "V:yo_j_maderacounty_20231005105217@6.7",
+    "commons_c526bb58c4",
+    "V:yo_j_maderacounty_20231006094849@6.1"
+   ],
+   "file": "yo_p3_yot16.mp4",
+   "key": 62,
+   "end1": "Yosemite, Part 3",
+   "end2": "Full documentary on YouTube",
+   "caption": "For a few evenings every February, if the conditions are right, the setting sun lights up Horsetail Fall, and the water glows orange.",
+   "url": "",
+   "credit": "Photo: Mike McBey (CC BY 2.0). Video: the creator's own footage.",
+   "style": 0
+  },
+  {
+   "id": "yot17",
+   "kind": "story",
+   "segs": [
+    "s013"
+   ],
+   "hook": "Nearly 3,600 feet of granite",
+   "imgs": [
+    "V:yo_j_maderacounty_20231007095109@6.4",
+    "V:yo_j_maderacounty_20231014144906@6.4",
+    "commons_e9897fff06",
+    "V:yo_j_mariposacounty_20231007114930@6.1"
+   ],
+   "file": "yo_p3_yot17.mp4",
+   "key": 63,
+   "end1": "Yosemite, Part 3",
+   "end2": "Full documentary on YouTube",
+   "caption": "El Capitan is nearly three thousand six hundred feet of granite. For years, it was considered impossible.",
+   "url": "",
+   "credit": "Photo: C-M (CC BY-SA 4.0). Video: the creator's own footage.",
+   "style": 1
+  },
+  {
+   "id": "yot18",
+   "kind": "story",
+   "segs": [
+    "s014"
+   ],
+   "hook": "47 days on The Nose",
+   "imgs": [
+    "V:yo_j_mariposacounty_20231007135343@6.1",
+    "V:yo_j_mariposacounty_20231008113639@6.1",
+    "commons_4be30ed87b",
+    "V:yo_j_mariposacounty_20231008124454@6.1"
+   ],
+   "file": "yo_p3_yot18.mp4",
+   "key": 64,
+   "end1": "Yosemite, Part 3",
+   "end2": "Full documentary on YouTube",
+   "caption": "On 12 November 1958 Warren Harding, Wayne Merry and George Whitmore reached the top by The Nose. It had taken forty-seven days of climbing, spread over about a year and a half, with ropes fixed up the wall.",
+   "url": "",
+   "credit": "Photo: Roy Luck (CC BY 2.0). Video: the creator's own footage.",
+   "style": 2
+  },
+  {
+   "id": "yot19",
+   "kind": "story",
+   "segs": [
+    "s017"
+   ],
+   "hook": "The Half Dome cables: the last 400 feet",
+   "imgs": [
+    "V:yo_j_yosemitetunnel_20231003145227@6.1",
+    "V:yo_j_yosemitetunnel_20231003150044@6.1",
+    "commons_36416ef0c4",
+    "V:yo_j_yosemitetunnel_20231003150111@6.1"
+   ],
+   "file": "yo_p3_yot19.mp4",
+   "key": 65,
+   "end1": "Yosemite, Part 3",
+   "end2": "Full documentary on YouTube",
+   "caption": "A Sierra Club crew installed the Half Dome cables in 1919, up the final four hundred feet. Today, hikers need a permit, with a daily target of about three hundred people.",
+   "url": "",
+   "credit": "Photo: CADetourDan (CC BY-SA 4.0). Video: the creator's own footage.",
+   "style": 3
+  },
+  {
+   "id": "yot20",
+   "kind": "story",
+   "segs": [
+    "s020"
+   ],
+   "hook": "The Rim Fire burned 250,000 acres",
+   "imgs": [
+    "V:yo_j_yosemitetunnel_20231003150204@6.1",
+    "V:yo_j_lowerottowayla_20231005153917@12.2",
+    "commons_76c8160d76",
+    "V:yo_j_lowerottowayla_20231005162620@12.2"
+   ],
+   "file": "yo_p3_yot20.mp4",
+   "key": 66,
+   "end1": "Yosemite, Part 3",
+   "end2": "Full documentary on YouTube",
+   "caption": "The Rim Fire began on 17 August 2013 and burned more than 250,000 acres, about 77,000 of them inside the park.",
+   "url": "",
+   "credit": "Photo: Brian MacIntosh (CC BY-SA 4.0). Video: the creator's own footage.",
+   "style": 0
+  },
+  {
+   "id": "yot21",
+   "kind": "story",
+   "segs": [
+    "s025"
+   ],
+   "hook": "The granite was here 100 million years ago",
+   "imgs": [
+    "V:yo_j_halfdome_20231008130029@12.2",
+    "V:yo_j_subdome_20231008132412@12.4",
+    "commons_32c2634838",
+    "V:yo_j_subdome_20231008132412_t@12.9"
+   ],
+   "file": "yo_p3_yot21.mp4",
+   "key": 67,
+   "end1": "Yosemite, Part 3",
+   "end2": "Full documentary on YouTube",
+   "caption": "The granite was here a hundred million years ago. The ice left it twenty thousand years ago. And the Ahwahneechee were here long before the first tourist arrived.",
+   "url": "",
+   "credit": "Photo: RolandAdams (CC BY-SA 4.0). Video: the creator's own footage.",
+   "style": 1
+  }
+ ]
+}
