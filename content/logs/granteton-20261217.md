@@ -7,3 +7,6 @@
 - p1_segments.json written (31 segs, 1169 words ~8.3 min). Scripts: gen_plan_gt.py build_gt.py gt_release.py, workflow gt-p1-build.yml (dirs granteton1 granteton2 grandteton1).
 - BLOCKER found + fixed: tts.yml failed (runs 50110333159, 50111601962): torch 2.16 breaks kokoro import (torch.jit.script missing). Pinned torch==2.15.0 (last good 12-10) + empty-output guard. Re-run 50112556593.
 - Disk: / 252G, 31G used, 12G free at 17:30Z.
+- 17:45Z TTS run 50112556593 SUCCESS: granteton-narr/p1/am_michael 31 m4a on footage branch.
+- collect-media granteton2 run 50109132329 SUCCESS: 7 videos, 26 images, 5 failed downloads. Video: only archive_ce4e1a305d (1280x720, "Lapis flavus. A photoalbum", unverified/off-topic) is 720p; NPS Wildlife Viewing (480x270, PDM) and NPS Geology of Mt. Moran (480x270, PDM) are sub-HD; rest are 480p VHS/travelogue (license unknown).
+- GATE STATUS: V53 film gate (web+drone video >=45%, stills <=20%, vertical own <=12%) cannot pass: reviewed HD Teton web video total ~156 s (3 clips) of a ~9 min film. Not relaxed; gt-p1-build NOT run; p1_pools.json not written; nothing scheduled/published. Need: more HD horizontal Teton video (NPS/USGS/PD drone, owner horizontal own clips) before build.
