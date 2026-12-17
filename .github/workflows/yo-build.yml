@@ -46,7 +46,7 @@ jobs:
           python3 -c "import subprocess;d=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0','/tmp/f.mp4'],capture_output=True,text=True).stdout);print(d);assert 300<d<780,d"
           ffmpeg -hide_banner -i /tmp/f.mp4 -af volumedetect -f null - 2>&1 | grep -i mean_volume || true
           ffmpeg -i /tmp/f.mp4 -vf blackdetect=d=1:pix_th=0.12 -an -f null - 2>&1 | grep black_start | tee /tmp/black.txt || true; echo "black segments: $(wc -l < /tmp/black.txt)"
-          mkdir -p /tmp/cs && for t in 20 60 120 180 240 300 360 420 480; do ffmpeg -v error -y -ss $t -i /tmp/f.mp4 -frames:v 1 -vf scale=320:-1 /tmp/cs/f$t.jpg; done; mkdir -p /tmp/fbs/yosemite-review/p$P && rm -rf /tmp/fbs/yosemite-review/p$P/contact && cp -r /tmp/cs /tmp/fbs/yosemite-review/p$P/contact; cp /tmp/man.json /tmp/plan.txt /tmp/black.txt /tmp/fbs/yosemite-release/p$P/
+          mkdir -p /tmp/cs && for t in 20 60 120 180 240 300 360 420 480; do ffmpeg -v error -y -ss $t -i /tmp/f.mp4 -frames:v 1 -vf scale=320:-1 /tmp/cs/f$t.jpg || true; done; mkdir -p /tmp/fbs/yosemite-review/p$P && rm -rf /tmp/fbs/yosemite-review/p$P/contact && cp -r /tmp/cs /tmp/fbs/yosemite-review/p$P/contact; cp /tmp/man.json /tmp/plan.txt /tmp/black.txt /tmp/fbs/yosemite-release/p$P/
       - name: Commit to footage
         run: |
           cd /tmp/fbs && git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com
