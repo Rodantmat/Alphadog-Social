@@ -1,0 +1,58 @@
+name: yellowstone-ys23-shorts
+# Yellowstone Part 2 + Part 3: 7 Shorts + 7 Stories each from the films' own narration, own D: clips first, one archival still per item; gates V52 own mix, cross-video duplicates (incl. existing Yellowstone Shorts), motion, colour. -> footage yellowstone-shorts/ys23
+on:
+  workflow_dispatch:
+    inputs:
+      only: { description: "optional space-separated item ids; empty = all", default: "" }
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg fonts-dejavu-core >/dev/null && pip -q install numpy pillow opencv-python-headless
+      - name: Fetch media
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
+          cd /tmp/fbs && git sparse-checkout set --no-cone /yellowstone-ch2-narration /yellowstone-ch2-narration-fix1 /yellowstone-ch3-narration /yellowstone-ch3-narration-fix1 /yellowstone-ch3-narration-fix2 /yellowstone-media/ch2/img /yellowstone-media/ch3/img /yellowstone-shorts/ch1 /yellowstone-shorts/ch2 /yellowstone-shorts/ch3 /yellowstone-shorts/ys23 /zion4/img /zion5/img
+          mkdir -p /tmp/img /tmp/narr /tmp/existing
+          for c in 2 3; do for d in "" -fix1 -fix2; do [ -d yellowstone-ch$c-narration$d/am_michael ] && for f in yellowstone-ch$c-narration$d/am_michael/s*.m4a; do cp $f /tmp/narr/c${c}_$(basename $f); done; done; done || true
+          cp yellowstone-shorts/ch1/*.mp4 yellowstone-shorts/ch2/*.mp4 yellowstone-shorts/ch3/*.mp4 /tmp/existing/ 2>/dev/null || true
+          ls /tmp/narr | wc -l; ls /tmp/existing | wc -l
+      - name: Part thumbnails for the end cards (CTA to the matching part)
+        run: |
+          curl -sL -o /tmp/thumb_y2.jpg https://i.ytimg.com/vi/P99Gu3GCZVw/maxresdefault.jpg; curl -sL -o /tmp/thumb_y3.jpg https://i.ytimg.com/vi/jbZbPS173wc/maxresdefault.jpg
+          python3 -c "from PIL import Image;[print(f,Image.open(f).size) for f in ('/tmp/thumb_y2.jpg','/tmp/thumb_y3.jpg')]"
+      - name: Own-footage mix gate (V52 / I37)
+        run: python3 content/zion/tools/own_mix_qa.py content/yellowstone/tools/shorts_y2_spec.json content/yellowstone/tools/shorts_y3_spec.json
+      - name: Cross-video duplicate gate (V52, real pictures hashed)
+        run: |
+          T=content/zion/tools; Y=content/yellowstone/tools; python3 $T/xvideo_dup_qa.py /tmp/fbs/yellowstone-media/ch2/img:/tmp/fbs/yellowstone-media/ch3/img:/tmp/fbs/zion4/img:/tmp/fbs/zion5/img $Y/shorts_y2_spec.json $Y/shorts_y3_spec.json $T/shorts_p7_spec.json $T/shorts_p8_spec.json $T/shorts_p9_spec.json content/grandcanyon/shorts_p1_spec.json content/grandcanyon/shorts_p2_spec.json content/grandcanyon/shorts_p3_spec.json
+      - name: Build
+        run: |
+          mkdir -p /tmp/fbs/yellowstone-shorts/ys23
+          for P in y2 y3; do
+            ONLY=""; for i in ${{ inputs.only }}; do case $i in $P*) ONLY="$ONLY $i";; esac; done
+            if [ -n "${{ inputs.only }}" ] && [ -z "$ONLY" ]; then continue; fi
+            MOTION=2 NARR=/tmp/narr IMG=/tmp/img XIMG=/tmp/fbs/yellowstone-media/ch2/img:/tmp/fbs/yellowstone-media/ch3/img AI=/nonexistent SEGS=content/yellowstone/${P}_segments.json SPEC=content/yellowstone/tools/shorts_${P}_spec.json OUT=/tmp/fbs/yellowstone-shorts/ys23 OWN=content/yellowstone/own/clips CAPSZ=52 THUMB=/tmp/thumb_$P.jpg python3 content/zion/tools/build_shorts_p3.py $ONLY
+          done
+      - name: Metas + QA
+        run: |
+          cd /tmp/fbs/yellowstone-shorts/ys23 && rm -rf _y2* _y3* && cd - >/dev/null
+          python3 content/yellowstone/tools/ys_pack.py --metas /tmp/fbs/yellowstone-shorts/ys23
+          cd /tmp/fbs/yellowstone-shorts/ys23 && for f in ys_y*.mp4; do ffprobe -v error -show_entries stream=codec_type,width,height:format=duration -of compact $f | tr '\n' ' '; echo $f; done; ls | wc -l
+      - name: Motion QA gate
+        run: python3 content/zion/tools/motion_qa.py /tmp/fbs/yellowstone-shorts/ys23
+      - name: Colour-mix QA gate
+        run: python3 content/zion/tools/color_mix_qa.py /tmp/fbs/yellowstone-shorts/ys23/ys_y*.mp4
+      - name: Look-alike gate against existing Yellowstone Shorts (V45)
+        run: python3 scripts/recipe/reels_distinct_gate.py /tmp/fbs/yellowstone-shorts/ys23 --against /tmp/existing
+      - name: Commit to footage
+        run: |
+          cd /tmp/fbs && git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com
+          git add yellowstone-shorts/ys23 && git commit -qm "ys23: Yellowstone P2/P3 shorts + stories" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && break; sleep $((i*5)); done
