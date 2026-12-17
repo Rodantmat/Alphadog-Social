@@ -1,0 +1,28 @@
+name: ys-narr-transcribe
+# English transcripts of the Yellowstone film narration (ch1-3, am_michael) so Shorts can be scripted from the real segment text -> footage transcripts-ys-narr/chN
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null && pip -q install faster-whisper numpy
+      - name: Fetch narration
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
+          cd /tmp/fbs && git sparse-checkout set --no-cone /yellowstone-ch1-narration /yellowstone-ch2-narration /yellowstone-ch3-narration
+          for c in 1 2 3; do mkdir -p /tmp/out/ch$c && cp yellowstone-ch$c-narration/am_michael/*.m4a /tmp/out/ch$c/; done
+      - name: Transcribe
+        run: python scripts/transcribe.py /tmp/out/ch1 /tmp/out/ch2 /tmp/out/ch3
+      - name: Push
+        run: |
+          cd /tmp/fbs && git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com
+          for c in 1 2 3; do mkdir -p transcripts-ys-narr/ch$c && cp /tmp/out/ch$c/*.transcript.txt transcripts-ys-narr/ch$c/; done
+          git add transcripts-ys-narr && git commit -qm "ys narration transcripts" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && break; sleep $((i*5)); done
