@@ -25,7 +25,7 @@ jobs:
         with:
           python-version: "3.11"
       - run: sudo apt-get update -y && sudo apt-get install -y espeak-ng ffmpeg
-      - run: pip install "kokoro>=0.9.4" soundfile torch --extra-index-url https://download.pytorch.org/whl/cpu
+      - run: pip install "kokoro>=0.9.4" soundfile "torch==2.15.0" --extra-index-url https://download.pytorch.org/whl/cpu
       - name: Narrate
         run: python scripts/tts_kokoro.py "${{ inputs.segments }}" "/tmp/out/${{ inputs.label }}" "${{ inputs.voices }}" "${{ inputs.speed }}"
       - name: Compress to m4a
@@ -36,6 +36,7 @@ jobs:
         if: always()
         run: |
           L="${{ inputs.label }}"
+          [ -d "/tmp/out/$L" ] || { echo "TTS produced no output (see Narrate step)"; exit 1; }
           git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" /tmp/fb
           cd /tmp/fb && git sparse-checkout set "$L" && mkdir -p "$L" && cp -r /tmp/out/$L/. "$L/"
           git config user.name "alphadog-bot"; git config user.email "bot@users.noreply.github.com"
