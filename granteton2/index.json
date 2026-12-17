@@ -1,0 +1,807 @@
+{
+ "probes": {
+  "commons_pages": 0,
+  "https://www.nps.gov/grte/learn/photosmultimedia/videos.htm": 404,
+  "https://www.nps.gov/grte/learn/photosmultimedia/b-roll.htm": 404,
+  "archive:grand teton national park": [
+   [
+    "nps-video-grte-wildlife-viewing-in-grand-teton-national-park",
+    "Wildlife Viewing in Grand Teton National Park (Grand Teton National Park, NPS video)",
+    "https://creativecommons.org/publicdomain/mark/1.0/",
+    null
+   ],
+   [
+    "nps-video-grte-geology-of-mt-moran",
+    "Geology of Mt. Moran (Grand Teton National Park, NPS video)",
+    "https://creativecommons.org/publicdomain/mark/1.0/",
+    null
+   ],
+   [
+    "cubanc_000432",
+    "Yellowstone Trip: Grand Canyon to Tetons",
+    null,
+    1946
+   ],
+   [
+    "Xcorps49ROADtour2hd2",
+    "Xcorps TV 49. ROAD TOUR 2",
+    null,
+    2010
+   ],
+   [
+    "CSPAN_20231231_030400_National_Park_Superintendents_on_the_State_of_National_Parks",
+    "National Park Superintendents on the State of National Parks : CSPAN : December 30, 2023 10:04pm-10:50pm EST",
+    null,
+    2023
+   ],
+   [
+    "XcorpsActionSportsTv48.RoadTourSeg.1",
+    "Xcorps Action Sports TV #48.) ROAD TOUR seg.1",
+    null,
+    null
+   ],
+   [
+    "touring-americas-national-parks-second-edition",
+    "Touring America's National Parks, Second Edition",
+    null,
+    1989
+   ],
+   [
+    "TheVistaGroup-NationalParkGrandTetonMountRainierGlacierWaterton",
+    "1997 VHS \u2022 National Park: Grand Teton, Mount Rainier, Glacier & Waterton 60 FPS",
+    null,
+    1997
+   ],
+   [
+    "TheVistaGroup-TouringAmericasNationalParks",
+    "1985 VHS \u2022 Touring America's National Parks 60 FPS",
+    null,
+    1985
+   ],
+   [
+    "nps-video-grte-summer-weather",
+    "Summer Weather (Grand Teton National Park, NPS video)",
+    "https://creativecommons.org/publicdomain/mark/1.0/",
+    null
+   ],
+   [
+    "nps-video-grte-bears-in-the-moose-wilson-corridor",
+    "Bears in the Moose-Wilson Corridor (Grand Teton National Park, NPS video)",
+    "https://creativecommons.org/publicdomain/mark/1.0/",
+    null
+   ],
+   [
+    "nps-video-grte-wilderness-and-the-murie-ranch",
+    "Wilderness and the Murie Ranch (Grand Teton National Park, NPS video)",
+    "https://creativecommons.org/publicdomain/mark/1.0/",
+    null
+   ],
+   [
+    "62354-midwest-holiday",
+    "MIDWEST HOLIDAY 1952 TRAVELOGUE FILM CHICAGO LAKE MICHIGAN MISSOURI NEBRASKA WYOMING 62354",
+    "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    null
+   ],
+   [
+    "05060101",
+    "Moose in Cascade Canyon Trail",
+    null,
+    null
+   ],
+   [
+    "circle-of-life-gye-01-introduction-to-the-ecosystem",
+    "Circle of Life: The Greater Yellowstone Ecosystem \u2605 Complete Emmy Award Winning Series with MKV",
+    null,
+    2009
+   ],
+   [
+    "53074-national-parks-mos-vwr",
+    "1940s U.S.A. NATIONAL PARKS, MONUMENTS & MEMORIALS in COLOR ARCHES TO ZION 53074",
+    "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    null
+   ],
+   [
+    "76344TheGrandTetonCountry",
+    "WYOMING & GRAND TETON NATIONAL PARK 1960s TRAVELOGUE 76344",
+    null,
+    null
+   ],
+   [
+    "youtube-LescU-HOtCQ",
+    "Jackson, WY Wastes Millions on Broken \u2018Green\u2019 Electric Buses | Company Is Now Bankrupt",
+    null,
+    2023
+   ],
+   [
+    "CSPAN2_20231114_102100_National_Park_Superintendents_on_the_State_of_National_Parks",
+    "National Park Superintendents on the State of National Parks : CSPAN2 : November 14, 2023 5:21am-6:09am EST",
+    null,
+    2023
+   ],
+   [
+    "XcorpsActionSportsTv49.RoadTour-2Seg.5Hd",
+    "Xcorps Action Sports TV #49.) ROAD TOUR-2 seg.5 HD",
+    "http://creativecommons.org/licenses/by-nc-nd/3.0/us/",
+    null
+   ],
+   [
+    "readers-digest-great-national-parks-grand-teton-and-glacier_202211",
+    "Reader's Digest: Great National Parks",
+    null,
+    null
+   ],
+   [
+    "rewind-sacramento-wonders-yellowstone-grandtetons-1990-c0003",
+    "Commercial VHS \u2014 The Wonders of Yellowstone and the Grand Tetons (c. 1990)",
+    null,
+    1990
+   ],
+   [
+    "nps-video-grte-introduction-to-teton-geology",
+    "Introduction to Teton Geology (Grand Teton National Park, NPS video)",
+    "https://creativecommons.org/publicdomain/mark/1.0/",
+    null
+   ],
+   [
+    "nps-video-grte-which-bear-did-i-see",
+    "Which Bear Did I See? (Grand Teton National Park, NPS video)",
+    "https://creativecommons.org/publicdomain/mark/1.0/",
+    null
+   ],
+   [
+    "nps-video-grte-murie-ranch-introduction",
+    "Murie Ranch Introduction (Grand Teton National Park, NPS video)",
+    "https://creativecommons.org/publicdomain/mark/1.0/",
+    null
+   ]
+  ],
+  "archive:jackson hole wyoming": [
+   [
+    "CSPAN3_20240210_001400_Agriculture_Secretary_Discusses_the_Departments_Priorities_and_Goals",
+    "Agriculture Secretary Discusses the Department's Priorities and Goals : CSPAN3 : February 9, 2024 7:14pm-8:02pm EST",
+    null,
+    2024
+   ],
+   [
+    "CSPAN_20220827_224000_Federal_Reserve_Chair_Gives_Remarks_at_Jackson_Hole_Symposium",
+    "Federal Reserve Chair Gives Remarks at Jackson Hole Symposium : CSPAN : August 27, 2022 6:40pm-6:53pm EDT",
+    null,
+    2022
+   ],
+   [
+    "CSPAN_20231109_005300_OMB_Director_and_Interior_Secretary_Discuss_the_Presidents_Budget...",
+    "OMB Director and Interior Secretary Discuss the President's Budget Priorities : CSPAN : November 8, 2023 7:53pm-8:57pm EST",
+    null,
+    2023
+   ],
+   [
+    "CSPAN_20230902_054200_Federal_Reserve_Chair_on_Economic_Outlook__Monetary_Policy",
+    "Federal Reserve Chair on Economic Outlook & Monetary Policy : CSPAN : September 2, 2023 1:42am-2:00am EDT",
+    null,
+    2023
+   ],
+   [
+    "PeterLevJohnMeekInterview2000",
+    "Peter Lev: John Meek Interview 2000",
+    "http://creativecommons.org/licenses/by-nc-nd/3.0/us/",
+    null
+   ],
+   [
+    "openpublica-cheyenne-wyoming-1fff8e74-1d5e-4c39-b7ce-30391729db67",
+    "Cheyenne City Council Meeting - May 8, 2023",
+    null,
+    2023
+   ],
+   [
+    "BLOOMBERG_20160819_110000_Bloomberg_Go",
+    "Bloomberg Go : BLOOMBERG : August 19, 2016 7:00am-10:01am EDT",
+    null,
+    2016
+   ],
+   [
+    "CSPAN_20220827_022500_Federal_Reserve_Chair_Gives_Remarks_at_Jackson_Hole_Symposium",
+    "Federal Reserve Chair Gives Remarks at Jackson Hole Symposium : CSPAN : August 26, 2022 10:25pm-10:37pm EDT",
+    null,
+    2022
+   ],
+   [
+    "CSPAN_20230825_140200_Federal_Reserve_Chair_on_Economic_Outlook__Monetary_Policy",
+    "Federal Reserve Chair on Economic Outlook & Monetary Policy : CSPAN : August 25, 2023 10:02am-10:19am EDT",
+    null,
+    2023
+   ],
+   [
+    "4PiaYxIHAWdyuL7e1mk1a8FhCgD6wh",
+    "\u201c BADLANDS OF SOUTH DAKOTA \u201d 1940\u2019S HOME MOVIE MT. RUSHMORE CRAZY HORSE MEMORIAL GRAND TETON 4393",
+    null,
+    null
+   ],
+   [
+    "6.14.18JacksonHoleMountainViewsun",
+    "6.14.18 Jackson Hole Mountain View [sun]",
+    "http://creativecommons.org/licenses/by-nc-nd/4.0/",
+    2018
+   ],
+   [
+    "shine-on-harvest-moon-1938-roy-rogers-western-cult-cinema-classics",
+    "Shine on Harvest Moon (1938 Roy Rogers Western Drama)",
+    null,
+    1938
+   ],
+   [
+    "CSPAN3_20261127_071500_Author_Discussion_on_American_History_Geopolitics_the_Media",
+    "Author Discussion on American History, Geopolitics, the Media : CSPAN3 : November 27, 2026 2:15am-3:05am EST",
+    null,
+    2026
+   ],
+   [
+    "CSPAN_20231231_030400_National_Park_Superintendents_on_the_State_of_National_Parks",
+    "National Park Superintendents on the State of National Parks : CSPAN : December 30, 2023 10:04pm-10:50pm EST",
+    null,
+    2023
+   ],
+   [
+    "funny_or_die_video_51beefe301",
+    "Funny or Die Video 51beefe301: Save The Elves -- www.savetheelves.org",
+    null,
+    2007
+   ],
+   [
+    "kpvicommercial-breaks-feb-181993wm",
+    "KPVI/ABC Commercial Breaks, 10/21/1993",
+    null,
+    1993
+   ],
+   [
+    "BLOOMBERG_20150828_190000_Bloomberg_Markets",
+    "Bloomberg Markets : BLOOMBERG : August 28, 2015 3:00pm-4:01pm EDT",
+    null,
+    2015
+   ],
+   [
+    "ificandothisicandoanything",
+    "If I Can Do This, I Can Do Anything",
+    null,
+    1984
+   ],
+   [
+    "CSPAN_20231112_043200_OMB_Director_and_Interior_Secretary_Discuss_the_Presidents_Budget...",
+    "OMB Director and Interior Secretary Discuss the President's Budget Priorities : CSPAN : November 11, 2023 11:32pm-12:36am EST",
+    null,
+    2023
+   ],
+   [
+    "New_England_Cooks_-_Chef_Tom_Bivins_Crop_Bistro_Brewery",
+    "New England Cooks: Chef Tom Bivins, Crop Bistro & Brewery",
+    null,
+    2013
+   ],
+   [
+    "TheVistaGroup-NationalParkGrandTetonMountRainierGlacierWaterton",
+    "1997 VHS \u2022 National Park: Grand Teton, Mount Rainier, Glacier & Waterton 60 FPS",
+    null,
+    1997
+   ],
+   [
+    "CSPAN2_20231114_093400_Agriculture_Secretary_Discusses_the_Departments_Priorities_and_Goals",
+    "Agriculture Secretary Discusses the Department's Priorities and Goals : CSPAN2 : November 14, 2023 4:34am-5:22am EST",
+    null,
+    2023
+   ],
+   [
+    "76574zThisLandOfOursWyomingPrint2Vwr",
+    "WYOMING CASPAR & CHEYENNE 1947 EDUCATIONAL FILM \"THIS LAND OF OURS\" 76574z",
+    null,
+    null
+   ],
+   [
+    "CSPAN3_20261126_160400_Lois_Romano_An_Inconvenient_Widow",
+    "Lois Romano, \"An Inconvenient Widow\" : CSPAN3 : November 26, 2026 11:04am-11:50am EST",
+    null,
+    2026
+   ],
+   [
+    "CSPAN_20250823_063700_Peter_Navarro_Reacts_To_Fed_Chair_Powells_Jackson_Hole_Speech",
+    "Peter Navarro Reacts To Fed Chair Powell's Jackson Hole Speech : CSPAN : August 23, 2025 2:37am-2:45am EDT",
+    null,
+    2025
+   ]
+  ],
+  "archive:teton range": [
+   [
+    "TheVistaGroup-NationalParkGrandTetonMountRainierGlacierWaterton",
+    "1997 VHS \u2022 National Park: Grand Teton, Mount Rainier, Glacier & Waterton 60 FPS",
+    null,
+    1997
+   ],
+   [
+    "RBltn7b4YoXrMlvLj1jQPsbzLwpc1u",
+    "\" YELLOWSTONE AND THE GRAND TETONS \" 1947 WESTERN AIR LINES TRAVELOGUE FILM NATIONAL PARKS XD6556",
+    null,
+    null
+   ],
+   [
+    "lapis-flavus",
+    "Lapis flavus. A photoalbum",
+    null,
+    2020
+   ],
+   [
+    "CLIMBTALK-Bryan-Martin-Fritz-Sperry-Mike-Homner-1-29-2016-video",
+    "ClimbTalk Episode 173 Bryan Martin, Fritz Sperry & Mike Homner Video 01/29/2016",
+    "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    null
+   ],
+   [
+    "4PiaYxIHAWdyuL7e1mk1a8FhCgD6wh",
+    "\u201c BADLANDS OF SOUTH DAKOTA \u201d 1940\u2019S HOME MOVIE MT. RUSHMORE CRAZY HORSE MEMORIAL GRAND TETON 4393",
+    null,
+    null
+   ],
+   [
+    "BlooqKNb4gEeOy18LvJ6UakJKF6n6G",
+    "\"PRAIRIE PARADISE\" AMERICA! TV SHOW GRAND TETONS JACKSON, WYOMING & LEGEND CITY AMUSEMENT PARK XD5535",
+    null,
+    null
+   ],
+   [
+    "nps-video-grte-introduction-to-teton-geology",
+    "Introduction to Teton Geology (Grand Teton National Park, NPS video)",
+    "https://creativecommons.org/publicdomain/mark/1.0/",
+    null
+   ],
+   [
+    "MidwestH1952",
+    "Midwest Holiday (Part I)",
+    "http://creativecommons.org/licenses/publicdomain/",
+    1952
+   ],
+   [
+    "RhF5ESv8hjX8Ima5bORSWiJhS4kzGN",
+    "\u201c BADLANDS OF SOUTH DAKOTA \u201d 1940\u2019S HOME MOVIE MT. RUSHMORE CRAZY HORSE MEMORIAL GRAND TETON 4393",
+    null,
+    null
+   ],
+   [
+    "ConradSchwiering",
+    "Conrad Schwiering",
+    null,
+    1982
+   ],
+   [
+    "GrandTetonsPanorama",
+    "Grand Tetons Panorama",
+    "http://creativecommons.org/licenses/by-nc/2.5/",
+    null
+   ],
+   [
+    "CLIMBTALK-Lee-Smith-Tim-Watts-8-18-2017-video",
+    "CLIMBTALK - Lee Smith & Tim Watts - 08/18/2017 - video",
+    "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    null
+   ],
+   [
+    "62354-midwest-holiday",
+    "MIDWEST HOLIDAY 1952 TRAVELOGUE FILM CHICAGO LAKE MICHIGAN MISSOURI NEBRASKA WYOMING 62354",
+    "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    null
+   ],
+   [
+    "B8yMqUQ2MTmn6QGbedNUn8DTztqW8u",
+    "\u201c SCENICLAND, USA \u201d 1960s TV EPISODE GRAND CANYON, SALT LAKE, WHITE SANDS, DEVIL'S TOWER AMERICA! XD5316",
+    null,
+    null
+   ],
+   [
+    "TheVistaGroup-GrandTetonNationalPark",
+    "1988 VHS \u2022\u00a0Grand Teton National Park\u00a060 FPS",
+    null,
+    1988
+   ],
+   [
+    "CLIMBTALK-Max-Manson-11-17-2017-video",
+    "Max Manson Colorado Climbing Legend CLIMBTALK 11/17/2017",
+    "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+    2017
+   ],
+   [
+    "grand-teton-and-glacier-great-national-parks-presented-by-readers-digest",
+    "Grand Teton And Glacier: Great National Parks Presented By Reader's Digest",
+    null,
+    1992
+   ],
+   [
+    "climbtalk-Bill-Wright-Leigha-Bohn-12-11-2015-1",
+    "ClimbTalk Episode 168 Bill Wright & Leigha Bohn Video 12/11/2015",
+    null,
+    null
+   ],
+   [
+    "43934-the-bad-lands-of-sd-mos-vwr",
+    "\u201c BADLANDS OF SOUTH DAKOTA \u201d 1940\u2019S HOME MOVIE MT. RUSHMORE CRAZY HORSE MEMORIAL GRAND TETON 43934",
+    null,
+    null
+   ],
+   [
+    "youtube-L2Gb8OuEVhg",
+    "Tesla Camping In National Parks And Road Trip - Montana to Utah",
+    null,
+    2020
+   ],
+   [
+    "MidwestH1952_2",
+    "Midwest Holiday (Part II)",
+    "http://creativecommons.org/licenses/publicdomain/",
+    1952
+   ]
+  ],
+  "loc:Grand Teton Jackson Hole": 40,
+  "loc:Mormon Row Wyoming": 40,
+  "loc:Jackson Hole homestead": 9,
+  "loc:Teton Range Snake River": 3
+ },
+ "video": [
+  {
+   "source": "archive.org",
+   "id": "nps-video-grte-wildlife-viewing-in-grand-teton-national-park",
+   "title": "Wildlife Viewing in Grand Teton National Park (Grand Teton National Park, NPS video)",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "year": null,
+   "file": "video/archive_9069fea51d.mp4",
+   "src_url": "https://archive.org/download/nps-video-grte-wildlife-viewing-in-grand-teton-national-park/grte-Wildlife-Viewing-2011_480x270.mp4",
+   "w": 480,
+   "h": 270,
+   "dur": 147.776
+  },
+  {
+   "source": "archive.org",
+   "id": "nps-video-grte-geology-of-mt-moran",
+   "title": "Geology of Mt. Moran (Grand Teton National Park, NPS video)",
+   "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "year": null,
+   "file": "video/archive_0a05153575.mp4",
+   "src_url": "https://archive.org/download/nps-video-grte-geology-of-mt-moran/grte-Geology_Moran_2011_480x270.mp4",
+   "w": 480,
+   "h": 270,
+   "dur": 186.048
+  },
+  {
+   "source": "archive.org",
+   "id": "Xcorps49ROADtour2hd2",
+   "title": "Xcorps TV 49. ROAD TOUR 2",
+   "license": null,
+   "year": 2010,
+   "file": "video/archive_62bfb4447e.mp4",
+   "src_url": "https://archive.org/download/Xcorps49ROADtour2hd2/Xcorps49ROADtour2hd2.mp4",
+   "w": 640,
+   "h": 360,
+   "dur": 240.006673
+  },
+  {
+   "source": "archive.org",
+   "id": "TheVistaGroup-NationalParkGrandTetonMountRainierGlacierWaterton",
+   "title": "1997 VHS \u2022 National Park: Grand Teton, Mount Rainier, Glacier & Waterton 60 FPS",
+   "license": null,
+   "year": 1997,
+   "file": "video/archive_84fbb41f92.mp4",
+   "src_url": "https://archive.org/download/TheVistaGroup-NationalParkGrandTetonMountRainierGlacierWaterton/National%20Park%20VHS%20Grand%20Teton%2C%20Mount%20Rainier%2C%20Glacier%20%26%20Waterton%20%E2%80%A2%2060%20FPS%201997.mp4",
+   "w": 654,
+   "h": 480,
+   "dur": 240.006673
+  },
+  {
+   "source": "archive.org",
+   "id": "RBltn7b4YoXrMlvLj1jQPsbzLwpc1u",
+   "title": "\" YELLOWSTONE AND THE GRAND TETONS \" 1947 WESTERN AIR LINES TRAVELOGUE FILM NATIONAL PARKS XD6556",
+   "license": null,
+   "year": null,
+   "file": "video/archive_ff16d1aab0.mp4",
+   "src_url": "https://archive.org/download/RBltn7b4YoXrMlvLj1jQPsbzLwpc1u/tmpi4rks55a.mp4",
+   "w": 854,
+   "h": 480,
+   "dur": 240.033361
+  },
+  {
+   "source": "archive.org",
+   "id": "lapis-flavus",
+   "title": "Lapis flavus. A photoalbum",
+   "license": null,
+   "year": 2020,
+   "file": "video/archive_ce4e1a305d.mp4",
+   "src_url": "https://archive.org/download/lapis-flavus/LapisFlavus.ia.mp4",
+   "w": 1280,
+   "h": 720,
+   "dur": 240.00924
+  },
+  {
+   "source": "archive.org",
+   "id": "CLIMBTALK-Bryan-Martin-Fritz-Sperry-Mike-Homner-1-29-2016-video",
+   "title": "ClimbTalk Episode 173 Bryan Martin, Fritz Sperry & Mike Homner Video 01/29/2016",
+   "license": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+   "year": null,
+   "file": "video/archive_67bbd84f88.mp4",
+   "src_url": "https://archive.org/download/CLIMBTALK-Bryan-Martin-Fritz-Sperry-Mike-Homner-1-29-2016-video/climbtalk-1-29-2016-5.mp4",
+   "w": 640,
+   "h": 360,
+   "dur": 138.138138
+  }
+ ],
+ "img": [
+  {
+   "source": "loc",
+   "title": "The most magnificent peaks of the Teton Mountains appear to leap straight out of the Jackson valley, Jackson Hole as locals call it, in Grand Teton National Park in northwest Wyoming. Other relatively small portions of the scenic park spill into Montana and Idaho",
+   "link": "https://www.loc.gov/pictures/item/2017884798/",
+   "license": "check item rights (LoC)",
+   "created": "2015-09-19.",
+   "file": "img/loc_a57c166564.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/48100/48167r.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "The most magnificent peaks of the Teton Mountains appear to leap straight out of the Jackson valley, Jackson Hole as locals call it, in Grand Teton National Park in northwest Wyoming. Other relatively small portions of the scenic park spill into Montana and Idaho",
+   "link": "https://www.loc.gov/pictures/item/2017884799/",
+   "license": "check item rights (LoC)",
+   "created": "2015-09-19.",
+   "file": "img/loc_b1d1cd0b8b.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/48100/48168r.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "The most magnificent peaks of the Teton Mountains appear to leap straight out of the Jackson valley, Jackson Hole as locals call it, in Grand Teton National Park in northwest Wyoming. Other relatively small portions of the scenic park spill into Montana and Idaho",
+   "link": "https://www.loc.gov/pictures/item/2017884805/",
+   "license": "check item rights (LoC)",
+   "created": "2015-09-19.",
+   "file": "img/loc_912836aaf6.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/48100/48174r.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "The most magnificent peaks of the Teton Mountains appear to leap straight out of the Jackson valley, Jackson Hole as locals call it, in Grand Teton National Park in northwest Wyoming. Other relatively small portions of the scenic park spill into Montana and Idaho",
+   "link": "https://www.loc.gov/pictures/item/2017884806/",
+   "license": "check item rights (LoC)",
+   "created": "2015-09-19.",
+   "file": "img/loc_10ca2b0123.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/48100/48175r.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "The most magnificent peaks of the Teton Mountains appear to leap straight out of the Jackson valley, Jackson Hole as locals call it, in Grand Teton National Park in northwest Wyoming. Other relatively small portions of the scenic park spill into Montana and Idaho",
+   "link": "https://www.loc.gov/pictures/item/2017884810/",
+   "license": "check item rights (LoC)",
+   "created": "2015-09-19.",
+   "file": "img/loc_0a53799c5e.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/48100/48179r.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "The most magnificent peaks of the Teton Mountains appear to leap straight out of the Jackson valley, Jackson Hole as locals call it, in Grand Teton National Park in northwest Wyoming. Other relatively small portions of the scenic park spill into Montana and Idaho",
+   "link": "https://www.loc.gov/pictures/item/2017884811/",
+   "license": "check item rights (LoC)",
+   "created": "2015-09-19.",
+   "file": "img/loc_5cab256c97.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/48100/48180r.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "The most magnificent peaks of the Teton Mountains appear to leap straight out of the Jackson valley, Jackson Hole as locals call it, in Grand Teton National Park in northwest Wyoming. Other relatively small portions of the scenic park spill into Montana and Idaho",
+   "link": "https://www.loc.gov/pictures/item/2017884812/",
+   "license": "check item rights (LoC)",
+   "created": "2015-09-19.",
+   "file": "img/loc_251b941491.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/48100/48181r.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "The most magnificent peaks of the Teton Mountains appear to leap straight out of the Jackson valley, Jackson Hole as locals call it, in Grand Teton National Park in northwest Wyoming. Other relatively small portions of the scenic park spill into Montana and Idaho",
+   "link": "https://www.loc.gov/pictures/item/2017884813/",
+   "license": "check item rights (LoC)",
+   "created": "2015-09-19.",
+   "file": "img/loc_3e6bb18084.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/48100/48182r.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "A carefully constructed, and preserved, barn along \"Mormon Row\" in northwest Wyoming's Grand Teton National Park",
+   "link": "https://www.loc.gov/pictures/item/2017685923/",
+   "license": "check item rights (LoC)",
+   "created": "2015-09-18.",
+   "file": "img/loc_dbb046c232.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/35400/35440r.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "A carefully constructed, and preserved, barn along \"Mormon Row\" in northwest Wyoming's Grand Teton National Park",
+   "link": "https://www.loc.gov/pictures/item/2017685924/",
+   "license": "check item rights (LoC)",
+   "created": "2015-09-18.",
+   "file": "img/loc_d0b9b145c9.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/35400/35441r.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "A carefully constructed, and preserved, barn along \"Mormon Row\" in northwest Wyoming's Grand Teton National Park",
+   "link": "https://www.loc.gov/pictures/item/2017685925/",
+   "license": "check item rights (LoC)",
+   "created": "2015-09-18.",
+   "file": "img/loc_069144c982.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/35400/35442r.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "A carefully constructed, and preserved, barn along \"Mormon Row\" in northwest Wyoming's Grand Teton National Park",
+   "link": "https://www.loc.gov/pictures/item/2017685927/",
+   "license": "check item rights (LoC)",
+   "created": "2015-09-18.",
+   "file": "img/loc_9638b138e4.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/35400/35444r.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "A carefully constructed, and preserved, barn along \"Mormon Row\" in northwest Wyoming's Grand Teton National Park",
+   "link": "https://www.loc.gov/pictures/item/2017685928/",
+   "license": "check item rights (LoC)",
+   "created": "2015-09-18.",
+   "file": "img/loc_0cec389b12.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/35400/35445r.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "Barn on \"Mormon Row,\" a Mormon settlement in Jackson Hole (or valley) in what is now Grand Teton National Park in Teton County, Wyoming",
+   "link": "https://www.loc.gov/pictures/item/2017688478/",
+   "license": "check item rights (LoC)",
+   "created": "2016-05-31.",
+   "file": "img/loc_41374f3515.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/38500/38586r.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "Barn on \"Mormon Row,\" a Mormon settlement in Jackson Hole (or valley) in what is now Grand Teton National Park in Teton County, Wyoming",
+   "link": "https://www.loc.gov/pictures/item/2017688480/",
+   "license": "check item rights (LoC)",
+   "created": "2016-05-31.",
+   "file": "img/loc_6a289c3dbb.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/38500/38588r.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "Mormon Row, Mormon Row Road near intersection of Antelope Flats Road, Kelly, Teton County, WY",
+   "link": "https://www.loc.gov/pictures/item/wy0337/",
+   "license": "check item rights (LoC)",
+   "created": "Documentation compiled after 1933",
+   "file": "img/loc_a16ac72401.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/wy/wy0300/wy0337/sheet/00001r.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "Dwelling along \"Mormon Row\" in the Jackson Hole (as locals call a valley) beneath the Teton Range in Grand Teton National Park, in the northwest corner of Wyoming",
+   "link": "https://www.loc.gov/pictures/item/2017884241/",
+   "license": "check item rights (LoC)",
+   "created": "2016-05-31.",
+   "file": "img/loc_5bbb00e2a4.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/47600/47610r.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "Dwelling along \"Mormon Row\" in the Jackson Hole (as locals call a valley) beneath the Teton Range in Grand Teton National Park, in the northwest corner of Wyoming",
+   "link": "https://www.loc.gov/pictures/item/2017884244/",
+   "license": "check item rights (LoC)",
+   "created": "2016-05-31.",
+   "file": "img/loc_09bdfbc681.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/47600/47613r.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "Dwellings along \"Mormon Row\" in the Jackson Hole (as locals call a valley) beneath the Teton Range in Grand Teton National Park, in the northwest corner of Wyoming",
+   "link": "https://www.loc.gov/pictures/item/2017884245/",
+   "license": "check item rights (LoC)",
+   "created": "2016-05-31.",
+   "file": "img/loc_670da27408.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/47600/47614r.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "Menor's Ferry, Snake River, Moose, Teton County, WY",
+   "link": "https://www.loc.gov/pictures/item/wy0036/",
+   "license": "check item rights (LoC)",
+   "created": "Documentation compiled after 1933",
+   "file": "img/loc_7c57023d44.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/wy/wy0000/wy0036/photos/174562pr.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "Geraldine Lucas Homestead, West bank Cottonwood Creek, 2.5 miles downstream from Jenny Lake, Moose, Teton County, WY",
+   "link": "https://www.loc.gov/pictures/item/wy0232/",
+   "license": "check item rights (LoC)",
+   "created": "Documentation compiled after 1933",
+   "file": "img/loc_f9958b93de.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/wy/wy0200/wy0232/photos/041253pr.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "Bar B C Ranch, Moose, Teton County, WY",
+   "link": "https://www.loc.gov/pictures/item/wy0095/",
+   "license": "check item rights (LoC)",
+   "created": "Documentation compiled after 1933",
+   "file": "img/loc_cf621f1e9f.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/wy/wy0000/wy0095/sheet/00001r.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "James H. Mangus Cabin, Moose, Teton County, WY",
+   "link": "https://www.loc.gov/pictures/item/wy0136/",
+   "license": "check item rights (LoC)",
+   "created": "Documentation compiled after 1933",
+   "file": "img/loc_550d252ae7.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/wy/wy0100/wy0136/photos/174572pr.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "Cunningham Cabin, Between Snake River & U.S. Route 89, Moose, Teton County, WY",
+   "link": "https://www.loc.gov/pictures/item/wy0038/",
+   "license": "check item rights (LoC)",
+   "created": "Documentation compiled after 1933",
+   "file": "img/loc_c4f4ed91f0.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/habshaer/wy/wy0000/wy0038/photos/174574pr.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "The majestic peaks of the Teton Range tower over the Snake River in Grand Teton National Park in northwestern Wyoming",
+   "link": "https://www.loc.gov/pictures/item/2017685962/",
+   "license": "check item rights (LoC)",
+   "created": "2015-09-19.",
+   "file": "img/loc_1af839be52.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/35400/35479r.jpg"
+  },
+  {
+   "source": "loc",
+   "title": "The Grand Teton mountain range looms in the distance near the small town of Tetonia and the snaking Teton River in eastern Idaho, which takes its name from those peaks",
+   "link": "https://www.loc.gov/pictures/item/2023697695/",
+   "license": "check item rights (LoC)",
+   "created": "2022-08-24.",
+   "file": "img/loc_1b854fe6e4.jpg",
+   "src_url": "https://tile.loc.gov/storage-services/service/pnp/highsm/71000/71063r.jpg"
+  }
+ ],
+ "fail": [
+  {
+   "source": "archive.org",
+   "id": "cubanc_000432",
+   "title": "Yellowstone Trip: Grand Canyon to Tetons",
+   "license": null,
+   "year": 1946,
+   "err": 401
+  },
+  {
+   "source": "archive.org",
+   "id": "CSPAN3_20240210_001400_Agriculture_Secretary_Discusses_the_Departments_Priorities_and_Goals",
+   "title": "Agriculture Secretary Discusses the Department's Priorities and Goals : CSPAN3 : February 9, 2024 7:14pm-8:02pm EST",
+   "license": null,
+   "year": 2024,
+   "err": 401
+  },
+  {
+   "source": "archive.org",
+   "id": "CSPAN_20220827_224000_Federal_Reserve_Chair_Gives_Remarks_at_Jackson_Hole_Symposium",
+   "title": "Federal Reserve Chair Gives Remarks at Jackson Hole Symposium : CSPAN : August 27, 2022 6:40pm-6:53pm EDT",
+   "license": null,
+   "year": 2022,
+   "err": 401
+  },
+  {
+   "source": "archive.org",
+   "id": "CSPAN_20231109_005300_OMB_Director_and_Interior_Secretary_Discuss_the_Presidents_Budget...",
+   "title": "OMB Director and Interior Secretary Discuss the President's Budget Priorities : CSPAN : November 8, 2023 7:53pm-8:57pm EST",
+   "license": null,
+   "year": 2023,
+   "err": 401
+  },
+  {
+   "source": "archive.org",
+   "id": "CSPAN_20230902_054200_Federal_Reserve_Chair_on_Economic_Outlook__Monetary_Policy",
+   "title": "Federal Reserve Chair on Economic Outlook & Monetary Policy : CSPAN : September 2, 2023 1:42am-2:00am EDT",
+   "license": null,
+   "year": 2023,
+   "err": 401
+  }
+ ]
+}
