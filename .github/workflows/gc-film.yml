@@ -22,7 +22,7 @@ jobs:
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
-          cd /tmp/fbs && git sparse-checkout set --no-cone /grandcanyon-release/p1 /grandcanyon-release/p2 /grandcanyon-release/p3 /audio-tracks /grandcanyon-narr /grandcanyon-release/film
+          cd /tmp/fbs && git sparse-checkout set --no-cone /grandcanyon-release/p1 /grandcanyon-release/p2 /grandcanyon-release/p3 /audio-tracks/scoizFsVLp8_es.m4a /audio-tracks/scoizFsVLp8_pt.m4a /audio-tracks/tVb-NHcaKPk_es.m4a /audio-tracks/tVb-NHcaKPk_pt.m4a /audio-tracks/rM0Lx2rsEOA_es.m4a /audio-tracks/rM0Lx2rsEOA_pt.m4a /grandcanyon-narr /yellowstone-release/film_endcard.mp4 /yellowstone-release/zionfilm/thumb.jpg /grandcanyon/index.json /grandcanyon3/index.json /grandcanyon4/index.json /grandcanyon5/index.json
           mkdir -p /tmp/w && cd /tmp/w
           for c in 1 2 3; do
             cat /tmp/fbs/grandcanyon-release/p$c/gc_p${c}_final.mp4.part* > p$c.mp4
@@ -46,11 +46,13 @@ jobs:
         if: inputs.mode == 'build'
         env: { TRIMS: "${{ inputs.trims }}" }
         run: |
-          cd /tmp/w && python3 $GITHUB_WORKSPACE/scripts/gc_film_build.py "$TRIMS" /tmp/fbs
+          cd /tmp/fbs && f=$(git ls-tree -r --name-only HEAD | grep -E '^grandcanyon[0-9]?/img/.*c7983c1cad' | head -1); echo "thumb src: $f"; git sparse-checkout add "/$f" && mkdir -p /tmp/thumbsrc && cp "$f" /tmp/thumbsrc/
+          cd /tmp/w && python3 $GITHUB_WORKSPACE/scripts/gc_endcard.py p3.mp4 /tmp/fbs /tmp/fbs/gc-film-endcard.mp4
+          python3 $GITHUB_WORKSPACE/scripts/gc_film_build.py "$TRIMS" /tmp/fbs
           python3 $GITHUB_WORKSPACE/scripts/gc_film_meta.py
           mkdir -p /tmp/fbs/grandcanyon-release/film && cd /tmp/fbs/grandcanyon-release/film && rm -f *
           split -b 95m -d -a 2 /tmp/w/film.mp4 gc_film_final.mp4.part && sha256sum /tmp/w/film.mp4 | sed 's#/tmp/w/film.mp4#gc_film_final.mp4#' > gc_film_final.mp4.sha256
-          cp /tmp/w/out/* . && ls -la
+          cp /tmp/w/out/* . && cp /tmp/fbs/gc-film-endcard.mp4 . && ls -la
           cd /tmp/fbs && git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com
           git sparse-checkout add /grandcanyon-release/film && git add grandcanyon-release/film && git commit -qm "gcfilm: complete cut" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && break; sleep $((i*5)); done
       - name: QA (blackdetect, loudness, join frames)

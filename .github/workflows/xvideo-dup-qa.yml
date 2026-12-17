@@ -21,7 +21,7 @@ jobs:
       - name: Gate
         run: |
           O=""; [ -n "${{ inputs.only }}" ] && O="--only ${{ inputs.only }}"
-          python3 content/zion/tools/xvideo_dup_qa.py /tmp/fbs/yellowstone-media/zion3/img:/tmp/fbs/zion4/img:/tmp/fbs/zion4b/img:/tmp/fbs/zion5/img:/tmp/fbs/zion6/img:content/zion/own content/zion/tools/shorts_p3_spec.json content/zion/tools/shorts_p4_spec.json content/zion/tools/shorts_p5_spec.json content/zion/tools/shorts_p6_spec.json $O --writecache
+          python3 content/zion/tools/xvideo_dup_qa.py /tmp/fbs/yellowstone-media/zion3/img:/tmp/fbs/zion4/img:/tmp/fbs/zion4b/img:/tmp/fbs/zion5/img:/tmp/fbs/zion6/img:content/zion/own content/zion/tools/shorts_p3_spec.json content/zion/tools/shorts_p4_spec.json content/zion/tools/shorts_p5_spec.json content/zion/tools/shorts_p6_spec.json content/zion/tools/shorts_p7_spec.json content/zion/tools/shorts_p8_spec.json content/grandcanyon/shorts_p1_spec.json content/grandcanyon/shorts_p2_spec.json content/grandcanyon/shorts_p3_spec.json content/granteton/shorts_p1_spec.json $O --writecache
       - name: Commit hash cache
         if: always()
         run: |
