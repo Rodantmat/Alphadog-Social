@@ -410,3 +410,15 @@
 - YouTube: 11 comment_*.json pending; earliest "after" is 2026-12-17T20:06Z, so none overdue. yt-followup not dispatched.
 - yt-link: no run in the 30-run window. Backup dispatch is for the 02:35Z run only, so not dispatched now.
 - Next due: z8s2_ig and z8s2_fb at 2026-12-17T20:00Z.
+
+## 2026-12-17 20:36 UTC OK
+- Missed posts found: 0 (queue: all 352 past-due items have done/permalink; none without done, none held).
+- Posted now: none. Latest posted: z8s2_ig/z8s2_fb 20:00Z (IG permalink DhEA86cRT8r; FB reel 1066598823116007 published).
+- Stories: z8t2_ig/z8t2_fb 19:00Z done (media 18136618789764729).
+- tiktok_backlog: 0 past-due unscheduled, unheld.
+- V52 holds: none encountered among past-due items.
+- yt-followup: no comment_*.json past its after-time (earliest after 2026-12-18T01:06Z); not dispatched. A yt-followup run 50151754366 was already in_progress (created 20:35:45Z, not by this watchdog).
+- yt-link: backup dispatch not due (window 02:35Z); not dispatched. yt-link runs were not in the last 30 social-repo runs, so their status is not verified here.
+- social-post.yml: none of the last 30 social-repo runs was social-post.yml, so the last-4 conclusion check could not be completed; indirect evidence: all recent posts recorded done with permalinks.
+- Other failures seen in last 30 social-repo runs (outside social-post/yt-link scope, not investigated): gc-shorts 50146655544, yellowstone-ys23-shorts 50146139033, yt-audio-track 50148099306.
+- Run ids used: 50151754366 (yt-followup, in progress, not triggered here), none triggered by this run.
