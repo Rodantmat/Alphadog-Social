@@ -33,3 +33,8 @@
 - 2020 reservations: from 11 Jun 2020 (1,700 vehicle passes/day), system ended 1 Nov 2020. https://www.nps.gov/yose/learn/news/yosemite-national-park-continues-a-phased-reopening-on-thursday-june-11-2020.htm
 ## Rules for scripts
 - Use hedged wording on every FLAG. Never state the Mariposa Battalion as heroes; Native dispossession stated plainly with NPS source. Do not claim Yosemite was "the first national park" (it is the third; the 1864 Grant is the first time the federal government set land aside for public enjoyment).
+## Added for Part 1 script (hedged)
+- Hutchings party 1855 first tourist party (NPS stories page); Bunnell wrote of tears at first view (Bunnell, Discovery of the Yosemite, 1880); name origin uncertain (NPS: neighbors' term for the Ahwahneechee). https://www.nps.gov/yose/learn/historyculture/stories.htm
+- Watkins and Bierstadt: "often credited" with building support for the 1864 Grant (LoC/NPS) - never state as proven. https://www.loc.gov/item/today-in-history/june-30
+- Josiah Whitney (state geologist) held the floor collapsed; Muir's glacial theory prevailed. http://www.nps.gov/yose/learn/historyculture/muir.htm
+- NPS: by 1910 over 90% of original Ahwahneechee inhabitants dead or missing (script says "most").
