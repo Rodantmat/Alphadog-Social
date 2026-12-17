@@ -62,9 +62,10 @@ def skip_cuts(k, need):
         o = max(hit) + 0.2
     return o
 MOT = json.load(open(f"{H}/own/clip_motion.json")) if os.path.exists(f"{H}/own/clip_motion.json") else {}
-def win(need, inrow, prefs, early=False):
+SAT = json.load(open(f"{H}/own/clip_sat.json")) if os.path.exists(f"{H}/own/clip_sat.json") else {}
+def win(need, inrow, prefs, early=False, nopale=False):
     """one clip per spot inside a video; least-used clips first (max 3 windows per clip), preferred spots first among equals"""
-    cand = [k for k in L if spot(k) not in inrow and skip_cuts(k, need) + need <= L[k] - 1.3 and uses[k] < 3 and not (early and MOT.get(k, 9) < 0.5)]
+    cand = [k for k in L if spot(k) not in inrow and skip_cuts(k, need) + need <= L[k] - 1.3 and uses[k] < 3 and not (early and MOT.get(k, 9) < 0.5) and not (nopale and SAT.get(k, 99) < 31)]
     if not cand: raise SystemExit(f"no window for need {need:.1f}")
     k = min(cand, key=lambda k: (uses[k], not any(p in k for p in prefs), -(L[k] - cur[k])))
     cur[k] = skip_cuts(k, need); o = cur[k]; cur[k] += max(need + 0.25, STEP); uses[k] += 1; inrow.add(spot(k)); return f"V:{k}@{o:.2f}"
@@ -83,7 +84,7 @@ for pre, c, items, vid, e1, ptitle in (P2, P3):
         per = tot / nsh; need = per + 0.35; inrow = set(); imgs = []
         for k in range(nsh):
             if k == (2 if nsh >= 5 else 1): imgs.append(still); continue
-            imgs.append(win(need, inrow, prefs, early=(k <= 1)))
+            imgs.append(win(need, inrow, prefs, early=(k <= 1), nopale=(kind == "story" or k == 0)))
         n += 1
         out.append({"id": f"{pre}{iid}", "kind": kind, "segs": [f"{c}_{s}" for s in sg], "hook": hook, "imgs": imgs, "file": f"ys_{pre}{iid}.mp4", "key": 120 + n, "end1": e1, "end2": "Watch the full part on YouTube", "caption": trim(" ".join(SEG[c][s] for s in sg)), "credit": CR, "url": f"https://youtu.be/{vid}", "style": n % 4, "part": ptitle})
         print(out[-1]["id"], kind, round(tot, 1), len(imgs), imgs)
