@@ -38,3 +38,9 @@
 - Watkins and Bierstadt: "often credited" with building support for the 1864 Grant (LoC/NPS) - never state as proven. https://www.loc.gov/item/today-in-history/june-30
 - Josiah Whitney (state geologist) held the floor collapsed; Muir's glacial theory prevailed. http://www.nps.gov/yose/learn/historyculture/muir.htm
 - NPS: by 1910 over 90% of original Ahwahneechee inhabitants dead or missing (script says "most").
+## Added for Parts 2-3 (hedged)
+- Muir "hoofed locusts" (My First Summer in the Sierra, 1869 sheep trip); Whitney catastrophe theory. https://vault.sierraclub.org/john_muir_exhibit/life/muir_biography.html
+- U.S. Army administered Yosemite National Park from 1891 until NPS (1914 end of cavalry control; NPS took over 1916). https://www.nps.gov/yose/learn/historyculture/army-in-yosemite.htm [verify on build; script says "soldiers patrolled"]
+- Mather anecdote (Lane: "come run them yourself") - script: "according to the familiar story". https://www.nps.gov/articles/npshistory-creation.htm
+- Firefall ritual call "Let the fire fall"; fire pushed from Glacier Point ~3,000 ft; ended 25 Jan 1968; Horsetail Fall February glow. https://yosemite.org/horsetail-fall ; https://www.nps.gov/articles/historic-ashes-glacier-point-hotel-1969.htm
+- El Capitan 1958: 47 days over about 18 months (AAC). 1997 flood: rain on snow, 1-3 Jan 1997.
