@@ -21,7 +21,7 @@ jobs:
           D=/tmp/fb/${{ inputs.base }}/${{ inputs.film }}
           cat $D/*_final.mp4.part* > /tmp/full.mp4
           echo "sha expected: $(cut -c1-16 $D/*_final.mp4.sha256) got: $(sha256sum /tmp/full.mp4 | cut -c1-16)"
-          ffprobe -v error -show_entries format=duration -of default=nw=1 /tmp/full.mp4 $D/film_${{ inputs.lang }}.m4a
+          for f in /tmp/full.mp4 $D/film_${{ inputs.lang }}.m4a; do ffprobe -v error -show_entries format=duration -of default=nw=1 $f; done
           ffmpeg -v error -y -i /tmp/full.mp4 -i $D/film_${{ inputs.lang }}.m4a -map 0:v:0 -map 1:a:0 -vf scale=-2:${{ inputs.height }} -c:v libx264 -preset veryfast -crf 26 -maxrate 2000k -bufsize 4000k -c:a aac -b:a 128k -shortest -movflags +faststart /tmp/spotify_${{ inputs.film }}_${{ inputs.lang }}.mp4
           ls -la /tmp/spotify_*.mp4; ffprobe -v error -show_entries format=duration,size -of default=nw=1 /tmp/spotify_*.mp4
           cp $D/thumb.jpg /tmp/spotify_${{ inputs.film }}_thumb.jpg
