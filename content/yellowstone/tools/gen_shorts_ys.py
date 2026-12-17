@@ -15,12 +15,12 @@ SEG = {"c2": load("ch2"), "c3": load("ch3")}
 # id, kind, segs, hook, still, preferred own-clip spots (name substrings), CTA end text
 P2 = ("y2", "c2", [
  ("s1", "short", ["s013", "s014"], "Nobody was left to run Yellowstone in 1886", "ch2_nps_structures_09591", ["mammoth", "grandloop", "madison"]),
- ("s2", "short", ["s019", "s020"], "Thirty-five Army buildings still stand at Mammoth", "ch2_nps_military_09610", ["mammoth", "grandloop", "undine"]),
+ ("s2", "short", ["s020"], "Thirty-five Army buildings still stand at Mammoth", "ch2_nps_military_09610", ["mammoth", "grandloop", "undine"]),
  ("s3", "short", ["s021"], "Soldiers skied 20 miles a day to guard Yellowstone", "ch2_nps_military_16219", ["norrisback", "westthumb", "madison"]),
  ("s4", "short", ["s022"], "Buffalo Soldiers rode bicycles through Yellowstone", "ch2_nps_military_17057", ["mammoth", "orangespring", "splitcone"]),
  ("s5", "short", ["s029", "s030"], "Only 23 wild bison were left in 1902", "ch2_nps_wildlife_mgmt_03007", ["moose", "grandloop", "madison"]),
  ("s6", "short", ["s035", "s036"], "The ranger's flat hat came from the Army", "ch2_nps_military_16783", ["mammoth", "canyonvillage", "grandcanyon"]),
- ("s7", "short", ["s009"], "The famous Yellowstone campfire story probably never happened", "ch2_nps_people_02940", ["madison", "grandprismatic", "fountain"]),
+ ("s7", "short", ["s011"], "Hunters killed 3,000 elk in one Yellowstone winter", "ch2_nps_people_02940", ["madison", "grandprismatic", "fountain"]),
  ("t1", "story", ["s005"], "The Army ran Yellowstone for 32 years", "ch2_nps_military_02989", ["mammoth", "grandloop"]),
  ("t2", "story", ["s016"], "The captain who cleared out Yellowstone's rule-breakers", "ch2_nps_military_02993", ["mammoth", "madison"]),
  ("t3", "story", ["s026"], "The bison photos were not Howell's kills", "ch2_commons_bison_skull_pile_1892", ["moose", "grandloop"]),
@@ -31,12 +31,12 @@ P2 = ("y2", "c2", [
 ], "P99Gu3GCZVw", "Yellowstone, Part 2", "When the Cavalry Guarded the Geysers")
 P3 = ("y3", "c3", [
  ("s1", "short", ["s009"], "A dawn attack at the Big Hole sent the Nez Perce toward Yellowstone", "ch3_nps_people_02995", ["henrys", "westyellowstone", "madison"]),
- ("s2", "short", ["s019", "s020"], "They let the captives go near Mud Volcano", "ch3_loc_joseph_00650888", ["mudvolcano", "fountain", "grandprismatic"]),
+ ("s2", "short", ["s019"], "They let the captives go near Mud Volcano", "ch3_loc_joseph_00650888", ["mudvolcano", "fountain", "grandprismatic"]),
  ("s3", "short", ["s023"], "Not every encounter in Yellowstone ended peacefully", "ch3_usgs_route_nez_perce_1877", ["grandcanyon", "undine", "mammoth"]),
  ("s4", "short", ["s007"], "Joseph's band refused to give up its home", "ch3_usgs_chief_joseph_1877", ["henrys", "westyellowstone", "cavefalls"]),
  ("s5", "short", ["s033"], "More than 400 Nez Perce surrendered on October 5, 1877", "ch3_commons_nelson_miles_1", ["grandloop", "norrisback", "bridgebay"]),
  ("s6", "short", ["s038", "s039"], "There's no future without forgiveness", "ch3_loc_joseph_2002722462", ["madison", "mudvolcano", "fountain"]),
- ("s7", "short", ["s015", "s016"], "Poker Joe tried to protect the tourists", "ch3_commons_yellow_wolf_1", ["fountain", "grandprismatic", "madison"]),
+ ("s7", "short", ["s016"], "Poker Joe tried to protect the tourists", "ch3_commons_yellow_wolf_1", ["fountain", "grandprismatic", "madison"]),
  ("t1", "story", ["s004"], "Possibly the only war fought inside a national park", "ch3_nps_people_02960", ["westyellowstone", "madison"]),
  ("t2", "story", ["s022"], "Hundreds of people and 2,000 horses crossed the river", "ch3_nps_indians_02725", ["mudvolcano", "madison"]),
  ("t3", "story", ["s012"], "Poker Joe guided them through the park", "ch3_commons_looking_glass_b_1", ["madison", "fountain"]),
@@ -53,12 +53,20 @@ for f in [x for x in sys.argv[3:]]: pass
 STEP = 6.05
 cur = {k: 0.0 for k in L}; uses = {k: 0 for k in L}
 def spot(k): return k.split("_")[2]
+CUTS = json.load(open(f"{H}/own/clip_cuts.json")) if os.path.exists(f"{H}/own/clip_cuts.json") else {}
+def skip_cuts(k, need):
+    o = cur[k]
+    for _ in range(8):
+        hit = [c for c in CUTS.get(k, []) if o - 0.15 < c < o + need + 0.6]
+        if not hit: break
+        o = max(hit) + 0.2
+    return o
 def win(need, inrow, prefs):
     """one clip per spot inside a video; least-used clips first (max 3 windows per clip), preferred spots first among equals"""
-    cand = [k for k in L if spot(k) not in inrow and cur[k] + need <= L[k] - 0.4 and uses[k] < 3]
+    cand = [k for k in L if spot(k) not in inrow and skip_cuts(k, need) + need <= L[k] - 1.3 and uses[k] < 3]
     if not cand: raise SystemExit(f"no window for need {need:.1f}")
     k = min(cand, key=lambda k: (uses[k], not any(p in k for p in prefs), -(L[k] - cur[k])))
-    o = cur[k]; cur[k] += max(need + 0.25, STEP); uses[k] += 1; inrow.add(spot(k)); return f"V:{k}@{o:.2f}"
+    cur[k] = skip_cuts(k, need); o = cur[k]; cur[k] += max(need + 0.25, STEP); uses[k] += 1; inrow.add(spot(k)); return f"V:{k}@{o:.2f}"
 def trim(t):
     if len(t) <= 300: return t
     c = t[:300]; i = max(c.rfind(". "), c.rfind("? ")); return c[:i + 1] if i > 80 else c.rsplit(" ", 1)[0] + "."
