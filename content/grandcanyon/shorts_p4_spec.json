@@ -10,11 +10,12 @@
    ],
    "hook": "The river was named for its color: red",
    "imgs": [
-    "V:gc_j21_marblecanyon_20211207195413@0.0",
-    "V:gc_j21_marblecanyon_20211207195714@0.0",
+    "V:gc_j21_monumentvalley_20211210150649@0.0",
+    "V:gc_j21_monumentvalley_20211210155408@0.0",
     "commons_792a105d55",
-    "V:gc_j21_glencanyondamo_20211208155606@0.0",
-    "V:gc_j23_coconinocounty_20230714082827@0.0"
+    "V:gc_j21_monumentvalley_20211210155707@0.0",
+    "V:gc_j21_monumentvalley_20211210155916@0.0",
+    "V:gc_j21_studhorsepoint_20211206124925@0.0"
    ],
    "file": "gc_p4_gs31.mp4",
    "key": 31,
@@ -23,7 +24,7 @@
    "caption": "Before the dams the Colorado ran warm, red and muddy. Its name means colored red, and it carried so much sediment it worked like sandpaper. Into that river, in 1869, came a one-armed Civil War veteran named John Wesley Powell.",
    "url": "",
    "film": "p1",
-   "credit": "Photo: public domain (public domain). Video: the creator's own footage.",
+   "credit": "Photo: National Park Service (public domain). Video: the creator's own footage.",
    "style": 0
   },
   {
@@ -46,7 +47,7 @@
    "caption": "Geologists call it the Great Unconformity. The park describes about 1.2 billion years missing in places: mountains rose, wore away to nothing, and the evidence went with them.",
    "url": "",
    "film": "p1",
-   "credit": "Photo: public domain (public domain). Video: the creator's own footage.",
+   "credit": "Photo: Vulturesong (CC0). Video: the creator's own footage.",
    "style": 1
   },
   {
@@ -58,11 +59,11 @@
    ],
    "hook": "They were days from the end of the river",
    "imgs": [
-    "V:gc_j23_wahweapoverloo_20230715081929@0.0",
-    "V:gc_j21_marblecanyon_20211207195528@0.0",
+    "V:gc_j21_marblecanyon_20211207195143@0.0",
+    "V:gc_j21_glencanyondamo_20211208153249@0.0",
     "commons_31c70c02e6",
-    "V:gc_j23_coconinocounty_20230714082807@0.0",
-    "V:gc_edited_20211206144751@0.0"
+    "V:gc_j21_marblecanyon_20211207194854@0.0",
+    "V:gc_j21_horseshoebend_20211206144813@0.0"
    ],
    "file": "gc_p4_gs33.mp4",
    "key": 33,
@@ -71,7 +72,7 @@
    "caption": "The men who climbed out were only a few days from the end of the rapids. Powell went home a hero, and a few years later he made the journey again, this time with scientists and photographers.",
    "url": "",
    "film": "p1",
-   "credit": "Photo: public domain (public domain). Video: the creator's own footage.",
+   "credit": "Photo: Grand Canyon National Park (CC BY 2.0). Video: the creator's own footage.",
    "style": 2
   },
   {
@@ -84,9 +85,8 @@
    "imgs": [
     "V:gc_j21_grandcanyondes_20211128165723@0.0",
     "V:gc_j23_grandviewpoint_20230713123805@0.0",
-    "commons_57d72d18b4",
     "V:gc_j21_littlecolorado_20211119164846@0.0",
-    "V:gc_j23_desertviewwatc_20230713134737@0.0"
+    "commons_57d72d18b4"
    ],
    "file": "gc_p4_gs34.mp4",
    "key": 34,
@@ -95,7 +95,7 @@
    "caption": "In 1903 the President told the crowd the canyon should be left as it was. Within two years a luxury hotel was opening on that very rim, and a railroad had already brought the crowds.",
    "url": "",
    "film": "p2",
-   "credit": "Photo: public domain (public domain). Video: the creator's own footage.",
+   "credit": "Photo: Grand Canyon National Park (public domain). Video: the creator's own footage.",
    "style": 3
   },
   {
@@ -107,11 +107,12 @@
    ],
    "hook": "300 times the land, and still not the whole story",
    "imgs": [
-    "V:gc_j21_buckskingulch_20211207150602@0.0",
-    "V:gc_j21_buckskingulch_20211207152713@0.0",
+    "V:gc_j21_page_20211208182809@0.0",
+    "V:gc_j21_studhorsepoint_20211206133814@0.0",
     "commons_e4ef5f0d30",
-    "V:gc_j23_wirepasstrailh_20230715111342@0.0",
-    "V:gc_j21_buckskingulch_20211207161101@0.0"
+    "V:gc_j21_studhorsepoint_20211206191729@0.0",
+    "V:gc_j21_antelopecanyon_20211209143131@0.0",
+    "V:gc_j21_buckskingulch_20211207150602@0.0"
    ],
    "file": "gc_p4_gs35.mp4",
    "key": 35,
@@ -120,7 +121,7 @@
    "caption": "The 1975 law recognized roughly 95,000 more acres of traditional use land. The trust land alone was more than 300 times the acreage assigned in 1882. It did not undo what had been lost, but it was a partial reversal.",
    "url": "",
    "film": "p2",
-   "credit": "Photo: public domain (public domain). Video: the creator's own footage.",
+   "credit": "Photo: Traveling Man (CC BY-SA 3.0). Video: the creator's own footage.",
    "style": 0
   },
   {
@@ -131,9 +132,9 @@
    ],
    "hook": "Bright Angel Trail: the canyon chose the route",
    "imgs": [
-    "V:gc_j21_antelopecanyon_20211209143411@0.0",
-    "V:gc_j23_wirepasstrailh_20230715101325@0.0",
-    "V:gc_j23_wirepasstrailh_20230715111323@0.0",
+    "V:gc_j21_buckskingulch_20211207152713@0.0",
+    "V:gc_j23_wirepasstrailh_20230715111342@0.0",
+    "V:gc_j21_buckskingulch_20211207161101@0.0",
     "commons_deeb01c885"
    ],
    "file": "gc_p4_gs36.mp4",
@@ -143,7 +144,7 @@
    "caption": "The Bright Angel Trail follows natural breaks in the cliffs. Park Service materials say the route roughly matches a path used for thousands of years by Native people, and follows an older Havasupai route.",
    "url": "",
    "film": "p2",
-   "credit": "Photo: public domain (public domain). Video: the creator's own footage.",
+   "credit": "Photo: 燃灯 (CC BY-SA 4.0). Video: the creator's own footage.",
    "style": 1
   },
   {
@@ -154,10 +155,11 @@
    ],
    "hook": "A national monument with a name 17 syllables long",
    "imgs": [
+    "V:gc_j23_desertviewwatc_20230713134737@0.0",
     "V:gc_j21_houserockroad_20211207175950@0.0",
+    "commons_ba3055cbbe",
     "V:gc_j23_grandviewpoint_20230713123725@0.0",
-    "V:gc_j23_grandcanyondes_20230713121819@0.0",
-    "commons_ba3055cbbe"
+    "V:gc_j23_grandcanyondes_20230713121819@0.0"
    ],
    "file": "gc_p4_gs37.mp4",
    "key": 37,
@@ -166,7 +168,7 @@
    "caption": "On 8 August 2023 a national monument was created next to the park: Baaj Nwaavjo I'tah Kukveni, or Ancestral Footprints of the Grand Canyon. It covers about 917,000 acres, with existing rights remaining.",
    "url": "",
    "film": "p3",
-   "credit": "Photo: public domain (public domain). Video: the creator's own footage.",
+   "credit": "Photo: Jriley17 (CC0). Video: the creator's own footage.",
    "style": 2
   },
   {
@@ -178,8 +180,8 @@
    "hook": "Only 5 to 20 percent of the sand is left",
    "imgs": [
     "V:gc_hsb_5646@6.0",
-    "V:gc_j23_grandcanyondes_20230713134745@0.0",
-    "V:gc_j21_antelopecanyon_20211209143116@0.0",
+    "V:gc_j21_marblecanyon_20211207195413@0.0",
+    "V:gc_j21_marblecanyon_20211207195714@0.0",
     "commons_9e518d9131"
    ],
    "file": "gc_p4_gs38.mp4",
@@ -189,7 +191,7 @@
    "caption": "Researchers estimate that the river below Glen Canyon Dam now carries perhaps only five to twenty percent of the sand it historically did. Without that sand, beaches shrink, and the habitat they provide shrinks with them.",
    "url": "",
    "film": "p3",
-   "credit": "Photo: public domain (public domain). Video: the creator's own footage.",
+   "credit": "Photo: Vulturesong (CC0). Video: the creator's own footage.",
    "style": 3
   },
   {
@@ -200,9 +202,9 @@
    ],
    "hook": "18 miles wide, a mile deep",
    "imgs": [
-    "V:gc_j21_antelopecanyon_20211209143210@0.0",
-    "V:gc_j21_antelopecanyon_20211209143305@0.0",
-    "V:gc_antelopecany_20211209143320@0.0",
+    "V:gc_j23_grandcanyondes_20230713134745@0.0",
+    "V:gc_j21_marblecanyon_20211207195528@0.0",
+    "V:gc_j21_glencanyondamo_20211208155606@0.0",
     "commons_0ad1e92876"
    ],
    "file": "gc_p4_st31.mp4",
@@ -212,7 +214,7 @@
    "caption": "At its widest the canyon is 18 miles from rim to rim, about 10 on average, and roughly a mile deep.",
    "url": "",
    "film": "p1",
-   "credit": "Photo: public domain (public domain). Video: the creator's own footage.",
+   "credit": "Photo: Luca Galuzzi (Lucag) (CC BY-SA 2.5). Video: the creator's own footage.",
    "style": 0
   },
   {
@@ -223,9 +225,9 @@
    ],
    "hook": "The canyon is carried away grain by grain",
    "imgs": [
-    "V:gc_edited_20211209140839@0.0",
-    "V:gc_j23_johnfordspoint_20230714160356@0.0",
-    "V:gc_j21_marblecanyon_20211207195413@6.1",
+    "V:gc_j23_coconinocounty_20230714082827@0.0",
+    "V:gc_j23_wahweapoverloo_20230715081929@0.0",
+    "V:gc_j23_coconinocounty_20230714082807@0.0",
     "commons_554e063e3d"
    ],
    "file": "gc_p4_st32.mp4",
@@ -235,7 +237,7 @@
    "caption": "Rock falls, rapids roll boulders, and every flood carries the canyon away a few grains at a time, down to the sea.",
    "url": "",
    "film": "p1",
-   "credit": "Photo: public domain (public domain). Video: the creator's own footage.",
+   "credit": "Photo: This Photo was taken by Wolfgang Moroder.  \n\nFeel free to us (CC BY-SA 3.0). Video: the creator's own footage.",
    "style": 1
   },
   {
@@ -246,9 +248,9 @@
    ],
    "hook": "One boat smashed, a third of the food gone",
    "imgs": [
-    "V:gc_j21_marblecanyon_20211207195714@6.1",
-    "V:gc_j21_glencanyondamo_20211208155606@6.1",
-    "V:gc_j23_coconinocounty_20230714082827@6.1",
+    "V:gc_edited_20211206144751@0.0",
+    "V:gc_j23_wirepasstrailh_20230715101325@0.0",
+    "V:gc_j23_wirepasstrailh_20230715111323@0.0",
     "commons_93e29ea394"
    ],
    "file": "gc_p4_st33.mp4",
@@ -258,7 +260,7 @@
    "caption": "Within weeks of launching in 1869, one boat was smashed in a rapid, and with it went a large part of the expedition's supplies, instruments and maps.",
    "url": "",
    "film": "p1",
-   "credit": "Photo: public domain (public domain). Video: the creator's own footage.",
+   "credit": "Photo: Eric Kilby (CC BY-SA 2.0). Video: the creator's own footage.",
    "style": 2
   },
   {
@@ -269,9 +271,9 @@
    ],
    "hook": "The woman who designed the rim",
    "imgs": [
-    "V:gc_j21_angelswindow_20211129193015@6.1",
-    "V:gc_j23_desertviewwatc_20230713140337@6.1",
-    "V:gc_j23_grandviewpoint_20230713124130@6.1",
+    "V:gc_j21_antelopecanyon_20211209143116@0.0",
+    "V:gc_j21_antelopecanyon_20211209143210@0.0",
+    "V:gc_j21_antelopecanyon_20211209143305@0.0",
     "commons_9bbf2b6b7e"
    ],
    "file": "gc_p4_st34.mp4",
@@ -281,7 +283,7 @@
    "caption": "From 1902 to 1948 the chief architect and decorator for the Fred Harvey Company was Mary Colter. She designed buildings that looked as if they had grown out of the rock.",
    "url": "",
    "film": "p2",
-   "credit": "Photo: public domain (public domain). Video: the creator's own footage.",
+   "credit": "Photo: DiscoA340 (CC BY-SA 4.0). Video: the creator's own footage.",
    "style": 3
   },
   {
@@ -292,9 +294,9 @@
    ],
    "hook": "185,000 acres, finally in trust",
    "imgs": [
-    "V:gc_j21_buckskingulch_20211207150602@6.1",
-    "V:gc_j21_buckskingulch_20211207152713@6.1",
-    "V:gc_j23_wirepasstrailh_20230715111342@6.1",
+    "V:gc_j21_antelopecanyon_20211209143411@0.0",
+    "V:gc_edited_20211209140839@0.0",
+    "V:gc_antelopecany_20211209143320@0.0",
     "commons_c47d8e3289"
    ],
    "file": "gc_p4_st35.mp4",
@@ -304,7 +306,7 @@
    "caption": "In 1975 Congress enlarged the Havasupai reservation: about 185,000 acres were placed in trust for the tribe.",
    "url": "",
    "film": "p2",
-   "credit": "Photo: public domain (public domain). Video: the creator's own footage.",
+   "credit": "Photo: Vulturesong (CC0). Video: the creator's own footage.",
    "style": 0
   },
   {
@@ -315,9 +317,9 @@
    ],
    "hook": "1963: the gates close at Glen Canyon Dam",
    "imgs": [
-    "V:gc_j23_wahweapoverloo_20230715081929@6.1",
-    "V:gc_j21_marblecanyon_20211207195528@6.1",
-    "V:gc_j23_coconinocounty_20230714082807@6.1",
+    "V:gc_j23_johnfordspoint_20230714160356@0.0",
+    "V:gc_j21_monumentvalley_20211210150649@6.1",
+    "V:gc_j21_monumentvalley_20211210155408@6.1",
     "commons_5eb6a06b0c"
    ],
    "file": "gc_p4_st36.mp4",
@@ -327,7 +329,7 @@
    "caption": "In 1963 the gates were closed at Glen Canyon Dam, upstream of the Grand Canyon, and the water began to fill Lake Powell.",
    "url": "",
    "film": "p3",
-   "credit": "Photo: public domain (public domain). Video: the creator's own footage.",
+   "credit": "Photo: Nicholas Hartmann (CC BY-SA 4.0). Video: the creator's own footage.",
    "style": 1
   },
   {
@@ -338,9 +340,9 @@
    ],
    "hook": "The fish that needed a muddy river",
    "imgs": [
-    "V:gc_edited_20211206144751@6.1",
-    "V:gc_j23_desertviewwatc_20230713134737@6.1",
-    "V:gc_j21_grandcanyondes_20211128165723@6.1",
+    "V:gc_j21_monumentvalley_20211210155707@6.1",
+    "V:gc_j21_monumentvalley_20211210155916@6.1",
+    "V:gc_j21_studhorsepoint_20211206124925@6.1",
     "commons_0c60e1b5e3"
    ],
    "file": "gc_p4_st37.mp4",
@@ -350,7 +352,7 @@
    "caption": "Native fish like the humpback chub evolved in warm, muddy water. The park says the dam profoundly changed the ecosystem.",
    "url": "",
    "film": "p3",
-   "credit": "Photo: public domain (public domain). Video: the creator's own footage.",
+   "credit": "Photo: Grand Canyon NPS (public domain). Video: the creator's own footage.",
    "style": 2
   },
   {
@@ -362,8 +364,8 @@
    "hook": "Opening the dam to build beaches",
    "imgs": [
     "V:gc_hsb_5646@12.1",
-    "V:gc_j23_grandcanyondes_20230713121819@6.1",
-    "V:gc_j23_grandviewpoint_20230713123725@6.1",
+    "V:gc_j21_marblecanyon_20211207195143@6.1",
+    "V:gc_j21_glencanyondamo_20211208153249@6.1",
     "commons_325cb8fa55"
    ],
    "file": "gc_p4_st38.mp4",
@@ -373,7 +375,7 @@
    "caption": "In controlled releases called high-flow experiments, managers send a flood downstream to rebuild beaches from sand that has settled on the riverbed.",
    "url": "",
    "film": "p3",
-   "credit": "Photo: public domain (public domain). Video: the creator's own footage.",
+   "credit": "Photo: Christian Mehlführer, User:Chmehl (CC BY 2.5). Video: the creator's own footage.",
    "style": 3
   }
  ]
