@@ -1,0 +1,3 @@
+[   0.08-   5.08] Yellowstone's hot springs are fed by water heated deep underground.
+[   5.08-   9.08] Over time, minerals like silica can clog the shallow pipes.
+[   9.08-  16.08] Pressure builds, and when the rock finally cracks, water flashes to steam all at once.

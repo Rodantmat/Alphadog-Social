@@ -1,0 +1,5 @@
+[   0.05-   8.55] Nearly 20 years later, a chemist named Carrie Mullies invented a way to copy DNA millions of times, called PCR.
+[   8.55-  12.25] It needed an enzyme that could survive repeated heating.
+[  12.25-  15.75] The enzyme came from Brock's Yellowstone microbe.
+[  15.75-  18.15] Mullies won the Nobel Prize.
+[  18.15-  25.55] PCR changed medicine, crime labs, and much later, made modern COVID testing possible.
