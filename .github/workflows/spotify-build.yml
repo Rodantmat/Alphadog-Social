@@ -1,0 +1,27 @@
+name: spotify-build
+# Builds the Spotify-ready film file (film parts + <lang> dub muxed, shrunk) and attaches it to release studio-qa for a PC-side upload.
+on:
+  workflow_dispatch:
+    inputs:
+      base: { default: yellowstone-release }
+      film: { default: zionfilm }
+      lang: { default: es }
+      height: { default: "720" }
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fb && cd /tmp/fb && git sparse-checkout set --no-cone "/${{ inputs.base }}/${{ inputs.film }}"
+          D=/tmp/fb/${{ inputs.base }}/${{ inputs.film }}
+          cat $D/*_final.mp4.part* > /tmp/full.mp4
+          echo "sha expected: $(cut -c1-16 $D/*_final.mp4.sha256) got: $(sha256sum /tmp/full.mp4 | cut -c1-16)"
+          ffprobe -v error -show_entries format=duration -of default=nw=1 /tmp/full.mp4 $D/film_${{ inputs.lang }}.m4a
+          ffmpeg -v error -y -i /tmp/full.mp4 -i $D/film_${{ inputs.lang }}.m4a -map 0:v:0 -map 1:a:0 -vf scale=-2:${{ inputs.height }} -c:v libx264 -preset veryfast -crf 26 -maxrate 2000k -bufsize 4000k -c:a aac -b:a 128k -shortest -movflags +faststart /tmp/spotify_${{ inputs.film }}_${{ inputs.lang }}.mp4
+          ls -la /tmp/spotify_*.mp4; ffprobe -v error -show_entries format=duration,size -of default=nw=1 /tmp/spotify_*.mp4
+          cp $D/thumb.jpg /tmp/spotify_${{ inputs.film }}_thumb.jpg
+          gh release upload studio-qa -R "$GITHUB_REPOSITORY" /tmp/spotify_${{ inputs.film }}_${{ inputs.lang }}.mp4 /tmp/spotify_${{ inputs.film }}_thumb.jpg --clobber
