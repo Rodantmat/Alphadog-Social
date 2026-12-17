@@ -272,10 +272,10 @@
    "V:A_RIVER",
    "V:B_SPRING",
    "V:A_FALLS",
-   "O:O_BUNNELL",
    "V:A_TIOGA",
    "V:B_SEQ",
-   "V:A_FLORA"
+   "V:A_FLORA",
+   "V:A_LAKE"
   ],
   "THE EDITOR": [
    "V:A_ROAD",
@@ -291,10 +291,10 @@
    "V:B_MEADOW",
    "I:commons_f26d4db314.jpg",
    "V:A_FALLS",
-   "O:O_TUN20",
    "V:B_VALLEY",
    "V:A_GLPT",
-   "V:A_RIVER"
+   "V:A_RIVER",
+   "V:A_RAIN"
   ],
   "HETCH HETCHY": [
    "O:O_DAM1",
@@ -304,9 +304,9 @@
    "I:commons_ef5fd5c258.jpg",
    "V:A_FALLS",
    "V:B_SPRING",
-   "O:O_DAM2",
    "V:A_LAKE",
-   "V:A_TIOGA"
+   "V:A_TIOGA",
+   "V:B_MEADOW"
   ],
   "THE SERVICE": [
    "V:A_ROAD",
