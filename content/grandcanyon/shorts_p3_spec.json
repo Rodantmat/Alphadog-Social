@@ -187,6 +187,31 @@
    "style": 3
   },
   {
+   "id": "gs25",
+   "kind": "short",
+   "segs": [
+    "s023",
+    "s025"
+   ],
+   "hook": "Some of the richest uranium in the Southwest, on the rim",
+   "imgs": [
+    "V:gc_j21_buckskingulch_20211207150602@13.8",
+    "V:gc_j21_buckskingulch_20211207152713@13.8",
+    "commons_7db08ef0d6",
+    "V:gc_j21_buckskingulch_20211207161101@13.8",
+    "V:gc_j21_marblecanyon_20211207195413@13.8",
+    "V:gc_j21_marblecanyon_20211207195528@13.8"
+   ],
+   "file": "gc_p3_gs25.mp4",
+   "key": 30,
+   "end1": "Grand Canyon, Part 3",
+   "end2": "Full documentary on YouTube",
+   "caption": "In the 1950s a claim called the Orphan Mine, on the edge of the South Rim, was found to contain some of the richest uranium in the Southwest. A law passed in 1962 let the mining continue, and barred any tourist operations there after 1966.",
+   "url": "",
+   "credit": "Photo: Photograph by Mike Peel (www.mikepeel.net). (CC BY-SA 4.0). Video: the creator's own footage.",
+   "style": 0
+  },
+  {
    "id": "gs26",
    "kind": "short",
    "segs": [
@@ -247,7 +272,7 @@
     "V:gc_j21_glencanyondamo_20211208155606@13.4",
     "V:gc_j21_studhorsepoint_20211206124925@12.2",
     "V:gc_j21_studhorsepoint_20211206133814@12.3",
-    "commons_7db08ef0d6"
+    "commons_a665f89459"
    ],
    "file": "gc_p3_st25.mp4",
    "key": 30,
@@ -255,7 +280,7 @@
    "end2": "Full documentary on YouTube",
    "caption": "Uranium mining near the canyon has been a fight ever since. In 2012 the government withdrew about a million acres around the park from new mining claims for twenty years.",
    "url": "",
-   "credit": "Photo: Photograph by Mike Peel (www.mikepeel.net). (CC BY-SA 4.0). Video: the creator's own footage.",
+   "credit": "Photo: Dietmar Rabich (CC BY-SA 4.0). Video: the creator's own footage.",
    "style": 3
   },
   {
@@ -269,7 +294,7 @@
     "V:gc_j23_grandcanyondes_20230713134745@6.1",
     "V:gc_j23_johnfordspoint_20230714160356@6.1",
     "V:gc_j23_coconinocounty_20230714082807@13.4",
-    "commons_a665f89459"
+    "commons_ed3631f0e7"
    ],
    "file": "gc_p3_st26.mp4",
    "key": 30,
@@ -277,7 +302,7 @@
    "end2": "Full documentary on YouTube",
    "caption": "The name comes from the languages of tribes whose ancestors walked these lands, and the monument is meant to protect places that matter to them.",
    "url": "",
-   "credit": "Photo: Dietmar Rabich (CC BY-SA 4.0). Video: the creator's own footage.",
+   "credit": "Photo: Grand Canyon National Park (CC BY 2.0). Video: the creator's own footage.",
    "style": 0
   },
   {
@@ -291,7 +316,7 @@
     "V:gc_northrim_5329@12.2",
     "V:gc_plateau_deer@12.2",
     "V:gc_plateau_5520@12.2",
-    "commons_ed3631f0e7"
+    "commons_1ff2797807"
    ],
    "file": "gc_p3_st27.mp4",
    "key": 30,
@@ -299,7 +324,7 @@
    "end2": "Full documentary on YouTube",
    "caption": "Each bird carries a numbered tag, and biologists track them closely. When one is poisoned, it can be caught and treated, and sometimes saved.",
    "url": "",
-   "credit": "Photo: Grand Canyon National Park (CC BY 2.0). Video: the creator's own footage.",
+   "credit": "Photo: Tuxyso (CC BY-SA 3.0). Video: the creator's own footage.",
    "style": 1
   }
  ]
