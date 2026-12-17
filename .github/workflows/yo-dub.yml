@@ -1,0 +1,34 @@
+name: yo-dub
+# ES + PT dub audio tracks for a Yosemite part (from the existing TTS narration) -> footage audio-tracks/<video_id>_es.m4a / _pt.m4a. Upload to YouTube by yt-audio-track.
+on:
+  workflow_dispatch:
+    inputs:
+      part: { description: "part 1|2|3", default: "1" }
+      video_id: { description: "published YouTube video id", default: "7DlePjGTv80" }
+      video_seconds: { description: "published video length in seconds", default: "510.867" }
+permissions:
+  contents: write
+jobs:
+  dub:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null && pip -q install numpy
+      - name: Fetch narration
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
+          cd /tmp/fbs && git sparse-checkout set --no-cone /yosemite-narr/p${{ inputs.part }} /yosemite-narr/p${{ inputs.part }}_es /yosemite-narr/p${{ inputs.part }}_pt
+      - name: Build dubs
+        run: python3 scripts/yo_dub.py /tmp/fbs /tmp/dubout "${{ inputs.part }}" "${{ inputs.video_id }}" "${{ inputs.video_seconds }}" | tee /tmp/dubout.log
+      - name: Push to footage
+        run: |
+          cd /tmp/fbs && git sparse-checkout add /audio-tracks && mkdir -p audio-tracks && cp /tmp/dubout/*.m4a audio-tracks/
+          git config user.name "alphadog-bot"; git config user.email "bot@users.noreply.github.com"
+          git add audio-tracks/${{ inputs.video_id }}_es.m4a audio-tracks/${{ inputs.video_id }}_pt.m4a && git commit -qm "yosemite p${{ inputs.part }} dubs es/pt" || exit 0
+          for i in 1 2 3 4 5 6 7 8; do git pull -q --rebase --depth 1 origin footage && git push -q origin HEAD:footage && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i*8)); done; exit 1
+      - uses: actions/upload-artifact@v4
+        with: { name: dub-report, path: /tmp/dubout/dub_report.json }
