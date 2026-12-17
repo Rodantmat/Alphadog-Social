@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+import os
 """Grand Canyon batch 4: film Shorts + Stories from segments of Parts 1-3 that no Short/Story covers yet (ids prefixed p1_/p2_/p3_).
 Own vertical clips first (V53/I37), ONE still per item (<=25%), windows continue after every earlier spec. Run from repo root:
   python3 content/grandcanyon/gen_shorts_gc4.py SEGDUR.json INDEXDIR   (INDEXDIR holds grandcanyon*/index.json of the footage branch)"""
@@ -31,7 +32,7 @@ SPK={"gc_edited_20211209140839":[1.9,8.2],"gc_j21_glencanyondamo_20211208153249"
 def eff(k,need):
     n=clips[k][0]; o=cur[k]
     for _ in range(6):
-        hit=[t for t in SPK.get(n,[]) if o-0.4<t<o+need+0.6]
+        hit=[t for t in (SPK.get(n,[]) if os.environ.get("GC_SPK") else []) if o-0.4<t<o+need+0.6]
         if not hit: break
         o=max(hit)+0.6
     return o
