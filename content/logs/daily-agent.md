@@ -82,3 +82,5 @@ RUN START 2026-12-14 15:18 PT (scheduled catch-up agent)
 - Owner action needed (3rd day running): open an interactive session with D:\_Organizer connected to run the link pass, or make the runner poll a repo-served todo.
 
 LAST_OK_DATE=2026-12-09
+
+RUN START 2026-12-16 16:43 PT (scheduled catch-up agent)
