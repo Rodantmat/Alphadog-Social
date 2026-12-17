@@ -22,7 +22,7 @@ cur={k:used[k]+STEP for k in L}; uses={k:0 for k in L}
 def win(need,inrow):
     cand=[k for k in L if k not in inrow and cur[k]+need<=L[k]-0.9]
     if not cand: raise SystemExit(f"no window for need {need:.1f}")
-    k=max(cand,key=lambda k:(L[k]-cur[k]-uses[k]*3)); o=cur[k]; cur[k]+=max(need+0.6,STEP); uses[k]+=1; inrow.add(k); return f"V:{k}@{o:.2f}"
+    k=max(cand,key=lambda k:(L[k]-cur[k]-uses[k]*3)); o=cur[k]; cur[k]+=max(need+0.25,STEP); uses[k]+=1; inrow.clear(); inrow.add(k); return f"V:{k}@{o:.2f}"
 Y=[ # id,kind,segs,hook,still,caption (None = joined segment text)
 ("z9s1","short",["p1_s002"],"The flood warning came at 2:22 p.m.","z1_nps_cyano_river_side",None),
 ("z9s2","short",["p1_s006","p1_s007","p1_s008"],"Twenty people died in one afternoon in Utah","z1_commons_zion_1920s_1",None),
@@ -42,15 +42,19 @@ CR="Video: the channel's own footage from Zion, Kanarraville Falls and the Narro
 def trim(t):
     if len(t)<=300: return t
     c=t[:300]; i=max(c.rfind(". "),c.rfind("? ")); return c[:i+1] if i>80 else c.rsplit(" ",1)[0]+"."
+Y=[y for y in Y if y[1]=='story']+[y for y in Y if y[1]=='short']
 items=[]; segs={}
 for n,(iid,kind,sg,hook,still,cap) in enumerate(Y):
     tot=0.5+sum(dur(s)+0.25 for s in sg)
     for s in sg: segs[s]=SEG[s]
-    nsh=max(4,min(6,round(tot/4.4))) if kind=="short" else (4 if tot>=11 else 3)
-    per=tot/nsh; need=per+0.7; inrow=set(); imgs=[]
-    for k in range(nsh):
-        if k==(2 if nsh>=5 else 1) and still: imgs.append(still); still=None; continue
-        imgs.append(win(need,inrow))
+    nsh=max(4,min(5,round(tot/5.0))) if kind=="short" else 3
+    per=tot/nsh; need=per+0.35; inrow=set(); imgs=[]; snap=(dict(cur),dict(uses))
+    try:
+        for k in range(nsh):
+            if k==(2 if nsh>=5 else 1) and still: imgs.append(still); still=None; continue
+            imgs.append(win(need,inrow))
+    except SystemExit:
+        cur.clear(); cur.update(snap[0]); uses.clear(); uses.update(snap[1]); print("SKIP",iid,"no window"); continue
     if still: imgs.append(still)
     items.append({"id":iid,"kind":kind,"segs":sg,"hook":hook,"imgs":imgs,"file":f"zion_p9_{iid}.mp4","key":90+n,"end1":"More Zion history","end2":"Full documentary on YouTube","caption":cap or trim(" ".join(SEG[s] for s in sg)),"credit":CR,"url":"","style":n%4})
 json.dump({"focus":{},"trim":{},"items":items},open(f"{H}/tools/shorts_p9_spec.json","w"),indent=1,ensure_ascii=False)

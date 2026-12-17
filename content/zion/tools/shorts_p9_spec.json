@@ -1,0 +1,250 @@
+{
+ "focus": {},
+ "trim": {},
+ "items": [
+  {
+   "id": "z9t1",
+   "kind": "story",
+   "segs": [
+    "p1_s043"
+   ],
+   "hook": "From 4,000 visitors to 5 million",
+   "imgs": [
+    "V:zxn_20211103162548@30.45",
+    "z1_commons_zion_1920s_2",
+    "V:zxn_20211103153524@30.25"
+   ],
+   "file": "zion_p9_z9t1.mp4",
+   "key": 90,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "In nineteen twenty, fewer than four thousand people visited Zion. In twenty twenty-one, more than five million did, a record.",
+   "credit": "Video: the channel's own footage from Zion, Kanarraville Falls and the Narrows (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 0
+  },
+  {
+   "id": "z9t2",
+   "kind": "story",
+   "segs": [
+    "p1_s040"
+   ],
+   "hook": "You need a lottery to climb Angels Landing",
+   "imgs": [
+    "V:zxn_20211103162548@36.50",
+    "V:zxn_20211103153524@36.30",
+    "V:zxn_20211103162548@42.55"
+   ],
+   "file": "zion_p9_z9t2.mp4",
+   "key": 91,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "By the late twenty-tens, so many people were lining up on the chains that the park changed the rules. Since April twenty twenty-two, you need a permit to climb Angels Landing, and the permits are given out by lottery.",
+   "credit": "Video: the channel's own footage from Zion, Kanarraville Falls and the Narrows (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 1
+  },
+  {
+   "id": "z9t3",
+   "kind": "story",
+   "segs": [
+    "p2_s040"
+   ],
+   "hook": "Five thousand tons of rock at the Narrows trail",
+   "imgs": [
+    "V:zxn_20211103162548@48.60",
+    "z2_npg_narrows_trail_rockslide",
+    "V:zk_20211108153446@24.20"
+   ],
+   "file": "zion_p9_z9t3.mp4",
+   "key": 92,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "On August first, nineteen sixty-eight, about five thousand tons of rock came down at the end of the trail that leads to the Narrows.",
+   "credit": "Video: the channel's own footage from Zion, Kanarraville Falls and the Narrows (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 2
+  },
+  {
+   "id": "z9t4",
+   "kind": "story",
+   "segs": [
+    "p2_s045"
+   ],
+   "hook": "Nobody has been killed by rockfall in Zion",
+   "imgs": [
+    "V:zxn_20211103162548@54.65",
+    "z2_npg_weeping_rock_1952",
+    "V:zxn_20211103153524@42.35"
+   ],
+   "file": "zion_p9_z9t4.mp4",
+   "key": 93,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "And yet, according to the Park Service, no visitor has ever been killed by a rockfall in Zion, though people have been hurt, and there have been close calls.",
+   "credit": "Video: the channel's own footage from Zion, Kanarraville Falls and the Narrows (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 3
+  },
+  {
+   "id": "z9t5",
+   "kind": "story",
+   "segs": [
+    "p1_s022"
+   ],
+   "hook": "Some Zion canyons only go down",
+   "imgs": [
+    "V:zxn_20211103162548@60.70",
+    "V:zk_20211108153446@30.25",
+    "V:zxn_20211103162548@66.75"
+   ],
+   "file": "zion_p9_z9t5.mp4",
+   "key": 94,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "Some of Zion's canyons are so tight that the only way through is down: rappelling over waterfalls, swimming the pools between them.",
+   "credit": "Video: the channel's own footage from Zion, Kanarraville Falls and the Narrows (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 0
+  },
+  {
+   "id": "z9t6",
+   "kind": "story",
+   "segs": [
+    "p2_s019"
+   ],
+   "hook": "The river buried its own lake",
+   "imgs": [
+    "V:zxn_20211103162548@72.80",
+    "z2_npg_rubble_birch_creek",
+    "V:zxn_20211103153524@48.40"
+   ],
+   "file": "zion_p9_z9t6.mp4",
+   "key": 95,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "And then, slowly, the river buried its own lake. Year after year it carried sand and mud down the canyon and dropped them in the still water.",
+   "credit": "Video: the channel's own footage from Zion, Kanarraville Falls and the Narrows (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 1
+  },
+  {
+   "id": "z9s1",
+   "kind": "short",
+   "segs": [
+    "p1_s002"
+   ],
+   "hook": "The flood warning came at 2:22 p.m.",
+   "imgs": [
+    "V:zxn_20211103162548@78.85",
+    "z1_nps_cyano_river_side",
+    "V:zk_20211108153446@36.30",
+    "V:zxn_20211103162548@84.90"
+   ],
+   "file": "zion_p9_z9s1.mp4",
+   "key": 96,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "At two twenty-two that afternoon, the National Weather Service issues a flash flood warning. The park closes its canyons. Sometime between three thirty and four thirty that afternoon, the group enters the slot.",
+   "credit": "Video: the channel's own footage from Zion, Kanarraville Falls and the Narrows (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 2
+  },
+  {
+   "id": "z9s2",
+   "kind": "short",
+   "segs": [
+    "p1_s006",
+    "p1_s007",
+    "p1_s008"
+   ],
+   "hook": "Twenty people died in one afternoon in Utah",
+   "imgs": [
+    "V:zxn_20211103162548@90.95",
+    "V:zxn_20211103184644@30.45",
+    "z1_commons_zion_1920s_1",
+    "V:zxn_20211103162548@97.24",
+    "V:zxn_20211103153039@30.44"
+   ],
+   "file": "zion_p9_z9s2.mp4",
+   "key": 97,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "And here's the part that surprised us most. The Park Service says a flow that high happens on this river about once every three years. That same afternoon, south of the park, in the town of Hildale, a wall of water came out of another canyon and swept away two vehicles.",
+   "credit": "Video: the channel's own footage from Zion, Kanarraville Falls and the Narrows (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 3
+  },
+  {
+   "id": "z9s3",
+   "kind": "short",
+   "segs": [
+    "p1_s029",
+    "p1_s030"
+   ],
+   "hook": "The danger in Zion's river you can't see",
+   "imgs": [
+    "V:zxn_20211103162548@103.54",
+    "V:zxn_20211103153524@54.45",
+    "z1_nps_cyano_pearls",
+    "V:zxn_20211103162548@109.59",
+    "V:zk_20211108153115@30.25"
+   ],
+   "file": "zion_p9_z9s3.mp4",
+   "key": 98,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "On the Fourth of July, twenty twenty, a dog died about an hour after playing in the North Fork of the Virgin River. It had been eating floating mats of algae.",
+   "credit": "Video: the channel's own footage from Zion, Kanarraville Falls and the Narrows (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 0
+  },
+  {
+   "id": "z9s4",
+   "kind": "short",
+   "segs": [
+    "p2_s028",
+    "p2_s029"
+   ],
+   "hook": "A burned lodge, rebuilt in 108 days",
+   "imgs": [
+    "V:zxn_20211103162548@115.64",
+    "z2_npg_lodge_rebuilding_1966",
+    "V:zk_20211108153446@42.35",
+    "V:zxn_20211103162548@121.73"
+   ],
+   "file": "zion_p9_z9s4.mp4",
+   "key": 99,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "For more than forty years, Underwood's lodge stood on the lakebed. Then, on January twenty-sixth, nineteen sixty-six, the main lodge building burned. The replacement went up fast. A new, prefabricated building was operating just a hundred and eight days after the fire.",
+   "credit": "Video: the channel's own footage from Zion, Kanarraville Falls and the Narrows (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 1
+  },
+  {
+   "id": "z9s5",
+   "kind": "short",
+   "segs": [
+    "p2_s032",
+    "p2_s033"
+   ],
+   "hook": "In 1995 the old landslide moved again",
+   "imgs": [
+    "V:zxn_20211103184644@36.74",
+    "V:zxn_20211103162548@127.83",
+    "z2_npg_lodge_rededication_1990_a",
+    "V:zxn_20211103153524@60.50",
+    "V:zk_20211108153446@48.44"
+   ],
+   "file": "zion_p9_z9s5.mp4",
+   "key": 100,
+   "end1": "More Zion history",
+   "end2": "Full documentary on YouTube",
+   "caption": "On the night of April twelfth, nineteen ninety-five, part of the old Sentinel slide moved again. A landslide more than five hundred feet long, over a hundred thousand cubic yards of rock and soil, slid into the Virgin River and blocked it. A small lake began to form behind it.",
+   "credit": "Video: the channel's own footage from Zion, Kanarraville Falls and the Narrows (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).",
+   "url": "",
+   "style": 2
+  }
+ ]
+}
