@@ -11,10 +11,10 @@
    "hook": "\"Let the fire fall\"",
    "imgs": [
     "V:yo_j_glacierpointro_20231004092741@7.9",
-    "V:yo_j_glacierpointro_20231004092911@6.1",
-    "commons_df29e34f04",
     "V:yo_j_washburnpoint_20231004094552@6.1",
-    "V:yo_j_yosemitevalley_20201126092145@6.1"
+    "commons_df29e34f04",
+    "V:yo_j_yosemitevalley_20201126092145@6.1",
+    "V:yo_j_tunnelview_20231010141604@6.1"
    ],
    "file": "yo_p3_yos15.mp4",
    "key": 54,
@@ -86,7 +86,7 @@
     "V:yo_j_subdome_20231008132412_t@7.2",
     "commons_6e52ee3874",
     "V:yo_j_subdome_20231008132800@6.3",
-    "V:yo_j_tunnelview_20231010141604@6.1"
+    "V:yo_j_yosemitelodge_20201126093408@6.1"
    ],
    "file": "yo_p3_yos18.mp4",
    "key": 57,
@@ -106,7 +106,7 @@
    ],
    "hook": "19 days on the Dawn Wall. 3 h 56 min with no rope.",
    "imgs": [
-    "V:yo_j_yosemitelodge_20201126093408@6.1",
+    "V:yo_j_glacierpointro_20231004092911@11.1",
     "V:yo_j_bunnellcascade_20231007152904@6.1",
     "commons_ece76724a1",
     "V:yo_j_vernalfall_20201126113714@6.6",
@@ -133,8 +133,8 @@
     "V:yo_j_vernalfall_20201126113714_t@6.3",
     "V:yo_j_wapamafalls_20231012151535@6.3",
     "commons_812dbe8b9c",
-    "V:yo_j_tiogaroad_20231014092155@7.1",
-    "V:yo_j_tiogaroad_20231014092301@8.6"
+    "V:yo_j_tiogaroad_20231014092155@8.6",
+    "V:yo_j_tiogaroad_20231014092301@11.1"
    ],
    "file": "yo_p3_yos20.mp4",
    "key": 59,
@@ -178,7 +178,7 @@
    "hook": "The last firefall: 25 January 1968",
    "imgs": [
     "V:yo_j_tiogaroad_20231014092323@6.1",
-    "V:yo_j_tiogaroad_20231014092346@6.1",
+    "V:yo_j_tiogaroad_20231014092346@8.6",
     "commons_1d1273c3f4",
     "V:yo_j_tiogaroad_20231014095445@6.1"
    ],
@@ -200,7 +200,7 @@
    "hook": "Nature's own firefall, every February",
    "imgs": [
     "V:yo_j_mariposacounty_20231004135015@6.1",
-    "V:yo_j_tiogaroad_20231014092008@7.1",
+    "V:yo_j_maderacounty_20231007095109@6.4",
     "commons_25f9768044",
     "V:yo_j_mariposacounty_20231007114930@6.1"
    ],
@@ -221,10 +221,10 @@
    ],
    "hook": "Nearly 3,600 feet of granite",
    "imgs": [
-    "V:yo_j_maderacounty_20231007095109@6.4",
-    "V:yo_j_tiogaroad_20231014091813@6.1",
+    "V:yo_j_mariposacounty_20231007135343@6.1",
+    "V:yo_j_washburnlake_20231007104846@6.1",
     "commons_d9d8a35313",
-    "V:yo_j_mariposacounty_20231007135343@6.1"
+    "V:yo_j_mariposacounty_20231008124454@6.3"
    ],
    "file": "yo_p3_yot17.mp4",
    "key": 63,
@@ -243,10 +243,10 @@
    ],
    "hook": "47 days on The Nose",
    "imgs": [
-    "V:yo_j_mariposacounty_20231008124454@6.3",
-    "V:yo_j_yosemitetunnel_20231003145227@6.1",
+    "V:yo_j_yosemitetunnel_20231003150111@6.1",
+    "V:yo_j_yosemitetunnel_20231003150204@6.1",
     "commons_4be30ed87b",
-    "V:yo_j_yosemitetunnel_20231003150044@6.5"
+    "V:yo_j_curryvillage_20231004100312@12.2"
    ],
    "file": "yo_p3_yot18.mp4",
    "key": 64,
@@ -265,10 +265,10 @@
    ],
    "hook": "The Half Dome cables: the last 400 feet",
    "imgs": [
-    "V:yo_j_yosemitetunnel_20231003150111@6.1",
-    "V:yo_j_yosemitetunnel_20231003150204@6.1",
+    "V:yo_j_halfdome_20231008130029@12.2",
+    "V:yo_j_subdome_20231008132412@12.2",
     "commons_4e1f53910c",
-    "V:yo_j_halfdome_20231008130029@12.2"
+    "V:yo_j_subdome_20231008132412_t@16.0"
    ],
    "file": "yo_p3_yot19.mp4",
    "key": 65,
@@ -288,7 +288,7 @@
    "hook": "The Rim Fire burned 250,000 acres",
    "imgs": [
     "V:yo_j_lowerottowayla_20231005153917@12.2",
-    "V:yo_j_washburnlake_20231007104846@6.1",
+    "V:yo_j_mariposacounty_20231007132015@6.1",
     "commons_f7d93e54c2",
     "V:yo_j_lowerottowayla_20231005162620@12.2"
    ],
@@ -309,10 +309,10 @@
    ],
    "hook": "The granite was here 100 million years ago",
    "imgs": [
-    "V:yo_j_mariposacounty_20231007132015@6.1",
-    "V:yo_j_subdome_20231008132412@12.2",
+    "V:yo_j_vernalfall_20201126113714@15.7",
+    "V:yo_j_vernalfall_20201126113714_t@12.4",
     "commons_41a6f4a931",
-    "V:yo_j_subdome_20231008132412_t@16.0"
+    "V:yo_j_curryvillage_20231004101126@13.1"
    ],
    "file": "yo_p3_yot21.mp4",
    "key": 67,

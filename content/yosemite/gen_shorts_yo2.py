@@ -36,6 +36,21 @@ for it in P1:
         if p: CHOSEN.append(whash(p[0],p[1],5.0))
 WTH=int(os.environ.get("WIN_TH","40"))
 def neardup(h): return h is not None and any(c is not None and (h!=c).sum()<=WTH for c in CHOSEN)
+_dd={}
+def diffs(k):
+    if k not in _dd:
+        c=cv2.VideoCapture(f"{OWN}/{k}.mp4"); fps=c.get(5) or 30; p=None; L=[]
+        while True:
+            r,f=c.read()
+            if not r: break
+            g=cv2.cvtColor(cv2.resize(f,(90,160)),cv2.COLOR_BGR2GRAY).astype(float)
+            L.append(0.0 if p is None else float(abs(g-p).mean())); p=g
+        L=[max(L[i],L[i-1]) if i else 0 for i in range(len(L))]
+        _dd[k]=(L,fps)
+    return _dd[k]
+def hascut(k,o,need,th=float(os.environ.get('CUT_TH','50'))):
+    L,fps=diffs(k); a=max(0,int((o-0.6)*fps)); b=int((o+need+0.6)*fps)
+    return any(x>th for x in L[a+1:b])
 inrow=set()
 def win(order,need):
     names=[k for g in list(order)+[x for x in G if x not in order] for k in sorted(clips) if grp(k) in G[g]]
@@ -45,6 +60,7 @@ def win(order,need):
         o=cur[k]
         while o+need<=clips[k]-0.9:
             h=whash(k,o,need)
+            if hascut(k,o,need): o+=0.5; continue
             if not neardup(h): cur[k]=o+max(need+0.8,6.1); uses[k]+=1; inrow.add(k); CHOSEN.append(h); return f"V:{k}@{o:.1f}"
             o+=6.1
     raise SystemExit(f"no clip window left for {order} need {need:.1f}")
