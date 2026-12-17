@@ -1,0 +1,21 @@
+name: footage-split
+# Takes a studio-qa release asset, splits it in 90 MB parts and puts them on the footage branch under spotify-out/ (raw.githubusercontent.com is CORS-open, a release download is not).
+on:
+  workflow_dispatch:
+    inputs:
+      asset: { required: true }
+permissions:
+  contents: write
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    steps:
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh release download studio-qa -R "$GITHUB_REPOSITORY" -p "${{ inputs.asset }}" -D /tmp/a
+          git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fb && cd /tmp/fb
+          git sparse-checkout set --no-cone /spotify-out && mkdir -p spotify-out && rm -f spotify-out/*
+          split -b 90m -d -a 2 /tmp/a/${{ inputs.asset }} spotify-out/${{ inputs.asset }}.part && ls -la spotify-out
+          cp /tmp/a/*.jpg spotify-out/ 2>/dev/null || true
+          git config user.name alphadog-bot; git config user.email bot@users.noreply.github.com
+          git add spotify-out && git commit -qm "spotify-out ${{ inputs.asset }}" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && exit 0; sleep $((i*5)); done; exit 1
