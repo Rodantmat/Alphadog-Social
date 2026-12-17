@@ -1,0 +1,72 @@
+#!/usr/bin/env python3
+"""Grand Canyon batch 4: film Shorts + Stories from segments of Parts 1-3 that no Short/Story covers yet (ids prefixed p1_/p2_/p3_).
+Own vertical clips first (V53/I37), ONE still per item (<=25%), windows continue after every earlier spec. Run from repo root:
+  python3 content/grandcanyon/gen_shorts_gc4.py SEGDUR.json INDEXDIR   (INDEXDIR holds grandcanyon*/index.json of the footage branch)"""
+import json,sys,re,os,glob
+DUR=json.load(open(sys.argv[1])); IDXD=sys.argv[2]; H="content/grandcanyon"
+sys.argv=[sys.argv[0],"p3",sys.argv[1]]
+src=open(f"{H}/gen_shorts_gc.py").read()
+clips=eval(re.search(r"clips=(\{.*?\})\nname2k",src,re.S).group(1))   # same clip table as the earlier parts
+clips["HSB"]=("gc_hsb_5646",25.9)
+name2k={v[0]:k for k,v in clips.items()}
+cur={k:0.0 for k in clips}; uses={k:0 for k in clips}
+for pf in ("shorts_p1_spec.json","shorts_p2_spec.json","shorts_p3_spec.json"):
+    for it in json.load(open(f"{H}/{pf}"))["items"]:
+        for x in it["imgs"]:
+            m=re.match(r"V:([^@]+)@([\d.]+)",x)
+            if m: k=name2k[m.group(1)]; cur[k]=max(cur[k],float(m.group(2))+6.1); uses[k]+=1
+# Horseshoe Bend: the owner/wife stands in the first 5 s and last 3 s, so only the 6.0-21 s window is used (two windows 6.5 s apart)
+cur["HSB"]=6.0
+EXCL={"C","HSB"}   # gc_grandview is near-black; HSB is placed by hand
+RIV=["G","H","O","P","R","N","K","M","U","V","X","Y","a2","a5","a9","b1","b2","b3","a6","a7","c3","c4","c1","d3","d4","d5"]; RIM=["A","B","D","E","L","S","Q","a4","a8","a1","d2"]; WALK=["I","J","N","F","K","P","Q","T","U","W","a1","a3","a7","c1","c2","d3","d4"]
+inrow=set()
+def win(order,need):
+    cand=[k for k in list(order)+[c for c in clips if c not in order] if k not in inrow and k not in EXCL and cur[k]+need<=clips[k][1]-0.9]
+    if not cand: raise SystemExit(f"no clip window left for {order[:3]} need {need:.1f}")
+    k=min(cand,key=lambda k:(uses[k],list(order).index(k) if k in order else 99)); n,l=clips[k]; o=cur[k]; cur[k]+=max(need+0.8,6.1); uses[k]+=1; inrow.add(k); return f"V:{n}@{o:.1f}"
+def hsb(need):
+    o=cur["HSB"]; assert o+need<=21.5,(o,need); cur["HSB"]=o+max(need+0.8,6.1); uses["HSB"]+=1; return f"V:gc_hsb_5646@{o:.1f}"
+IDX={}
+for f in glob.glob(f"{IDXD}/grandcanyon*/index.json"):
+    for i in json.load(open(f))["img"]: IDX[i["file"].split("/")[-1].rsplit(".",1)[0]]=i
+def credit(x):
+    i=IDX["commons_"+x]; a=re.sub(r"<[^>]+>","",(i.get("artist") or "")).strip()[:60]; lic=i.get("license","")
+    return f"{a} ({lic})" if lic and "public" not in lic.lower() else f"{a or 'public domain'} (public domain)"
+# id, kind, segs, hook, clip order, still (commons hash), caption, film part, hsb-first-clip?
+I=[
+("gs31","short",["p1_s020","p1_s021"],"The river was named for its color: red",RIV,"792a105d55","Before the dams the Colorado ran warm, red and muddy. Its name means colored red, and it carried so much sediment it worked like sandpaper. Into that river, in 1869, came a one-armed Civil War veteran named John Wesley Powell."),
+("gs32","short",["p1_s013"],"1.2 billion years of rock, missing",RIM,"fb2cf11bc8","Geologists call it the Great Unconformity. The park describes about 1.2 billion years missing in places: mountains rose, wore away to nothing, and the evidence went with them."),
+("gs33","short",["p1_s033","p1_s034"],"They were days from the end of the river",RIV,"31c70c02e6","The men who climbed out were only a few days from the end of the rapids. Powell went home a hero, and a few years later he made the journey again, this time with scientists and photographers."),
+("gs34","short",["p2_s002"],"\"Leave it as it is\": then came the hotel",RIM,"57d72d18b4","In 1903 the President told the crowd the canyon should be left as it was. Within two years a luxury hotel was opening on that very rim, and a railroad had already brought the crowds."),
+("gs35","short",["p2_s036","p2_s037"],"300 times the land, and still not the whole story",WALK,"e4ef5f0d30","The 1975 law recognized roughly 95,000 more acres of traditional use land. The trust land alone was more than 300 times the acreage assigned in 1882. It did not undo what had been lost, but it was a partial reversal."),
+("gs36","short",["p2_s007"],"Bright Angel Trail: the canyon chose the route",WALK,"deeb01c885","The Bright Angel Trail follows natural breaks in the cliffs. Park Service materials say the route roughly matches a path used for thousands of years by Native people, and follows an older Havasupai route."),
+("gs37","short",["p3_s028"],"A national monument with a name 17 syllables long",RIM,"ba3055cbbe","On 8 August 2023 a national monument was created next to the park: Baaj Nwaavjo I'tah Kukveni, or Ancestral Footprints of the Grand Canyon. It covers about 917,000 acres, with existing rights remaining."),
+("gs38","short",["p3_s014"],"Only 5 to 20 percent of the sand is left",RIV,"9e518d9131","Researchers estimate that the river below Glen Canyon Dam now carries perhaps only five to twenty percent of the sand it historically did. Without that sand, beaches shrink, and the habitat they provide shrinks with them."),
+("st31","story",["p1_s005"],"18 miles wide, a mile deep",RIM,"0ad1e92876","At its widest the canyon is 18 miles from rim to rim, about 10 on average, and roughly a mile deep."),
+("st32","story",["p1_s019"],"The canyon is carried away grain by grain",RIV,"554e063e3d","Rock falls, rapids roll boulders, and every flood carries the canyon away a few grains at a time, down to the sea."),
+("st33","story",["p1_s024"],"One boat smashed, a third of the food gone",RIV,"93e29ea394","Within weeks of launching in 1869, one boat was smashed in a rapid, and with it went a large part of the expedition's supplies, instruments and maps."),
+("st34","story",["p2_s023"],"The woman who designed the rim",RIM,"9bbf2b6b7e","From 1902 to 1948 the chief architect and decorator for the Fred Harvey Company was Mary Colter. She designed buildings that looked as if they had grown out of the rock."),
+("st35","story",["p2_s035"],"185,000 acres, finally in trust",WALK,"c47d8e3289","In 1975 Congress enlarged the Havasupai reservation: about 185,000 acres were placed in trust for the tribe."),
+("st36","story",["p3_s010"],"1963: the gates close at Glen Canyon Dam",RIV,"5eb6a06b0c","In 1963 the gates were closed at Glen Canyon Dam, upstream of the Grand Canyon, and the water began to fill Lake Powell."),
+("st37","story",["p3_s015"],"The fish that needed a muddy river",RIV,"0c60e1b5e3","Native fish like the humpback chub evolved in warm, muddy water. The park says the dam profoundly changed the ecosystem."),
+("st38","story",["p3_s016"],"Opening the dam to build beaches",RIV,"325cb8fa55","In controlled releases called high-flow experiments, managers send a flood downstream to rebuild beaches from sand that has settled on the riverbed."),
+]
+film={"p1":"Part 1: Ten Men, Four Boats","p2":"Part 2: The People Who Were Already Home","p3":"Part 3: Leave It As It Is"}
+out=[]
+for iid,kind,segs,hook,order,still,cap in I:
+    tot=0.5+sum(DUR[s]+0.25 for s in segs); n=max(4,min(6,round(tot/4.2))) if kind=="short" else 4
+    per=(tot-0.5)/n; need=per+0.7; inrow.clear(); imgs=[]
+    for k in range(n):
+        if k==(2 if n>=5 else 3): imgs.append("commons_"+still)
+        elif iid=="gs38" and k==0: imgs.append(hsb(need))
+        elif iid=="st38" and k==0: imgs.append(hsb(need))
+        else: imgs.append(win(order,need))
+    p=segs[0][:2]
+    out.append({"id":iid,"kind":kind,"segs":segs,"hook":hook,"imgs":imgs,"file":f"gc_p4_{iid}.mp4","key":31+len(out),"end1":f"Grand Canyon, {film[p].split(':')[0]}","end2":"Full documentary on YouTube","caption":cap,"url":"","film":p,"credit":f"Photo: {credit(still)}. Video: the creator's own footage.","style":len(out)%4})
+json.dump({"focus":{},"items":out},open(f"{H}/shorts_p4_spec.json","w"),indent=1,ensure_ascii=False)
+segs={}
+for p in (1,2,3):
+    for s in json.load(open(f"{H}/p{p}_segments.json")): segs[f"p{p}_{s['id']}"]=s["text"]
+used=sorted({s for o in out for s in o["segs"]})
+json.dump([{"id":k,"text":segs[k]} for k in used],open(f"{H}/p4_segments.json","w"),indent=1,ensure_ascii=False)
+for o in out: print(o["id"],round(sum(DUR[s]+0.25 for s in o["segs"])+0.5+(2.5 if o["kind"]=="story" else 3.0),1),o["imgs"])

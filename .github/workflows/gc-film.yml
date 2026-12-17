@@ -1,0 +1,75 @@
+name: gc-film
+# Complete Grand Canyon film (Part 1 + 2 + 3) from the released part finals on the footage branch (same method as zion-film / yt-film).
+# mode=preview: frames around each part's start/end -> footage review/gcfilm
+# mode=build: cut each part at its trim (0 = full; negative = cut |t| s off the end), concat, EN/ES/PT subtitles + chapters, ES/PT dub tracks, thumbnail, meta -> footage grandcanyon-release/film (95 MB parts)
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: "preview | build | qa", default: "preview" }
+      trims: { description: "seconds to keep per part, comma list (0 = full, -N = cut N s off the end)", default: "0,0,0" }
+permissions:
+  contents: write
+jobs:
+  film:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg fonts-dejavu-core >/dev/null && pip -q install pillow numpy
+      - name: Fetch finals
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
+          cd /tmp/fbs && git sparse-checkout set --no-cone /grandcanyon-release/p1 /grandcanyon-release/p2 /grandcanyon-release/p3 /audio-tracks /grandcanyon-narr /grandcanyon-release/film
+          mkdir -p /tmp/w && cd /tmp/w
+          for c in 1 2 3; do
+            cat /tmp/fbs/grandcanyon-release/p$c/gc_p${c}_final.mp4.part* > p$c.mp4
+            want=$(cut -d' ' -f1 /tmp/fbs/grandcanyon-release/p$c/gc_p${c}_final.mp4.sha256); got=$(sha256sum p$c.mp4 | cut -d' ' -f1)
+            [ "$want" = "$got" ] && echo "SHA OK $c" || { echo "SHA MISMATCH $c"; exit 1; }
+            ffprobe -v error -show_entries format=duration:stream=codec_type,codec_name,width,height,r_frame_rate,sample_rate,channels -of compact p$c.mp4
+          done
+      - name: Preview
+        if: inputs.mode == 'preview'
+        run: |
+          cd /tmp/w && mkdir -p /tmp/fbs/review/gcfilm && rm -f /tmp/fbs/review/gcfilm/*
+          for c in 1 2 3; do
+            d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 p$c.mp4)
+            for k in 24 20 17 14 12 10 8 6 4 2 1; do t=$(python3 -c "print(max(0,$d-$k))"); ffmpeg -v error -y -ss $t -i p$c.mp4 -frames:v 1 -vf scale=480:-2 /tmp/fbs/review/gcfilm/ch${c}_end-$(printf %02d $k).jpg; done
+            for k in 1 3 6; do ffmpeg -v error -y -ss $k -i p$c.mp4 -frames:v 1 -vf scale=480:-2 /tmp/fbs/review/gcfilm/ch${c}_start+$k.jpg; done
+            ffmpeg -hide_banner -ss $(python3 -c "print(max(0,$d-30))") -i p$c.mp4 -af silencedetect=n=-45dB:d=0.4 -vn -f null - 2>&1 | grep -E "silence_(start|end)" | sed "s/^/ch$c tail30: /" || true
+          done
+          cd /tmp/fbs && git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com
+          git sparse-checkout add /review/gcfilm && git add review/gcfilm && git commit -qm "gcfilm: preview frames" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && break; sleep $((i*5)); done
+      - name: Build
+        if: inputs.mode == 'build'
+        env: { TRIMS: "${{ inputs.trims }}" }
+        run: |
+          cd /tmp/w && python3 $GITHUB_WORKSPACE/scripts/gc_film_build.py "$TRIMS" /tmp/fbs
+          python3 $GITHUB_WORKSPACE/scripts/gc_film_meta.py
+          mkdir -p /tmp/fbs/grandcanyon-release/film && cd /tmp/fbs/grandcanyon-release/film && rm -f *
+          split -b 95m -d -a 2 /tmp/w/film.mp4 gc_film_final.mp4.part && sha256sum /tmp/w/film.mp4 | sed 's#/tmp/w/film.mp4#gc_film_final.mp4#' > gc_film_final.mp4.sha256
+          cp /tmp/w/out/* . && ls -la
+          cd /tmp/fbs && git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com
+          git sparse-checkout add /grandcanyon-release/film && git add grandcanyon-release/film && git commit -qm "gcfilm: complete cut" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && break; sleep $((i*5)); done
+      - name: QA (blackdetect, loudness, join frames)
+        if: inputs.mode == 'qa'
+        run: |
+          cd /tmp/fbs/grandcanyon-release/film && cat gc_film_final.mp4.part* > /tmp/film.mp4 && sha256sum /tmp/film.mp4 | cut -c1-16 && cut -c1-16 gc_film_final.mp4.sha256
+          cat film_cuts.json; ffprobe -v error -show_entries format=duration:stream=codec_type,codec_name,width,height,r_frame_rate -of compact /tmp/film.mp4
+          echo "--- blackdetect d=1 pix_th=0.12 (only chapter cards may be black)"; ffmpeg -hide_banner -i /tmp/film.mp4 -vf blackdetect=d=1:pix_th=0.12 -an -f null - 2>&1 | grep black_start || echo none
+          echo "--- blackdetect d=0.5 pix_th=0.12"; ffmpeg -hide_banner -i /tmp/film.mp4 -vf blackdetect=d=0.5:pix_th=0.12 -an -f null - 2>&1 | grep black_start || echo none
+          ffmpeg -hide_banner -i /tmp/film.mp4 -af ebur128 -f null - 2>&1 | tail -12
+          python3 - <<'PY'
+          import json, subprocess
+          c = json.load(open("film_cuts.json")); joins = [c["offsets"][1], c["offsets"][2]]
+          for j, t0 in enumerate(joins):
+              for d in (-1, -0.3, 0.3, 1):
+                  subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t0 + d:.2f}", "-i", "/tmp/film.mp4", "-frames:v", "1", "-vf", "scale=480:-2", f"/tmp/join{j+1}_{d:+.1f}.jpg"])
+          PY
+          mkdir -p /tmp/fbs/review/gcfilm && rm -f /tmp/fbs/review/gcfilm/* && cp /tmp/join*.jpg /tmp/fbs/review/gcfilm/
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 /tmp/film.mp4); for k in $(seq 60 60 $(python3 -c "print(int($D))")); do ffmpeg -v error -y -ss $k -i /tmp/film.mp4 -frames:v 1 -vf scale=320:-2 /tmp/fbs/review/gcfilm/t$(printf %04d $k).jpg; done
+          for k in 20 12 8 4 1; do ffmpeg -v error -y -ss $(python3 -c "print($D-$k)") -i /tmp/film.mp4 -frames:v 1 -vf scale=480:-2 /tmp/fbs/review/gcfilm/end-$(printf %02d $k).jpg; done
+          cd /tmp/fbs && git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com
+          git sparse-checkout add /review/gcfilm && git add review/gcfilm && git commit -qm "gcfilm: QA frames" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && break; sleep $((i*5)); done
