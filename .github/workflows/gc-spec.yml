@@ -1,0 +1,42 @@
+name: gc-spec
+# Grand Canyon: segment durations from the film narration, then film Shorts/Stories spec (gen_shorts_gc4) + P2/P3 completion specs (gen_shorts_gc5); commits specs to main
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  spec:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: "/content/grandcanyon/*.py\n/content/grandcanyon/*.json\n/content/grandcanyon/*.md\n/content/zion/tools", sparse-checkout-cone-mode: false }
+      - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg >/dev/null
+      - name: Fetch narration + indexes
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
+          cd /tmp/fbs && git sparse-checkout set --no-cone /grandcanyon/index.json /grandcanyon3/index.json /grandcanyon5/index.json /grandcanyon-narr/p1 /grandcanyon-narr/p2 /grandcanyon-narr/p3
+          ls /tmp/fbs/grandcanyon-narr/p1/am_michael | head -3; ls /tmp/fbs/*/index.json
+      - name: Segment durations
+        run: |
+          python3 - <<'PY'
+          import json,glob,subprocess,os
+          D={}
+          for p in ("p1","p2","p3"):
+              for f in glob.glob(f"/tmp/fbs/grandcanyon-narr/{p}/am_michael/s*.m4a"):
+                  d=float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",f],capture_output=True,text=True).stdout)
+                  s=os.path.basename(f)[:-4]; D[f"{p}_{s}"]=round(d,3)
+          json.dump(D,open("content/grandcanyon/segdur.json","w"),indent=0); print(len(D),"segments")
+          PY
+      - name: Specs
+        run: |
+          python3 content/grandcanyon/gen_shorts_gc4.py content/grandcanyon/segdur.json /tmp/fbs
+          python3 content/grandcanyon/gen_shorts_gc5.py content/grandcanyon/segdur.json /tmp/fbs
+          python3 content/zion/tools/own_mix_qa.py content/grandcanyon/shorts_p1_spec.json content/grandcanyon/shorts_p2_spec.json content/grandcanyon/shorts_p3_spec.json content/grandcanyon/shorts_p4_spec.json
+      - name: Commit specs
+        run: |
+          git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com
+          git add content/grandcanyon/segdur.json content/grandcanyon/shorts_p4_spec.json content/grandcanyon/p4_segments.json content/grandcanyon/shorts_p2_spec.json content/grandcanyon/shorts_p3_spec.json
+          git commit -qm "grandcanyon: segdur + p4 film shorts spec + P2/P3 completion specs" || echo nothing
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i*5)); done

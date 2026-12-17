@@ -1,0 +1,62 @@
+name: gc-p4-shorts
+# Grand Canyon film Shorts + Stories (p4 spec, 8+8; own clips first, V52/V53 gates) -> footage yellowstone-shorts/grandcanyon4
+on:
+  workflow_dispatch:
+    inputs:
+      only: { description: "optional item ids", default: "" }
+      start_short: { description: "first reel/short slot (ISO, 01:00Z or 20:00Z)", default: "2026-12-22T20:00:00Z" }
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg fonts-dejavu-core >/dev/null && pip -q install numpy pillow opencv-python-headless
+      - name: Fetch media
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
+          cd /tmp/fbs && git sparse-checkout set --no-cone /grandcanyon/img /grandcanyon3/img /grandcanyon5/img /grandcanyon-narr/p1 /grandcanyon-narr/p2 /grandcanyon-narr/p3 /grandcanyon-release/p1/thumb.jpg /grandcanyon-release/p2/thumb.jpg /grandcanyon-release/p3/thumb.jpg /yellowstone-shorts/grandcanyon4
+          mkdir -p /tmp/img /tmp/narr4; for d in grandcanyon grandcanyon3 grandcanyon5; do cp -f $d/img/*.* /tmp/img/ || true; done; ls /tmp/img | wc -l
+          for p in p1 p2 p3; do for f in grandcanyon-narr/$p/am_michael/s*.m4a; do cp $f /tmp/narr4/${p}_$(basename $f); done; done; ls /tmp/narr4 | wc -l
+      - name: Own-footage mix gate (I37/I40)
+        run: python3 content/zion/tools/own_mix_qa.py content/grandcanyon/shorts_p1_spec.json content/grandcanyon/shorts_p2_spec.json content/grandcanyon/shorts_p3_spec.json content/grandcanyon/shorts_p4_spec.json
+      - name: Cross-video duplicate gate (V52)
+        run: python3 content/zion/tools/xvideo_dup_qa.py /tmp/img content/grandcanyon/shorts_p1_spec.json content/grandcanyon/shorts_p2_spec.json content/grandcanyon/shorts_p3_spec.json content/grandcanyon/shorts_p4_spec.json
+      - name: Build (one run per film for the thumbnail)
+        run: |
+          mkdir -p /tmp/fbs/yellowstone-shorts/grandcanyon4
+          ONLY="${{ inputs.only }}"
+          for P in p1 p2 p3; do
+            IDS=$(python3 - "$P" "$ONLY" <<'PY'
+          import json,sys
+          p=sys.argv[1]; only=set(sys.argv[2].split())
+          print(" ".join(i["id"] for i in json.load(open("content/grandcanyon/shorts_p4_spec.json"))["items"] if i["film"]==p and (not only or i["id"] in only)))
+          PY
+          )
+            [ -z "$IDS" ] && continue
+            MOTION=2 XIMG=/tmp/img NARR=/tmp/narr4 IMG=/tmp/img AI=/nonexistent SEGS=content/grandcanyon/p4_segments.json SPEC=content/grandcanyon/shorts_p4_spec.json OWN=content/grandcanyon/own/clips OUT=/tmp/fbs/yellowstone-shorts/grandcanyon4 THUMB=/tmp/fbs/grandcanyon-release/$P/thumb.jpg python3 content/zion/tools/build_shorts_p3.py $IDS
+          done
+      - name: Metas + QA
+        run: |
+          START_SHORT="${{ inputs.start_short }}" python3 content/grandcanyon/gc_pack4.py --metas /tmp/fbs/yellowstone-shorts/grandcanyon4
+          cd /tmp/fbs/yellowstone-shorts/grandcanyon4 && for f in gc_p4_*.mp4; do ffprobe -v error -show_entries stream=codec_type,width,height:format=duration -of compact $f | tr '\n' ' '; echo $f; done; ls | wc -l
+      - name: Motion QA gate
+        run: python3 content/zion/tools/motion_qa.py /tmp/fbs/yellowstone-shorts/grandcanyon4
+      - name: Colour-mix QA gate
+        run: python3 content/zion/tools/color_mix_qa.py $(ls /tmp/fbs/yellowstone-shorts/grandcanyon4/gc_p4_*.mp4)
+      - name: Contact sheets
+        run: |
+          cd /tmp/fbs/yellowstone-shorts/grandcanyon4 && mkdir -p /tmp/ct && for f in gc_p4_*.mp4; do b=${f%.mp4}; d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $f); for k in 1 2 3 4 5 6; do t=$(python3 -c "print($d*$k/7)"); ffmpeg -v error -y -ss $t -i $f -frames:v 1 -vf scale=180:-2 /tmp/ct/${b}_$k.jpg; done; done
+      - uses: actions/upload-artifact@v4
+        with: { name: gc-p4-contact, path: /tmp/ct }
+      - name: Drop temp dirs
+        run: rm -rf /tmp/fbs/yellowstone-shorts/grandcanyon4/_*
+      - name: Commit to footage
+        run: |
+          cd /tmp/fbs && git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com
+          git add yellowstone-shorts/grandcanyon4 && git commit -qm "grandcanyon p4: film shorts + stories" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && break; sleep $((i*5)); done
