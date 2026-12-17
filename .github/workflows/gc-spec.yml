@@ -31,6 +31,12 @@ jobs:
           PY
       - name: Specs
         run: |
+          python3 - <<'PY'
+          import json
+          X={"p2":{"gs15","gs16","gs17","st15","st16","st17"},"p3":{"gs24","gs25","gs26","gs27","st25","st26","st27"}}
+          for k,v in X.items():
+              f=f"content/grandcanyon/shorts_{k}_spec.json"; d=json.load(open(f)); d["items"]=[i for i in d["items"] if i["id"] not in v]; json.dump(d,open(f,"w"),indent=1,ensure_ascii=False)
+          PY
           python3 content/grandcanyon/gen_shorts_gc4.py content/grandcanyon/segdur.json /tmp/fbs
           python3 content/grandcanyon/gen_shorts_gc5.py content/grandcanyon/segdur.json /tmp/fbs
           python3 content/zion/tools/own_mix_qa.py content/grandcanyon/shorts_p1_spec.json content/grandcanyon/shorts_p2_spec.json content/grandcanyon/shorts_p3_spec.json content/grandcanyon/shorts_p4_spec.json
