@@ -52,14 +52,14 @@ def dh_img(p):
     im=Image.open(p).convert("L"); w,h=im.size; im=im.crop((int(w*.04),int(h*.04),int(w*.96),int(h*.96))).resize((17,16),Image.LANCZOS); a=np.asarray(im,dtype=np.int16); return (a[:,1:]>a[:,:-1]).flatten()
 def hv(p): return np.asarray(Image.open(p).convert("RGB").resize((4,4),Image.BILINEAR),dtype=np.float32).flatten()
 POOL={}
-for d in ("yosemite1","yosemite3","yosemite4"):
+for d in ("yosemite1","yosemite3","yosemite4","yosemite5"):
     f=f"{ROOT}/{d}/index.json"
     if not os.path.exists(f): continue
     for i in json.load(open(f))["img"]:
         k=os.path.basename(i["file"]).rsplit(".",1)[0]; p=f"{ROOT}/{d}/{i['file']}"
         if k in POOL or not os.path.exists(p): continue
         POOL[k]=dict(i,path=p)
-JUNK=re.compile(r"jerusalem|dome of the|trinity cathedral|girl posing|\bmap\b|evolution of the john muir trail|logo|diagram|poster|stamp|coin|flag",re.I)
+JUNK=re.compile(r"jerusalem|columbus|dome of the|trinity cathedral|girl posing|\bmap\b|evolution of the john muir trail|logo|diagram|poster|stamp|coin|flag",re.I)
 for k in list(POOL):
     if JUNK.search((POOL[k].get("title") or "")+" "+(POOL[k].get("desc") or "")): del POOL[k]
 HASH={k:(dh_img(v["path"]),hv(v["path"])) for k,v in POOL.items()}
