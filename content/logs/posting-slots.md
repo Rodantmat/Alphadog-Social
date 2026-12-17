@@ -723,3 +723,13 @@
 - Not posted: none past due. Next queued: z8s1_ig/_fb (17:00 PT Reel), not yet due, not forced.
 - Run ids used: 49892548050 (only one run).
 - Log append: done (this entry).
+
+## 2026-12-17 01:11 UTC OK
+- Slot: 17:05 PT Reels (Wed Dec 16). Run 49947477807 (social-post, success; ~5 min).
+- Posted z8s1_ig https://www.instagram.com/reel/DhB9wiCAkBG/ and z8s1_fb https://www.facebook.com/reel/1707206300756694/ (01:00 UTC slot).
+- Queue after run: no past-due item left undone or held, so no only= forcing was needed. Next due: z8s2 (12:00 PT Dec 17).
+- TikTok backlog step succeeded; no TikTok items reported as scheduled in this run's log.
+- V52 holds: none in this run. DUPLICATE BLOCKED: none.
+- Note: the two download-artifact steps logged 'Artifact not found' (shorts, promo) but concluded success; posting was unaffected. Worth a look.
+- FYI (other workflow): yt-link run 49946786527 concluded failure at 01:01 UTC.
+- Logging: this entry written by the 17:05 PT routine.
