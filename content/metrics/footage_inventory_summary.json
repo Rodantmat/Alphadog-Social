@@ -1,0 +1,702 @@
+{
+ "tot": 45034,
+ "live": 26407,
+ "usable": 18627,
+ "dups": 1435,
+ "parks": {
+  "Projects/Movies/other": {
+   "n": 111,
+   "land": 1,
+   "port": 110,
+   "sq": 0,
+   "sec": 10110,
+   "lsec": 6209,
+   "win": 471,
+   "lwin": 6,
+   "r": 107,
+   "j": 4,
+   "mx": 6208.58,
+   "l10": 1,
+   "dates": [
+    "2021-07",
+    "2026-11"
+   ]
+  },
+  "Yellowstone NP (+area)": {
+   "n": 267,
+   "land": 62,
+   "port": 205,
+   "sq": 0,
+   "sec": 9248,
+   "lsec": 1370,
+   "win": 805,
+   "lwin": 172,
+   "r": 115,
+   "j": 152,
+   "mx": 937.6,
+   "l10": 55,
+   "dates": [
+    "2021-10",
+    "2023-11"
+   ]
+  },
+  "Grand Teton NP": {
+   "n": 63,
+   "land": 8,
+   "port": 55,
+   "sq": 0,
+   "sec": 1435,
+   "lsec": 434,
+   "win": 178,
+   "lwin": 41,
+   "r": 28,
+   "j": 35,
+   "mx": 146.34,
+   "l10": 7,
+   "dates": [
+    "2021-10",
+    "2022-07"
+   ]
+  },
+  "Other trips (cities/family/Brazil/Colombia/Florida etc.)": {
+   "n": 3324,
+   "land": 295,
+   "port": 3029,
+   "sq": 0,
+   "sec": 114042,
+   "lsec": 15544,
+   "win": 11611,
+   "lwin": 1221,
+   "r": 602,
+   "j": 2722,
+   "mx": 739.49,
+   "l10": 277,
+   "dates": [
+    "2008-01",
+    "2026-01"
+   ]
+  },
+  "Grand Canyon NP": {
+   "n": 160,
+   "land": 17,
+   "port": 143,
+   "sq": 0,
+   "sec": 3798,
+   "lsec": 466,
+   "win": 483,
+   "lwin": 64,
+   "r": 76,
+   "j": 84,
+   "mx": 136.88,
+   "l10": 17,
+   "dates": [
+    "2019-03",
+    "2022-09"
+   ]
+  },
+  "Zion NP": {
+   "n": 287,
+   "land": 12,
+   "port": 275,
+   "sq": 0,
+   "sec": 7118,
+   "lsec": 674,
+   "win": 800,
+   "lwin": 50,
+   "r": 163,
+   "j": 124,
+   "mx": 178.05,
+   "l10": 12,
+   "dates": [
+    "2021-10",
+    "2022-07"
+   ]
+  },
+  "Everglades NP": {
+   "n": 83,
+   "land": 15,
+   "port": 68,
+   "sq": 0,
+   "sec": 3202,
+   "lsec": 775,
+   "win": 295,
+   "lwin": 76,
+   "r": 66,
+   "j": 17,
+   "mx": 240.2,
+   "l10": 15,
+   "dates": [
+    "2019-03",
+    "2022-07"
+   ]
+  },
+  "Colorado other (Breckenridge/Aspen/Pikes)": {
+   "n": 88,
+   "land": 12,
+   "port": 76,
+   "sq": 0,
+   "sec": 2150,
+   "lsec": 262,
+   "win": 266,
+   "lwin": 35,
+   "r": 65,
+   "j": 23,
+   "mx": 198.88,
+   "l10": 12,
+   "dates": [
+    "2019-10",
+    "2022-07"
+   ]
+  },
+  "Badlands NP (+Wanblee)": {
+   "n": 37,
+   "land": 0,
+   "port": 37,
+   "sq": 0,
+   "sec": 1547,
+   "lsec": 0,
+   "win": 154,
+   "lwin": 0,
+   "r": 11,
+   "j": 26,
+   "mx": 140.79,
+   "l10": 0,
+   "dates": [
+    "2021-09",
+    "2022-07"
+   ]
+  },
+  "Badlands-Black Hills trip (unassigned: On the Road/Scenic/Misc)": {
+   "n": 24,
+   "land": 1,
+   "port": 23,
+   "sq": 0,
+   "sec": 639,
+   "lsec": 77,
+   "win": 72,
+   "lwin": 6,
+   "r": 8,
+   "j": 16,
+   "mx": 76.93,
+   "l10": 1,
+   "dates": [
+    "2021-09",
+    "2022-07"
+   ]
+  },
+  "Black Hills / Custer SP": {
+   "n": 31,
+   "land": 7,
+   "port": 24,
+   "sq": 0,
+   "sec": 953,
+   "lsec": 350,
+   "win": 117,
+   "lwin": 32,
+   "r": 8,
+   "j": 23,
+   "mx": 118.1,
+   "l10": 7,
+   "dates": [
+    "2021-09",
+    "2022-07"
+   ]
+  },
+  "Idaho Falls (not a park)": {
+   "n": 4,
+   "land": 0,
+   "port": 4,
+   "sq": 0,
+   "sec": 131,
+   "lsec": 0,
+   "win": 18,
+   "lwin": 0,
+   "r": 4,
+   "j": 0,
+   "mx": 43.3,
+   "l10": 0,
+   "dates": [
+    "2021-10",
+    "2022-07"
+   ]
+  },
+  "Page / Horseshoe Bend / Monument Valley": {
+   "n": 38,
+   "land": 4,
+   "port": 34,
+   "sq": 0,
+   "sec": 1045,
+   "lsec": 67,
+   "win": 122,
+   "lwin": 9,
+   "r": 31,
+   "j": 7,
+   "mx": 112.4,
+   "l10": 4,
+   "dates": [
+    "2021-12",
+    "2022-07"
+   ]
+  },
+  "Great Smoky Mtns / Blue Ridge Pkwy": {
+   "n": 225,
+   "land": 14,
+   "port": 211,
+   "sq": 0,
+   "sec": 5817,
+   "lsec": 390,
+   "win": 680,
+   "lwin": 37,
+   "r": 28,
+   "j": 197,
+   "mx": 172.04,
+   "l10": 9,
+   "dates": [
+    "2020-06",
+    "2022-09"
+   ]
+  },
+  "Yosemite NP (+Mono Lake/Bodie/Tahoe)": {
+   "n": 140,
+   "land": 13,
+   "port": 127,
+   "sq": 0,
+   "sec": 3011,
+   "lsec": 435,
+   "win": 397,
+   "lwin": 52,
+   "r": 5,
+   "j": 135,
+   "mx": 67.63,
+   "l10": 13,
+   "dates": [
+    "2020-11",
+    "2023-10"
+   ]
+  },
+  "Sequoia & Kings Canyon NP": {
+   "n": 52,
+   "land": 4,
+   "port": 48,
+   "sq": 0,
+   "sec": 1730,
+   "lsec": 49,
+   "win": 185,
+   "lwin": 5,
+   "r": 12,
+   "j": 40,
+   "mx": 138.99,
+   "l10": 3,
+   "dates": [
+    "2020-11",
+    "2023-10"
+   ]
+  },
+  "Big Sur & Monterey": {
+   "n": 43,
+   "land": 8,
+   "port": 35,
+   "sq": 0,
+   "sec": 1085,
+   "lsec": 240,
+   "win": 135,
+   "lwin": 32,
+   "r": 17,
+   "j": 26,
+   "mx": 82.84,
+   "l10": 8,
+   "dates": [
+    "2020-11",
+    "2022-07"
+   ]
+  },
+  "Sedona / Petrified Forest": {
+   "n": 200,
+   "land": 37,
+   "port": 162,
+   "sq": 1,
+   "sec": 5790,
+   "lsec": 983,
+   "win": 669,
+   "lwin": 124,
+   "r": 83,
+   "j": 117,
+   "mx": 164.78,
+   "l10": 35,
+   "dates": [
+    "2021-12",
+    "2025-03"
+   ]
+  },
+  "Iguazu Falls (Brazil)": {
+   "n": 57,
+   "land": 2,
+   "port": 55,
+   "sq": 0,
+   "sec": 1586,
+   "lsec": 38,
+   "win": 206,
+   "lwin": 6,
+   "r": 16,
+   "j": 41,
+   "mx": 139.62,
+   "l10": 2,
+   "dates": [
+    "2022-05",
+    "2022-05"
+   ]
+  },
+  "General (Rodo)": {
+   "n": 8216,
+   "land": 2570,
+   "port": 4883,
+   "sq": 763,
+   "sec": 543827,
+   "lsec": 270225,
+   "win": 35545,
+   "lwin": 12836,
+   "r": 8216,
+   "j": 0,
+   "mx": 1233.12,
+   "l10": 2464,
+   "dates": [
+    "1970-01",
+    "2036-01"
+   ]
+  },
+  "Music videos": {
+   "n": 214,
+   "land": 211,
+   "port": 0,
+   "sq": 3,
+   "sec": 70197,
+   "lsec": 69805,
+   "win": 1284,
+   "lwin": 1266,
+   "r": 0,
+   "j": 214,
+   "mx": 5464.03,
+   "l10": 211,
+   "dates": [
+    "1970-01",
+    "2015-09"
+   ]
+  },
+  "Wind Cave NP": {
+   "n": 2,
+   "land": 0,
+   "port": 2,
+   "sq": 0,
+   "sec": 44,
+   "lsec": 0,
+   "win": 6,
+   "lwin": 0,
+   "r": 0,
+   "j": 2,
+   "mx": 26.2,
+   "l10": 0,
+   "dates": [
+    "2021-09",
+    "2021-09"
+   ]
+  },
+  "Bighorn Mtns WY": {
+   "n": 5,
+   "land": 0,
+   "port": 5,
+   "sq": 0,
+   "sec": 229,
+   "lsec": 0,
+   "win": 17,
+   "lwin": 0,
+   "r": 0,
+   "j": 5,
+   "mx": 146.73,
+   "l10": 0,
+   "dates": [
+    "2021-09",
+    "2021-09"
+   ]
+  },
+  "Colorado (Rocky Mtn NP area, Trail Ridge)": {
+   "n": 19,
+   "land": 8,
+   "port": 11,
+   "sq": 0,
+   "sec": 803,
+   "lsec": 361,
+   "win": 92,
+   "lwin": 37,
+   "r": 0,
+   "j": 19,
+   "mx": 142.25,
+   "l10": 7,
+   "dates": [
+    "2019-10",
+    "2019-10"
+   ]
+  },
+  "Niagara Falls": {
+   "n": 32,
+   "land": 14,
+   "port": 18,
+   "sq": 0,
+   "sec": 978,
+   "lsec": 490,
+   "win": 119,
+   "lwin": 60,
+   "r": 0,
+   "j": 32,
+   "mx": 85.32,
+   "l10": 14,
+   "dates": [
+    "2019-03",
+    "2019-10"
+   ]
+  },
+  "Anza-Borrego / Salton Sea / Slab City": {
+   "n": 190,
+   "land": 3,
+   "port": 187,
+   "sq": 0,
+   "sec": 3315,
+   "lsec": 40,
+   "win": 408,
+   "lwin": 5,
+   "r": 0,
+   "j": 190,
+   "mx": 109.33,
+   "l10": 2,
+   "dates": [
+    "2023-05",
+    "2023-05"
+   ]
+  },
+  "Petrified Forest / GC 2023 stops": {
+   "n": 26,
+   "land": 1,
+   "port": 25,
+   "sq": 0,
+   "sec": 583,
+   "lsec": 18,
+   "win": 70,
+   "lwin": 2,
+   "r": 0,
+   "j": 26,
+   "mx": 112.71,
+   "l10": 1,
+   "dates": [
+    "2023-07",
+    "2023-07"
+   ]
+  },
+  "Redwood NP/SP (Redwoods trips)": {
+   "n": 75,
+   "land": 4,
+   "port": 71,
+   "sq": 0,
+   "sec": 1585,
+   "lsec": 72,
+   "win": 200,
+   "lwin": 10,
+   "r": 0,
+   "j": 75,
+   "mx": 115.27,
+   "l10": 3,
+   "dates": [
+    "2023-09",
+    "2024-11"
+   ]
+  },
+  "Joshua Tree NP (+Salton Sea)": {
+   "n": 45,
+   "land": 0,
+   "port": 45,
+   "sq": 0,
+   "sec": 1167,
+   "lsec": 0,
+   "win": 150,
+   "lwin": 0,
+   "r": 0,
+   "j": 45,
+   "mx": 76.11,
+   "l10": 0,
+   "dates": [
+    "2024-01",
+    "2024-09"
+   ]
+  },
+  "Olympic NP (+Cannon Beach)": {
+   "n": 53,
+   "land": 2,
+   "port": 51,
+   "sq": 0,
+   "sec": 1608,
+   "lsec": 45,
+   "win": 195,
+   "lwin": 6,
+   "r": 0,
+   "j": 53,
+   "mx": 90.68,
+   "l10": 2,
+   "dates": [
+    "2024-11",
+    "2024-11"
+   ]
+  },
+  "General (Jessi)": {
+   "n": 3081,
+   "land": 361,
+   "port": 2650,
+   "sq": 70,
+   "sec": 109100,
+   "lsec": 26361,
+   "win": 10305,
+   "lwin": 1524,
+   "r": 0,
+   "j": 3081,
+   "mx": 804.54,
+   "l10": 331,
+   "dates": [
+    "2009-11",
+    "2026-01"
+   ]
+  }
+ },
+ "drone": {
+  "n": 80,
+  "sec": 4340,
+  "land": 80,
+  "k4": 54,
+  "months": [
+   "2018-12",
+   "2019-01",
+   "2019-03",
+   "2019-05",
+   "2019-06",
+   "2019-07",
+   "2019-09",
+   "2019-11",
+   "2019-12",
+   "2020-03",
+   "2021-01",
+   "2023-04",
+   "2023-07"
+  ],
+  "top": [
+   [
+    326,
+    1920,
+    "General\\Sky\\2019\\DJI_0327.MP4"
+   ],
+   [
+    290,
+    3840,
+    "General\\2019\\01-2019\\Drone\\DJI_0079.MP4"
+   ],
+   [
+    194,
+    3840,
+    "General\\2019\\01-2019\\Drone\\DJI_0080.MP4"
+   ],
+   [
+    194,
+    3840,
+    "General\\2018\\12-2018\\Drone\\DJI_0024.MP4"
+   ],
+   [
+    162,
+    2720,
+    "General\\2019\\07-2019\\Drone\\Drone 10-23-19\\DJI_0179.MOV"
+   ],
+   [
+    138,
+    2720,
+    "General\\2019\\07-2019\\Drone\\Drone 10-23-19\\DJI_0177.MOV"
+   ]
+  ],
+  "folders": [
+   [
+    "General\\2023\\04-2023\\Drone",
+    22
+   ],
+   [
+    "General\\2019\\09-2019\\Drone\\Drone 10-23-19",
+    9
+   ],
+   [
+    "General\\2019\\11-2019\\Drone",
+    8
+   ],
+   [
+    "General\\2019\\01-2019\\Drone",
+    7
+   ],
+   [
+    "General\\2018\\12-2018\\Drone",
+    7
+   ],
+   [
+    "General\\2019\\07-2019\\Drone\\Drone 10-23-19",
+    6
+   ],
+   [
+    "General\\2019\\05-2019\\Drone",
+    5
+   ],
+   [
+    "General\\2023\\07-2023\\Drone",
+    5
+   ],
+   [
+    "General\\Sky\\2019",
+    3
+   ],
+   [
+    "General\\2019\\03-2019\\GoPro",
+    2
+   ],
+   [
+    "General\\Sky\\2020",
+    1
+   ],
+   [
+    "General\\Sky\\2023",
+    1
+   ]
+  ]
+ },
+ "live_by": {
+  "Yellowstone NP (+area)": 1741,
+  "Grand Teton NP": 717,
+  "Other trips (cities/family/Brazil/Colombia/Florida etc.)": 8876,
+  "Grand Canyon NP": 1046,
+  "Zion NP": 1838,
+  "Everglades NP": 245,
+  "Colorado other (Breckenridge/Aspen/Pikes)": 1572,
+  "Badlands NP (+Wanblee)": 198,
+  "Black Hills / Custer SP": 65,
+  "Badlands-Black Hills trip (unassigned: On the Road/Scenic/Misc)": 38,
+  "Devils Tower": 39,
+  "Mount Rushmore": 78,
+  "Wind Cave NP": 8,
+  "Bighorn Mtns WY": 121,
+  "Idaho Falls (not a park)": 70,
+  "Page / Horseshoe Bend / Monument Valley": 266,
+  "Great Smoky Mtns / Blue Ridge Pkwy": 762,
+  "Yosemite NP (+Mono Lake/Bodie/Tahoe)": 396,
+  "Sequoia & Kings Canyon NP": 231,
+  "Big Sur & Monterey": 351,
+  "Sedona / Petrified Forest": 1380,
+  "Iguazu Falls (Brazil)": 293,
+  "General": 5855,
+  "Projects/Movies/other": 40,
+  "Colorado (Rocky Mtn NP area, Trail Ridge)": 42,
+  "Niagara Falls": 7,
+  "Anza-Borrego / Salton Sea / Slab City": 61,
+  "Petrified Forest / GC 2023 stops": 2,
+  "Redwood NP/SP (Redwoods trips)": 10,
+  "Joshua Tree NP (+Salton Sea)": 10,
+  "Olympic NP (+Cannon Beach)": 49
+ }
+}
