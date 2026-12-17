@@ -11,7 +11,6 @@
 - Other (not social-post): gc-p1-build 46945596435 (18:57Z) and 46947685860 (19:07Z) failed; 46948061046 (19:09Z) success; 46953491173 in progress.
 - Run ids: yt-followup 46954066274 (dispatched, failure), 46922751498 (failure); social-post 46947399672 (success), 46927242724 (failure); yt-link 46918627124 (failure); no yt-link dispatch.
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
-
 ## 2026-12-02 02:41 UTC ALERT
 - Posts: 0 missed. social_queue.json: 246 items; no item past due without done/hold. No social-post dispatch needed.
 - Held, not posted (hold text does not mention V52, reported as photos-only holds): z5s4_ig, z5s4_fb (due 2026-12-01 20:00Z) and z5s5_ig, z5s5_fb (due 2026-12-02 01:00Z). Hold: "photos only, no own clips (rule I37/I40)". TikTok z5s4 and z5s5 are held too. No V52 holds in the queue. These four IG/FB posts are now past their due time and need an owner rebuild with own D: clips, or a release decision.
@@ -21,7 +20,6 @@
 - yt-link: 18:35 PT backup slot. No yt-link success visible in the last 12 h, so dispatched once: run 46796398669 (02:36Z) FAILED in the "Link" step, exit 2, "status: login" (YouTube Studio session rejected; rolling copy from 2026-11-29 23:11 UTC). Needs a manual YouTube Studio re-login to refresh the session (I17).
 - Run ids: social-post 46792451724, 46784451103, 46739406054 (failure), 46733883873; yt-followup 46796393601 (dispatched, failure), 46788601500 (failure), 46764927935 (failure); yt-link 46796398669 (dispatched, failure), 46754203207 (failure).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Commit 59bbf07 is not reachable from this run.
-
 ## 2026-12-02 20:40 UTC ALERT
 - Posts missed: 0 without hold (246 queue items checked). Past-due HELD items, not posted: z5s4_ig, z5s4_fb (due 2026-12-01 20:00Z), z5s5_ig, z5s5_fb (due 2026-12-02 01:00Z). Hold text: "photos only, no own clips (rule I37/I40)". TikTok z5s4 and z5s5 also held. No only= overrides, nothing forced.
 - V52 HELD: none. No queue hold contains V52.
@@ -32,7 +30,6 @@
 - Other failures seen (not social-post): gc-p1-shorts 46958320677 and 46957389862, gc-p1-build 46947685860 and 46945596435; yt-publish 46964803284 failed (20:34Z). Not investigated.
 - Log note: the 63 entries lost in commit e013bb6 are still not restored (recovery: git show 59bbf07:content/logs/watchdog.md).
 - Run ids: yt-followup 46965191641 (dispatched), 46954066274 (failure); social-post 46959629756, 46947399672, 46927242724 (failure); yt-link 46918627124 (failure); no yt-link dispatch.
-
 ## 2026-12-03 01:40 UTC ALERT
 - Posts: 0 missed. social_queue.json: 304 items; all 244 past-due items carry "done"; no past-due item without done and without hold. Nothing posted now, no only= overrides, no forced posts. Stories all done.
 - V52 HELD: none. No queue item hold mentions V52.
@@ -43,7 +40,6 @@
 - yt-link: no run in the recent list (reaches back to 23:19Z 2026-12-02). This run is 17:37 PT, not the 18:35 PT backup slot, so no dispatch.
 - Other failure seen, not investigated: yt-publish 46997885756 (2026-12-02 23:48Z) failure.
 - Run ids: yt-followup 47013103173 (dispatched, success); social-post 47008796782, 47008379260 (success).
-
 ## 2026-12-03 02:40 UTC ALERT
 - Posts: 0 missed. social_queue.json: 304 items; 244 past-due items all carry "done" (no dry_run markers); no past-due item without done and without hold. Nothing posted now, no only= overrides, no forced posts. Stories all done.
 - V52 HELD: none. No queue hold mentions V52. Held, not posted: z5s4 and z5s5 (IG, FB, TikTok), hold "photos only, no own clips (rule I37/I40)".
@@ -53,7 +49,6 @@
 - social-post, latest visible runs: 47017039919 (02:06Z) success; 47008796782 (01:06Z) success; 47008379260 (01:03Z) success. The run listing reaches back only to 23:39Z, so the 4th-latest check is incomplete (46959629756 success at 20:06Z per the 20:40 entry).
 - Other failure seen, not investigated: yt-publish 46997885756 (2026-12-02 23:48Z) failure; gc-p1-shorts 46996653134 cancelled (superseded by 46996680093 success).
 - Run ids: yt-followup 47021184617 (dispatched, success), 47013103173 (success); yt-link 47021190347 (dispatched, failure), 46918627124 (failure); social-post 47017039919, 47008796782, 47008379260 (success).
-
 ## 2026-12-03 19:40 UTC ALERT
 - Posts: 0 missed. social_queue.json: 304 items; none past due without "done", none with "hold". Nothing posted by this run, no only= overrides, no forced posts, queue not edited.
 - V52 HELD: none.
@@ -64,7 +59,6 @@
 - yt-link: latest 47024592561 (2026-12-03 03:03Z) FAILED in the "Link" step, exit 2, "status: login" (YouTube Studio session rejected; rolling copy from 2026-11-29 23:11 UTC). Owner action: manual YouTube Studio re-login (I17). No dispatch: this is not the 18:35 PT backup slot (02:35Z).
 - Run ids: yt-followup 47186973334 (dispatched, success); social-post 47181257734, 47176217285 (success); yt-link 47024592561 (failure).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
-
 ## 2026-12-03 20:40 UTC ALERT
 - Posts missed: 0. social_queue.json: 304 items; every past-due item carries "done"; none past due without done and without hold. Nothing forced, no only= overrides.
 - V52 HOLDS: none. Held, not posted (not V52): TikTok zion_p5 z5s4 and z5s5 (photos only, no own clips).
@@ -74,7 +68,6 @@
 - social-post: 47192304167 (20:06Z) success, 47181257734 (19:06Z) success, 47176217285 (18:39Z) success. The 4th-latest run is outside the bridge listing, so that check is incomplete.
 - Run ids: yt-followup 47197812287 (dispatched, success), 47186973334 (success); social-post 47192304167, 47181257734, 47176217285 (success); yt-link 47194353255 (failure).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
-
 ## 2026-12-04 01:40 UTC ALERT
 - Posts missed: 0. social_queue.json: 304 items; every past-due item carries "done"; none past due without done and without hold. Nothing forced, no only= overrides. No V52 holds.
 - tiktok_backlog.json: past-due held items, not posted (not V52): zion_p5 z5s4 and z5s5 (photos only, no own clips, hold rule I37/I40).
@@ -82,7 +75,6 @@
 - yt-link: latest 47194353255 (2026-12-03 20:17Z) FAILED in the "Link" step: scripts/yt_studio_link.py exit 2, "status: login" (YouTube Studio session rejected; rolling copy from 2026-11-29 23:11 UTC). No dispatch: this is 17:36 PT, not the 02:35Z backup slot. Owner: manual YouTube Studio re-login (I17).
 - social-post: latest 4 visible runs 47240575345 (01:06Z), 47192304167 (20:06Z), 47181257734 (19:06Z), 47176217285 (18:39Z) all success. No failures.
 - Run ids: yt-followup 47244992498 (dispatched, success), 47197812287 (success); yt-link 47194353255 (failure); social-post 47240575345, 47192304167, 47181257734, 47176217285 (success).
-
 ## 2026-12-04 02:41 UTC ALERT
 - Posts missed: 0. social_queue.json: 304 items; 250 past-due items all carry "done" (no dry_run markers); no past-due item without done and without hold. Nothing forced, no only= overrides, nothing edited in the queue.
 - V52 HELD: none. No queue hold mentions V52. Held, not posted (not V52): zion_p5 z5s4 and z5s5 (hold "photos only, no own clips", rule I37/I40); grand-canyon gc_p2 gs11-gs14 and gc_p3 gs21-gs23 (hold "V53": stills are 50% of shots, limit 25%). Owner: rebuild or release.
@@ -91,7 +83,6 @@
 - yt-link: 18:35 PT backup slot (02:35Z). No yt-link success since 2026-11-29 23:11Z, so dispatched once: run 47252963123 (02:37Z) FAILED in the "Link" step, scripts/yt_studio_link.py exit 2, "status: login" (YouTube Studio session rejected). Same failure in 47194353255 (2026-12-03 20:17Z). No linking happened. Owner action: manual YouTube Studio re-login (I17).
 - social-post, latest 4: 47248982331 (02:06Z), 47240575345 (01:06Z), 47192304167 (20:06Z), 47181257734 (19:06Z) all success. No failures.
 - Run ids: yt-followup 47252959231 (dispatched, success); yt-link 47252963123 (dispatched, failure), 47194353255 (failure); social-post 47248982331, 47240575345, 47192304167, 47181257734 (success).
-
 ## 2026-12-04 19:37 UTC ALERT
 - Posts missed: 0. social_queue.json: 304 items; every past-due item carries "done"; no item with a "hold" field; none past due without done. Nothing posted by this run, no only= overrides, no forced posts, queue not edited. No V52 holds.
 - tiktok_backlog.json: every past-due item has "scheduled". Held, not posted (not V52): zion_p5 z5s4 and z5s5 (photos only, rule I37/I40), both marked late with buffer schedule fields; owner to confirm status.
@@ -101,7 +92,6 @@
 - Other failure seen, not investigated: spotify-keepalive 47304946265 (2026-12-04 09:16Z) failure.
 - Run ids: social-post 47404932838, 47401591960, 47310588273 (success); yt-link 47252963123 (failure, backup dispatch of 02:37Z); spotify-keepalive 47304946265 (failure).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
-
 ## 2026-12-04 20:40 UTC ALERT
 - Posts missed: 0. social_queue.json: 304 items; every past-due item carries "done"; none past due without done and without hold. Nothing forced, no only= overrides, queue not edited. No V52 holds.
 - Posted now: uWLZ8itX-rM (yt-followup run 47420280686, 20:36Z, success; log "comment posted uWLZ8itX-rM 114 chars"). It was 30+ min overdue (after 2026-12-04 20:06Z). The other 12 pending are not yet due.
@@ -111,7 +101,6 @@
 - Other failure seen, not investigated: spotify-keepalive 47304946265 (09:16Z) failure.
 - Run ids: yt-followup 47420280686 (dispatched, success); social-post 47415059903, 47404932838, 47401591960, 47310588273 (success).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
-
 ## 2026-12-05 01:38 UTC ALERT
 - Posts missed: 1 (YouTube comment). social_queue.json: 304 items; the 256 past-due items all carry "done"; no past-due item has a "hold"; no V52 holds. Queue not edited, no only= overrides, no dry_run.
 - Posted now: YouTube comment mnWI2sG69YU (after 2026-12-05 01:06Z, about 31 min overdue). yt-followup run 47462417378 (01:36Z) success; log "comment posted mnWI2sG69YU 114 chars". The other 11 pending are not yet due.
@@ -120,7 +109,6 @@
 - social-post latest 4: 47462422918 (01:36Z), 47459059469 (01:05Z), 47415059903 (20:05Z), 47404932838 (19:07Z) all success. No failures.
 - Run ids: yt-followup 47462417378 (dispatched, success); social-post 47462422918, 47459059469, 47415059903, 47404932838 (success); yt-link 47442505432 (failure).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
-
 ## 2026-12-05 02:40 UTC ALERT
 - Posts missed: 0. social_queue.json: 304 items; every past-due item carries "done"; no past-due item with a "hold" and no past-due item without done. Nothing posted now, no only= overrides, no forced posts, queue not edited. No V52 holds.
 - Held, not posted (not V52): TikTok backlog zion_p5 z5s4 and z5s5 (photos only, no own clips, rule I37/I40), both late. Owner: rebuild with own D: clips or release.
@@ -131,7 +119,6 @@
 - Other failure seen, not investigated: none this run.
 - Run ids: yt-link 47468537120 (dispatched, queued), 47465190690 (failure); social-post 47465456987, 47462422918, 47459059469, 47415059903 (success).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
-
 ## 2026-12-05 19:36 UTC ALERT
 - Posts missed: 0. social_queue.json: 304 items; every past-due item carries "done"; none past due without done and without hold. Nothing posted now, no only= overrides, no forced posts, queue not edited. No V52 holds.
 - tiktok_backlog.json: every past-due item has "scheduled". No past-due unscheduled item, no hold.
@@ -140,7 +127,6 @@
 - social-post: 47557566537 (19:05Z), 47556236371 (18:52Z), 47508816652 (10:20Z) all success. The bridge listing reaches back only about 30 runs, so the 4th-latest social-post run is not visible.
 - Run ids: social-post 47557566537, 47556236371, 47508816652 (success); yt-link 47520301740 (failure).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
-
 ## 2026-12-05 20:40 UTC ALERT
 - Posts missed: 0 queue posts. One YouTube comment was overdue and is now posted: bYX9vKEZYRI (after 2026-12-05 20:06Z, 30+ min overdue). yt-followup run 47566368278 (dispatched 20:36Z, success; log "comment posted bYX9vKEZYRI 114 chars").
 - social_queue.json: 304 items; every past-due item carries "done"; none past due without done and without hold. No V52 holds. No only= overrides, no dry_run, queue not edited.
@@ -150,7 +136,6 @@
 - social-post latest 4: 47563356038 (20:05Z), 47557566537 (19:05Z), 47556236371 (18:52Z), 47508816652 (10:20Z) all success. No failures.
 - Run ids: yt-followup 47566368278 (dispatched, success); social-post 47563356038, 47557566537, 47556236371, 47508816652 (success); yt-link 47520301740 (failure).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
-
 ## 2026-12-06 01:41 UTC ALERT
 - Posts missed: 0 queue posts. social_queue.json: 304 items; every past-due item carries "done"; no past-due item with a "hold"; no V52 holds. Nothing forced, no only= overrides, queue not edited.
 - One YouTube comment was overdue and is now posted: rIThuclXBko (after 2026-12-06 01:06Z). yt-followup run 47593925315 (dispatched 01:36Z, success; log "comment posted rIThuclXBko 114 chars"). The other 9 pending are not yet due.
@@ -159,7 +144,6 @@
 - social-post latest 4: 47591296885 (01:06Z), 47589724585 (00:48Z), 47563356038 (20:05Z), 47557566537 (19:05Z) all success. No failures.
 - Run ids: yt-followup 47593925315 (dispatched, success); social-post 47591296885, 47589724585, 47563356038, 47557566537 (success); yt-link 47591916575 (failure).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
-
 ## 2026-12-06 02:36 UTC ALERT
 - Posts missed: 0. social_queue.json: 304 items; every past-due item carries "done"; no item has a "hold" field; no past-due item without done. Nothing posted by this run, no only= overrides, no forced posts, queue not edited. No V52 holds.
 - tiktok_backlog.json: every past-due item has "scheduled". No past-due unscheduled item.
@@ -169,7 +153,6 @@
 - Other failure seen, not investigated: none in this window.
 - Run ids: yt-link 47599105749 (dispatched, failure), 47591916575 (failure); social-post 47596424882, 47591296885, 47589724585, 47563356038 (success).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
-
 ## 2026-12-06 19:36 UTC ALERT
 - Posts missed: 0. social_queue.json: 304 items; 268 past-due items all carry "done" (no dry_run); none with a "hold"; no V52 holds. Nothing posted now, no only= overrides, no forced posts, queue not edited.
 - tiktok_backlog.json: every past-due item has "scheduled". Held per earlier logs, not V52: zion_p5 z5s4 and z5s5 (photos only, rule I37/I40).
@@ -178,7 +161,6 @@
 - social-post: latest visible runs 47689297056 (19:05Z), 47680688933 (17:41Z), 47628813292 (08:37Z) all success. The 50-run bridge listing reaches back only to 02:46Z, so the 4th-latest social-post run is not visible and that check is incomplete.
 - Run ids: yt-link 47649968858 (failure), 47599105749 (failure); social-post 47689297056, 47680688933, 47628813292 (success).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
-
 ## 2026-12-07 01:41 UTC ALERT
 - Posts missed: 0 queue posts. social_queue.json: 304 items; all 272 past-due items carry "done"; none with a "hold"; no V52 holds. No only= overrides, no forced posts, queue not edited.
 - Posted now: YouTube comment zRvnfbEpOdc (after 2026-12-07 01:06Z, 31 min overdue). yt-followup run 47730117616 (dispatched 01:36Z, success; log "comment posted zRvnfbEpOdc 114 chars"). The other 7 pending are not yet due.
@@ -187,7 +169,6 @@
 - social-post: the two visible in the last 10 runs, 47726771421 (01:06Z) and 47719366682 (2026-12-06 23:58Z), both success. The 4th-latest check is incomplete (bridge listing shows only 10 runs).
 - Run ids: yt-followup 47730117616 (dispatched, success); yt-link 47729278481 (failure); social-post 47726771421, 47719366682 (success).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
-
 ## 2026-12-07 02:40 UTC ALERT
 - Posts missed: 0 queue posts. social_queue.json: 304 items; all 274 past-due items carry "done"; none with a "hold"; no V52 holds. Nothing forced, no only= overrides, queue not edited.
 - tiktok_backlog.json: every past-due item has "scheduled". Held per earlier logs, not V52: zion_p5 z5s4 and z5s5 (photos only, rule I37/I40).
@@ -197,7 +178,6 @@
 - Other failures seen in the listing: none beyond yt-link.
 - Run ids: yt-link 47736729045 (dispatched, failure), 47729278481 (failure); social-post 47733289081, 47726771421, 47719366682 (success).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
-
 ## 2026-12-07 20:35 UTC OK
 - Posts missed: 0. social_queue.json: 304 items; every past-due item carries "done"; none with a "hold"; no past-due item without done. Nothing posted, no only= overrides, no forced posts, queue not edited. No V52 holds.
 - tiktok_backlog.json: every past-due item has "scheduled". Held, not V52: zion_p5 z5s4 and z5s5 (photos only, rule I37/I40).
@@ -206,7 +186,6 @@
 - social-post: 3 runs visible in the bridge listing, all success: 47907341322 (20:05Z), 47898340189 (19:05Z), 47769506551 (07:09Z). The 4th-latest run is outside the listing, so that check is incomplete.
 - Run log note: the watchdog log was accidentally overwritten by a test write at 20:4x UTC (commit 37114c7) and restored from 0f3ba23 in this commit.
 - Run ids: social-post 47907341322, 47898340189, 47769506551 (success); yt-link 47838381363 (failure).
-
 ## 2026-12-08 19:36 UTC ALERT
 - Posts missed: 0. social_queue.json: 304 items; every past-due item carries "done"; none has a "hold" (so no V52 holds); no past-due item without done. Nothing posted, no only= overrides, no forced posts, queue not edited. Next due: gs12_ig/gs12_fb 20:00Z, gs13 01:00Z.
 - V52 HELD: none.
@@ -216,7 +195,6 @@
 - social-post: 48141903160 (19:25Z) success, 48137994573 (19:05Z) success. The bridge listing (30 runs) shows only these two social-post runs, so the latest-4 check is incomplete. No social-post failure visible.
 - Run ids: social-post 48141903160, 48137994573 (success); yt-link 48086411248 (failure), 48003092706 (failure).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
-
 ## 2026-12-09 02:37 UTC ALERT
 - Posts missed: 0. social_queue.json: 304 items; every past-due item carries "done"; none with a "hold" (no V52 holds); no past-due item without done. Nothing posted, no only= overrides, no forced posts, queue not edited.
 - tiktok_backlog.json: every past-due item has "scheduled". Held, not V52: zion_p5 z5s4 and z5s5 (photos only, rule I37/I40).
@@ -225,7 +203,6 @@
 - social-post latest 4: 48210239212 (02:05Z), 48201885479 (01:06Z), 48149782176 (20:05Z), 48141903160 (19:25Z) all success. No failures.
 - Other failures seen, not investigated: none in this window.
 - Run ids: yt-link 48214423636 (dispatched, failure), 48086411248 (failure); social-post 48210239212, 48201885479, 48149782176, 48141903160 (success).
-
 ## 2026-12-09 19:36 UTC ALERT
 - Posts missed: 0. social_queue.json: 304 items; all 288 past-due items carry "done" (no dry_run); none has a "hold"; no V52 holds. Nothing posted by this run, no only= overrides, no forced posts, queue not edited.
 - tiktok_backlog.json: every item carries "scheduled" (none past due unscheduled). Held per earlier logs, not V52: zion_p5 z5s4 and z5s5 (photos only, rule I37/I40).
@@ -234,7 +211,6 @@
 - social-post: 3 runs visible in the last 60-run listing, all success: 48381760091 (19:05Z), 48371758587 (18:16Z), 48227122347 (04:15Z). The 4th-latest run is outside the listing, so that check is incomplete. No social-post failure visible.
 - Run ids: social-post 48381760091, 48371758587, 48227122347 (success); yt-link 48359962836 (failure), 48227436496 (failure).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
-
 ## 2026-12-10 01:40 UTC ALERT
 - Posts missed: 0 queue posts. social_queue.json: 304 items; all 292 past-due items carry "done" (no dry_run); none with a "hold"; no V52 holds. Nothing forced, no only= overrides, queue not edited.
 - Posted now: YouTube comment y4Fa9S6DJ54 (after 2026-12-10 01:06Z, about 30 min overdue). yt-followup run 48449769719 (dispatched 01:36Z, success; log "comment posted y4Fa9S6DJ54 114 chars"). Still pending: 01CzvRv6sns (after 2026-12-11 01:06Z) and T8kNy8MihKU (after 2026-12-10 20:06Z), not yet due.
@@ -243,7 +219,6 @@
 - social-post latest 4: 48445521123 (01:06Z), 48393671010 (20:06Z), 48381760091 (19:05Z), 48371758587 (18:16Z) all success. No failures.
 - Run ids: yt-followup 48449769719 (dispatched, success); social-post 48445521123, 48393671010, 48381760091, 48371758587 (success); yt-link 48359962836 (failure, from log).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
-
 ## 2026-12-10 21:10 UTC ALERT
 - Posts missed: 2 (Instagram and Facebook, gs22, due 2026-12-10 20:00Z, Grand Canyon part 3). Neither is held.
 - gs22_ig POSTED now: run 48641854642 (dispatch 20:36Z, success, log "OK gs22_ig"), permalink https://www.instagram.com/reel/DgyCZGYPp7Y/
@@ -256,7 +231,6 @@
 - Held, not posted (not V52): zion_p5 z5s4 and z5s5 (photos only, rule I37/I40); grand-canyon gs11-gs14 and gs21-gs23 under hold V53 (stills share over 25%).
 - Run ids: social-post 48641854642 (success, posted gs22_ig); 48643198780, 48644837526, 48638686470 (failure, apt ffmpeg step); yt-followup 48646269588 (success); yt-link 48621384632 (failure).
 - Log note: this entry was written with social_put_file (full file re-sent). The 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07.
-
 ## 2026-12-11 01:40 UTC ALERT
 - Posts missed: 0 unposted queue items at 01:35Z. One missed item was found in the 21:10 window and has since been posted: gs22_fb (Facebook, Grand Canyon part 3), permalink https://www.facebook.com/reel/1200109639118446/. social_queue.json: 304 items; every past-due item carries "done"; none with a "hold"; no V52 holds. Nothing forced, no only= overrides, queue not edited.
 - Posted now: YouTube comment 01CzvRv6sns (after 2026-12-11 01:06Z, 30+ min overdue). yt-followup run 48691483974 (dispatched 01:36Z, success; log "comment posted 01CzvRv6sns 114 chars").
@@ -266,7 +240,6 @@
 - yt-link: no yt-link run in the 30-run listing (back to 17:37Z); last recorded failure 48621384632 (2026-12-10 18:52Z, "status: login"). Not the 02:35Z slot, so no dispatch. Owner action: manual YouTube Studio re-login (I17).
 - Run ids: yt-followup 48691483974 (dispatched, success); social-post 48688443783, 48687332409, 48667183066 (success), 48644837526 (failure); yt-link 48621384632 (failure, from log).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07.
-
 ## 2026-12-11 02:37 UTC OK
 - Posts missed: 0. social_queue.json: 304 items; every past-due item carries "done"; none has a "hold"; no V52 holds. Nothing posted, no only= overrides, no forced posts, queue not edited.
 - tiktok_backlog.json: every past-due item has "scheduled". zion_p5 z5s4 and z5s5 carry buffer schedule fields while COMPASS and earlier logs list them as held (photos only, rule I37/I40). Owner to confirm.
@@ -275,7 +248,6 @@
 - social-post latest 4: 48695415963 (02:05Z) success, 48688443783 (01:14Z) success, 48687332409 (01:06Z) success, 48644837526 (20:52Z) FAILURE at the "ffmpeg (needed by the V46 silent-audio guard)" step, "E: Unable to locate package ffmpeg" (exit 100), Post skipped. Its item gs22_fb was posted later. Earlier 48643198780 (20:43Z) failed at the same step with an apt 404 on libsndfile1. The step passes in the later runs; the apt install on the runner is flaky.
 - Run ids: yt-link 48699410639 (dispatched, queued), 48621384632 (failure); social-post 48695415963, 48688443783, 48687332409 (success), 48644837526 (failure).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07.
-
 ## 2026-12-11 20:37 UTC ALERT
 - Posts missed: 0. social_queue.json: 304 items; every past-due item carries "done"; none has a "hold" (no V52 holds); no past-due item without done. Nothing posted, no only= overrides, no forced posts, queue not edited.
 - tiktok_backlog.json: 78 items; all 68 past-due carry "scheduled"; no past-due unscheduled item; no holds.
@@ -284,7 +256,6 @@
 - social-post latest visible: 48865200467 (20:06Z), 48854567759 (19:06Z), 48830735228 (16:57Z) all success. The 4th-latest run is outside the 30-run listing, so that check is incomplete. No social-post failures visible.
 - Run ids: social-post 48865200467, 48854567759, 48830735228 (success); yt-link 48864623558 (failure), 48758040409 (failure).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07.
-
 ## 2026-12-12 02:37 UTC OK
 - Posts missed: 0. social_queue.json: 368 items; every past-due item carries "done" (the 6 items in the last 12 h, st24_ig/fb, z7s1_ig/fb, z7t1_ig/fb, all posted); none has a "hold"; no past-due item without done or dry_run. Nothing posted by this run, no only= overrides, no forced posts, queue not edited. No V52 holds.
 - tiktok_backlog.json: 84 items; 0 past-due unscheduled, 0 held. Held per COMPASS, not re-verified here: zion_p5 z5s4 and z5s5.
@@ -293,7 +264,6 @@
 - social-post latest 4: 48917057550 (02:06Z), 48910606249 (01:06Z), 48865200467 (20:06Z), 48854567759 (19:06Z) all success. No failures.
 - Run ids: yt-followup 48920205589 (dispatched, success); yt-link 48920208528 (dispatched, failure), 48864623558 (failure); social-post 48917057550, 48910606249, 48865200467, 48854567759 (success).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07.
-
 ## 2026-12-12 19:35 UTC ALERT
 - Posts missed: 0. social_queue.json: 368 items; every past-due item carries "done"; none has a "hold"; no past-due item without done or dry_run. Nothing posted by this run, no only= overrides, no forced posts, queue not edited. No V52 holds.
 - tiktok_backlog.json: 84 items; 0 past-due unscheduled, 0 held.
@@ -303,7 +273,6 @@
 - Other failures in the listing: none beyond yt-link.
 - Run ids: social-post 49013985148, 48953228116 (success); comment-sweep 49013172247 (success); yt-link 49012663263 (failure), 48962291607 (failure).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
-
 ## 2026-12-12 20:37 UTC ALERT
 - Posts missed: 0 queue posts. social_queue.json: 368 items; every past-due item carries "done"; none has a "hold" (so no V52 holds); no past-due item without done or dry_run. Nothing posted by this run except the overdue YouTube comment below; no only= overrides, no forced posts, queue not edited.
 - YouTube comment posted now: wL6AU_k6grM (after 2026-12-12 20:06Z, 30+ min overdue). yt-followup run 49023229214 (dispatched 20:36Z, success; log "comment posted wL6AU_k6grM 128 chars"). The other 13 pending comments are not yet due.
@@ -312,7 +281,6 @@
 - social-post: 49020126180 (20:05Z), 49013985148 (19:05Z), 48953228116 (08:37Z) all success. The bridge listing shows only these three social-post runs, so the 4th-latest check is incomplete. No social-post failure visible.
 - Run ids: yt-followup 49023229214 (dispatched, success); yt-link 49012663263 (failure), 48962291607 (failure); social-post 49020126180, 49013985148, 48953228116 (success); comment-sweep 49013172247 (success).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
-
 ## 2026-12-13 02:45 UTC ALERT
 - Posts missed: 0 queue posts. social_queue.json: 368 items; all 316 past-due items carry "done"; none has a "hold" (so no V52 holds); no past-due item without done. Nothing forced, no only= overrides, queue not edited.
 - Posted now: YouTube comment FJSzAZG_B78 (after 2026-12-13 01:06Z, about 90 min overdue). yt-followup run 49057203256 (dispatched 02:36Z, success; log "comment posted FJSzAZG_B78 128 chars"). The other 13 pending comments are not yet due (earliest rhLUZNJEqFo, after 2026-12-13 20:06Z).
@@ -320,7 +288,6 @@
 - yt-link: 02:35Z backup slot. No yt-link success in the last 12 h and none queued or in progress, so dispatched once: run 49057206019 (02:36Z) FAILED in the "Link" step, scripts/yt_studio_link.py exit 2, "status: login" (YouTube Studio session rejected; rolling copy from 2026-11-29 23:11 UTC). No linking happened. Owner action: manual YouTube Studio re-login (I17); until then every yt-link run fails.
 - social-post latest 4: 49054552975 (02:06Z), 49049217523 (01:05Z), 49048500399 (00:58Z), 49020126180 (2026-12-12 20:05Z) all success. No failures.
 - Run ids: yt-followup 49057203256 (dispatched, success); yt-link 49057206019 (dispatched, failure), 48920208528 (failure); social-post 49054552975, 49049217523, 49048500399, 49020126180 (success).
-
 ## 2026-12-13 19:37 UTC ALERT
 - Posts missed: 0. social_queue.json: 368 items; no past-due item lacks "done" without a hold. No past-due holds, so no V52 holds. Nothing posted now (no forced posts, no only= overrides, queue not edited).
 - V52 HELD: none.
@@ -329,7 +296,6 @@
 - yt-link FAILED: 49146430141 (18:22Z) and 49085604100 (08:10Z), both in the "Link" step: scripts/yt_studio_link.py exit 2, "status: login" (YouTube Studio session rejected). The 02:35Z backup slot has passed and no yt-link run is queued or in progress, so no dispatch. Owner action: manual YouTube Studio re-login (I17).
 - yt-followup: not dispatched. All 13 pending comments have "after" in the future (earliest rhLUZNJEqFo, after 2026-12-13 20:06Z).
 - Run ids: social-post 49150986716, 49120060593; yt-link 49146430141 (failure), 49085604100 (failure).
-
 ## 2026-12-14 02:38 UTC OK
 - Posts missed: 0. social_queue.json: 368 items; no item past due without "done" and without "hold"; no dry_run. Nothing posted by this run, no only= overrides, no forced posts, queue not edited. No V52 holds. Held, not V52: none in queue.
 - tiktok_backlog.json: 84 items; 0 past-due unscheduled, 0 held.
@@ -339,7 +305,6 @@
 - Other failure seen, not investigated: pages build and deployment 49159377557 (2026-12-13 20:24Z) failure.
 - Run ids: yt-followup 49199562145 (dispatched, success); yt-link 49199571709 (dispatched, failure), 49146430141 (failure); social-post 49196045873, 49189349277, 49157366190, 49150986716 (success).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
-
 ## 2026-12-15 19:36 UTC ALERT
 - Posts missed: 0. Nothing posted now. social_queue.json: 368 items; every past-due item carries "done"; none has a "hold" (so no V52 holds); no past-due item without done. Queue not edited, no only= overrides, no dry_run. Next due z7s8_fb and z7s8_ig at 20:00Z (not yet due).
 - V52 HELD: none.
@@ -350,7 +315,6 @@
 - Other failure seen, not investigated: none beyond yt-link.
 - Run ids: social-post 49622968593, 49595837969 (success); yt-link 49567437637 (failure).
 - Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
-
 ## 2026-12-15 20:36 UTC OK
 - Posts: 0 missed. social_queue.json: 368 items checked; no item past its "at" time without done/hold. Nothing posted, no only= overrides.
 - V52 HELD: none in the queue.
@@ -360,7 +324,6 @@
 - yt-link: latest 49567437637 (2026-12-15 14:48Z) FAILED in the "Link" step, log "studio status: login" (exit 2, YouTube Studio session rejected). Not the 02:35Z backup slot, so no dispatch this run. Manual YouTube Studio re-login needed.
 - Not social-post, FYI: spotify-keepalive 49551002385 (13:27Z) failed.
 - Logging: watchdog.md updated via local commit and push to main (social_put_file not used; full-file rewrite judged too large).
-
 ## 2026-12-16 19:35 UTC ALERT
 - Missed posts: none. Queue (368 items) has no past-due item without a done field or hold; TikTok backlog has no past-due unscheduled item. Nothing posted by this run.
 - V52 holds hit: none.
@@ -388,3 +351,12 @@
 - yt-link backup dispatch: not due (runs only on the 02:35Z check). Not dispatched.
 - Run ids used: 49947477807, 49944429510, 49892548050, 49880019208, 49946786527.
 - Log write: pending until social_put_file returns ok.
+## 2026-12-17 02:37 UTC ALERT
+- Queue scan (368 items, now 02:36Z): no missed posts; no past-due unheld item lacking done. No stories missed. Posted now: none.
+- V52 holds: none among past-due items. Nothing forced.
+- social-post: last 3 runs in the 30-run window succeeded (49956310249, 49947477807, 49944429510). No failures.
+- yt-link FAILED: run 49946786527 (2026-12-17 01:01Z), step Link (scripts/yt_studio_link.py), exit code 2; log shows studio status: login, i.e. the rolling YouTube Studio session (copied 2026-11-29) is expired. Needs a fresh YT_STUDIO_SESSION login.
+- yt-link backup dispatch (18:35 PT run): no successful yt-link in last 12h, so dispatched once: run 49960696051 (created 02:36Z, in progress at report time). Expect the same login failure until the session is refreshed.
+- yt-followup: 5 comment_*.json pending, earliest after=2026-12-17T20:06Z, none overdue; no dispatch.
+- TikTok backlog: 0 past-due unheld items missing a scheduled field. All posts on time.
+- Log write: this entry.
