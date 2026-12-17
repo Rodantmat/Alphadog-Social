@@ -62,7 +62,7 @@ jobs:
           python3 $GITHUB_WORKSPACE/scripts/gc_endcard.py p3.mp4 /tmp/fbs /tmp/fbs/gc-film-endcard.mp4
           ffmpeg -v error -y -i /tmp/fbs/gc-film-endcard.mp4 -vf "scale=1920:1080,fps=30,format=yuv420p,fade=t=in:st=0:d=0.4" -af "aresample=48000,aformat=channel_layouts=stereo" -c:v libx264 -preset medium -crf 18 -c:a aac -b:a 192k -ar 48000 -movflags +faststart c4.mp4
           OLD=$(ffprobe -v error -show_entries format=duration -of csv=p=0 old.mp4); NEW=$(ffprobe -v error -show_entries format=duration -of csv=p=0 c4.mp4)
-          CUT=$(ffprobe -v error -select_streams v -skip_frame nokey -show_entries frame=pts_time -of csv=p=0 old.mp4 | python3 -c "import sys;o=float('$OLD');k=[float(x) for x in sys.stdin.read().split() if x.strip()];c=[t for t in k if t>=o-10.3];print(c[0])")
+          CUT=$(ffprobe -v error -select_streams v -skip_frame nokey -show_entries frame=pts_time -of csv=p=0 old.mp4 | python3 -c "import sys;o=float('$OLD');k=[float(x.strip(',')) for x in sys.stdin.read().split() if x.strip(',')];c=[t for t in k if t>=o-10.3];print(c[0])")
           echo "old $OLD cut at keyframe $CUT new endcard $NEW"
           ffmpeg -v error -y -i old.mp4 -t $CUT -c copy cut.mp4; printf "file 'cut.mp4'\nfile 'c4.mp4'\n" > l2.txt
           ffmpeg -v error -y -f concat -safe 0 -i l2.txt -c copy -movflags +faststart film_raw.mp4
