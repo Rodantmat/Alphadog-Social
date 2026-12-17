@@ -1,0 +1,52 @@
+name: yt-longs-fix
+# Audit + fix for the long videos via the Data API: series playlist membership (apply=1 adds missing) and our credits/pinned-candidate comments per video.
+on:
+  workflow_dispatch:
+    inputs:
+      ids: { default: "LfoM0KAi8Yo,-vkXqMrSljM,P99Gu3GCZVw,jbZbPS173wc,nEf7KCM5Ors,Hlr80lyDlwA,1KUANk1uGtU,30zzYRt_Mgk,ugASzW14E9s,scoizFsVLp8,tVb-NHcaKPk,rM0Lx2rsEOA" }
+      apply: { default: "0" }
+permissions:
+  contents: read
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          IDS: ${{ inputs.ids }}
+          APPLY: ${{ inputs.apply }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.parse, urllib.request, urllib.error
+          d = urllib.parse.urlencode({"client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"], "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
+          tok = json.loads(urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", data=d)).read())["access_token"]
+          H = {"Authorization": "Bearer " + tok}
+          def g(u): return json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=H)).read())
+          def post(u, body):
+              r = urllib.request.Request(u, data=json.dumps(body).encode(), headers={**H, "Content-Type": "application/json"}, method="POST"); return urllib.request.urlopen(r).read()
+          ids = [i for i in os.environ["IDS"].split(",") if i]
+          pls = g("https://www.googleapis.com/youtube/v3/playlists?part=snippet&mine=true&maxResults=50")["items"]
+          for p in pls: print("PLAYLIST", p["id"], p["snippet"]["title"])
+          hit = [p for p in pls if p["snippet"]["title"] == "America's National Parks: The Hidden History"]
+          pid = hit[0]["id"] if hit else None; members = set(); tok2 = ""
+          while pid:
+              r = g(f"https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&maxResults=50&playlistId={pid}" + (f"&pageToken={tok2}" if tok2 else ""))
+              members |= {i["snippet"]["resourceId"]["videoId"] for i in r["items"]}; tok2 = r.get("nextPageToken", "")
+              if not tok2: break
+          print("SERIES PLAYLIST", pid, "members", len(members))
+          me = g("https://www.googleapis.com/youtube/v3/channels?part=id&mine=true")["items"][0]["id"]
+          for v in ids:
+              inpl = v in members
+              if not inpl and os.environ["APPLY"] == "1" and pid:
+                  try: post("https://www.googleapis.com/youtube/v3/playlistItems?part=snippet", {"snippet": {"playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": v}}}); print("ADDED", v); inpl = True
+                  except urllib.error.HTTPError as e: print("ADD FAIL", v, e.code, e.read()[:200])
+              try:
+                  c = g(f"https://www.googleapis.com/youtube/v3/commentThreads?part=snippet&videoId={v}&maxResults=50&order=relevance")["items"]
+                  mine = [x for x in c if x["snippet"]["topLevelComment"]["snippet"].get("authorChannelId", {}).get("value") == me]
+                  first = [x["snippet"]["topLevelComment"]["snippet"]["textOriginal"][:70].replace("\n", " ") for x in mine[:2]]
+                  print("VIDEO", v, "in_playlist", inpl, "threads", len(c), "ours", len(mine), "top_is_ours", bool(c) and c[0] in mine, first)
+              except urllib.error.HTTPError as e: print("VIDEO", v, "in_playlist", inpl, "comments ERR", e.code, e.read()[:120])
+          PY
