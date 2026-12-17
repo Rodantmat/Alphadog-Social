@@ -25,7 +25,7 @@ P2 = ("y2", "c2", [
  ("t2", "story", ["s016"], "The captain who cleared out Yellowstone's rule-breakers", "ch2_nps_military_02993", ["mammoth", "madison"]),
  ("t3", "story", ["s026"], "The bison photos were not Howell's kills", "ch2_commons_bison_skull_pile_1892", ["moose", "grandloop"]),
  ("t4", "story", ["s010"], "Yellowstone's first superintendent was never paid", "ch2_nps_military_02938", ["westyellowstone", "mammoth"]),
- ("t5", "story", ["s039"], "800 Nez Perce crossed Yellowstone in 1877", "ch3_commons_chief_joseph_1877", ["westyellowstone", "madison", "mudvolcano"]),
+ ("t5", "story", ["s039"], "800 Nez Perce crossed Yellowstone in 1877", "ch3_commons_sturgis_1", ["westyellowstone", "madison", "mudvolcano"]),
  ("t6", "story", ["s025"], "A magazine story that sparked a national outrage", "ch2_nps_people_02927", ["bridgebay", "grandcanyon"]),
  ("t7", "story", ["s037"], "The Army saved Yellowstone from people", "ch2_nps_military_09192", ["mammoth", "grandloop"]),
 ], "P99Gu3GCZVw", "Yellowstone, Part 2", "When the Cavalry Guarded the Geysers")
