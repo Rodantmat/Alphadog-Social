@@ -80,7 +80,7 @@ for pre, c, items, vid, e1, ptitle in (P2, P3):
     for (iid, kind, sg, hook, still, prefs) in order:
         tot = 0.5 + sum(dur(f"{NARR}/{c}_{s}.m4a") + 0.25 for s in sg)
         for s in sg: segs[f"{c}_{s}"] = SEG[c][s]
-        nsh = max(4, min(5, round(tot / 5.0))) if kind == "short" else 3
+        nsh = max(4, min(5, round(tot / 5.0))) if kind == "short" else (4 if tot > 18 else 3)
         per = tot / nsh; need = per + 0.35; inrow = set(); imgs = []
         for k in range(nsh):
             if k == (2 if nsh >= 5 else 1): imgs.append(still); continue
