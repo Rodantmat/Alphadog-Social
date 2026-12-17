@@ -1,0 +1,329 @@
+{
+ "focus": {},
+ "items": [
+  {
+   "id": "yos1",
+   "kind": "short",
+   "segs": [
+    "s001",
+    "s002"
+   ],
+   "hook": "Three hours, fifty-six minutes. No rope.",
+   "imgs": [
+    "V:yo_j_tunnelview_20231010141604@0.0",
+    "commons_d5d83981d8",
+    "V:yo_j_tunnelview_20201126141145@0.0",
+    "V:yo_j_yosemitevalley_20201126092145@0.0",
+    "V:yo_j_yosemitelodge_20201126093408@0.0",
+    "V:yo_j_happyisles_20231008163534@0.0"
+   ],
+   "file": "yo_p1_yos1.mp4",
+   "key": 30,
+   "end1": "Yosemite, Part 1",
+   "end2": "Full documentary on YouTube",
+   "caption": "On 3 June 2017 Alex Honnold climbed El Capitan, a granite wall about 3,600 feet tall, with no rope. It took him 3 hours and 56 minutes.",
+   "url": "",
+   "credit": "Photo: EF5 (CC0). Video: the creator's own footage.",
+   "style": 0
+  },
+  {
+   "id": "yos2",
+   "kind": "short",
+   "segs": [
+    "s010",
+    "s011"
+   ],
+   "hook": "The U-shape is the fingerprint of a glacier",
+   "imgs": [
+    "V:yo_j_halfdome_20231008130029@0.0",
+    "commons_2b8d905b07",
+    "V:yo_j_halfdome_20231008130402@0.0",
+    "V:yo_j_halfdome_20231008130612@0.0",
+    "V:yo_j_subdome_20231008132800@0.0"
+   ],
+   "file": "yo_p1_yos2.mp4",
+   "key": 30,
+   "end1": "Yosemite, Part 1",
+   "end2": "Full documentary on YouTube",
+   "caption": "Yosemite Valley's flat floor and steep walls were scraped out by glaciers that poured down the river canyons during the ice ages.",
+   "url": "",
+   "credit": "Photo: Pimlico27 (CC BY-SA 4.0). Video: the creator's own footage.",
+   "style": 1
+  },
+  {
+   "id": "yos3",
+   "kind": "short",
+   "segs": [
+    "s009",
+    "s015"
+   ],
+   "hook": "Half Dome: about 4,700 feet. Yosemite Falls: 2,425.",
+   "imgs": [
+    "V:yo_j_halfdome_20231008122706@0.0",
+    "commons_ef5fd5c258",
+    "V:yo_j_subdome_20231008132412@0.0",
+    "V:yo_j_halfdome_20231008130422@0.0",
+    "V:yo_j_vernalfall_20201126113714@0.0",
+    "V:yo_j_vernalfall_20201126110716@0.0"
+   ],
+   "file": "yo_p1_yos3.mp4",
+   "key": 30,
+   "end1": "Yosemite, Part 1",
+   "end2": "Full documentary on YouTube",
+   "caption": "Half Dome rises about 4,700 feet from its base, and Yosemite Falls drops 2,425 feet in three stages.",
+   "url": "",
+   "credit": "Photo: Thomas Wolf, www.foto-tw.de (CC BY-SA 3.0). Video: the creator's own footage.",
+   "style": 2
+  },
+  {
+   "id": "yos4",
+   "kind": "short",
+   "segs": [
+    "s017",
+    "s020"
+   ],
+   "hook": "The valley was never empty",
+   "imgs": [
+    "V:yo_j_happyisles_20201126131539@0.0",
+    "commons_35f4257b61",
+    "V:yo_j_happyisles_20201126131512@0.0",
+    "V:yo_j_curryvillage_20231004100312@0.0",
+    "V:yo_j_glacierpointro_20231004092911@0.0"
+   ],
+   "file": "yo_p1_yos4.mp4",
+   "key": 30,
+   "end1": "Yosemite, Part 1",
+   "end2": "Full documentary on YouTube",
+   "caption": "The Ahwahneechee, a tribelet of the Southern Sierra Miwok, lived in Yosemite Valley long before it had its current name. For everything that followed, the valley was a home.",
+   "url": "",
+   "credit": "Photo: Ansel Adams (public domain). Video: the creator's own footage.",
+   "style": 3
+  },
+  {
+   "id": "yos5",
+   "kind": "short",
+   "segs": [
+    "s024",
+    "s025"
+   ],
+   "hook": "Where does the word Yosemite come from?",
+   "imgs": [
+    "V:yo_j_bunnellcascade_20231007151825@0.0",
+    "loc_d42ebab054",
+    "V:yo_j_bunnellcascade_20231007152904@0.0",
+    "V:yo_j_bunnellcascade_20231007151322@0.0",
+    "V:yo_j_wapamafalls_20231012151535@0.0"
+   ],
+   "file": "yo_p1_yos5.mp4",
+   "key": 30,
+   "end1": "Yosemite, Part 1",
+   "end2": "Full documentary on YouTube",
+   "caption": "Lafayette Bunnell suggested the name Yosemite in 1851. It came from what neighboring people called the Ahwahneechee, and historians still disagree on its exact meaning.",
+   "url": "",
+   "credit": "Photo: Library of Congress (public domain). Video: the creator's own footage.",
+   "style": 0
+  },
+  {
+   "id": "yos6",
+   "kind": "short",
+   "segs": [
+    "s030",
+    "s031"
+   ],
+   "hook": "Signed in the middle of the Civil War",
+   "imgs": [
+    "V:yo_j_curryvillage_20231004101126@0.0",
+    "commons_f26d4db314",
+    "V:yo_j_glacierpointro_20231004092413@0.0",
+    "V:yo_j_washburnpoint_20231004094552@0.0",
+    "V:yo_j_wapamafalls_20231012150711@0.0"
+   ],
+   "file": "yo_p1_yos6.mp4",
+   "key": 30,
+   "end1": "Yosemite, Part 1",
+   "end2": "Full documentary on YouTube",
+   "caption": "On 30 June 1864 President Abraham Lincoln signed the Yosemite Grant, handing the valley and the Mariposa Grove to California for public use, resort and recreation.",
+   "url": "",
+   "credit": "Photo: Diliff (CC BY-SA 3.0). Video: the creator's own footage.",
+   "style": 1
+  },
+  {
+   "id": "yos7",
+   "kind": "short",
+   "segs": [
+    "s033",
+    "s034"
+   ],
+   "hook": "The guardian who lived to 96",
+   "imgs": [
+    "V:yo_j_lowerottowayla_20231005162620@0.0",
+    "loc_9efd16947f",
+    "V:yo_j_lowerottowayla_20231005162922@0.0",
+    "V:yo_j_lowerottowayla_20231005153917@0.0",
+    "V:yo_j_washburnlake_20231007104846@0.0"
+   ],
+   "file": "yo_p1_yos7.mp4",
+   "key": 30,
+   "end1": "Yosemite, Part 1",
+   "end2": "Full documentary on YouTube",
+   "caption": "In 1866 California appointed Galen Clark guardian of the Yosemite Grant, often called the first park ranger in the country. He died in 1910 at the age of 96.",
+   "url": "",
+   "credit": "Photo: Library of Congress (public domain). Video: the creator's own footage.",
+   "style": 2
+  },
+  {
+   "id": "yot1",
+   "kind": "story",
+   "segs": [
+    "s004"
+   ],
+   "hook": "How Yosemite was made",
+   "imgs": [
+    "V:yo_j_wapamafalls_20231012151203@0.0",
+    "V:yo_j_tiogaroad_20231014095445@0.0",
+    "commons_59f10b8dcc",
+    "V:yo_j_tiogaroad_20231014092020@0.0"
+   ],
+   "file": "yo_p1_yot1.mp4",
+   "key": 30,
+   "end1": "Yosemite, Part 1",
+   "end2": "Full documentary on YouTube",
+   "caption": "Part 1 of our Yosemite series: how the valley was made, and who lived inside it long before anyone gave it a name on a map.",
+   "url": "",
+   "credit": "Photo: King of Hearts (CC BY-SA 3.0). Video: the creator's own footage.",
+   "style": 3
+  },
+  {
+   "id": "yot2",
+   "kind": "story",
+   "segs": [
+    "s008"
+   ],
+   "hook": "Nearly 1,200 square miles",
+   "imgs": [
+    "V:yo_j_tiogaroad_20231014091916@0.0",
+    "V:yo_j_mariposacounty_20231008113639@0.0",
+    "commons_28b0713e0a",
+    "V:yo_j_mariposacounty_20231008124454@0.0"
+   ],
+   "file": "yo_p1_yot2.mp4",
+   "key": 30,
+   "end1": "Yosemite, Part 1",
+   "end2": "Full documentary on YouTube",
+   "caption": "Yosemite National Park covers nearly 1,200 square miles, from under 2,000 feet above sea level to more than 13,000 feet at the summit of Mount Lyell.",
+   "url": "",
+   "credit": "Photo: Mike Murphy (talk\u00a0\u00b7 contribs) (CC BY-SA 3.0). Video: the creator's own footage.",
+   "style": 0
+  },
+  {
+   "id": "yot3",
+   "kind": "story",
+   "segs": [
+    "s013"
+   ],
+   "hook": "The meadows were once a lake",
+   "imgs": [
+    "V:yo_j_mariposacounty_20231007135343@0.0",
+    "V:yo_j_mariposacounty_20231004135015@0.0",
+    "commons_c1d29de82e",
+    "V:yo_j_mariposacounty_20231007114930@0.0"
+   ],
+   "file": "yo_p1_yot3.mp4",
+   "key": 30,
+   "end1": "Yosemite, Part 1",
+   "end2": "Full documentary on YouTube",
+   "caption": "Geologists think the melting ice left a lake that slowly filled with sediment and became the flat meadows where visitors walk today.",
+   "url": "",
+   "credit": "Photo: Tuxyso (CC BY-SA 3.0). Video: the creator's own footage.",
+   "style": 1
+  },
+  {
+   "id": "yot4",
+   "kind": "story",
+   "segs": [
+    "s019"
+   ],
+   "hook": "Seven tribes are associated with Yosemite",
+   "imgs": [
+    "V:yo_j_maderacounty_20231007091952@0.0",
+    "V:yo_j_maderacounty_20231014145300@0.0",
+    "commons_9bbdb4e988",
+    "V:yo_j_maderacounty_20231014144511@0.0"
+   ],
+   "file": "yo_p1_yot4.mp4",
+   "key": 30,
+   "end1": "Yosemite, Part 1",
+   "end2": "Full documentary on YouTube",
+   "caption": "The National Park Service says people have lived in this region for thousands of years. Today seven tribes are formally associated with Yosemite.",
+   "url": "",
+   "credit": "Photo: Diliff (CC BY-SA 3.0). Video: the creator's own footage.",
+   "style": 2
+  },
+  {
+   "id": "yot5",
+   "kind": "story",
+   "segs": [
+    "s026"
+   ],
+   "hook": "The Ahwahneechee were driven out",
+   "imgs": [
+    "V:yo_j_yosemitetunnel_20231003145227@0.0",
+    "V:yo_j_yosemitetunnel_20231003150044@0.0",
+    "commons_0f38c1495b",
+    "V:yo_j_tiogaroad_20231014091810@0.0"
+   ],
+   "file": "yo_p1_yot5.mp4",
+   "key": 30,
+   "end1": "Yosemite, Part 1",
+   "end2": "Full documentary on YouTube",
+   "caption": "The Park Service notes that by 1910 most of the original Ahwahneechee inhabitants were dead or missing.",
+   "url": "",
+   "credit": "Photo: Supercarwaar (CC BY-SA 4.0). Video: the creator's own footage.",
+   "style": 3
+  },
+  {
+   "id": "yot6",
+   "kind": "story",
+   "segs": [
+    "s032"
+   ],
+   "hook": "It was the idea of a national park",
+   "imgs": [
+    "V:yo_j_tiogaroad_20231014092323@0.0",
+    "V:yo_j_maderacounty_20231006103933@0.0",
+    "commons_db9ba6b785",
+    "V:yo_j_maderacounty_20231007110137@0.0"
+   ],
+   "file": "yo_p1_yot6.mp4",
+   "key": 30,
+   "end1": "Yosemite, Part 1",
+   "end2": "Full documentary on YouTube",
+   "caption": "The 1864 Yosemite Grant was the first time the federal government set land aside expressly so the public could enjoy it. It was not yet a national park, but it was the idea of one.",
+   "url": "",
+   "credit": "Photo: Pierre Andr\u00e9 Leclercq (CC BY-SA 4.0). Video: the creator's own footage.",
+   "style": 0
+  },
+  {
+   "id": "yot7",
+   "kind": "story",
+   "segs": [
+    "s037"
+   ],
+   "hook": "The man who said glaciers did it",
+   "imgs": [
+    "V:yo_j_oshaughnessyda_20231012141615@0.0",
+    "V:yo_j_oshaughnessyda_20231012141742@0.0",
+    "commons_8d7f7c071b",
+    "V:yo_j_oshaughnessyda_20231012141209@0.0"
+   ],
+   "file": "yo_p1_yot7.mp4",
+   "key": 30,
+   "end1": "Yosemite, Part 1",
+   "end2": "Full documentary on YouTube",
+   "caption": "John Muir arrived in 1868 and argued that glaciers had carved Yosemite Valley, against the state geologist, who believed the floor had collapsed.",
+   "url": "",
+   "credit": "Photo: Rainer H\u00fcbenthal (talk\u00a0\u00b7 contribs) (CC BY-SA 3.0). Video: the creator's own footage.",
+   "style": 1
+  }
+ ]
+}
