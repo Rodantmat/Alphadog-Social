@@ -24,11 +24,8 @@ Hourly idle runs condensed to save space: no new messages, answered 0, escalated
 ## 2026-12-17 00:26 UTC to 12:26 UTC OK (condensed)
 Hourly idle runs 00:26 through 12:26 UTC: no new messages, answered 0, escalated 0, spam 0; all list runs succeeded after slow checkout steps (~2.5-4 min).
 
-## 2026-12-17 13:26 UTC OK
-No new messages (list run 50062896402): answered 0, escalated 0, spam 0. Run succeeded after a slow checkout step (~2.5 min).
+## 2026-12-17 13:26 UTC to 15:26 UTC OK (condensed)
+Hourly idle runs 13:26, 14:26, 15:26 UTC (list runs 50062896402, 50074648277, 50087509551): no new messages, answered 0, escalated 0, spam 0; all succeeded after slow checkout steps (~2.5-4 min).
 
-## 2026-12-17 14:26 UTC OK
-No new messages (list run 50074648277): answered 0, escalated 0, spam 0. Run succeeded after a slow checkout step (~4 min).
-
-## 2026-12-17 15:26 UTC OK
-No new messages (list run 50087509551): answered 0, escalated 0, spam 0. Run succeeded after a slow checkout step (~3 min).
+## 2026-12-17 16:26 UTC OK
+No new messages (list run 50100028724): answered 0, escalated 0, spam 0. Run succeeded after a slow checkout step (~3 min).
