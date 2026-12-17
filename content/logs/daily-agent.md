@@ -88,3 +88,13 @@ RUN START 2026-12-14 15:18 PT (scheduled catch-up agent)
 RUN START 2026-12-16 16:43 PT (scheduled catch-up agent)
 
 RUN START 2026-12-16 21:23 PT (scheduled catch-up agent)
+
+### Daily agent run 2026-12-16 21:23-21:40 PT (days 12-10..12-16 NOT marked OK)
+1. POSTS: nothing overdue (all queue items up to 12-17 02:00Z done; social-post runs 12-17 00:46Z, 01:05Z, 02:05Z success). Latest YT Short 1JvChP18QoA public 12-16 20:00Z. social_queue.json: 20 pending, next 12-17 19:00Z, last 12-19 20:00Z = about 3 days ahead -> ALERT (below 5). Per-platform live check not done (no browser session).
+2. SHORTS -> FILM LINKS: BLOCKED. connectedFolders empty (D:\_Organizer not connected, unattended). Last full pass 12-11. Cloud yt-link runs 49946786527, 49960696051 failed (Studio login dead).
+3. AUDIO/SPOTIFY: not attempted (needs PC runner). No new public films; Zion film PT still failed.
+4. METRICS (metrics-daily 12-16 21:49Z): subs 52; channel views 53,223 total; 113 videos. Studio-only numbers (28d views/hours, qualified hours) and Spotify plays not collectable unattended.
+5. HEALTH: only failures in last 24h: yt-link x2 (known login-dead). Rest success/cancelled-superseded.
+- Owner action: queue needs more content (3 days ahead); connect D:\_Organizer for the link pass.
+
+LAST_OK_DATE=2026-12-09
