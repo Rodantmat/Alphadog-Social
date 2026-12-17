@@ -58,7 +58,7 @@ jobs:
       - name: QA (blackdetect, loudness, join frames)
         if: inputs.mode == 'qa'
         run: |
-          cd /tmp/fbs/grandcanyon-release/film && cat gc_film_final.mp4.part* > /tmp/film.mp4 && sha256sum /tmp/film.mp4 | cut -c1-16 && cut -c1-16 gc_film_final.mp4.sha256
+          cd /tmp/fbs && git sparse-checkout add /grandcanyon-release/film && cd grandcanyon-release/film && cat gc_film_final.mp4.part* > /tmp/film.mp4 && sha256sum /tmp/film.mp4 | cut -c1-16 && cut -c1-16 gc_film_final.mp4.sha256
           cat film_cuts.json; ffprobe -v error -show_entries format=duration:stream=codec_type,codec_name,width,height,r_frame_rate -of compact /tmp/film.mp4
           echo "--- blackdetect d=1 pix_th=0.12 (only chapter cards may be black)"; ffmpeg -hide_banner -i /tmp/film.mp4 -vf blackdetect=d=1:pix_th=0.12 -an -f null - 2>&1 | grep black_start || echo none
           echo "--- blackdetect d=0.5 pix_th=0.12"; ffmpeg -hide_banner -i /tmp/film.mp4 -vf blackdetect=d=0.5:pix_th=0.12 -an -f null - 2>&1 | grep black_start || echo none
