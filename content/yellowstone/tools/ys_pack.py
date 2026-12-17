@@ -7,13 +7,15 @@ S2 = json.load(open(f"{T}/shorts_y2_spec.json"))["items"]; S3 = json.load(open(f
 def inter(a, b): return [x for p in zip(a, b) for x in p]
 shorts = inter([i for i in S2 if i["kind"] == "short"], [i for i in S3 if i["kind"] == "short"])
 stories = inter([i for i in S2 if i["kind"] == "story"], [i for i in S3 if i["kind"] == "story"])
-ST0 = dt.datetime(2026, 12, 22, 20, 0, tzinfo=dt.timezone.utc)   # first Short slot
-SS0 = dt.datetime(2026, 12, 23, 2, 0, tzinfo=dt.timezone.utc)    # first Story slot
+ST0 = dt.datetime(2027, 1, 2, 20, 0, tzinfo=dt.timezone.utc)   # first Short slot
+SS0 = dt.datetime(2027, 1, 2, 2, 0, tzinfo=dt.timezone.utc)    # first Story slot
 def z(d): return d.strftime("%Y-%m-%dT%H:%M:%SZ")
 def slot(n):
+    n += 1                                   # slot 0 of ST0 is already taken (last queued Short)
     d = ST0 + dt.timedelta(days=n // 2) if n % 2 == 0 else (ST0 + dt.timedelta(days=(n + 1) // 2)).replace(hour=1)
     return d
-def sslot(n): d = SS0 + dt.timedelta(days=n // 2); return d if n % 2 == 0 else d.replace(hour=19)
+def sslot(n):
+    n += 1; d = SS0 + dt.timedelta(days=n // 2); return d if n % 2 == 0 else d.replace(hour=19)
 TAGS = "#Yellowstone #YellowstoneNationalPark #History #NationalParks"
 def cap(i): return f"{i['caption']}\n\n{i['credit']}\n\n▶ The full part is on YouTube: search AlphaDog Studio, \"{i['part']}\" — link in the first comment 👇\n\n{TAGS}"
 if "--metas" in sys.argv:
