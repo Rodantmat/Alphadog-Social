@@ -1,0 +1,20 @@
+name: footage-copy
+# Copies one file inside the footage branch (src -> dst), e.g. audio-tracks/<id>_es.m4a -> yellowstone-release/zionfilm/film_es.m4a.
+on:
+  workflow_dispatch:
+    inputs:
+      src: { required: true }
+      dst: { required: true }
+permissions:
+  contents: write
+jobs:
+  cp:
+    runs-on: ubuntu-latest
+    steps:
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fb && cd /tmp/fb
+          git sparse-checkout set --no-cone "/${{ inputs.src }}" "/$(dirname ${{ inputs.dst }})"
+          mkdir -p "$(dirname ${{ inputs.dst }})" && cp "${{ inputs.src }}" "${{ inputs.dst }}" && ls -la "${{ inputs.dst }}"
+          git config user.name alphadog-bot; git config user.email bot@users.noreply.github.com
+          git add "${{ inputs.dst }}" && git commit -qm "footage-copy ${{ inputs.dst }}" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && exit 0; sleep $((i*5)); done; exit 1
