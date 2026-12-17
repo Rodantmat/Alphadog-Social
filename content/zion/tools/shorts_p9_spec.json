@@ -11,8 +11,8 @@
    "hook": "From 4,000 visitors to 5 million",
    "imgs": [
     "V:zxn_20211103162548@30.45",
-    "z1_commons_zion_1920s_2",
-    "V:zxn_20211103153524@30.25"
+    "V:zxn_20211103153524@30.25",
+    "V:zxn_20211103162548@36.50"
    ],
    "file": "zion_p9_z9t1.mp4",
    "key": 90,
@@ -31,9 +31,9 @@
    ],
    "hook": "You need a lottery to climb Angels Landing",
    "imgs": [
-    "V:zxn_20211103162548@36.50",
+    "V:zxn_20211103162548@42.55",
     "V:zxn_20211103153524@36.30",
-    "V:zxn_20211103162548@42.55"
+    "V:zxn_20211103162548@48.60"
    ],
    "file": "zion_p9_z9t2.mp4",
    "key": 91,
@@ -52,7 +52,7 @@
    ],
    "hook": "Five thousand tons of rock at the Narrows trail",
    "imgs": [
-    "V:zxn_20211103162548@48.60",
+    "V:zxn_20211103162548@54.65",
     "z2_npg_narrows_trail_rockslide",
     "V:zk_20211108153446@24.20"
    ],
@@ -73,7 +73,7 @@
    ],
    "hook": "Nobody has been killed by rockfall in Zion",
    "imgs": [
-    "V:zxn_20211103162548@54.65",
+    "V:zxn_20211103162548@60.70",
     "z2_npg_weeping_rock_1952",
     "V:zxn_20211103153524@42.35"
    ],
@@ -94,9 +94,9 @@
    ],
    "hook": "Some Zion canyons only go down",
    "imgs": [
-    "V:zxn_20211103162548@60.70",
+    "V:zxn_20211103162548@66.75",
     "V:zk_20211108153446@30.25",
-    "V:zxn_20211103162548@66.75"
+    "V:zxn_20211103162548@72.80"
    ],
    "file": "zion_p9_z9t5.mp4",
    "key": 94,
@@ -115,7 +115,7 @@
    ],
    "hook": "The river buried its own lake",
    "imgs": [
-    "V:zxn_20211103162548@72.80",
+    "V:zxn_20211103162548@78.85",
     "z2_npg_rubble_birch_creek",
     "V:zxn_20211103153524@48.40"
    ],
@@ -136,10 +136,10 @@
    ],
    "hook": "The flood warning came at 2:22 p.m.",
    "imgs": [
-    "V:zxn_20211103162548@78.85",
+    "V:zxn_20211103162548@84.90",
     "z1_nps_cyano_river_side",
     "V:zk_20211108153446@36.30",
-    "V:zxn_20211103162548@84.90"
+    "V:zxn_20211103162548@90.95"
    ],
    "file": "zion_p9_z9s1.mp4",
    "key": 96,
@@ -160,10 +160,10 @@
    ],
    "hook": "Twenty people died in one afternoon in Utah",
    "imgs": [
-    "V:zxn_20211103162548@90.95",
+    "V:zxn_20211103162548@97.00",
     "V:zxn_20211103184644@30.45",
     "z1_commons_zion_1920s_1",
-    "V:zxn_20211103162548@97.24",
+    "V:zxn_20211103162548@103.29",
     "V:zxn_20211103153039@30.44"
    ],
    "file": "zion_p9_z9s2.mp4",
@@ -184,10 +184,10 @@
    ],
    "hook": "The danger in Zion's river you can't see",
    "imgs": [
-    "V:zxn_20211103162548@103.54",
+    "V:zxn_20211103162548@109.59",
     "V:zxn_20211103153524@54.45",
     "z1_nps_cyano_pearls",
-    "V:zxn_20211103162548@109.59",
+    "V:zxn_20211103162548@115.64",
     "V:zk_20211108153115@30.25"
    ],
    "file": "zion_p9_z9s3.mp4",
@@ -208,10 +208,10 @@
    ],
    "hook": "A burned lodge, rebuilt in 108 days",
    "imgs": [
-    "V:zxn_20211103162548@115.64",
+    "V:zxn_20211103162548@121.69",
     "z2_npg_lodge_rebuilding_1966",
     "V:zk_20211108153446@42.35",
-    "V:zxn_20211103162548@121.73"
+    "V:zxn_20211103184644@36.74"
    ],
    "file": "zion_p9_z9s4.mp4",
    "key": 99,
@@ -231,11 +231,11 @@
    ],
    "hook": "In 1995 the old landslide moved again",
    "imgs": [
-    "V:zxn_20211103184644@36.74",
-    "V:zxn_20211103162548@127.83",
-    "z2_npg_lodge_rededication_1990_a",
+    "V:zxn_20211103162548@127.78",
     "V:zxn_20211103153524@60.50",
-    "V:zk_20211108153446@48.44"
+    "z2_npg_lodge_rededication_1990_a",
+    "V:zk_20211108153446@48.44",
+    "V:zxn_20211103162548@133.87"
    ],
    "file": "zion_p9_z9s5.mp4",
    "key": 100,

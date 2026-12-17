@@ -31,7 +31,7 @@ Y=[ # id,kind,segs,hook,still,caption (None = joined segment text)
 ("z9s5","short",["p2_s032","p2_s033"],"In 1995 the old landslide moved again","z2_npg_lodge_rededication_1990_a",None),
 ("z9s6","short",["p2_s048"],"Remove the cougars and the deer boom","z2_nps_mountain_lion_night",None),
 ("z9s7","short",["p2_s012","p2_s013"],"Ninety times the concrete in Hoover Dam","z2_usgs_temple_of_aeolus_1870s",None),
-("z9t1","story",["p1_s043"],"From 4,000 visitors to 5 million","z1_commons_zion_1920s_2",None),
+("z9t1","story",["p1_s043"],"From 4,000 visitors to 5 million","",None),
 ("z9t2","story",["p1_s040"],"You need a lottery to climb Angels Landing","",None),
 ("z9t3","story",["p2_s040"],"Five thousand tons of rock at the Narrows trail","z2_npg_narrows_trail_rockslide",None),
 ("z9t4","story",["p2_s045"],"Nobody has been killed by rockfall in Zion","z2_npg_weeping_rock_1952",None),
