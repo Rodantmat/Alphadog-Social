@@ -57,7 +57,7 @@ for d in ("yosemite1","yosemite3","yosemite4","yosemite5"):
     if not os.path.exists(f): continue
     for i in json.load(open(f))["img"]:
         k=os.path.basename(i["file"]).rsplit(".",1)[0]; p=f"{ROOT}/{d}/{i['file']}"
-        if k in POOL or not os.path.exists(p): continue
+        if k in POOL or not os.path.exists(p) or p.lower().endswith(".webp"): continue
         POOL[k]=dict(i,path=p)
 JUNK=re.compile(r"jerusalem|columbus|dome of the|trinity cathedral|girl posing|\bmap\b|evolution of the john muir trail|logo|diagram|poster|stamp|coin|flag",re.I)
 for k in list(POOL):
@@ -74,6 +74,13 @@ for it in P1:
     for x in it["imgs"]:
         if x in POOL: USEDC.add(find(x))
 BAD=set(os.environ.get("BAD_STILLS","").split())
+OVR=json.load(open(f"{H}/yo2_stills.json"))
+def pick_ovr(iid):
+    sub=OVR[iid].lower()
+    for k in ids:
+        if k in BAD or find(k) in USEDC: continue
+        if sub in (POOL[k].get("title") or "").lower(): USEDC.add(find(k)); return k
+    raise SystemExit(f"override still not found/used: {iid} {sub}")
 def pick(kws):
     best=None
     for k in ids:
@@ -100,7 +107,7 @@ specs={p:[] for p in PN}; key=40
 for p,iid,kind,segs,hook,order,kws,cap in I:
     ids_=[(s if p=="p4" else f"{p}_{s}") for s in segs]
     tot=0.5+sum(DUR[s]+0.25 for s in ids_); n=max(4,min(5,round(tot/4.2))) if kind=="short" else 4
-    need=(tot-0.5)/n+0.7; inrow.clear(); still=pick(kws); imgs=[]
+    need=(tot-0.5)/n+0.7; inrow.clear(); still=pick_ovr(iid) if iid in OVR else pick(kws); imgs=[]
     for k in range(n): imgs.append(still if k==2 else win(order,need))
     specs[p].append({"id":iid,"kind":kind,"segs":segs,"hook":hook,"imgs":imgs,"file":f"yo_{p}_{iid}.mp4","key":key,"end1":PN[p],"end2":"Full documentary on YouTube","caption":cap,"url":"","credit":credit(imgs),"style":len(specs[p])%4})
     key+=1; print(p,iid,round(tot+(2.5 if kind=="story" else 3.0),1),imgs)
