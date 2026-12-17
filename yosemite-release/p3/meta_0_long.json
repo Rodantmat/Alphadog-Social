@@ -1,0 +1,31 @@
+{
+ "file": "yo_p3_final.mp4",
+ "title": "Yosemite, Part 3: Firefall, El Capitan and the Crowds",
+ "description_file": "desc_long.txt",
+ "tags": [
+  "yosemite",
+  "yosemite national park",
+  "yosemite valley",
+  "half dome",
+  "el capitan",
+  "ahwahnee",
+  "national parks",
+  "national parks history",
+  "yosemite documentary",
+  "history",
+  "documentary"
+ ],
+ "category": "27",
+ "privacy": "public",
+ "thumbnail": "thumb.jpg",
+ "made_for_kids": false,
+ "synthetic": false,
+ "language": "en",
+ "captions": [
+  {
+   "file": "yo_p3.en.srt",
+   "language": "en",
+   "name": "English"
+  }
+ ]
+}
