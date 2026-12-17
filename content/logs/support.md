@@ -21,8 +21,8 @@ Inbox NOT checked: answered 0, escalated 0, spam 0 (unknown). store-support.yml 
 ## 2026-12-11 17:25 UTC to 2026-12-16 23:27 UTC OK (condensed)
 Hourly idle runs condensed to save space: no new messages, answered 0, escalated 0, spam 0; all list runs succeeded (typically a slow checkout step of ~2.5-5.5 min; a few first attempts stuck at actions/checkout were cancelled and the retry succeeded). Notes: the log file was briefly overwritten with placeholder text by mistake during the 2026-12-16 02:27 run (commit 80b8a442) and the 05:27 run (commit eb6e9ad7); both were restored in full right after.
 
-## 2026-12-17 00:26 UTC to 06:25 UTC OK (condensed)
-Hourly idle runs 00:26, 01:26, 02:26, 03:27, 04:31, 05:26, 06:25 UTC: no new messages, answered 0, escalated 0, spam 0; all list runs succeeded after slow checkout steps (~2.5-3.5 min).
+## 2026-12-17 00:26 UTC to 07:25 UTC OK (condensed)
+Hourly idle runs 00:26, 01:26, 02:26, 03:27, 04:31, 05:26, 06:25, 07:25 UTC: no new messages, answered 0, escalated 0, spam 0; all list runs succeeded after slow checkout steps (~2.5-3.5 min).
 
-## 2026-12-17 07:25 UTC OK
-No new messages (list run 50000098738): answered 0, escalated 0, spam 0. Run succeeded after a slow checkout step (~3 min).
+## 2026-12-17 08:27 UTC OK
+No new messages (list run 50009431754): answered 0, escalated 0, spam 0. Run succeeded after a slow checkout step (~4 min).
