@@ -1,0 +1,58 @@
+name: yo-shorts
+# Yosemite Part 2 / Part 3 / full-film Shorts + Stories (own clips first; own_mix, V52 xvideo_dup, motion, colour gates) -> footage yellowstone-shorts/yosemite{2,3,4}
+on:
+  workflow_dispatch:
+    inputs:
+      part: { description: "p2 | p3 | p4 (p4 = full film)", default: "p2" }
+      only: { description: "optional item ids (space separated)", default: "" }
+      start_short: { description: "first reel/short slot (ISO 01:00Z or 20:00Z)", default: "2027-01-03T01:00:00Z" }
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      PART: ${{ inputs.part }}
+      PN: ${{ inputs.part == 'p2' && '2' || inputs.part == 'p3' && '3' || '4' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get -qq update >/dev/null && sudo apt-get -qq install -y ffmpeg fonts-dejavu-core >/dev/null && pip -q install numpy pillow opencv-python-headless
+      - name: Fetch media
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
+          cd /tmp/fbs && git sparse-checkout set --no-cone /yosemite1/img /yosemite3/img /yosemite4/img /yosemite-narr/p1 /yosemite-narr/p2 /yosemite-narr/p3 /yosemite-release/p2/thumb.jpg /yosemite-release/p3/thumb.jpg /yosemite-release/film/thumb.jpg /yellowstone-shorts/yosemite$PN
+          mkdir -p /tmp/img /tmp/narr4; for d in yosemite1 yosemite3 yosemite4; do cp -f $d/img/*.* /tmp/img/ || true; done; ls /tmp/img | wc -l
+          for p in p1 p2 p3; do for f in yosemite-narr/$p/am_michael/s*.m4a; do cp $f /tmp/narr4/${p}_$(basename $f); done; done; ls /tmp/narr4 | wc -l
+      - name: Own-footage mix gate (I37/I40)
+        run: python3 content/zion/tools/own_mix_qa.py content/yosemite/shorts_p1_spec.json content/yosemite/shorts_p2_spec.json content/yosemite/shorts_p3_spec.json content/yosemite/shorts_p4_spec.json
+      - name: Cross-video duplicate gate (V52)
+        run: python3 content/zion/tools/xvideo_dup_qa.py /tmp/img content/yosemite/shorts_p1_spec.json content/yosemite/shorts_p2_spec.json content/yosemite/shorts_p3_spec.json content/yosemite/shorts_p4_spec.json
+      - name: Build
+        run: |
+          mkdir -p /tmp/fbs/yellowstone-shorts/yosemite$PN
+          if [ "$PART" = p4 ]; then NARR=/tmp/narr4; THUMB=/tmp/fbs/yosemite-release/film/thumb.jpg; SEGS=content/yosemite/p4_segments.json
+          else NARR=/tmp/fbs/yosemite-narr/$PART/am_michael; THUMB=/tmp/fbs/yosemite-release/$PART/thumb.jpg; SEGS=content/yosemite/${PART}_segments.json; fi
+          MOTION=2 XIMG=/tmp/img NARR=$NARR IMG=/tmp/img AI=/nonexistent SEGS=$SEGS SPEC=content/yosemite/shorts_${PART}_spec.json OWN=content/yosemite/own/clips OUT=/tmp/fbs/yellowstone-shorts/yosemite$PN THUMB=$THUMB python3 content/zion/tools/build_shorts_p3.py ${{ inputs.only }}
+      - name: Metas + QA
+        run: |
+          START_SHORT="${{ inputs.start_short }}" python3 content/yosemite/yo_pack2.py --metas /tmp/fbs/yellowstone-shorts/yosemite$PN $PART
+          cd /tmp/fbs/yellowstone-shorts/yosemite$PN && for f in yo_${PART}_*.mp4; do ffprobe -v error -show_entries stream=codec_type,width,height:format=duration -of compact $f | tr '\n' ' '; echo $f; done; ls | wc -l
+      - name: Motion QA gate
+        run: python3 content/zion/tools/motion_qa.py /tmp/fbs/yellowstone-shorts/yosemite$PN
+      - name: Colour-mix QA gate
+        run: python3 content/zion/tools/color_mix_qa.py $(ls /tmp/fbs/yellowstone-shorts/yosemite$PN/yo_${PART}_*.mp4)
+      - name: Contact sheets
+        run: |
+          cd /tmp/fbs/yellowstone-shorts/yosemite$PN && mkdir -p /tmp/ct && for f in yo_${PART}_*.mp4; do b=${f%.mp4}; d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $f); for k in 1 2 3 4 5 6; do t=$(python3 -c "print($d*$k/7)"); ffmpeg -v error -y -ss $t -i $f -frames:v 1 -vf scale=180:-2 /tmp/ct/${b}_$k.jpg; done; done
+      - uses: actions/upload-artifact@v4
+        with: { name: "yo-${{ inputs.part }}-contact", path: /tmp/ct }
+      - name: Drop temp dirs
+        run: rm -rf /tmp/fbs/yellowstone-shorts/yosemite$PN/_*
+      - name: Commit to footage
+        run: |
+          cd /tmp/fbs && git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com
+          git add yellowstone-shorts/yosemite$PN && git commit -qm "yosemite $PART: shorts + stories" && for i in 1 2 3 4 5; do git pull -q --rebase origin footage && git push -q origin HEAD:footage && break; sleep $((i*5)); done
