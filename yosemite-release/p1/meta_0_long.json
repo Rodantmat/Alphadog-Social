@@ -1,0 +1,31 @@
+{
+ "file": "yo_p1_final.mp4",
+ "title": "Yosemite: The Valley Ice Made, and the People Who Called It Ahwahnee",
+ "description_file": "desc_long.txt",
+ "tags": [
+  "yosemite",
+  "yosemite national park",
+  "yosemite valley",
+  "half dome",
+  "el capitan",
+  "ahwahnee",
+  "national parks",
+  "national parks history",
+  "yosemite documentary",
+  "history",
+  "documentary"
+ ],
+ "category": "27",
+ "privacy": "public",
+ "thumbnail": "thumb.jpg",
+ "made_for_kids": false,
+ "synthetic": false,
+ "language": "en",
+ "captions": [
+  {
+   "file": "yo_p1.en.srt",
+   "language": "en",
+   "name": "English"
+  }
+ ]
+}
