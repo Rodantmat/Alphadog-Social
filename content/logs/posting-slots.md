@@ -722,3 +722,12 @@
 - Non-fatal: download-artifact \shorts\ and \promo\ not found; footage-branch fallback step succeeded (same as earlier runs).
 - No overdue un-posted items (queue checked; the only unposted items are future: z8s4 ig/fb due 2026-12-18 20:00Z, the 12:05 PT Reels slot). No catch-up runs needed.
 - Run ids used: 50367576650 (social-post), 50365866519 (yt-followup, context only).
+
+## 2026-12-18 20:23 UTC ALERT
+ALERT social-post run 50378160780 (dispatched 20:05 UTC = 12:05 PT) still in_progress ~30 min later; run log returns 404 while running, no OK/HELD/DUPLICATE lines readable.
+Queue unchanged (sha 64ad2b81), so no item was marked done by this run.
+Due and NOT posted: z8s4_ig, z8s4_fb (12:00 PT slot). Not re-triggered to avoid a concurrent run racing the first one for the same items.
+TikTok backlog: unknown (run did not finish). V52 holds: none readable from this run.
+Other runs: comment-sweep 50380201144 success; comment-sweep 50377937154 failure (not this task).
+Log step: this entry written; no action taken on V52 items.
+Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
