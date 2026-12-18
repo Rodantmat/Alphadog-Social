@@ -332,3 +332,12 @@
 - Strategies: no state/cap changes vs previous live_state_history (diff empty). A_core_3power, A_regular_5power, A_wrebounds_4flex paper cap 2 (CLEAN 5, H1_z 1.66/1.76/1.90); A_wsteals_5flex red cap 0 (RED_STICKY 1, RED_CLEAN 0, H1 yellow z 2.93); C_wstocks_4flex paper cap 2 (3 slips, -3u); B_demon_3flex/5flex red (REQUAL HOLD 11-09). _ROTATION normal cap 0 (steals ok 0.536, turnovers ok 0.538).
 - Edge monitors: PP look-0 z 1.86 (54 slates, RUNNING information only; look-30 z 2.83 UNDECIDED), UD look-0 z 1.50 (52 slates, RUNNING; look-30 z 1.95 UNDECIDED), no ALARM.
 - Boards 12-17 (3 games): fliff 58, prizepicks 246, sleeper 157, underdog 161. Betr 0 (P3 window only) and sportsbooks 0 so far. No app empty except Betr (expected).
+
+## 2026-12-18 13:56 UTC ACTION
+- Market term: review revert. audit_market_coverage (run 50309301509) VERDICT NOT READY, 56 dates pooled: coverage 21.6% (ref 64.3%), depth 2.54 (ref 2.11), >=4 books 26.6%, player match 7.3% (<95%). 12-17 window rungs 674, avg 2.42 books (non-zero).
+- Pipelines: no failed/missing runs. P2A 12-18 success (03:31-03:46 PT); P2A/P2B/P3 12-17 success (P3 claimed 13:16 PT, done 14:22 PT). Scheduler tick 47s old. P3 12-17 soft-failed grep NOT done (P3 run not located in recent run list).
+- PP 12-17 (PLAY, k<100): 3 slips, 3u, 2u returned, net -1u, ROI -33%. Season PLAY: 234 slips, 234u, 293.65u returned, +59.65u, ROI +25.5%.
+- UD P5 12-17 (stake>0): 2 slips, 2u, 3.5u returned, +1.5u, ROI +75%. Season P5: 164 slips, 156.5u, 212.54u returned, +56.04u, ROI +35.8%.
+- Strategy changes vs 12-16: A_regular_5power paper cap2 -> yellow cap1; A_wrebounds_4flex paper cap2 -> yellow cap1; _ROTATION normal cap0 -> rotation cap1 (steals ewma 0.471 cool, turnovers 0.472 cool). A_wsteals_5flex red cap0 (RED_STICKY 1); B_demon_3flex/5flex red (REQUAL HOLD 11-09); A_core_3power/C_wstocks_4flex paper cap2 unchanged.
+- Edge monitors: PP look-0 z 1.44 (55 slates, RUNNING info only; look-30 z 2.83 UNDECIDED); UD look-0 z 1.72 (53 slates, RUNNING; look-30 z 1.95 UNDECIDED). No ALARM.
+- Boards 12-18 (12 games): fliff 170, prizepicks 1735, sleeper 345, underdog 1831; Betr 0 and sportsbooks 0 so far (Betr fills in P3 window; 12-17 had 2,496 rows).
