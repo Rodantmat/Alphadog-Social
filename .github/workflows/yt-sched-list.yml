@@ -1,0 +1,33 @@
+name: yt-sched-list
+# Read-only: every upload with privacy, publishAt, duration, title (about 1 quota unit per 50 videos)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.parse, urllib.request
+          d = urllib.parse.urlencode({"client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
+                                      "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
+          t = json.loads(urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", data=d)).read())
+          H = {"Authorization": "Bearer " + t["access_token"]}
+          def get(u): return json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=H)).read())
+          ch = get("https://www.googleapis.com/youtube/v3/channels?part=contentDetails&mine=true")["items"][0]
+          up = ch["contentDetails"]["relatedPlaylists"]["uploads"]; ids = []; tok = ""
+          while True:
+              r = get(f"https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&maxResults=50&playlistId={up}" + (f"&pageToken={tok}" if tok else ""))
+              ids += [i["contentDetails"]["videoId"] for i in r["items"]]; tok = r.get("nextPageToken")
+              if not tok: break
+          for i in range(0, len(ids), 50):
+              for v in get("https://www.googleapis.com/youtube/v3/videos?part=snippet,status,contentDetails&id=" + ",".join(ids[i:i+50]))["items"]:
+                  print("SCHED", v["id"], v["status"]["privacyStatus"], v["status"].get("publishAt", "-"), v["snippet"]["publishedAt"][:16], v["contentDetails"]["duration"], "|", v["snippet"]["title"])
+          PY
