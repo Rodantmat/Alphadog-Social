@@ -8005,14 +8005,29 @@
   "platform": "instagram_story",
   "file": "zion_p8_z8t3.mp4",
   "at": "2026-12-18T02:00:00Z",
-  "story_v2": "The mountain isn't finished | zion8"
+  "story_v2": "The mountain isn't finished | zion8",
+  "done": {
+   "media_id": "17960570601334778",
+   "story": true,
+   "at": "2026-12-18T02:08:46Z"
+  }
  },
  {
   "id": "z8t3_fb",
   "platform": "facebook_story",
   "file": "zion_p8_z8t3.mp4",
   "at": "2026-12-18T02:00:00Z",
-  "story_v2": "The mountain isn't finished | zion8"
+  "story_v2": "The mountain isn't finished | zion8",
+  "done": {
+   "video_id": "2781209282295828",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "995247876712388"
+   },
+   "story": true,
+   "at": "2026-12-18T02:08:46Z"
+  }
  },
  {
   "id": "z8t4_ig",
