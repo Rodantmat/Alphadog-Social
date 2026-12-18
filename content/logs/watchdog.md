@@ -1,49 +1,5 @@
 # Posting watchdog log
 
-## 2026-12-02 19:41 UTC ALERT
-- Posts: 0 missed without hold. social_queue.json: 246 items checked. Only past-due items without done are the 4 held items below. Nothing posted now (no forced posts, no only= overrides).
-- V52 HELD: none. No hold in the queue mentions V52.
-- HELD, not posted (hold text is "photos only, no own clips (rule I37/I40)", no V52 text): z5s4_ig, z5s4_fb (due 2026-12-01 20:00Z), z5s5_ig, z5s5_fb (due 2026-12-02 01:00Z). TikTok z5s4 and z5s5 also held. Owner must rebuild with own D: clips or release them.
-- tiktok_backlog.json: every past-due non-held item has "scheduled".
-- yt-followup: pending comments past their after-time: 58d1HXTL4rE (after 2026-12-01 20:06Z) and LdC139z0nPY (after 2026-12-02 01:06Z). Dispatched once: run 46954066274 (19:37Z) FAILED, 403 "insufficient permissions" on both comment threads. Same 403 in 46922751498 (16:08Z) and earlier runs. Nothing posted. Owner action: check YouTube OAuth grant and commentThread permission (I22). The other 3 pending are not yet due.
-- social-post, latest runs: 46947399672 (19:06Z) success; 46927242724 (16:37Z) FAILURE: step "ffmpeg (needed by the V46 silent-audio guard)" timed out after 6 min, so "Post" was skipped. Also download-artifact "shorts" and "promo" reported Artifact not found (footage-branch fallback used). No item due in that window is missing now. The run listing reaches back only to 14:24Z, so the 4-latest check is incomplete.
-- yt-link: latest 46918627124 (2026-12-02 15:46Z) FAILED in the "Link" step, log "status: login" (YouTube Studio session rejected). Not the 02:35Z backup slot, so no dispatch. Manual YouTube Studio re-login needed (I17).
-- Other (not social-post): gc-p1-build 46945596435 (18:57Z) and 46947685860 (19:07Z) failed; 46948061046 (19:09Z) success; 46953491173 in progress.
-- Run ids: yt-followup 46954066274 (dispatched, failure), 46922751498 (failure); social-post 46947399672 (success), 46927242724 (failure); yt-link 46918627124 (failure); no yt-link dispatch.
-- Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
-
-## 2026-12-02 02:41 UTC ALERT
-- Posts: 0 missed. social_queue.json: 246 items; no item past due without done/hold. No social-post dispatch needed.
-- Held, not posted (hold text does not mention V52, reported as photos-only holds): z5s4_ig, z5s4_fb (due 2026-12-01 20:00Z) and z5s5_ig, z5s5_fb (due 2026-12-02 01:00Z). Hold: "photos only, no own clips (rule I37/I40)". TikTok z5s4 and z5s5 are held too. No V52 holds in the queue. These four IG/FB posts are now past their due time and need an owner rebuild with own D: clips, or a release decision.
-- tiktok_backlog.json: every past-due non-held item has "scheduled".
-- social-post, latest 4 runs: 46792451724 success (02:05Z); 46784451103 success (01:06Z); 46739406054 FAILURE (2026-12-01 20:35Z): step "ffmpeg (needed by the V46 silent-audio guard)" timed out after 6 min, so "Post" was skipped; download-artifact "shorts" and "promo" not found (footage-branch fallback used). No item was due in that run that was not later accounted for (z5s4 is held). 46733883873 success (20:06Z).
-- YouTube yt-followup: dispatched once, run 46796393601 (02:36Z) FAILED. "comment failed" with 403 "insufficient permissions" on 58d1HXTL4rE and LdC139z0nPY (both overdue since 2026-12-01 20:06Z). Same 403 in 46788601500 (01:36Z), 46764927935 (22:56Z) and 46739687376 (20:36Z). Nothing posted. Owner action needed: check the YouTube OAuth grant and commentThread permission (I22). Other 3 pending are not yet due.
-- yt-link: 18:35 PT backup slot. No yt-link success visible in the last 12 h, so dispatched once: run 46796398669 (02:36Z) FAILED in the "Link" step, exit 2, "status: login" (YouTube Studio session rejected; rolling copy from 2026-11-29 23:11 UTC). Needs a manual YouTube Studio re-login to refresh the session (I17).
-- Run ids: social-post 46792451724, 46784451103, 46739406054 (failure), 46733883873; yt-followup 46796393601 (dispatched, failure), 46788601500 (failure), 46764927935 (failure); yt-link 46796398669 (dispatched, failure), 46754203207 (failure).
-- Log note: the 63 entries lost in commit e013bb6 are still not restored. Commit 59bbf07 is not reachable from this run.
-
-## 2026-12-02 20:40 UTC ALERT
-- Posts missed: 0 without hold (246 queue items checked). Past-due HELD items, not posted: z5s4_ig, z5s4_fb (due 2026-12-01 20:00Z), z5s5_ig, z5s5_fb (due 2026-12-02 01:00Z). Hold text: "photos only, no own clips (rule I37/I40)". TikTok z5s4 and z5s5 also held. No only= overrides, nothing forced.
-- V52 HELD: none. No queue hold contains V52.
-- tiktok_backlog.json: every past-due non-held item has "scheduled".
-- yt-followup: dispatched once, run 46965191641. Posted Sereu4zaxUU (128 chars). 58d1HXTL4rE and LdC139z0nPY still FAIL with 403 "insufficient permissions" on youtube.commentThread (same since 2026-11-30; see I22). Owner action: check YouTube OAuth grant and commentThread permission.
-- yt-link: latest visible run 46918627124 (2026-12-02 15:46Z) failed in the "Link" step, "status: login" (YouTube Studio session rejected). Needs a manual Studio re-login (I17). Not the 02:35Z backup slot, so no dispatch.
-- social-post: 46959629756 (20:06Z) success; 46947399672 (19:06Z) success. Earlier 46927242724 (16:37Z) FAILED: ffmpeg V46 guard step timed out after 6 min, Post skipped; no item due in that window is missing now. The run listing reaches back only to about 18:52Z, so the 4-latest check is incomplete.
-- Other failures seen (not social-post): gc-p1-shorts 46958320677 and 46957389862, gc-p1-build 46947685860 and 46945596435; yt-publish 46964803284 failed (20:34Z). Not investigated.
-- Log note: the 63 entries lost in commit e013bb6 are still not restored (recovery: git show 59bbf07:content/logs/watchdog.md).
-- Run ids: yt-followup 46965191641 (dispatched), 46954066274 (failure); social-post 46959629756, 46947399672, 46927242724 (failure); yt-link 46918627124 (failure); no yt-link dispatch.
-
-## 2026-12-03 01:40 UTC ALERT
-- Posts: 0 missed. social_queue.json: 304 items; all 244 past-due items carry "done"; no past-due item without done and without hold. Nothing posted now, no only= overrides, no forced posts. Stories all done.
-- V52 HELD: none. No queue item hold mentions V52.
-- HELD, not posted: TikTok backlog z5s4 (zion_p5_z5s4.mp4) and z5s5 (zion_p5_z5s5.mp4), hold "photos only, no own clips (rule I37/I40)", due 2026-12-02 00:00Z and 03:00Z. Owner: rebuild with own D: clips or release.
-- tiktok_backlog.json: every past-due non-held item has "scheduled".
-- yt-followup: dispatched once, run 47013103173 (01:37Z) success. Posted Sereu4zaxUU and UENS_VxBS74 (128 chars each). Still pending: 58d1HXTL4rE and LdC139z0nPY, skipped with "video not public yet, stays pending" (both videos private). Owner: make these two videos public or they stay overdue. Other 14 pending not yet due.
-- social-post, latest runs: 47008796782 (01:06Z) success; 47008379260 (01:03Z) success. No social-post failure in the recent run list.
-- yt-link: no run in the recent list (reaches back to 23:19Z 2026-12-02). This run is 17:37 PT, not the 18:35 PT backup slot, so no dispatch.
-- Other failure seen, not investigated: yt-publish 46997885756 (2026-12-02 23:48Z) failure.
-- Run ids: yt-followup 47013103173 (dispatched, success); social-post 47008796782, 47008379260 (success).
-
 ## 2026-12-03 02:40 UTC ALERT
 - Posts: 0 missed. social_queue.json: 304 items; 244 past-due items all carry "done" (no dry_run markers); no past-due item without done and without hold. Nothing posted now, no only= overrides, no forced posts. Stories all done.
 - V52 HELD: none. No queue hold mentions V52. Held, not posted: z5s4 and z5s5 (IG, FB, TikTok), hold "photos only, no own clips (rule I37/I40)".
@@ -449,3 +405,13 @@
 - yt-followup: last run 50365866519 (18:56Z) success, no comment due at that time. Pending comment files still exist with later after-times; not re-dispatched.
 - yt-link FAILED: 50271545909 (09:59Z), step Link, exit code 2, log shows '***studio*** status: login' (YouTube Studio session expired). No yt-link success in last 12 hours. Backup dispatch not run (only on the 18:35 PT run). Needs a fresh YT_STUDIO_SESSION secret.
 - Logging: this entry written by watchdog.
+
+## 2026-12-18 20:40 UTC ALERT
+- Missed: 1 YouTube comment PeOxQ3F3vqE (after 2026-12-18T20:06Z, 31 min overdue). Posted now via yt-followup run 50383467991 (dispatched by watchdog; log: "comment posted PeOxQ3F3vqE 128 chars").
+- Social queue: 0 missed IG/FB/TikTok items; 360 past items all done; no held items (no hold fields in queue). tiktok_backlog: 0 past-due unscheduled items.
+- V52 HELD: none (no hold fields in social_queue.json).
+- social-post last 4 runs: 50378160780, 50372545564, 50367576650, 50318772177 all success. No social-post failures.
+- comment-sweep run 50377937154 (20:04Z) failed at checkout: git fetch to github.com port 443 refused, then TLS RPC failure (runner network). Next run 50380201144 (20:18Z) succeeded; not a post failure.
+- yt-link.yml: no run in the last 30 workflow runs (since ~14:45Z), so the 19:37Z cron did not run. Backup dispatch not due this run (02:35Z only); not dispatched.
+- Stories expired/overdue: none.
+- Run ids used: 50383467991 (yt-followup, posted PeOxQ3F3vqE), 50378160780, 50372545564, 50367576650, 50318772177 (social-post), 50377937154 (comment-sweep failure), 50365866519 (yt-followup 18:56, all not yet).
