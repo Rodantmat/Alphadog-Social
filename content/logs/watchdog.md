@@ -431,3 +431,12 @@
 - yt-link.yml: run 50179097398 (2026-12-17 23:02Z) FAILED at step Link (exit 2, studio status: login). The rolling YouTube Studio session is expired; owner needs a fresh YT_STUDIO_SESSION. Backup dispatch not applicable (this run is 17:35 PT, not the 18:35 PT run).
 - Other failures outside scope (not investigated further): yo-shorts 50177238908, 50177246273, 50177252581, 50178969936 (22:51-23:02Z), build step: own clip yo_j_maderacounty_20231005120129 too short (needs frame 210 of 210). Also pages build cancelled 50178264737, 50178259670, 50186539490.
 - Run ids used: 50198204542, 50202563285, 50179097398, 50177238908.
+
+## 2026-12-18 02:40 UTC ALERT
+- Missed posts: none in content/social_queue.json (all past-due items done or held). TikTok backlog: all 80 past-due items scheduled, none held.
+- V52 holds: none encountered.
+- social-post runs in visible window (since 23:02Z): 50206601065 success, 50205517701 success, 50198204542 success. Fourth latest not in the bridge window.
+- yt-followup: no pending comment past its after time (earliest after 2026-12-18T20:06Z); none dispatched. Recent yt-followup runs 50202563285 and 50195118768 succeeded.
+- yt-link FAILED: 50205799867 (02:00Z) and 50179097398 (23:02Z), step Link, log shows '***studio*** status: login' (YouTube Studio session expired, stored session cookies not logged in).
+- BACKUP DISPATCH: yt-link dispatched at 02:36Z (no success visible in the last 12 hours, none queued). Run 50210748105 FAILED at step Link with the same 'status: login' error. Needs a fresh YT_STUDIO_SESSION secret.
+- Logging: this entry written by watchdog.
