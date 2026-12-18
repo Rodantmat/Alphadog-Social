@@ -1,0 +1,45 @@
+name: yt-yg-shorts
+# Upload Yosemite + Grand Canyon P4 Shorts to YouTube as private + publishAt, per plan content/yt-yg/yg_plan.json (items FIRST..LAST, 1-based)
+on:
+  workflow_dispatch:
+    inputs:
+      first: { description: "first plan index (1-based)", default: "1" }
+      last: { description: "last plan index (inclusive)", default: "36" }
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Fetch media + metas
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          mkdir -p /tmp/rel
+          git clone -q --depth 1 --filter=blob:none --sparse --branch footage "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" /tmp/fbs
+          cd /tmp/fbs && git sparse-checkout set --no-cone '/yellowstone-shorts/yosemite1/' '/yellowstone-shorts/yosemite2/' '/yellowstone-shorts/yosemite3/' '/yellowstone-shorts/yosemite4/' '/yellowstone-shorts/grandcanyon4/'
+          for d in yosemite1 yosemite2 yosemite3 yosemite4 grandcanyon4; do cp yellowstone-shorts/$d/meta_*.json /tmp/rel/; cp yellowstone-shorts/$d/yo_p*_yos*.mp4 /tmp/rel/ 2>/dev/null || true; cp yellowstone-shorts/$d/gc_p4_gs*.mp4 /tmp/rel/ 2>/dev/null || true; done
+          ls /tmp/rel | wc -l; df -h /tmp | tail -1
+      - name: Upload
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          cd /tmp/rel
+          python3 $GITHUB_WORKSPACE/scripts/yt_yg_prep.py $GITHUB_WORKSPACE/content/yt-yg/yg_plan.json ${{ inputs.first }} ${{ inputs.last }} | tee /tmp/prep.txt
+          for m in $(awk '{print $1}' /tmp/prep.txt); do
+            echo "=== $m"; python $GITHUB_WORKSPACE/scripts/yt_upload.py "$m" 2>&1 | tee /tmp/up.txt
+            if grep -q "YT_HTTP_ERROR 403" /tmp/up.txt && grep -qi quota /tmp/up.txt; then echo "QUOTA_HIT $m - stopping"; break; fi
+            grep -q "^DONE" /tmp/up.txt || echo "NOT_DONE $m"
+            grep -h "^VIDEO_ID=" /tmp/up.txt | sed "s/^/RESULT $m /"
+          done
+      - name: Save queued comments
+        if: always()
+        run: |
+          git config user.name "alphadog-bot"; git config user.email "bot@users.noreply.github.com"
+          git add content/pending 2>/dev/null; git commit -qm "yt-yg-shorts: queued comments" || exit 0
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i*5)); done; exit 1
