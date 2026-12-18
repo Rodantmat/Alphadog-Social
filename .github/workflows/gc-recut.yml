@@ -1,0 +1,23 @@
+name: gc-recut
+# Patch GC recut specs or the unposted queue entries (scripts/gc_recut.py), commit to main
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: "specs | queue", default: "specs" }
+permissions:
+  contents: write
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python3 scripts/gc_recut.py ${{ inputs.mode }}
+      - name: Commit
+        run: |
+          git config user.name alphadog-bot && git config user.email bot@users.noreply.github.com
+          git add content/grandcanyon/shorts_p2_spec.json content/grandcanyon/shorts_p3_spec.json content/social_queue.json content/tiktok_backlog.json
+          git commit -qm "gc recut: ${{ inputs.mode }}" || { echo nothing; exit 0; }
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i*5)); done; exit 1
