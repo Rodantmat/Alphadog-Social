@@ -712,3 +712,13 @@
 - Next due: z8t4 stories (IG+FB) at 19:00 UTC Dec 18 (11:05 PT); z8s4 Reels (IG+FB) at 20:00 UTC Dec 18 (12:00 PT).
 - Log step: appended by this routine.
 - Runs used: 50206601065.
+
+## 2026-12-18 19:15 UTC OK
+- Slot: 11:05 PT Stories (Fri Dec 18). Run 50367576650 (social-post, success; ~9 min). Run 50368617171 is an unrelated pages build.
+- Posted z8t4_ig (story) media 18418390315093435, OK.
+- Posted z8t4_fb (story) video 1187369750680203, post 1415646223790779, status Processing.
+- TikTok backlog -> Buffer: nothing to feed (no items due within 4 days).
+- V52 guard: GUARD ok, nothing held. No V52 HELD entries. No DUPLICATE BLOCKED lines seen.
+- Non-fatal: download-artifact \shorts\ and \promo\ not found; footage-branch fallback step succeeded (same as earlier runs).
+- No overdue un-posted items (queue checked; the only unposted items are future: z8s4 ig/fb due 2026-12-18 20:00Z, the 12:05 PT Reels slot). No catch-up runs needed.
+- Run ids used: 50367576650 (social-post), 50365866519 (yt-followup, context only).
