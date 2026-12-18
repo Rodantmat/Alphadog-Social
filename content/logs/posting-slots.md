@@ -1,77 +1,5 @@
 # Posting slots report log
 
-## 2026-11-11 20:13 UTC OK
-- Slot: 12:05 PT Reels (Wed Nov 11). Run 43093343587 (social-post, success; ~7 min).
-- Posted y9_ig https://www.instagram.com/reel/DfnT4V9gUVS/ (trial-reel not allowed, posted as normal reel)
-- Posted y9_fb https://www.facebook.com/reel/1488160341042009/
-- TikTok backlog -> Buffer: nothing to feed (no new items due within 4 days).
-- Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback step succeeded. No DUPLICATE BLOCKED lines.
-- No overdue un-posted items in queue after run; no catch-up runs needed. Next due: y10 reels 2026-11-12 01:00Z.
-
-## 2026-11-12 01:14 UTC OK
-- Slot: 17:05 PT Reels (Wed Nov 11). Run 43132095874 (social-post, success; ~6 min).
-- Posted y10_ig https://www.instagram.com/reel/Dfn2EP7EtHb/
-- Posted y10_fb https://www.facebook.com/reel/1000290225814513/
-- TikTok backlog -> Buffer: zion_p1_z9.mp4 scheduled for 2026-11-16T00:00Z (Buffer 6af511073d8c751bfd064ff2); 10 still pending.
-- Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback step succeeded. No DUPLICATE BLOCKED lines.
-- No overdue un-posted items in queue after run (170 items checked); no catch-up runs needed. Next due: s9 stories 02:00Z.
-
-## 2026-11-12 02:12 UTC OK
-- Slot: 18:05 PT Stories (Wed Nov 11). Run 43139037353 (social-post, success; ~5 min).
-- Posted s9_ig story (media_id 17965823286233697; stories have no permalink)
-- Posted s9_fb story (video_id 1113114345027739, post_id 1140641498336865)
-- TikTok backlog -> Buffer: nothing to feed (no new items due within 4 days).
-- Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback step succeeded. No DUPLICATE BLOCKED lines.
-- No overdue un-posted items in queue after run (170 items checked); no catch-up runs needed. Next due: s10 stories 2026-11-12 19:00Z.
-
-## 2026-11-12 19:11 UTC OK
-- Slot: 11:05 PT Stories (Thu Nov 12). Run 43286626404 (social-post, success; ~5 min).
-- Posted s10_ig story (media_id 17910367500667949; stories have no permalink)
-- Posted s10_fb story (video_id 1125402836990741, post_id 1781471226243624)
-- TikTok backlog -> Buffer: nothing to feed (no new items due within 4 days).
-- Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback step succeeded. No DUPLICATE BLOCKED lines.
-- No overdue un-posted items in queue after run (170 items checked); no catch-up runs needed. Next due: zn1z1 reels 20:00Z.
-
-## 2026-11-12 20:13 UTC OK
-- Slot: 12:05 PT Reels (Thu Nov 12). Run 43296793059 (social-post, success; ~6 min).
-- Posted zn1z1_ig https://www.instagram.com/reel/Dfp4cgPDs76/ (trial-reel not allowed, posted as normal reel)
-- Posted zn1z1_fb https://www.facebook.com/reel/1604871874210482/
-- TikTok backlog -> Buffer: nothing to feed (no new items due within 4 days).
-- Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback step succeeded. No DUPLICATE BLOCKED lines.
-- No overdue un-posted items in queue after run (170 items checked); no catch-up runs needed. Next due: zn1z2 reels 2026-11-13 01:00Z.
-
-## 2026-11-13 01:20 UTC OK
-- Slot: 17:05 PT Reels (Thu Nov 12). Run 43342278046 (social-post, success; ~9 min).
-- Posted zn1z2_ig https://www.instagram.com/reel/DfqbIiQAQ7_/ (IG ProcessingFailedError x2, recovered via video_url fallback)
-- Posted zn1z2_fb https://www.facebook.com/reel/1648330853658686/
-- TikTok backlog -> Buffer: zion_p2_w1.mp4 scheduled for 2026-11-17T00:00Z (Buffer 6af66284fb90ccefdd0e82ed); 9 still pending.
-- Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback step succeeded. No DUPLICATE BLOCKED lines.
-- No other overdue un-posted items in queue (170 items checked; only zn1z2 was due); no catch-up runs needed. Next due: ch2s1 stories 02:00Z.
-
-## 2026-11-13 02:15 UTC OK
-- Slot: 18:05 PT Stories (Thu Nov 12). Run 43349705443 (social-post, success; ~6 min).
-- Posted ch2s1_ig story (media_id 18076158080487356; stories have no permalink)
-- Posted ch2s1_fb story (video_id 2845013912619828, post_id 1087245371030779)
-- TikTok backlog -> Buffer: nothing to feed (no new items due within 4 days).
-- Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback step succeeded. No DUPLICATE BLOCKED lines.
-- No overdue un-posted items in queue after run (170 items checked); no catch-up runs needed. Next due: ch2s2 stories 2026-11-13 19:00Z.
-
-## 2026-11-13 19:13 UTC OK
-- Slot: 11:05 PT Stories (Fri Nov 13). Run 43488936369 (social-post, success; ~6 min).
-- Posted ch2s2_ig story (media_id 18116131631130765; stories have no permalink)
-- Posted ch2s2_fb story (video_id 1125825816971693, post_id 1689121942835203)
-- TikTok backlog -> Buffer: nothing to feed (no new items due within 4 days).
-- Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback step succeeded. No DUPLICATE BLOCKED lines.
-- No overdue un-posted items in queue after run (170 items checked); no catch-up runs needed. Next due: zn1z3 reels 20:00Z.
-
-## 2026-11-13 20:14 UTC OK
-- Slot: 12:05 PT Reels (Fri Nov 13). Run 43498420954 (social-post, success; ~8 min).
-- Posted zn1z3_ig https://www.instagram.com/reel/DfsdhPOl1g0/ (trial-reel not allowed, posted as normal reel)
-- Posted zn1z3_fb https://www.facebook.com/reel/1162664776348577/
-- TikTok backlog -> Buffer: nothing to feed (no new items due within 4 days).
-- Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback step succeeded. No DUPLICATE BLOCKED lines.
-- No overdue un-posted items in queue after run (170 items checked); no catch-up runs needed. Next due: zn1z4 reels 2026-11-14 01:00Z.
-
 ## 2026-11-14 01:13 UTC OK
 - Slot: 17:05 PT Reels (Fri Nov 13). Run 43538431392 (social-post, success; ~7 min).
 - Posted zn1z4_ig https://www.instagram.com/reel/Dfs_tjPEkf5/ (IG ProcessingFailedError x1, recovered on retry)
@@ -763,7 +691,6 @@
 - Log step: appended by this routine.
 - Runs used: 50145874369.
 
-
 ## 2026-12-18 01:12 UTC OK
 - Slot: 17:05 PT Reels (due 01:05 UTC Dec 18). Run 50198204542 (social-post, conclusion success).
 - Posted z8s3_ig: https://www.instagram.com/reel/DhEifLHI2-q/ (media 18085292360735968). Posted z8s3_fb: https://www.facebook.com/reel/1030012560164069/ (FB publish_status published).
@@ -773,3 +700,15 @@
 - All workflow steps concluded success. Nothing ALERT.
 - Note: the Yellowstone download-artifact steps logged 'Artifact not found' (shorts, promo) but concluded success; Post step ran fine.
 - Runs used: 50198204542.
+
+## 2026-12-18 02:12 UTC OK
+- Slot: 18:05 PT Stories (due 02:00 UTC Dec 18). Run 50206601065 (social-post, conclusion success).
+- Posted z8t3_ig (story, media 17960570601334778). Posted z8t3_fb (story, video 2781209282295828, post 995247876712388; FB reports video processing).
+- Retries: none needed. Queue check after the run: 0 past-due items without done or hold.
+- V52 guard: ran, no HELD lines, 0 hold fields in queue. DUPLICATE BLOCKED: none. Forced only= runs: none.
+- TikTok backlog -> Buffer: nothing to feed (0 items scheduled).
+- All workflow steps concluded success. Nothing ALERT.
+- Note: Yellowstone download-artifact steps logged 'Artifact not found' (shorts, promo) but concluded success again; Post step ran fine.
+- Next due: z8t4 stories (IG+FB) at 19:00 UTC Dec 18 (11:05 PT); z8s4 Reels (IG+FB) at 20:00 UTC Dec 18 (12:00 PT).
+- Log step: appended by this routine.
+- Runs used: 50206601065.
