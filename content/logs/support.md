@@ -30,44 +30,8 @@ Hourly idle runs 13:26, 14:26, 15:26 UTC (list runs 50062896402, 50074648277, 50
 ## 2026-12-17 16:26 UTC to 18:26 UTC OK (condensed)
 Hourly idle runs 16:26, 17:26, 18:26 UTC (list runs 50100028724, 50112855466, 50125209672): no new messages, answered 0, escalated 0, spam 0; all succeeded after slow checkout steps (~3 min).
 
-## 2026-12-17 19:26 UTC OK
-No new messages (list run 50137269146): answered 0, escalated 0, spam 0. Run succeeded after a slow checkout step (~3 min).
+## 2026-12-17 19:26 UTC to 2026-12-18 08:26 UTC OK (condensed)
+Hourly idle runs 19:26 through 08:26 UTC (list runs 50137269146, 50149988358, 50160751652, 50172085571, 50182365704, 50191684440, 50200589334, 50208827235, 50216635813, 50224144174, 50231750426, 50239413662, 50247564477, 50256179941): no new messages, answered 0, escalated 0, spam 0; all succeeded (checkout ~3-4 min).
 
-## 2026-12-17 20:35 UTC OK
-No new messages (list run 50149988358): answered 0, escalated 0, spam 0. Run succeeded after a slow checkout step (~3 min).
-
-## 2026-12-17 21:30 UTC OK
-No new messages (list run 50160751652): answered 0, escalated 0, spam 0. Run succeeded.
-
-## 2026-12-17 22:26 UTC OK
-No new messages (list run 50172085571): answered 0, escalated 0, spam 0. Run succeeded after a slow checkout step (~3 min).
-
-## 2026-12-17 23:26 UTC OK
-No new messages (list run 50182365704): answered 0, escalated 0, spam 0. Run succeeded after a slow checkout step (~3.5 min).
-
-## 2026-12-18 00:26 UTC OK
-No new messages (list run 50191684440): answered 0, escalated 0, spam 0. Run succeeded after a slow checkout step (~4 min).
-
-## 2026-12-18 01:26 UTC OK
-No new messages (list run 50200589334): answered 0, escalated 0, spam 0. Run succeeded after a slow checkout step (~3 min).
-
-## 2026-12-18 02:26 UTC OK
-No new messages (list run 50208827235): answered 0, escalated 0, spam 0. Run succeeded after a slow checkout step (~3 min).
-
-## 2026-12-18 03:26 UTC OK
-No new messages (list run 50216635813): answered 0, escalated 0, spam 0. Run succeeded after a slow checkout step (~3 min).
-
-## 2026-12-18 04:26 UTC OK
-No new messages (list run 50224144174): answered 0, escalated 0, spam 0. Run succeeded after a slow checkout step (~3 min).
-
-## 2026-12-18 05:26 UTC OK
-No new messages (list run 50231750426): answered 0, escalated 0, spam 0. Run succeeded after a slow checkout step (~4 min).
-
-## 2026-12-18 06:26 UTC OK
-No new messages (list run 50239413662): answered 0, escalated 0, spam 0. Run succeeded after a slow checkout step (~3.5 min).
-
-## 2026-12-18 07:26 UTC OK
-No new messages (list run 50247564477): answered 0, escalated 0, spam 0. Run succeeded after a slow checkout step (~3 min).
-
-## 2026-12-18 08:26 UTC OK
-No new messages (list run 50256179941): answered 0, escalated 0, spam 0. Run succeeded after a slow checkout step (~3 min).
+## 2026-12-18 09:26 UTC OK
+No new messages (list run 50265497194): answered 0, escalated 0, spam 0. Run succeeded after a slow checkout step (~3 min).
