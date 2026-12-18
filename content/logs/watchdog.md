@@ -422,3 +422,12 @@
 - social-post.yml: none of the last 30 social-repo runs was social-post.yml, so the last-4 conclusion check could not be completed; indirect evidence: all recent posts recorded done with permalinks.
 - Other failures seen in last 30 social-repo runs (outside social-post/yt-link scope, not investigated): gc-shorts 50146655544, yellowstone-ys23-shorts 50146139033, yt-audio-track 50148099306.
 - Run ids used: 50151754366 (yt-followup, in progress, not triggered here), none triggered by this run.
+
+## 2026-12-18 01:38 UTC OK
+- Missed posts: 0. social_queue.json: 354 past-due items, all have done (permalink/media_id); none held, none dry_run. Posted now: none.
+- V52 holds: none among past-due items. TikTok backlog: every past-due unheld item has a scheduled field.
+- social-post.yml: run 50198204542 (01:05Z) success. Only one social-post run is in the last 30 repo runs, so the latest-4 check is incomplete.
+- yt-followup: comment viQTj4DdzfU (after 2026-12-18T01:06Z) was 30+ min overdue, so dispatched once: run 50202563285 (01:36Z) success, log says comment posted viQTj4DdzfU (128 chars). Other comment_*.json not yet due.
+- yt-link.yml: run 50179097398 (2026-12-17 23:02Z) FAILED at step Link (exit 2, studio status: login). The rolling YouTube Studio session is expired; owner needs a fresh YT_STUDIO_SESSION. Backup dispatch not applicable (this run is 17:35 PT, not the 18:35 PT run).
+- Other failures outside scope (not investigated further): yo-shorts 50177238908, 50177246273, 50177252581, 50178969936 (22:51-23:02Z), build step: own clip yo_j_maderacounty_20231005120129 too short (needs frame 210 of 210). Also pages build cancelled 50178264737, 50178259670, 50186539490.
+- Run ids used: 50198204542, 50202563285, 50179097398, 50177238908.
