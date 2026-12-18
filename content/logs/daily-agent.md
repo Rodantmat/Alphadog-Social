@@ -100,3 +100,14 @@ RUN START 2026-12-16 21:23 PT (scheduled catch-up agent)
 LAST_OK_DATE=2026-12-09
 
 RUN START 2026-12-17 21:23 PT (scheduled catch-up agent)
+
+
+### Daily agent run 2026-12-17 21:23-21:40 PT (days 12-10..12-17 NOT marked OK)
+1. POSTS: nothing overdue (260 not-done queue items, first 12-18 19:00Z, last 2027-01-20 01:00Z = lead well above 5 days, ALERT cleared). Per-platform live check not done (no browser session).
+2. SHORTS -> FILM LINKS: BLOCKED. connectedFolders empty (D:\_Organizer not connected, unattended). Last full pass 12-11 09:35 PT; Shorts since then unlinked.
+3. AUDIO/SPOTIFY: not attempted (needs PC runner). No new public films; Zion film PT still failed.
+4. METRICS (latest.json 12-17 18:29Z; metrics-daily re-dispatched 12-18 05:26Z): subs 53; channel views 55,886 total; 114 videos. Studio-only numbers (28d hours, qualified hours) and Spotify plays not collectable unattended.
+5. HEALTH: last ~3 h: only failure gc-shorts 50214842466 (Motion QA gate on a builder experiment; later gc-shorts runs succeeded). No yt-link failures in the visible window.
+- Owner action: connect D:\_Organizer (interactive session) to run the link pass; 7th day pending.
+
+LAST_OK_DATE=2026-12-09
