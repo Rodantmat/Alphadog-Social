@@ -30,3 +30,9 @@
 - Cloud yt-link still not renewed (21st report; no cloud entry in log since 11-29); a PC-runner pass linked 10 Shorts today. Spotify keepalive 50161811974 failed NOT_LOGGED_IN again. OWNER: re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION and SPOTIFY_CREATORS_SESSION.
 - Lead RECOVERED: IG/FB Reels + Stories to 2027-01-09 (~22 d), TikTok to 01-10. No missed posts, holds, duplicates or overdue comments. yo-shorts (Yosemite) build 50177246273 failed: own clip yo_j_tiogaroad_20231014092008 too short (frame 377 of 377); nothing published.
 - YouTube 53 subs, 55,886 views (+13.3k in 7 d), long-form ~99 h (flat vs 12-10) vs ~22 h/day needed. Best: "200 to 4,500 cfs" 1,908, "112 mph" 1,725; abstract titles 30-170. Details: content/metrics/health_2026-12-17.md.
+
+
+## 2026-12-18T23:05Z ALERT
+- yt-link still DOWN (22nd report): manual dispatch 50405586167 (22:54Z) failed at step "Link" (Studio login); last good cloud run 11-29. Not retried. OWNER must re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION (I17) and SPOTIFY_CREATORS_SESSION (I47). comment-sweep 20:04Z failed on a github.com network blip, re-run 20:18Z OK.
+- Lead ~32 d on IG/FB Reels + Stories (to 2027-01-20) and TikTok (to 01-20). No missed posts, holds, duplicates. GC full film 58XEQ2pWgXo live (11 views); GC film/P2/P3 Shorts blocked by exhausted own clips.
+- YouTube 54 subs, 57,697 views, long-form ~102 h of 8,000 (flat). Outliers: "200 to 4,500 cfs" 1,910, "5 million visits" 1,787, "112 mph" 1,728. Details: content/metrics/health_2026-12-18.md.
