@@ -440,3 +440,12 @@
 - yt-link FAILED: 50205799867 (02:00Z) and 50179097398 (23:02Z), step Link, log shows '***studio*** status: login' (YouTube Studio session expired, stored session cookies not logged in).
 - BACKUP DISPATCH: yt-link dispatched at 02:36Z (no success visible in the last 12 hours, none queued). Run 50210748105 FAILED at step Link with the same 'status: login' error. Needs a fresh YT_STUDIO_SESSION secret.
 - Logging: this entry written by watchdog.
+
+## 2026-12-18 19:40 UTC ALERT
+- Missed posts: none in content/social_queue.json (358 past-due items, all with done or hold). Nothing posted by watchdog this run.
+- V52 holds: none among past-due items.
+- TikTok backlog: all past-due items scheduled, none held.
+- social-post runs: 50372545564 (19:33Z) success, 50367576650 (19:05Z) success, 50318772177 (14:45Z) success, 50251699686 (07:52Z) success. No failures in latest 4.
+- yt-followup: last run 50365866519 (18:56Z) success, no comment due at that time. Pending comment files still exist with later after-times; not re-dispatched.
+- yt-link FAILED: 50271545909 (09:59Z), step Link, exit code 2, log shows '***studio*** status: login' (YouTube Studio session expired). No yt-link success in last 12 hours. Backup dispatch not run (only on the 18:35 PT run). Needs a fresh YT_STUDIO_SESSION secret.
+- Logging: this entry written by watchdog.
