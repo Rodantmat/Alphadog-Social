@@ -190,23 +190,20 @@
    "id": "gs15",
    "kind": "short",
    "segs": [
-    "s017",
-    "s018"
+    "s017"
    ],
-   "hook": "1901: a family could reach the rim without leaving the train",
+   "hook": "1901: a family could reach the rim without leaving their seat",
    "imgs": [
     "V:gc_j21_angelswindow_20211129193015@6.1",
     "V:gc_j23_desertviewwatc_20230713140337@6.1",
-    "commons_d7fe04703d",
     "V:gc_j23_grandviewpoint_20230713124130@6.1",
-    "V:gc_j21_grandcanyondes_20211128165723@6.1",
-    "V:gc_j23_grandviewpoint_20230713123805@6.1"
+    "commons_d7fe04703d"
    ],
    "file": "gc_p2_gs15.mp4",
    "key": 30,
    "end1": "Grand Canyon, Part 2",
    "end2": "Full documentary on YouTube",
-   "caption": "It was a different world from the one Powell had known. In 1901, fewer than 35 years after ten men set off into the unknown, a family could reach the rim of the canyon without leaving a train. The line itself had begun as a smaller local railway in 1897, and the Santa Fe extended it to the South Rim.",
+   "caption": "It was a different world from the one Powell had known. In 1901, fewer than 35 years after ten men set off into the unknown, a family could reach the rim of the canyon without leaving their seat.",
    "url": "",
    "credit": "Photo: Marine 69-71 (CC BY-SA 4.0). Video: the creator's own footage.",
    "style": 0
@@ -215,23 +212,20 @@
    "id": "gs16",
    "kind": "short",
    "segs": [
-    "s027",
-    "s028"
+    "s027"
    ],
    "hook": "The brothers who photographed the mule riders",
    "imgs": [
     "V:gc_j21_buckskingulch_20211207150602@6.1",
     "V:gc_j21_buckskingulch_20211207152713@6.1",
-    "commons_66f7ffa055",
     "V:gc_j21_buckskingulch_20211207161101@6.1",
-    "V:gc_j21_marblecanyon_20211207195413@6.1",
-    "V:gc_j21_marblecanyon_20211207195528@6.1"
+    "commons_66f7ffa055"
    ],
    "file": "gc_p2_gs16.mp4",
    "key": 30,
    "end1": "Grand Canyon, Part 2",
    "end2": "Full documentary on YouTube",
-   "caption": "Emery and Ellsworth Kolb built a photography studio at the head of the Bright Angel Trail and photographed mule riders going down. But the Fred Harvey Company was building a monopoly on tourism, and the Park Service history says it signed an exclusive deal that barred it from working with the Kolbs.",
+   "caption": "Not everyone got a share of the rim. Two brothers, Emery and Ellsworth Kolb, had built a photography studio at the head of the Bright Angel Trail. They photographed mule riders going down, and sold the pictures when they came back.",
    "url": "",
    "credit": "Photo: Grand Canyon National Park (public domain). Video: the creator's own footage.",
    "style": 1
@@ -240,23 +234,20 @@
    "id": "gs17",
    "kind": "short",
    "segs": [
-    "s014",
-    "s015"
+    "s014"
    ],
-   "hook": "The people who knew the canyon best got the smallest corner",
+   "hook": "A national park, and a tiny strip for the Havasupai",
    "imgs": [
     "V:gc_j21_marblecanyon_20211207195714@6.1",
     "V:gc_j21_glencanyondamo_20211208155606@7.0",
-    "commons_a0fc78ff00",
     "V:gc_j23_coconinocounty_20230714082827@6.1",
-    "V:gc_j23_wahweapoverloo_20230715081929@15.6",
-    "V:gc_j23_coconinocounty_20230714082807@6.1"
+    "commons_a0fc78ff00"
    ],
    "file": "gc_p2_gs17.mp4",
    "key": 30,
    "end1": "Grand Canyon, Part 2",
    "end2": "Full documentary on YouTube",
-   "caption": "The canyon became a national monument in 1908 and a national park on 26 February 1919. And the Havasupai were left with a tiny strip at the bottom of a side canyon, while the rest was opened to the world as a public wonder.",
+   "caption": "The canyon became a national monument in 1908, and a national park on 26 February 1919. And the Havasupai were left with a tiny strip at the bottom of a side canyon, hemmed in by the park that was built around their old land.",
    "url": "",
    "credit": "Photo: Outdoor Craziness (CC BY-SA 3.0). Video: the creator's own footage.",
    "style": 2

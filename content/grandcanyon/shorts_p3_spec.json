@@ -165,23 +165,20 @@
    "id": "gs24",
    "kind": "short",
    "segs": [
-    "s005",
-    "s006"
+    "s005"
    ],
    "hook": "The deadliest air disaster of its day happened over the canyon",
    "imgs": [
     "V:gc_j21_page_20211208182809@6.1",
     "V:gc_j21_studhorsepoint_20211206133814@6.1",
-    "commons_6f5882ad25",
     "V:gc_j21_angelswindow_20211129193015@12.4",
-    "V:gc_j23_desertviewwatc_20230713140337@12.4",
-    "V:gc_j23_grandviewpoint_20230713124130@12.4"
+    "commons_6f5882ad25"
    ],
    "file": "gc_p3_gs24.mp4",
    "key": 30,
    "end1": "Grand Canyon, Part 3",
    "end2": "Full documentary on YouTube",
-   "caption": "In 1956 it was the deadliest commercial air disaster in history, and it showed how little was in place to keep planes apart in open sky. The FAA's own history says it exposed how little had been done about mid-air collision risk, even though air traffic had more than doubled since World War Two.",
+   "caption": "At the time, it was the deadliest commercial air disaster in history. And it showed something uncomfortable about the system: there was very little in place to keep planes apart in open sky.",
    "url": "",
    "credit": "Photo: Michael Gäbler (CC BY 3.0). Video: the creator's own footage.",
    "style": 3
@@ -190,23 +187,20 @@
    "id": "gs25",
    "kind": "short",
    "segs": [
-    "s023",
-    "s025"
+    "s023"
    ],
    "hook": "Some of the richest uranium in the Southwest, on the rim",
    "imgs": [
     "V:gc_j21_buckskingulch_20211207150602@13.8",
     "V:gc_j21_buckskingulch_20211207152713@13.8",
-    "commons_7db08ef0d6",
     "V:gc_j21_buckskingulch_20211207161101@13.8",
-    "V:gc_j21_marblecanyon_20211207195413@13.8",
-    "V:gc_j21_marblecanyon_20211207195528@13.8"
+    "commons_7db08ef0d6"
    ],
    "file": "gc_p3_gs25.mp4",
    "key": 30,
    "end1": "Grand Canyon, Part 3",
    "end2": "Full documentary on YouTube",
-   "caption": "In the 1950s a claim called the Orphan Mine, on the edge of the South Rim, was found to contain some of the richest uranium in the Southwest. A law passed in 1962 let the mining continue, and barred any tourist operations there after 1966.",
+   "caption": "Another threat to the canyon is buried in it. In the 1950s, a claim called the Orphan Mine, on the edge of the South Rim, was found to contain some of the richest uranium in the Southwest.",
    "url": "",
    "credit": "Photo: Photograph by Mike Peel (www.mikepeel.net). (CC BY-SA 4.0). Video: the creator's own footage.",
    "style": 0
@@ -215,23 +209,20 @@
    "id": "gs26",
    "kind": "short",
    "segs": [
-    "s030",
-    "s031"
+    "s030"
    ],
-   "hook": "4.4 million visits, 848 emergency medical responses",
+   "hook": "4.4 million visits to the canyon in 2025",
    "imgs": [
     "V:gc_j21_grandcanyondes_20211128165723@12.4",
     "V:gc_j23_grandviewpoint_20230713123805@12.4",
-    "commons_899e165fc2",
     "V:gc_j21_littlecolorado_20211119164846@12.2",
-    "V:gc_j21_houserockroad_20211207175950@12.2",
-    "V:gc_j21_marblecanyon_20211207195714@13.4"
+    "commons_899e165fc2"
    ],
    "file": "gc_p3_gs26.mp4",
    "key": 30,
    "end1": "Grand Canyon, Part 3",
    "end2": "Full documentary on YouTube",
-   "caption": "In 2025 the park recorded about 4.4 million recreation visits, down from nearly 4.9 million the year before. That same year its rangers handled 232 search and rescue incidents, 444 hiker assists and 848 emergency medical responses.",
+   "caption": "In 2025, the park recorded about 4.4 million recreation visits, down from nearly 4.9 million the year before.",
    "url": "",
    "credit": "Photo: Grand Canyon National Park (public domain). Video: the creator's own footage.",
    "style": 1
@@ -240,23 +231,20 @@
    "id": "gs27",
    "kind": "short",
    "segs": [
-    "s012",
-    "s013"
+    "s012"
    ],
    "hook": "The dam sits outside the park, but it changed the canyon",
    "imgs": [
     "V:gc_j23_wahweapoverloo_20230715081929@22.9",
     "V:gc_j21_marblecanyon_20211207195143@12.2",
-    "commons_6145d587a1",
     "V:gc_j21_monumentvalley_20211210155916@12.2",
-    "V:gc_j21_page_20211208182809@12.3",
-    "V:gc_j21_studhorsepoint_20211206124925@12.2"
+    "commons_6145d587a1"
    ],
    "file": "gc_p3_gs27.mp4",
    "key": 30,
    "end1": "Grand Canyon, Part 3",
    "end2": "Full documentary on YouTube",
-   "caption": "The dam's power units were installed by 1966. Together with Lake Powell behind it, the dam became the canyon's biggest human-made influence, even though it sits outside the park. The sediment that built the canyon's beaches is now trapped in Lake Powell.",
+   "caption": "The dam's power units were installed by 1966. Together with Lake Powell behind it, the dam became the canyon's biggest human-made influence, even though it sits outside the park.",
    "url": "",
    "credit": "Photo: Tuxyso (CC BY-SA 3.0). Video: the creator's own footage.",
    "style": 2
