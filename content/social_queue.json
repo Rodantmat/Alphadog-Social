@@ -7898,7 +7898,13 @@
   "at": "2026-12-18T20:00:00Z",
   "caption": "In July 1993 a church group set out to descend Kolob Creek. The last adult and the five boys climbed onto a ledge above the torrent, and waited there four nights.\n\nVideo: the channel's own footage from Zion, Kanarraville Falls and Babylon Arch (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18086444945353042",
+   "permalink": "https://www.instagram.com/reel/DhGm4sbPYqm/",
+   "posted": "2026-12-18T20:26:20+0000",
+   "at": "2026-12-18T20:25:50Z"
+  }
  },
  {
   "id": "z8s4_fb",
@@ -7906,7 +7912,40 @@
   "file": "zion_p8_z8s4.mp4",
   "at": "2026-12-18T20:00:00Z",
   "caption": "In July 1993 a church group set out to descend Kolob Creek. The last adult and the five boys climbed onto a ledge above the torrent, and waited there four nights.\n\nVideo: the channel's own footage from Zion, Kanarraville Falls and Babylon Arch (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
+  "done": {
+   "video_id": "1685255083010818",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1154895223976136"
+   },
+   "permalink": "https://www.facebook.com/reel/1685255083010818/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 18354932
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-18T20:26:29+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1685255083010818_1856434775640031"
+   },
+   "status_errors": null,
+   "at": "2026-12-18T20:25:50Z"
+  }
  },
  {
   "id": "z8s5_ig",
