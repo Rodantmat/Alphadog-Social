@@ -450,3 +450,11 @@
 - social-post failures in latest runs: none (3 of the latest social-post runs succeeded: 50527573640, 50524972933, 50498960942).
 - Run ids used: 50527573640, 50524972933, 50498960942 (social-post); 50523673947, 50497428842 (yt-followup); 50471589057 (yt-link, failure).
 - Logging: this entry written by watchdog.
+
+## 2026-12-19 20:35 UTC OK
+- Missed posts: 0. All 368 past-due queue items have a done record; none held. No V52 holds (no hold fields in queue). Nothing posted by watchdog this run.
+- social-post.yml latest 4 runs all success (50533634229, 50527573640, 50524972933, 50498960942). No failures to explain.
+- yt-followup: no comment_*.json past the 30-min cutoff. Nearest: comment_YUlNZcDLG_s (after 2026-12-19T20:06Z), picked up on next check. Not dispatched.
+- yt-link: no yt-link.yml run in the last 30 workflow runs (window starts 2026-12-19T10:25Z). Run 20:35Z is not the 02:35Z backup slot; no dispatch.
+- tiktok_backlog: 146 items, 83 due in past, all have a scheduled field.
+- Run ids checked: 50535663317 (latest pages), 50533634229 (social-post).
