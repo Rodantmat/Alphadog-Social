@@ -58,5 +58,15 @@
   "action": "reply",
   "reason": "Friendly reply acknowledging the user's impressive backpacking experience and inviting them to watch the full documentary.",
   "reply": "15,000 miles is incredible! You must know every hidden corner of that canyon better than anyone. The full story is on our YouTube channel, AlphaDog Studio. 🏜️"
+ },
+ {
+  "t": "2026-12-19T19:19Z",
+  "platform": "youtube",
+  "comment_id": "UgxbJFaEXUQC4nIQf2V4AaABAg",
+  "user": "garypalmer2066",
+  "comment": "For 4 weeks in January 1999 I backpacked 256 trail miles, plus 300 miles of side canyons in the Grand Canyon and turned 43 on the hike.",
+  "action": "reply",
+  "reason": "Friendly, warm response acknowledging the commenter's impressive personal experience without inventing facts.",
+  "reply": "That sounds like an incredible way to spend a birthday! Most people never see past the rim, so 256 miles is seriously impressive. 🏔️"
  }
 ]
