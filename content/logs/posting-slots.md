@@ -731,3 +731,13 @@ TikTok backlog: unknown (run did not finish). V52 holds: none readable from this
 Other runs: comment-sweep 50380201144 success; comment-sweep 50377937154 failure (not this task).
 Log step: this entry written; no action taken on V52 items.
 Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
+
+## 2026-12-19 01:19 UTC OK
+- Triggered social-post.yml (no inputs). Run 50422862600 finished success, all 14 steps success (V52 guard, V48 gate, TikTok backlog, post).
+- Posted (17:00 PT Reels slot, zion_p8_z8s5.mp4): z8s5_ig https://www.instagram.com/reel/DhHH6XvtlSI/ and z8s5_fb https://www.facebook.com/reel/1169402775573536/ (FB status: video processing, post_id 1155080570624268).
+- Retries: none needed. Past-due open items after run: 0.
+- TikTok backlog: step ran; 0 new items scheduled to Buffer in this window.
+- V52 holds: none. V52 HELD: none. No look-alike or photos-only item was forced.
+- Non-fatal: artifact download warnings for shorts and promo (steps still succeeded; no post affected).
+- Log step: this entry written.
+- Runs used: 50422862600 (social-post). Reference only: 50421440508 comment-sweep success.
