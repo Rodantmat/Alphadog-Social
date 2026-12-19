@@ -8170,14 +8170,29 @@
   "platform": "instagram_story",
   "file": "zion_p8_z8t6.mp4",
   "at": "2026-12-19T19:00:00Z",
-  "story_v2": "Too big for the Zion tunnel | zion8"
+  "story_v2": "Too big for the Zion tunnel | zion8",
+  "done": {
+   "media_id": "18116378786353517",
+   "story": true,
+   "at": "2026-12-19T19:09:43Z"
+  }
  },
  {
   "id": "z8t6_fb",
   "platform": "facebook_story",
   "file": "zion_p8_z8t6.mp4",
   "at": "2026-12-19T19:00:00Z",
-  "story_v2": "Too big for the Zion tunnel | zion8"
+  "story_v2": "Too big for the Zion tunnel | zion8",
+  "done": {
+   "video_id": "1183673051268285",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1475964417409881"
+   },
+   "story": true,
+   "at": "2026-12-19T19:09:43Z"
+  }
  },
  {
   "id": "z9s1_ig",
