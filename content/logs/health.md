@@ -36,3 +36,9 @@
 - yt-link still DOWN (22nd report): manual dispatch 50405586167 (22:54Z) failed at step "Link" (Studio login); last good cloud run 11-29. Not retried. OWNER must re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION (I17) and SPOTIFY_CREATORS_SESSION (I47). comment-sweep 20:04Z failed on a github.com network blip, re-run 20:18Z OK.
 - Lead ~32 d on IG/FB Reels + Stories (to 2027-01-20) and TikTok (to 01-20). No missed posts, holds, duplicates. GC full film 58XEQ2pWgXo live (11 views); GC film/P2/P3 Shorts blocked by exhausted own clips.
 - YouTube 54 subs, 57,697 views, long-form ~102 h of 8,000 (flat). Outliers: "200 to 4,500 cfs" 1,910, "5 million visits" 1,787, "112 mph" 1,728. Details: content/metrics/health_2026-12-18.md.
+
+
+## 2026-12-19T23:00Z ALERT
+- yt-link still DOWN (23rd report): run 50548158123 (22:30Z) step "Link", Studio login (session from 11-29). Not retried. OWNER must re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION (I17) and SPOTIFY_CREATORS_SESSION (GC film + Zion ES not on Spotify, I30/I32). All other workflows green.
+- Lead > 30 d (IG/FB Reels + Stories to 2027-01-20, TikTok to 01-20). No missed posts, holds, duplicates or overdue comments. Yosemite/GC Shorts scheduled private 12-22 to 01-17; 7 GC Shorts >30 s not uploaded. No per-video V53 shares file (I45, 4th report).
+- YouTube 54 subs (+9/7 d), 60,005 views (+14.1k), long-form ~107.4 h of 8,000 (+2.4 h/7 d). Number/event Shorts 1.2-1.9k vs abstract titles 31-176 (new I48: retitle abstract private Yosemite Shorts). IG top 1,437 (7x median). Details: content/metrics/health_2026-12-19.md.
