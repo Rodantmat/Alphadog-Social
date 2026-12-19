@@ -1164,7 +1164,12 @@
   "file": "yo_p1_yos1.mp4",
   "due": "2026-12-23T03:00:00Z",
   "service": "tiktok",
-  "text": "On 3 June 2017 Alex Honnold climbed El Capitan, a granite wall about 3,600 feet tall, with no rope. It took him 3 hours and 56 minutes.\\n\\nPhoto: EF5 (CC0). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Yosemite\\n\\n#Yosemite #YosemiteNationalPark #History #NationalParks"
+  "text": "On 3 June 2017 Alex Honnold climbed El Capitan, a granite wall about 3,600 feet tall, with no rope. It took him 3 hours and 56 minutes.\\n\\nPhoto: EF5 (CC0). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Yosemite\\n\\n#Yosemite #YosemiteNationalPark #History #NationalParks",
+  "scheduled": {
+   "buffer_id": "6b263f2f4d1fecd24a976ea2",
+   "at": "2026-12-19T08:24:10Z",
+   "due": "2026-12-23T03:00:00Z"
+  }
  },
  {
   "mode": "post",
