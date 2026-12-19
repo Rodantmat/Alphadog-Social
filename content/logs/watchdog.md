@@ -415,3 +415,14 @@
 - yt-link.yml: no run in the last 30 workflow runs (since ~14:45Z), so the 19:37Z cron did not run. Backup dispatch not due this run (02:35Z only); not dispatched.
 - Stories expired/overdue: none.
 - Run ids used: 50383467991 (yt-followup, posted PeOxQ3F3vqE), 50378160780, 50372545564, 50367576650, 50318772177 (social-post), 50377937154 (comment-sweep failure), 50365866519 (yt-followup 18:56, all not yet).
+
+## 2026-12-19 01:38 UTC ALERT
+- Missed posts: 0 in social_queue.json (362 past-due items, all carry done; no hold fields). Nothing posted via social-post; no only= dispatch.
+- Missed YouTube comment: sh1qNCbFiCs (overdue after the 22:49Z yt-followup run). Dispatched yt-followup once: run 50426341530 (01:36Z) success, log: "comment posted sh1qNCbFiCs 128 chars". Posted now.
+- V52 HELD: none. No hold fields anywhere in the queue.
+- tiktok_backlog.json: 82 past-due items, 0 unscheduled.
+- social-post latest 4 runs: all success (50422862600, 50410093934, 50378160780, 50372545564). No social-post failures.
+- FAILED yt-link runs 50406881278 (23:02Z) and 50405586167 (22:53Z): step Link, exit code 2, log "***studio*** status: login". YouTube Studio session expired (rolling copy from 2026-11-29). Owner action: manual YouTube Studio re-login to refresh YT_STUDIO_SESSION. No yt-link success in the last 12 hours.
+- yt-link backup dispatch: not done. This run is the 17:35 PT firing, not the 18:35 PT slot (02:35Z).
+- Run ids used: 50426341530 (yt-followup, posted), 50422862600, 50410093934, 50378160780, 50372545564 (social-post), 50406881278, 50405586167 (yt-link failures).
+- Logging: this entry written by watchdog.
