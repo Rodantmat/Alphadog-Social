@@ -8141,14 +8141,29 @@
   "platform": "instagram_story",
   "file": "zion_p8_z8t5.mp4",
   "at": "2026-12-19T02:00:00Z",
-  "story_v2": "A slab fell off Cable Mountain | zion8"
+  "story_v2": "A slab fell off Cable Mountain | zion8",
+  "done": {
+   "media_id": "18102515039447796",
+   "story": true,
+   "at": "2026-12-19T02:09:34Z"
+  }
  },
  {
   "id": "z8t5_fb",
   "platform": "facebook_story",
   "file": "zion_p8_z8t5.mp4",
   "at": "2026-12-19T02:00:00Z",
-  "story_v2": "A slab fell off Cable Mountain | zion8"
+  "story_v2": "A slab fell off Cable Mountain | zion8",
+  "done": {
+   "video_id": "1723598052764385",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1183095161251936"
+   },
+   "story": true,
+   "at": "2026-12-19T02:09:34Z"
+  }
  },
  {
   "id": "z8t6_ig",
