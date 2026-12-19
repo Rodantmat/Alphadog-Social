@@ -762,3 +762,15 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - Non-fatal: download-artifact "shorts" and "promo" not found; footage-branch fallback step succeeded.
 - Next due: z8s6 reels 2026-12-19 20:00Z (12:00 PT), z9s1 2026-12-20 01:00Z.
 - Log write: content/logs/posting-slots.md updated (85 -> 86 entries, none pruned).
+
+## 2026-12-19 20:15 UTC OK
+- OK run 50533634229 (dispatched 20:05 UTC = 12:05 PT, Reels slot): conclusion success; all steps succeeded.
+- Posted z8s6_ig: https://www.instagram.com/reel/DhJJ96MPl_7/ (media 17877156072641341).
+- Posted z8s6_fb: https://www.facebook.com/reel/4712023592364695/ (FB status: published).
+- Past-due check of content/social_queue.json (616 items): 0 undone and unheld items; no retries needed.
+- V52 HELD: none in this run (no "HELD ... V52 guard" lines). DUPLICATE BLOCKED: none.
+- TikTok backlog -> Buffer: nothing new to schedule (no unscheduled items due within 4 days). 16:00 PT zion_p8_z8s6 and 19:00 PT zion_p9_z9s1 already scheduled in Buffer.
+- Non-fatal: download-artifact "shorts" and "promo" not found (##[error] lines); steps still concluded success and posting was unaffected.
+- Next due: z9s1 reels 2026-12-20 01:00Z (17:00 PT Dec 19)... see queue; z9t1 stories 2026-12-20 02:00Z.
+- Run ids used: 50533634229 (social-post), log write via social_put_file.
+- Log write: content/logs/posting-slots.md 86 -> 87 entries (none pruned, under 150).
