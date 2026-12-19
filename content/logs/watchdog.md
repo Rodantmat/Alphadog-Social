@@ -426,3 +426,16 @@
 - yt-link backup dispatch: not done. This run is the 17:35 PT firing, not the 18:35 PT slot (02:35Z).
 - Run ids used: 50426341530 (yt-followup, posted), 50422862600, 50410093934, 50378160780, 50372545564 (social-post), 50406881278, 50405586167 (yt-link failures).
 - Logging: this entry written by watchdog.
+
+
+## 2026-12-19 02:38 UTC ALERT
+- Missed posts: none. All 364 past-due queue items have a "done" record; none held.
+- Latest 4 social-post runs (50431860992, 50429430873, 50422862600, 50410093934): all success.
+- TikTok backlog: every past-due item has "scheduled". Nothing to post.
+- V52 holds: none in the due window.
+- YouTube comments: 49 content/pending/comment_*.json. Sampled 7; all "after" times are in the future, so no yt-followup dispatch. Last yt-followup run 50430206198 success (02:13Z). Remaining 42 not individually read.
+- yt-link FAILED: step "Link" (scripts/yt_studio_link.py), log "***studio*** status: login", exit 2. The stored YouTube Studio session (rolling copy from 2026-11-29) has expired. Earlier failures: 50406881278 (Dec 18 23:02Z, verified) and 50405586167 (22:53Z, failure, cause not read).
+- Backup yt-link dispatch (02:35Z slot): done, run 50432638641, failed with the same login error.
+- Action needed by a person: refresh the YouTube Studio login/session secret (YT_STUDIO_SESSION). The watchdog cannot fix this.
+- Run ids used: 50431860992, 50429430873, 50422862600, 50410093934 (social-post); 50430206198 (yt-followup); 50406881278, 50405586167, 50432638641 (yt-link).
+- Logging: this entry written by watchdog.
