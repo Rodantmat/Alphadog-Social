@@ -751,3 +751,14 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - No failures. Queue check: 252 pending items, 0 past due without done/hold; no retries needed.
 - Non-fatal: download-artifact "shorts" and "promo" not found; footage-branch fallback step succeeded.
 - Next due: z8t6 stories 2026-12-19 19:00Z (11:05 PT), z8s6 reels 20:00Z (12:05 PT).
+
+## 2026-12-19 19:12 UTC OK
+- Slot: 11:05 PT Stories (Fri Dec 19). Run 50527573640 (social-post, success; ~5 min).
+- V52 guard: "GUARD ok: nothing to hold". No HELD lines. No DUPLICATE BLOCKED lines.
+- Posted z8t6_ig (IG story, media 18116378786353517).
+- Posted z8t6_fb (FB story, video 1183673051268285; FB reports "Video is Processing", post 1475964417409881).
+- TikTok backlog -> Buffer: "nothing to feed" (no items due within 4 days).
+- Past-due check of content/social_queue.json: 0 undone, unheld items; no retries needed.
+- Non-fatal: download-artifact "shorts" and "promo" not found; footage-branch fallback step succeeded.
+- Next due: z8s6 reels 2026-12-19 20:00Z (12:00 PT), z9s1 2026-12-20 01:00Z.
+- Log write: content/logs/posting-slots.md updated (85 -> 86 entries, none pruned).
