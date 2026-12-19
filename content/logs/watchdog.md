@@ -439,3 +439,14 @@
 - Action needed by a person: refresh the YouTube Studio login/session secret (YT_STUDIO_SESSION). The watchdog cannot fix this.
 - Run ids used: 50431860992, 50429430873, 50422862600, 50410093934 (social-post); 50430206198 (yt-followup); 50406881278, 50405586167, 50432638641 (yt-link).
 - Logging: this entry written by watchdog.
+
+
+## 2026-12-19 19:36 UTC ALERT
+- Missed posts: none. social_queue.json has 366 past-due items; all have a done record, none held. No V52 holds in queue.
+- Backlog: tiktok_backlog.json has 83 past-due items, all with a scheduled field. OK.
+- YouTube followups: no comment_*.json pending with after before now (earliest after = 2026-12-19T20:06Z). yt-followup not dispatched.
+- Failing: yt-link.yml run 50471589057 (2026-12-19 09:36 UTC) failed in step "Link" with "status: login" (exit code 2). The YouTube Studio session is expired. Needs a person to refresh the YT_STUDIO_SESSION secret. The watchdog cannot fix this.
+- Backup yt-link dispatch: not applicable (only on the 02:35Z slot; this is the 19:35Z run).
+- social-post failures in latest runs: none (3 of the latest social-post runs succeeded: 50527573640, 50524972933, 50498960942).
+- Run ids used: 50527573640, 50524972933, 50498960942 (social-post); 50523673947, 50497428842 (yt-followup); 50471589057 (yt-link, failure).
+- Logging: this entry written by watchdog.
