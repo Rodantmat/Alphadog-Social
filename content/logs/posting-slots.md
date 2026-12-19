@@ -741,3 +741,13 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - Non-fatal: artifact download warnings for shorts and promo (steps still succeeded; no post affected).
 - Log step: this entry written.
 - Runs used: 50422862600 (social-post). Reference only: 50421440508 comment-sweep success.
+
+## 2026-12-19 02:12 UTC OK
+- Slot: 18:05 PT Stories (Fri Dec 18). Run 50429430873 (social-post, success; ~6 min).
+- Posted z8t5_ig (IG story, media 18102515039447796).
+- Posted z8t5_fb (FB story, video 1723598052764385, post 1183095161251936; FB reports processing). Stories return no permalink.
+- Guard: "GUARD ok: nothing to hold". No V52 HELD lines. No DUPLICATE BLOCKED lines.
+- TikTok backlog -> Buffer: nothing to feed (no items due within 4 days not yet scheduled).
+- No failures. Queue check: 252 pending items, 0 past due without done/hold; no retries needed.
+- Non-fatal: download-artifact "shorts" and "promo" not found; footage-branch fallback step succeeded.
+- Next due: z8t6 stories 2026-12-19 19:00Z (11:05 PT), z8s6 reels 20:00Z (12:05 PT).
