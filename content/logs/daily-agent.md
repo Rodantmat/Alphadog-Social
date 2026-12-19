@@ -111,3 +111,5 @@ RUN START 2026-12-17 21:23 PT (scheduled catch-up agent)
 - Owner action: connect D:\_Organizer (interactive session) to run the link pass; 7th day pending.
 
 LAST_OK_DATE=2026-12-09
+
+RUN START 2026-12-18 21:23 PT (scheduled catch-up agent)
