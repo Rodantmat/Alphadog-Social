@@ -7954,7 +7954,13 @@
   "at": "2026-12-19T01:00:00Z",
   "caption": "The hotel in the middle of Zion Canyon sits on the bottom of a lake that vanished more than four thousand years ago. Where the lawn is now, the water stood 350 to 380 feet deep.\n\nVideo: the channel's own footage from Zion, Kanarraville Falls and Babylon Arch (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18077564081606274",
+   "permalink": "https://www.instagram.com/reel/DhHH6XvtlSI/",
+   "posted": "2026-12-19T01:15:05+0000",
+   "at": "2026-12-19T01:14:26Z"
+  }
  },
  {
   "id": "z8s5_fb",
@@ -7962,7 +7968,40 @@
   "file": "zion_p8_z8s5.mp4",
   "at": "2026-12-19T01:00:00Z",
   "caption": "The hotel in the middle of Zion Canyon sits on the bottom of a lake that vanished more than four thousand years ago. Where the lawn is now, the water stood 350 to 380 feet deep.\n\nVideo: the channel's own footage from Zion, Kanarraville Falls and Babylon Arch (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
+  "done": {
+   "video_id": "1169402775573536",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1155080570624268"
+   },
+   "permalink": "https://www.facebook.com/reel/1169402775573536/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 19472243
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-19T01:15:14+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1169402775573536_1637559181028913"
+   },
+   "status_errors": null,
+   "at": "2026-12-19T01:14:26Z"
+  }
  },
  {
   "id": "z8s6_ig",
