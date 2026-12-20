@@ -1190,7 +1190,12 @@
   "file": "yo_p1_yos3.mp4",
   "due": "2026-12-24T03:00:00Z",
   "service": "tiktok",
-  "text": "Half Dome rises about 4,700 feet from its base, and Yosemite Falls drops 2,425 feet in three stages.\\n\\nPhoto: Thomas Wolf, www.foto-tw.de (CC BY-SA 3.0). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Yosemite\\n\\n#Yosemite #YosemiteNationalPark #History #NationalParks"
+  "text": "Half Dome rises about 4,700 feet from its base, and Yosemite Falls drops 2,425 feet in three stages.\\n\\nPhoto: Thomas Wolf, www.foto-tw.de (CC BY-SA 3.0). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Yosemite\\n\\n#Yosemite #YosemiteNationalPark #History #NationalParks",
+  "scheduled": {
+   "buffer_id": "6b276e3e425e7504c483c8cd",
+   "at": "2026-12-20T05:57:14Z",
+   "due": "2026-12-24T03:00:00Z"
+  }
  },
  {
   "mode": "post",
