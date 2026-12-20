@@ -8240,7 +8240,13 @@
   "at": "2026-12-20T01:00:00Z",
   "caption": "At two twenty-two that afternoon, the National Weather Service issues a flash flood warning. The park closes its canyons. Sometime between three thirty and four thirty that afternoon, the group enters the slot.\n\nVideo: the channel's own footage from Zion, Kanarraville Falls and the Narrows (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18133492066882451",
+   "permalink": "https://www.instagram.com/reel/DhJsQwXq5lr/",
+   "posted": "2026-12-20T01:11:05+0000",
+   "at": "2026-12-20T01:10:34Z"
+  }
  },
  {
   "id": "z9s1_fb",
@@ -8248,7 +8254,40 @@
   "file": "zion_p9_z9s1.mp4",
   "at": "2026-12-20T01:00:00Z",
   "caption": "At two twenty-two that afternoon, the National Weather Service issues a flash flood warning. The park closes its canyons. Sometime between three thirty and four thirty that afternoon, the group enters the slot.\n\nVideo: the channel's own footage from Zion, Kanarraville Falls and the Narrows (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
+  "done": {
+   "video_id": "1110874578642129",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1156082400524085"
+   },
+   "permalink": "https://www.facebook.com/reel/1110874578642129/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 13758097
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-20T01:11:14+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1110874578642129_1128433796622346"
+   },
+   "status_errors": null,
+   "at": "2026-12-20T01:10:34Z"
+  }
  },
  {
   "id": "z9s2_ig",
