@@ -54,5 +54,5 @@ Idle runs 19:25, 20:26, 21:27, 22:26, 23:25 UTC (list runs 50529279807, 50535333
 ## 2026-12-20 00:26 UTC to 05:25 UTC OK (condensed)
 Idle runs 00:26, 01:26, 02:26, 03:26, 04:30, 05:25 UTC (list runs 50558918819, 50564499339, 50569986567, 50575252093, 50580423148, 50585555149): no new messages, answered 0, escalated 0, spam 0; all succeeded (~2.5-3 min slow checkout).
 
-## 2026-12-20 06:26 UTC to 07:25 UTC OK (condensed)
-Idle runs 06:26, 07:25 UTC (list runs 50590740505, 50596012835): no new messages, answered 0, escalated 0, spam 0; both succeeded (~3 min slow checkout).
+## 2026-12-20 06:26 UTC to 08:27 UTC OK (condensed)
+Idle runs 06:26, 07:25, 08:27 UTC (list runs 50590740505, 50596012835, 50601377808): no new messages, answered 0, escalated 0, spam 0; all succeeded (~3-5 min slow checkout).
