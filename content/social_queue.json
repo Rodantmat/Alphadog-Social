@@ -8296,7 +8296,13 @@
   "at": "2026-12-20T20:00:00Z",
   "caption": "And here's the part that surprised us most. The Park Service says a flow that high happens on this river about once every three years. That same afternoon, south of the park, in the town of Hildale, a wall of water came out of another canyon and swept away two vehicles.\n\nVideo: the channel's own footage from Zion, Kanarraville Falls and the Narrows (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18118082003611340",
+   "permalink": "https://www.instagram.com/reel/DhLu0bXR5k9/",
+   "posted": "2026-12-20T20:11:51+0000",
+   "at": "2026-12-20T20:11:22Z"
+  }
  },
  {
   "id": "z9s2_fb",
@@ -8304,7 +8310,40 @@
   "file": "zion_p9_z9s2.mp4",
   "at": "2026-12-20T20:00:00Z",
   "caption": "And here's the part that surprised us most. The Park Service says a flow that high happens on this river about once every three years. That same afternoon, south of the park, in the town of Hildale, a wall of water came out of another canyon and swept away two vehicles.\n\nVideo: the channel's own footage from Zion, Kanarraville Falls and the Narrows (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
+  "done": {
+   "video_id": "1500526538910421",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1156921457106846"
+   },
+   "permalink": "https://www.facebook.com/reel/1500526538910421/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 38682205
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-20T20:12:00+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1500526538910421_1501804321902778"
+   },
+   "status_errors": null,
+   "at": "2026-12-20T20:11:22Z"
+  }
  },
  {
   "id": "z9s3_ig",
