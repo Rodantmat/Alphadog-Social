@@ -717,3 +717,12 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - Queue check after run (content/social_queue.json, 616 items): 0 past-due items without done or hold; no retries needed. Next due: z9s2 Reels 2026-12-20 20:00 UTC (12:05 PT Dec 20).
 - Non-fatal: download-artifact "shorts" and "promo" not found (##[error] lines); those steps still concluded success and posting was unaffected.
 - Run ids used: 50568427907 (social-post, social_trigger_workflow with no inputs).
+
+## 2026-12-20 19:13 UTC OK
+- Slot: 11:05 PT Stories (Sun Dec 20). Run 50667277168 (social-post, success).
+- Posted z9t2_ig (Instagram Story, media id 18656746387057900) and z9t2_fb (Facebook Story, video id 1001042552754945; FB reports video processing).
+- V52 guard: "GUARD ok: nothing to hold". No V52 HELD items.
+- TikTok backlog -> Buffer: nothing to feed (no items due within 4 days).
+- No overdue un-posted queue items; no retries needed. Next due: z9s2 Reels 2026-12-20 20:00Z (12:05 PT).
+- Non-fatal: download-artifact "shorts" and "promo" not found (expired); run still succeeded. No DUPLICATE BLOCKED lines.
+- Log entry written to content/logs/posting-slots.md.
