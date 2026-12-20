@@ -8362,14 +8362,29 @@
   "platform": "instagram_story",
   "file": "zion_p9_z9t1.mp4",
   "at": "2026-12-20T02:00:00Z",
-  "story_v2": "From 4,000 visitors to 5 million | zion9"
+  "story_v2": "From 4,000 visitors to 5 million | zion9",
+  "done": {
+   "media_id": "18156846118574388",
+   "story": true,
+   "at": "2026-12-20T02:11:01Z"
+  }
  },
  {
   "id": "z9t1_fb",
   "platform": "facebook_story",
   "file": "zion_p9_z9t1.mp4",
   "at": "2026-12-20T02:00:00Z",
-  "story_v2": "From 4,000 visitors to 5 million | zion9"
+  "story_v2": "From 4,000 visitors to 5 million | zion9",
+  "done": {
+   "video_id": "1871237634029137",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "29545786321708356"
+   },
+   "story": true,
+   "at": "2026-12-20T02:11:01Z"
+  }
  },
  {
   "id": "z9t2_ig",
