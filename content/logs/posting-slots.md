@@ -708,3 +708,12 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - Queue check after run: 0 items due and not done/held. Nothing still missing. No retries needed.
 - Step-level ##[error] lines for missing artifacts shorts/promo appeared in the log; those steps still concluded success and did not block posting (noted only).
 - Run ids: 50563050104 (social-post, dispatched via social_trigger_workflow, no inputs).
+
+## 2026-12-20 02:15 UTC OK
+- Slot: 18:05 PT Stories (Sat Dec 19 evening; dispatched 02:05 UTC Dec 20). Run 50568427907 (social-post, success; all posting steps succeeded).
+- V52 guard: no HELD lines and no DUPLICATE BLOCKED lines in the run log I could read. V52 HELD: none.
+- Posted z9t1 (due 02:00 UTC = 18:00 PT): z9t1_ig IG story media 18156846118574388; z9t1_fb FB story video 1871237634029137 (FB reports processing; stories return no permalink).
+- TikTok backlog -> Buffer: no items due within 4 days left to schedule (91 backlog items already scheduled); nothing new to feed.
+- Queue check after run (content/social_queue.json, 616 items): 0 past-due items without done or hold; no retries needed. Next due: z9s2 Reels 2026-12-20 20:00 UTC (12:05 PT Dec 20).
+- Non-fatal: download-artifact "shorts" and "promo" not found (##[error] lines); those steps still concluded success and posting was unaffected.
+- Run ids used: 50568427907 (social-post, social_trigger_workflow with no inputs).
