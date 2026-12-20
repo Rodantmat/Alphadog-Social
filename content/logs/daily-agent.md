@@ -125,3 +125,14 @@ RUN START 2026-12-18 21:23 PT (scheduled catch-up agent)
 LAST_OK_DATE=2026-12-09
 
 RUN START 2026-12-19 23:52 PT (scheduled catch-up agent, fired 12-20 08:52Z)
+
+### Daily agent run 2026-12-19 PT / 12-20 08:52Z (days 12-10..12-19 NOT marked OK)
+1. POSTS: nothing overdue. social_queue.json: 244 not-done items, next 12-20T19:00Z, last 2027-01-20T01:00Z (lead well above 5 days). Latest done z9s1_fb 12-20 01:00Z, z9t1 stories 02:00Z. Per-platform live check not done (no browser session).
+2. SHORTS -> FILM LINKS: BLOCKED. connectedFolders empty (D:\_Organizer not connected, unattended). Last full pass 12-11 09:35 PT. Cloud yt-link run 50571230563 (12-20 02:36Z) failed (Studio login dead).
+3. AUDIO/SPOTIFY: not attempted (needs PC runner). Zion film PT still failed.
+4. METRICS (latest.json 12-19 17:41Z): subs 54; channel views 60,005; 119 videos; IG followers 171 (146 media); FB followers 151. Studio-only numbers (28d views/hours, qualified hours) and Spotify plays not collectable unattended.
+5. HEALTH: only failure in last ~33 h visible: yt-link 50571230563 (known login-dead). Rest success/cancelled.
+- Incident: at run start I accidentally overwrote this log with a placeholder (commit 514a19f); restored byte-identical from the prior blob plus RUN START line (commit ac80233). No data lost.
+- Owner action: 9th day pending; connect D:\_Organizer (interactive session) for the link pass.
+
+LAST_OK_DATE=2026-12-09
