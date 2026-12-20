@@ -1,3 +1,127 @@
 # Daily catch-up agent log (newest last)
 
-(placeholder - replaced below)
+Each run processes every day after LAST_OK_DATE through today. A day is only marked OK when every step passed.
+
+## 2026-12-09 (seeded manually)
+- Shorts -> film links: all 21 Shorts published since 2026-11-29 linked through the owner's Chrome (Studio cloud login still dead; yt-link cloud job fails with status login).
+- scripts/yt_studio_link.py now resolves the film from youtu.be/<id> (Zion + Grand Canyon formats).
+- Metrics baseline (12-08): subs 45, 28-day views 36.1K, total watch hours 207.5, qualified long-form hours 84, Spotify 74 plays (EN).
+- Open blockers: Studio cloud login dead (yt-link, yt-audio-track); Spotify Creators session dead; Zion film ES audio and Zion Part 1 (30zzYRt_Mgk) es/pt dubs never built; Chiricahua film Spotify assets missing (owner decision).
+
+LAST_OK_DATE=2026-12-09
+
+## 2026-12-10 (manual, PC runner)
+- Zion Part 3 (30zzYRt_Mgk) ES+PT dub tracks and Zion film (ugASzW14E9s) ES+PT dub tracks uploaded via persistent PC Chrome profile; Studio shows "Processing". Recorded in audio_tracks.json.
+- Zion film description chapter labels fixed on YouTube (were Yellowstone part names); script scripts/zion_film_build.py fixed. QA rule V54 added 2026-12-11 (content/qa/RULES_ADDED.md).
+- 21:23 PT daily agent: no log commit seen yet at 21:45 PT check-in.
+- 2026-12-10 06:25Z: Grand Canyon ES/PT narration (content/grandcanyon/p{1,2,3}_segments_{es,pt}.json) built; dubs via scripts/gc_dub.py pushed to footage audio-tracks/ (scoizFsVLp8 p1, tVb-NHcaKPk p2, rM0Lx2rsEOA p3). PC job runner had died (stalled since 19:35 PT); restarted by Claude via File Explorer at 22:29 PT.
+- 06:30-06:42Z: all 6 GC ES/PT audio tracks uploaded via PC runner (run_gc_audio1.bat), all "published"/Processing; recorded in audio_tracks.json (commit 442a4bb).
+- Spotify: Zion film ES episode published on the Spanish show (0Ylyy2y3qBkG0AUpAgGT7Q), "Parque Nacional Zion: la historia completa (documental completo)", 33:54. Upload route: PC runner served the m4a on localhost:8765 (run_serve1.bat), owner's Chrome fetched it into the Spotify wizard. Spanish description is short (no chapter list yet).
+
+### 2026-12-10 afternoon/evening: YouTube "Falha no processamento" retries
+- Studio flagged some dub tracks "Falha no processamento": tVb pt, rM0 pt, ugAS es+pt (50 MB originals). The upload script treats any existing row (even failed) as "already", so failed rows must be deleted in Studio first, then re-uploaded.
+- Fixes: tVb pt re-upload -> Publicado (18:07Z). Zion film ES re-encoded 80k (~21 MB) -> Publicado (19:16Z). Grand Canyon p3 PT failed 2x; re-encoded 128k -1 dB (9 MB) -> Publicado (20:39Z).
+- Zion film PT (ugASzW14E9s) FAILED 4 times (original, 80k x2, 96k -1.5 dB). Final state 21:33Z: "Falha no processamento". Left missing; failed row still in Studio (must be deleted before any retry). Next try for the daily agent: delete the failed row, re-encode PT at 128k with the film split or a different voice-render, or try a mono 64k file; if it fails again, leave and note.
+- Cause unknown (files decode clean, ES same length passes): looks intermittent/server-side. Lesson: delete failed row first; large ES/PT files are more likely to fail, re-encode lower bitrate.
+- audio_tracks.json corrected with true times (commits 9790c68, a5b0062).
+- Metrics 12-10: subs 45, 28d views 38.1K, 28d watch hours 212.6, qualified long-form hours 88; Spotify EN 83 all-time plays, 0 followers.
+
+LAST_OK_DATE=2026-12-09
+
+RUN START 2026-12-10 (scheduled catch-up agent, 21:26 PT)
+
+### Daily agent run 2026-12-10 21:26-21:35 PT (day NOT marked OK)
+1. POSTS: all 12-10 PT queue items done (st22 IG/FB story, gs22 IG/FB reel, gs23 IG/FB reel, st23 IG/FB story); latest YT Shorts public 12-10 20:00Z and 12-11 01:00Z; TikTok latest 12-11 03:01Z. Queue ends 2026-12-11 19:00Z (st24 pending) = under 5 days ahead -> ALERT.
+2. SHORTS -> FILM LINKS: BLOCKED. Folder D:\_Organizer not connected to the session; folder access prompt unanswered (unattended). Not run. Cloud yt-link run 48699410639 failed 02:36Z (known Studio login-dead). Metrics-daily refreshed 05:27Z.
+3. AUDIO/SPOTIFY: not attempted (needs PC runner). Zion film PT still failing; no new films.
+4. METRICS (05:27Z refresh): subs 45; channel views 43,707 total, 103 videos; IG followers 168 (131 media); FB followers 151.
+5. HEALTH: only failure in last 24h is yt-link (login dead); other runs success.
+
+### 2026-12-11 09:30-09:50 PT manual catch-up (interactive session)
+- Lesson: the unattended agent has no D: access (folder prompt unanswered). Interactive session has it. TODO: make the daily agent's link step independent of folder prompts (e.g. runner auto-polls a repo-served todo, or request access once persistently).
+- SHORTS -> FILM LINKS done via PC runner (yt_run_20261211_0935.bat, 92 public Shorts): 81 ALREADY, 6 newly LINKED (3 Grand Canyon p3, 3 Impossible Tunnel), 4 NODESC (l3Wsfo7k-Lo, G03Sxe_dD9k, eNV_qLTs2Js, 4X1O7pEr_FQ: no film URL in description; old items, left).
+- SPOTIFY verified in owner's Chrome: EN show has Zion film, Yellowstone film, Chiricahua published (Yellowstone drafts left untouched); ES show has Zion film, Yellowstone, Chiricahua published. Nothing missing.
+- QA rules V54 (chapter part names must match film's own parts) and V55 (Short length <=30 s) added to content/qa/RULES_ADDED.md.
+- Queue lead: ends 12-11 19:00Z. A builder agent is producing new GC/Zion-film Shorts+Stories (see its section below if it finishes).
+
+LAST_OK_DATE=2026-12-09
+
+## 2026-12-11 (PT) queue lead extension (builder agent)
+- Grand Canyon own footage is exhausted: all real GC clips already proxied and their windows used; newly staged IMG_/timestamp-named MOVs proved to be copies of existing proxies (same footage, different filename). gc-shorts / gc-p1-shorts were NOT dispatched because they would fail own_mix_qa. No gate was relaxed.
+- Built Zion Part 7 instead (full film https://youtu.be/ugASzW14E9s): 17 new unique Narrows proxies (content/zion/own/clips/zxn_*), 10 Shorts z7s1-10 + 10 Stories z7t1-10, footage branch yellowstone-shorts/zion7. Gates passed: own_mix, xvideo_dup (real pictures), motion, colour-mix. publish_guard now covers p7.
+- Queued: IG/FB reels + YT Shorts + TikTok 01:00Z/20:00Z (TikTok +2h/+4h) 12-12..12-16; stories 02:00Z/19:00Z 12-12..12-16. YT uploaded via yt-publish-list.yml (private, publish_at set).
+- Lead: about 5 days (through 12-16 20:00Z). 12-17 not reached: needs more unmined clips (Zion D: footage remains; Page-trip footage for GC dam/river items).
+- Lesson: check duplicates by thumbnail signature before proxying; IMG_xxxx and timestamp MOVs are often the same clip.
+
+## 2026-12-11/12 (PT) queue lead extension, batch 2 (builder agent)
+- Built Zion Part 8: 6 Shorts z8s1-6 + 6 Stories z8t1-6 (film segments p1/p2/p3 not yet covered), own footage from Kanarraville Falls and Babylon Arch (15 unique clips cropped 16:9 to 9:16, content/zion/own/clips/zk_*, zb_*). Duplicate copies (IMG_ vs timestamp MOV, same duration) were dropped before proxying; slow-mo 2-3 s clips skipped. Gates passed: own_mix, xvideo_dup, motion, colour-mix. Shorts 20-26 s.
+- Queued 12-17 01:00Z through 12-19 20:00Z (reels/YT/TikTok) and stories 12-17 02:00Z through 12-19 19:00Z. publish_guard covers p8.
+- Page-trip (Horseshoe Bend/Antelope/Glen Canyon Dam) GC items not built: not needed to reach 12-19; clips remain unmined on D:.
+- Note: batch 1 first slots (12-12 01:00Z/02:00Z) passed before queueing finished; social-post posts overdue items on its next run.
+
+RUN START 2026-12-11 21:23 PT (scheduled catch-up agent)
+
+### Daily agent run 2026-12-11 21:23-21:40 PT (days 12-10 and 12-11 NOT marked OK)
+1. POSTS: nothing overdue. social_queue.json: 60 pending items, next 12-12 19:00Z, last 12-19 20:00Z = about 7 days ahead (ALERT cleared). social-post runs at 12-12 01:06Z and 02:06Z succeeded (12-11 PT slots posted). I did not independently re-verify each live platform page (no browser check); rely on social-post success + post-run logs.
+2. SHORTS -> FILM LINKS: BLOCKED again. get_device_info shows connectedFolders empty (D:\_Organizer not connected, unattended). Last full link pass was 12-11 09:35 PT (92 Shorts, 81 ALREADY, 6 LINKED, 4 NODESC). Any Shorts published since then (12-12 01:00Z reels/Shorts) still unlinked.
+3. AUDIO/SPOTIFY: not attempted (needs PC runner). Zion film PT (ugASzW14E9s) still failed/missing. No new public films.
+4. METRICS (metrics-daily 05:25Z): subs 45; channel views 45,881 total; 104 videos; IG followers 168; FB followers 151. Studio-only numbers (28d views/hours, qualified hours) and Spotify plays not collectable unattended.
+5. HEALTH: only failure in last 24h: yt-link (run 48920208528, 02:36Z, known Studio login-dead). Everything else success/cancelled-superseded.
+- Owner action needed: connect D:\_Organizer folder (or make the runner poll a repo-served todo) so unattended runs can do the link step.
+
+LAST_OK_DATE=2026-12-09
+
+RUN START 2026-12-14 15:18 PT (scheduled catch-up agent)
+
+### Daily agent run 2026-12-14 15:18-15:30 PT (days 12-10..12-14 NOT marked OK)
+1. POSTS: nothing overdue. social_queue.json: 40 pending, next 12-15 01:00Z (z7s7), last 12-19 20:00Z (z8s6_fb) = about 5 days ahead (OK). Latest done: stories z7t6 IG/FB 12-14 19:12Z; social-post runs 12-14 19:05Z, 20:05Z, 23:10Z all success. YT Short wHS5lDl-rdI public 12-14 20:00Z. No per-platform live page check (no browser session).
+2. SHORTS -> FILM LINKS: BLOCKED. connectedFolders empty; device_request_folder_access for D:\_Organizer was refused ("can't be granted"). Not run. Cloud yt-link run 49378958585 (12-14 19:58Z) failed (Studio login dead).
+3. AUDIO/SPOTIFY: not attempted (needs PC runner). No new public films. Zion film PT still failed.
+4. METRICS (metrics-daily 12-14 21:24Z): subs 50; channel views 51,860 total; 109 videos; IG followers 168 (137 media); FB followers 151. Studio-only numbers (28d views/hours, qualified hours) and Spotify plays not collectable unattended.
+5. HEALTH: failures in last 24h: yt-link (49378958585, known login-dead). Other runs success/cancelled-superseded (pages build).
+- Owner action needed (3rd day running): open an interactive session with D:\_Organizer connected to run the link pass, or make the runner poll a repo-served todo.
+
+LAST_OK_DATE=2026-12-09
+
+RUN START 2026-12-14 15:18 PT (scheduled catch-up agent)
+
+RUN START 2026-12-16 16:43 PT (scheduled catch-up agent)
+
+RUN START 2026-12-16 21:23 PT (scheduled catch-up agent)
+
+### Daily agent run 2026-12-16 21:23-21:40 PT (days 12-10..12-16 NOT marked OK)
+1. POSTS: nothing overdue (all queue items up to 12-17 02:00Z done; social-post runs 12-17 00:46Z, 01:05Z, 02:05Z success). Latest YT Short 1JvChP18QoA public 12-16 20:00Z. social_queue.json: 20 pending, next 12-17 19:00Z, last 12-19 20:00Z = about 3 days ahead -> ALERT (below 5). Per-platform live check not done (no browser session).
+2. SHORTS -> FILM LINKS: BLOCKED. connectedFolders empty (D:\_Organizer not connected, unattended). Last full pass 12-11. Cloud yt-link runs 49946786527, 49960696051 failed (Studio login dead).
+3. AUDIO/SPOTIFY: not attempted (needs PC runner). No new public films; Zion film PT still failed.
+4. METRICS (metrics-daily 12-16 21:49Z): subs 52; channel views 53,223 total; 113 videos. Studio-only numbers (28d views/hours, qualified hours) and Spotify plays not collectable unattended.
+5. HEALTH: only failures in last 24h: yt-link x2 (known login-dead). Rest success/cancelled-superseded.
+- Owner action: queue needs more content (3 days ahead); connect D:\_Organizer for the link pass.
+
+LAST_OK_DATE=2026-12-09
+
+RUN START 2026-12-17 21:23 PT (scheduled catch-up agent)
+
+
+### Daily agent run 2026-12-17 21:23-21:40 PT (days 12-10..12-17 NOT marked OK)
+1. POSTS: nothing overdue (260 not-done queue items, first 12-18 19:00Z, last 2027-01-20 01:00Z = lead well above 5 days, ALERT cleared). Per-platform live check not done (no browser session).
+2. SHORTS -> FILM LINKS: BLOCKED. connectedFolders empty (D:\_Organizer not connected, unattended). Last full pass 12-11 09:35 PT; Shorts since then unlinked.
+3. AUDIO/SPOTIFY: not attempted (needs PC runner). No new public films; Zion film PT still failed.
+4. METRICS (latest.json 12-17 18:29Z; metrics-daily re-dispatched 12-18 05:26Z): subs 53; channel views 55,886 total; 114 videos. Studio-only numbers (28d hours, qualified hours) and Spotify plays not collectable unattended.
+5. HEALTH: last ~3 h: only failure gc-shorts 50214842466 (Motion QA gate on a builder experiment; later gc-shorts runs succeeded). No yt-link failures in the visible window.
+- Owner action: connect D:\_Organizer (interactive session) to run the link pass; 7th day pending.
+
+LAST_OK_DATE=2026-12-09
+
+RUN START 2026-12-18 21:23 PT (scheduled catch-up agent)
+
+### Daily agent run 2026-12-18 21:23-21:45 PT (days 12-10..12-18 NOT marked OK)
+1. POSTS: nothing overdue. social_queue.json: 252 not-done items, next 12-19 19:00Z, last 2027-01-20 01:00Z (lead well above 5 days). social-post runs 12-18 23:25Z, 12-19 01:06Z, 02:05Z, 02:29Z all success. Per-platform live check not done (no browser session).
+2. SHORTS -> FILM LINKS: BLOCKED. connectedFolders empty; folder access prompt for D:\_Organizer sent again, unanswered (unattended). Last full pass 12-11 09:35 PT. Cloud yt-link runs 50406881278, 50405586167, 50432638641 failed (Studio login dead).
+3. AUDIO/SPOTIFY: not attempted (needs PC runner). Zion film PT still failed.
+4. METRICS (latest.json 12-18 18:11Z): subs 54; channel views 57,697; 117 videos; IG followers 170 (144 media); FB followers 151. Studio-only numbers (28d views/hours, qualified hours) and Spotify plays not collectable unattended.
+5. HEALTH: only failures in last 24h: yt-link x3 (known login-dead). Rest success/cancelled-superseded.
+- Owner action: approve the D:\_Organizer folder prompt on the computer (Claude desktop app), or run an interactive session for the link pass (8th day pending).
+
+LAST_OK_DATE=2026-12-09
+
+RUN START 2026-12-19 23:52 PT (scheduled catch-up agent, fired 12-20 08:52Z)
