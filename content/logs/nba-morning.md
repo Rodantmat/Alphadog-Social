@@ -237,7 +237,7 @@
 ## 2026-12-05 14:00 UTC ACTION
 - Market term: review revert. audit_market_coverage (run 47527409086) VERDICT NOT READY, 44 dates pooled: coverage 21.1% (ref 64.3%), depth 2.57, >=4 books 26.8%, player match 8.8% (<95%). 12-04 alone: coverage 27.1%, depth 2.36. 12-04 window rungs 523, avg 2.36 books (non-zero).
 - Pipelines: P2A 12-05 success (03:31-03:50 PT); P2A/P2B/P3 12-04 all success (P3 claimed 13:16 PT, finished 13:42 PT). Scheduler tick 14s old. P3 12-04 soft-failed grep NOT done (run id not in visible run window). No failed pipeline.
-- PP 12-04 (PLAY): 0 PLAY slips (21 slips all graded_shadow/quote_skip, 21u shadow, 0 payout). Season PLAY (to 12-04 query, graded/void, k<100): 199 slips, 199u, 203.95u, +4.95u, ROI +2.5%.
+- PP 12-04 (PLAY): 0 PLAY slips (21 slips all graded_shadow/quote_skip, 21u shadow, 0 payout). Season PLAY (to 12-04 query, graded/void, k<100): 199 slips, 199u, 203.95u, +4.95u, ROI +2.5% (unchanged).
 - UD 12-04: P5 0 slips; H 3 slips (live, graded_at set, 1u each) 3u, 0 payout so far, hits 1/3, 3/5, 2/4 - still status live (12-04 slate games pending at last data update).
 - Strategies: RED cap 0: A_core_3power, A_regular_5power, A_wrebounds_4flex, A_wsteals_5flex (RED_STICKY 1, RED_CLEAN 3, last 12-04), B_demon_3flex/5flex (REQUAL HOLD 11-09). C_wstocks_4flex paper cap 2 (3 slips, -3u, H1_z -1.04). _ROTATION rotation cap 1 (CHANGE vs 12-04 entry: state normal -> rotation; steals ok -> cool ewma 0.492, trail10 0.46; turnovers ok 0.667). H_NP109_6p updated 12-04 21:28 UTC (active cap 1).
 - Edge monitors: PP z 3.38 (44 slates, RUNNING information only), UD z 0.87 (43 slates, RUNNING), no ALARM.
@@ -350,3 +350,12 @@
 - Edge monitors: PP look-0 z 1.44 (55 slates, RUNNING info only; look-30 z 2.83 UNDECIDED); UD look-0 z 1.72 (53 slates, RUNNING; look-30 z 1.95 UNDECIDED). No ALARM (not refreshed by the failed P2A).
 - Market term: review revert (carried). audit_market_coverage dispatched OK (run 50495453078) but still queued at report time, VERDICT pending. Last verdict 12-18 (run 50309301509) NOT READY, 56 dates: coverage 21.6%, depth 2.54. 12-18 window rungs 2,720, avg 2.57 books (non-zero).
 - Boards 12-19 (4 games): 0 rows for every app and sportsbook at 05:52 PT - empty-board flag; same early-morning pattern as prior days (apps fill after P2B ~08:06 PT; Betr in P3 window). 12-18 filled: PP 43,837, UD 27,740, Sleeper 20,079, Betr 8,165, Fliff 11,562, 11 sportsbooks.
+
+## 2026-12-20 13:56 UTC ACTION
+- Market term: review revert (carried). audit_market_coverage dispatched OK (run 50633837902), still in_progress at report time (log 404 until finish), VERDICT pending. Last verdict 12-18 (run 50309301509) NOT READY, 56 dates: coverage 21.6%, depth 2.54. 12-19 window rungs 808, avg 2.65 books (non-zero).
+- Boards 12-20 (10 games): prizepicks 378, underdog 763; sleeper, betr, fliff and sportsbooks 0 at 05:52 PT - empty-board flag, same early-morning pattern as prior days (12-19 filled: PP 13,496, UD 9,139, Sleeper 6,493, Betr 2,985, Fliff 3,808, 11 sportsbooks).
+- Pipelines: no failed/missing runs. P2A 12-20 success (03:31-03:44 PT) and it caught up the 12-18 grade; P2B/P2A/P3 12-19 success (P3 claimed 13:16 PT, finished 13:34 PT). Scheduler tick 39s old. P3 12-19 soft-failed grep NOT done (P3 run not in visible run window).
+- PP 12-19 (PLAY, k<100): 3 slips (H_NP101_5p, H_NP103_6p, H_NP105_6p), 3u, 0 returned, net -3u, ROI -100%. Late grade 12-18: 11 slips, 11u, 37.9u returned, +26.9u. Season PLAY: 248 slips, 248u, 331.55u returned, +83.55u, ROI +33.7%.
+- UD P5 12-19 (shadow, stake>0): 3 slips, 3u, 0 returned, -3u, ROI -100%. Other 12-19: H live 4 slips 4u, 1.4u returned (-2.6u); C 1 slip +0.09u; P4 3 slips -3u; T 2 slips -2u. Season P5 (stake>0, payout-based, overstates half-stake rows): 170 slips, 162.5u, 216.04u returned.
+- Strategies: no state/cap changes vs live_state_history (diff empty). A_core_3power/A_regular_5power/A_wrebounds_4flex yellow cap 1; A_wsteals_5flex red cap 0 (9 slips, +2.2u, H1_z 3.47, RED_CLEAN 0); C_wstocks_4flex paper cap 2 (3 slips, -3u); B_demon_3flex/5flex red (REQUAL HOLD 11-09); _ROTATION rotation cap 1 (steals cool 0.414, turnovers cool 0.499); H_* active cap 1.
+- Edge monitors: PP look-0 z 1.26 (57 slates, RUNNING information only; look-30 z 2.83 UNDECIDED), UD look-0 z 1.75 (55 slates, RUNNING; look-30 z 1.95 UNDECIDED). No ALARM.
