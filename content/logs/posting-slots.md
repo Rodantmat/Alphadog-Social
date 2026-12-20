@@ -726,3 +726,10 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - No overdue un-posted queue items; no retries needed. Next due: z9s2 Reels 2026-12-20 20:00Z (12:05 PT).
 - Non-fatal: download-artifact "shorts" and "promo" not found (expired); run still succeeded. No DUPLICATE BLOCKED lines.
 - Log entry written to content/logs/posting-slots.md.
+
+## 2026-12-20 20:16 UTC OK
+- Slot: 12:05 PT Reels (Sun Dec 20). Run 50673555920 (social-post, success; all steps success).
+- Posted z9s2_ig (Instagram Reel, https://www.instagram.com/reel/DhLu0bXR5k9/) and z9s2_fb (Facebook Reel, video id 1500526538910421; FB reports video processing).
+- V52 guard: no HELD items this run. Past-due pending items: none. No retries needed.
+- TikTok backlog -> Buffer step succeeded; the log shows no item scheduled this run.
+- Warning (non-fatal): artifact download 'shorts' and 'promo' not found; steps still succeeded.
