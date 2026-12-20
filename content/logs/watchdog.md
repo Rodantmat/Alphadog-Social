@@ -427,7 +427,6 @@
 - Run ids used: 50426341530 (yt-followup, posted), 50422862600, 50410093934, 50378160780, 50372545564 (social-post), 50406881278, 50405586167 (yt-link failures).
 - Logging: this entry written by watchdog.
 
-
 ## 2026-12-19 02:38 UTC ALERT
 - Missed posts: none. All 364 past-due queue items have a "done" record; none held.
 - Latest 4 social-post runs (50431860992, 50429430873, 50422862600, 50410093934): all success.
@@ -439,7 +438,6 @@
 - Action needed by a person: refresh the YouTube Studio login/session secret (YT_STUDIO_SESSION). The watchdog cannot fix this.
 - Run ids used: 50431860992, 50429430873, 50422862600, 50410093934 (social-post); 50430206198 (yt-followup); 50406881278, 50405586167, 50432638641 (yt-link).
 - Logging: this entry written by watchdog.
-
 
 ## 2026-12-19 19:36 UTC ALERT
 - Missed posts: none. social_queue.json has 366 past-due items; all have a done record, none held. No V52 holds in queue.
@@ -458,3 +456,11 @@
 - yt-link: no yt-link.yml run in the last 30 workflow runs (window starts 2026-12-19T10:25Z). Run 20:35Z is not the 02:35Z backup slot; no dispatch.
 - tiktok_backlog: 146 items, 83 due in past, all have a scheduled field.
 - Run ids checked: 50535663317 (latest pages), 50533634229 (social-post).
+
+## 2026-12-20 01:35 UTC ALERT
+- Missed posts: none. Queue: 370 past-due items, all have "done"; no holds, no V52 holds, nothing posted by watchdog this run.
+- TikTok backlog: 84 past-due items, all have "scheduled"; none held.
+- social-post last 4 runs: all success (50563050104, 50559923305, 50544610280, 50533634229).
+- yt-followup: no comment_*.json due (latest run 50562331686 at 01:00Z logged "not yet" for all pending; sampled comment_02T7e8dXkK4 is due 2027-01-03). No dispatch.
+- yt-link run 50548158123 (2026-12-19 22:30Z) FAILED at step "Link" (exit code 2, log: "status: login"): the YouTube Studio session was not logged in; the rolling session copy needs renewing. Not fixed here.
+- Backup yt-link dispatch: not applicable (this run is 17:35 PT, not the 18:35 PT run).
