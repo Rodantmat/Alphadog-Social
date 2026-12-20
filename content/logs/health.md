@@ -42,3 +42,8 @@
 - yt-link still DOWN (23rd report): run 50548158123 (22:30Z) step "Link", Studio login (session from 11-29). Not retried. OWNER must re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION (I17) and SPOTIFY_CREATORS_SESSION (GC film + Zion ES not on Spotify, I30/I32). All other workflows green.
 - Lead > 30 d (IG/FB Reels + Stories to 2027-01-20, TikTok to 01-20). No missed posts, holds, duplicates or overdue comments. Yosemite/GC Shorts scheduled private 12-22 to 01-17; 7 GC Shorts >30 s not uploaded. No per-video V53 shares file (I45, 4th report).
 - YouTube 54 subs (+9/7 d), 60,005 views (+14.1k), long-form ~107.4 h of 8,000 (+2.4 h/7 d). Number/event Shorts 1.2-1.9k vs abstract titles 31-176 (new I48: retitle abstract private Yosemite Shorts). IG top 1,437 (7x median). Details: content/metrics/health_2026-12-19.md.
+
+## 2026-12-20T23:00Z ALERT
+- yt-link still DOWN (24th report): run 50690584137 (22:47Z) failed, Studio session from 11-29. Not retried. OWNER must re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION (I17) and SPOTIFY_CREATORS_SESSION (I47). All other workflows green.
+- Lead > 30 d (IG/FB Reels to 2027-01-20, Stories 01-19, TikTok 01-20). No missed posts, holds, duplicates. I48 recommended 2nd time: abstract private Yosemite/GC Short titles not retitled; first goes public 12-22 20:00Z. I45 (5th report) no per-video V53 shares file.
+- YouTube 54 subs, 62,549 views (+2.5k/d), long-form ~104.6 h of 8,000. IG newest Reel 3,533 views (>3x median). Details: content/metrics/health_2026-12-20.md.
