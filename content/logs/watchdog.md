@@ -461,3 +461,11 @@
 - yt-link FAILURE run 50609005167 (2026-12-20 09:42Z), step "Link": "***studio*** status: login" then exit code 2. Cause: saved YouTube Studio session (content/private/yt_studio_session.enc) is logged out; the rolling session copy needs re-login by the owner. Still unresolved; no related-video links added while it is down.
 - yt-link backup dispatch: not applicable (this run is 11:35 PT, not the 18:35 PT slot). Not dispatched.
 - Run ids used: 50667277168, 50653574034, 50620900772, 50662886065, 50609005167, 50670432214 (comment-sweep, in progress, not touched).
+
+## 2026-12-20 20:40 UTC OK
+- Scheduled-post check: queue has 0 missed posts (all 376 past-due items have a done record; none on hold). No item posted by watchdog this run.
+- TikTok backlog: 0 past-due unscheduled items.
+- social-post runs checked (last 4): 50676029444 success, 50673555920 success, 50667277168 success, 50653574034 success. No failures.
+- YouTube: 1 pending comment past its time (bqhLYRWVNB0, due 2026-12-20T20:06Z) -> yt-followup run 50676849063 success, log: comment posted bqhLYRWVNB0. Other 49 pending comments due 2026-12-21 or later.
+- yt-link.yml: no runs in last 30 workflow runs, no failures. Backup dispatch not applicable (this is the 12:35 PT run; dispatch is for the 18:35 PT run only).
+- Run ids used: 50676849063 (yt-followup), 50676029444, 50673555920, 50667277168, 50653574034 (social-post).
