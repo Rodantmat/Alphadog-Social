@@ -8391,14 +8391,29 @@
   "platform": "instagram_story",
   "file": "zion_p9_z9t2.mp4",
   "at": "2026-12-20T19:00:00Z",
-  "story_v2": "You need a lottery to climb Angels Landing | zion9"
+  "story_v2": "You need a lottery to climb Angels Landing | zion9",
+  "done": {
+   "media_id": "18656746387057900",
+   "story": true,
+   "at": "2026-12-20T19:11:56Z"
+  }
  },
  {
   "id": "z9t2_fb",
   "platform": "facebook_story",
   "file": "zion_p9_z9t2.mp4",
   "at": "2026-12-20T19:00:00Z",
-  "story_v2": "You need a lottery to climb Angels Landing | zion9"
+  "story_v2": "You need a lottery to climb Angels Landing | zion9",
+  "done": {
+   "video_id": "1001042552754945",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1728072212045191"
+   },
+   "story": true,
+   "at": "2026-12-20T19:11:56Z"
+  }
  },
  {
   "id": "z9t3_ig",
