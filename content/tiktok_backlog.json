@@ -1177,7 +1177,12 @@
   "file": "yo_p1_yos2.mp4",
   "due": "2026-12-24T00:00:00Z",
   "service": "tiktok",
-  "text": "Yosemite Valley's flat floor and steep walls were scraped out by glaciers that poured down the river canyons during the ice ages.\\n\\nPhoto: Pimlico27 (CC BY-SA 4.0). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Yosemite\\n\\n#Yosemite #YosemiteNationalPark #History #NationalParks"
+  "text": "Yosemite Valley's flat floor and steep walls were scraped out by glaciers that poured down the river canyons during the ice ages.\\n\\nPhoto: Pimlico27 (CC BY-SA 4.0). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Yosemite\\n\\n#Yosemite #YosemiteNationalPark #History #NationalParks",
+  "scheduled": {
+   "buffer_id": "6b272274c7a6e541bdfce000",
+   "at": "2026-12-20T00:33:53Z",
+   "due": "2026-12-24T00:00:00Z"
+  }
  },
  {
   "mode": "post",
