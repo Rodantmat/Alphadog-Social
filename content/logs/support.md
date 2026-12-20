@@ -57,11 +57,8 @@ Idle runs 00:26, 01:26, 02:26, 03:26, 04:30, 05:25 UTC (list runs 50558918819, 5
 ## 2026-12-20 06:26 UTC to 11:26 UTC OK (condensed)
 Idle runs 06:26, 07:25, 08:27, 09:25, 10:26, 11:26 UTC (list runs 50590740505, 50596012835, 50601377808, 50607081180, 50612879191, 50618614584): no new messages, answered 0, escalated 0, spam 0; all succeeded (~3-5 min slow checkout).
 
-## 2026-12-20 12:26 UTC OK
-Idle run (list run 50624558283): no new messages, answered 0, escalated 0, spam 0; succeeded (~3 min slow checkout).
+## 2026-12-20 12:26 UTC to 14:33 UTC OK (condensed)
+Idle runs 12:26, 13:26, 14:33 UTC (list runs 50624558283, 50630649981, 50637560553): no new messages, answered 0, escalated 0, spam 0; all succeeded (~3-4 min slow checkout). The 14:22 UTC first attempt (run 50636882180) sat queued 10+ min; retry succeeded.
 
-## 2026-12-20 13:26 UTC OK
-Idle run (list run 50630649981): no new messages, answered 0, escalated 0, spam 0; succeeded (~4 min slow checkout).
-
-## 2026-12-20 14:33 UTC OK
-Idle run: no new messages, answered 0, escalated 0, spam 0. First list run 50636882180 (14:22 UTC) sat queued 10+ min; retry run 50637560553 succeeded (items: []).
+## 2026-12-20 15:26 UTC OK
+Idle run (list run 50643301617): no new messages, answered 0, escalated 0, spam 0; succeeded (~3.5 min slow checkout, items: []).
