@@ -138,3 +138,13 @@ RUN START 2026-12-19 23:52 PT (scheduled catch-up agent, fired 12-20 08:52Z)
 LAST_OK_DATE=2026-12-09
 
 RUN START 2026-12-20 21:23 PT (scheduled catch-up agent)
+
+### Daily agent run 2026-12-20 21:23-21:40 PT (days 12-10..12-20 NOT marked OK)
+1. POSTS: nothing overdue. social_queue.json: 236 not-done items, next 12-21T20:00Z (z9s4_ig), last 2027-01-19T19:00Z (lead well above 5 days). social-post runs 12-20 23:46Z, 12-21 01:06Z, 02:05Z, 04:33Z all success. Per-platform live check not done (no browser session).
+2. SHORTS -> FILM LINKS: BLOCKED. connectedFolders empty; device_request_folder_access for D:\_Organizer refused again ("can't be granted"). Last full pass 12-11 09:35 PT. Cloud yt-link runs 50690584137 (12-20 22:47Z) and 50715453853 (12-21 02:36Z) failed (Studio login dead).
+3. AUDIO/SPOTIFY: not attempted (needs PC runner). NEW public long video seen in latest.json: 7DlePjGTv80 "Yosemite: The Valley Ice Made, and the People Who Called It Ahwahnee" (8:31, published 12-20 16:00Z) -> not in film map / no ES/PT dubs yet; needs interactive session. Zion film PT still failed.
+4. METRICS (latest.json 12-20 17:51Z): subs 54; channel views 62,549; 122 videos; IG followers 173 (148 media); FB followers 151. Studio-only numbers (28d views/hours, qualified hours) and Spotify plays not collectable unattended.
+5. HEALTH: only failures in last 24h: yt-link x2 (known login-dead). Rest success.
+- Owner action: 10th day pending; connect D:\_Organizer in an interactive session for the link pass + Yosemite film map/dubs.
+
+LAST_OK_DATE=2026-12-09
