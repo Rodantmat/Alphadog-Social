@@ -733,3 +733,12 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - V52 guard: no HELD items this run. Past-due pending items: none. No retries needed.
 - TikTok backlog -> Buffer step succeeded; the log shows no item scheduled this run.
 - Warning (non-fatal): artifact download 'shorts' and 'promo' not found; steps still succeeded.
+
+## 2026-12-21 01:12 UTC OK
+- Run 50705181251 (social-post, 17:05 PT Reels slot): conclusion success. V52 guard: nothing to hold. V48 gate ok.
+- Posted: z9s3_ig https://www.instagram.com/reel/DhMQ8qVFXRI/ ; z9s3_fb https://www.facebook.com/reel/1169511255435190/ (both OK in log).
+- TikTok backlog -> Buffer step succeeded; no TikTok line in the filtered log.
+- Past-due unposted items: none. Next queued: z9t3_ig (story) at 2026-12-21 02:00 UTC.
+- V52 HELD: none.
+- Still not posted: none due. Artifact-download warnings (shorts, promo) are non-fatal, as in earlier runs.
+- Run ids used: 50705181251.
