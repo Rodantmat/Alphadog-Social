@@ -8352,7 +8352,13 @@
   "at": "2026-12-21T01:00:00Z",
   "caption": "On the Fourth of July, twenty twenty, a dog died about an hour after playing in the North Fork of the Virgin River. It had been eating floating mats of algae.\n\nVideo: the channel's own footage from Zion, Kanarraville Falls and the Narrows (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "17892681303690562",
+   "permalink": "https://www.instagram.com/reel/DhMQ8qVFXRI/",
+   "posted": "2026-12-21T01:10:05+0000",
+   "at": "2026-12-21T01:09:36Z"
+  }
  },
  {
   "id": "z9s3_fb",
@@ -8360,7 +8366,40 @@
   "file": "zion_p9_z9s3.mp4",
   "at": "2026-12-21T01:00:00Z",
   "caption": "On the Fourth of July, twenty twenty, a dog died about an hour after playing in the North Fork of the Virgin River. It had been eating floating mats of algae.\n\nVideo: the channel's own footage from Zion, Kanarraville Falls and the Narrows (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
+  "done": {
+   "video_id": "1169511255435190",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1157085623757096"
+   },
+   "permalink": "https://www.facebook.com/reel/1169511255435190/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 26780619
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-21T01:10:15+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1169511255435190_1361185159421883"
+   },
+   "status_errors": null,
+   "at": "2026-12-21T01:09:36Z"
+  }
  },
  {
   "id": "z9s4_ig",
