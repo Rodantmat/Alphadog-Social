@@ -1216,7 +1216,12 @@
   "file": "yo_p1_yos5.mp4",
   "due": "2026-12-25T03:00:00Z",
   "service": "tiktok",
-  "text": "Lafayette Bunnell suggested the name Yosemite in 1851. It came from what neighboring people called the Ahwahneechee, and historians still disagree on its exact meaning.\\n\\nPhoto: Library of Congress (public domain). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Yosemite\\n\\n#Yosemite #YosemiteNationalPark #History #NationalParks"
+  "text": "Lafayette Bunnell suggested the name Yosemite in 1851. It came from what neighboring people called the Ahwahneechee, and historians still disagree on its exact meaning.\\n\\nPhoto: Library of Congress (public domain). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Yosemite\\n\\n#Yosemite #YosemiteNationalPark #History #NationalParks",
+  "scheduled": {
+   "buffer_id": "6b28ac5169ca630ae2721a8d",
+   "at": "2026-12-21T04:34:21Z",
+   "due": "2026-12-25T03:00:00Z"
+  }
  },
  {
   "mode": "post",
