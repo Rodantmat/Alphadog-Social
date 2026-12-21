@@ -742,3 +742,12 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - V52 HELD: none.
 - Still not posted: none due. Artifact-download warnings (shorts, promo) are non-fatal, as in earlier runs.
 - Run ids used: 50705181251.
+
+## 2026-12-21 02:12 UTC OK
+- Slot: 18:05 PT Stories (Sun Dec 20). Run 50711821863 (social-post, success; ~5 min).
+- Posted z9t3_ig (Instagram story, media id 18148203067721726) and z9t3_fb (Facebook story, post id 4863873863899284). Permalinks not returned by the run log.
+- V52 guard: no HELD lines in the run log; nothing held. V47: no DUPLICATE BLOCKED lines.
+- TikTok backlog -> Buffer step succeeded; the log shows no per-item count.
+- Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback succeeded.
+- Overdue check: 236 queue items still open, none past due; no catch-up runs needed. Next due: z9t4 story 2026-12-21 19:00Z, z9s4 reel 20:00Z.
+- Run ids used: 50711821863.
