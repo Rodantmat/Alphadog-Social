@@ -478,3 +478,14 @@
 - yt-followup: 0 comment_*.json due (all 59 pending have after-time in 2027); no dispatch needed. Last run 50875263993 success.
 - yt-link: run 50787220338 (2026-12-21 11:08Z) conclusion failure, step "Link" failed: YouTube Studio session not logged in ("status: login", "Process completed with exit code 2"), so the saved session has expired. No backup dispatch (not the 18:35 PT run).
 - Posted now: none. Log written by watchdog task 2026-12-21 19:36Z.
+
+## 2026-12-21 20:40 UTC ALERT
+- Queue check: 384 past items, all have a done record, none missed (no items without done/hold past due). Stories: none expired unposted.
+- TikTok backlog: 146 items, 0 past-due unscheduled.
+- Missed posts posted now: none.
+- V52 HELD: none encountered among past items.
+- YT pending comments: m60EQpLu6CQ was 34 min overdue (after 2026-12-21T20:06Z); dispatched yt-followup run 50893620986 (success), log: "comment posted m60EQpLu6CQ 128 chars". All other 49 pending comments are dated after 2026-12-21T20:06Z (next: 2026-12-22T01:06Z); "not yet".
+- social-post runs (latest 3 in last 30 runs): 50887687747 success, 50876484259 success, 50803101307 success. No failures.
+- yt-link: last run 50787220338 (2026-12-21 11:08Z) failure at step "Link" (exit code 2, status: login, rolling session from 2026-11-29). Not fixed here; needs a fresh yt studio session. Backup dispatch not applicable (runs 02:35Z only).
+- Log step: ok.
+Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
