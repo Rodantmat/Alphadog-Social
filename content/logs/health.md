@@ -47,3 +47,9 @@
 - yt-link still DOWN (24th report): run 50690584137 (22:47Z) failed, Studio session from 11-29. Not retried. OWNER must re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION (I17) and SPOTIFY_CREATORS_SESSION (I47). All other workflows green.
 - Lead > 30 d (IG/FB Reels to 2027-01-20, Stories 01-19, TikTok 01-20). No missed posts, holds, duplicates. I48 recommended 2nd time: abstract private Yosemite/GC Short titles not retitled; first goes public 12-22 20:00Z. I45 (5th report) no per-video V53 shares file.
 - YouTube 54 subs, 62,549 views (+2.5k/d), long-form ~104.6 h of 8,000. IG newest Reel 3,533 views (>3x median). Details: content/metrics/health_2026-12-20.md.
+
+## 2026-12-21T23:05Z ALERT
+- yt-link still DOWN (26th report): manual dispatch 50919634695 (22:56Z) failed at step "Link" (Studio login); last cloud success 11-29. Not retried. OWNER must re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION (I17) and SPOTIFY_CREATORS_SESSION (I47). Other workflows green.
+- Lead ~30 d (IG/FB Reels to 2027-01-20, Stories 01-19, TikTok 01-20). No missed posts, holds, duplicates or overdue comments. I45 (7th report): still no composition.json, V53 unverifiable.
+- YouTube 56 subs (+6/7 d), 65,182 views (+13.3k), long-form ~106 h of 8,000 (0.6 h/day vs ~22 needed). Number hooks 1.6-1.9k vs abstract 31-176; IG flash-flood Reel 5,048 (>25x median). Details: content/metrics/health_2026-12-21.md.
+
