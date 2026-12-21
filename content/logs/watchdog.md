@@ -433,7 +433,6 @@
 - yt-link backup dispatch (18:35 PT run): dispatched yt-link.yml run 50571230563 -> FAILURE at step "Link": "***studio*** status: login" then "Process completed with exit code 2". Cause: saved YouTube Studio session (content/private/yt_studio_session.enc) is logged out. Earlier run 50548158123 (2026-12-19 22:30Z) failed the same way. Needs owner to re-login/refresh the Studio session; no related-video links added since 2026-12-19 14:35Z.
 - Runs used: 50571287877 (yt-followup, success), 50571230563 (yt-link, failure), 50548158123 (yt-link earlier, failure).
 
-
 ## 2026-12-20 19:40 UTC ALERT
 - Posts: 0 missed. Queue (616 items): every item with "at" before now has a done record; no hold fields in queue. Nothing posted by watchdog this run (no `only=` dispatches).
 - V52 holds: none (no hold fields in queue; COMPASS top block has the rule, nothing active to report).
@@ -462,7 +461,6 @@
 - yt-link backup dispatch: not done (this is the 17:35 PT run, not the 18:35 PT run).
 - Runs used: 50708672250 (yt-followup, success).
 
-
 ## 2026-12-21 02:40 UTC ALERT
 - ALERT: yt-link failed twice, both with the YouTube Studio session at login (needs owner re-login / session refresh, see COMPASS I17).
 - Missed social posts: 0. social_queue.json: 380 past-due items, all carry "done"; 0 past-due without done and without hold; no overdue stories. Nothing forced, no only= overrides, no dry_run.
@@ -472,3 +470,11 @@
 - yt-followup: pending comment files not yet due at the 02:08 run (log "not yet" for all remaining); last run 50712148011 success. No dispatch needed.
 - yt-link: run 50690584137 (2026-12-20 22:47Z) FAILED at step "Link", exit code 2, Studio status "login". Backup dispatch on this 18:35 PT run: triggered yt-link.yml, run 50715453853 (02:36Z) FAILED at step "Link", exit code 2, same cause: "status: login". Dispatch used once.
 - Runs used: 50715453853 (yt-link, failure), 50690584137 (yt-link, failure), 50712148011 (yt-followup, success), 50711821863 (social-post, success).
+
+## 2026-12-21 19:36 UTC OK
+- Queue: 616 items; past-due and unposted with no hold: 0 (no missed posts). No held items; no V52 holds.
+- TikTok backlog: 146 items; no due-and-unscheduled items.
+- social-post (last runs): 50876484259 (19:05Z) success; 50803101307 (12:42Z) success. No failures in last 30 runs.
+- yt-followup: 0 comment_*.json due (all 59 pending have after-time in 2027); no dispatch needed. Last run 50875263993 success.
+- yt-link: run 50787220338 (2026-12-21 11:08Z) conclusion failure, step "Link" failed: YouTube Studio session not logged in ("status: login", "Process completed with exit code 2"), so the saved session has expired. No backup dispatch (not the 18:35 PT run).
+- Posted now: none. Log written by watchdog task 2026-12-21 19:36Z.
