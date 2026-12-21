@@ -8408,7 +8408,13 @@
   "at": "2026-12-21T20:00:00Z",
   "caption": "For more than forty years, Underwood's lodge stood on the lakebed. Then, on January twenty-sixth, nineteen sixty-six, the main lodge building burned. The replacement went up fast. A new, prefabricated building was operating just a hundred and eight days after the fire.\n\nVideo: the channel's own footage from Zion, Kanarraville Falls and the Narrows (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18651536572011503",
+   "permalink": "https://www.instagram.com/reel/DhOTxdxiwj2/",
+   "posted": "2026-12-21T20:13:18+0000",
+   "at": "2026-12-21T20:12:41Z"
+  }
  },
  {
   "id": "z9s4_fb",
@@ -8416,7 +8422,40 @@
   "file": "zion_p9_z9s4.mp4",
   "at": "2026-12-21T20:00:00Z",
   "caption": "For more than forty years, Underwood's lodge stood on the lakebed. Then, on January twenty-sixth, nineteen sixty-six, the main lodge building burned. The replacement went up fast. A new, prefabricated building was operating just a hundred and eight days after the fire.\n\nVideo: the channel's own footage from Zion, Kanarraville Falls and the Narrows (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
+  "done": {
+   "video_id": "1025342516802794",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1157924787006513"
+   },
+   "permalink": "https://www.facebook.com/reel/1025342516802794/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 21649075
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-21T20:13:28+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1025342516802794_1714467183658404"
+   },
+   "status_errors": null,
+   "at": "2026-12-21T20:12:41Z"
+  }
  },
  {
   "id": "z9s5_ig",
