@@ -1,45 +1,5 @@
 # NBA morning monitor log
 
-## 2026-11-09 13:59 UTC ACTION
-- Market term: review revert. audit_market_coverage (run 42630063382) VERDICT NOT READY, 19 dates: coverage 8.7% (ref 64.3%), depth 1.43 (ref 2.11), player match 15.2% (<95%). 11-08 window rungs 1,335, avg 1.82 books.
-- Pipelines: P2A 11-09 success (04:31-04:46 PT). P2A 11-08 FAILED (Daily delta ingestion, run 42476056225), recovered by today's catch-up (11-07 graded 04:43 PT today). P2B/P3 11-08 success, P3 no soft-step failures. Scheduler tick 52s old.
-- PP 11-08: 5 slips, 5u staked, 0.4u returned, net -4.6u, ROI -92%. (11-07 late grade: 2 slips, +5.5u.) Season: 81 slips, 81u staked, 120u returned, +39u, ROI +48.1%.
-- UD P5 (shadow) 11-08: 4 slips, 4u, returned 0, net -4u, ROI -100% (11-07: 3 slips, -2u). Season P5: 63 slips, 57u staked, +12.8u, ROI +22.4%.
-- UD live (T+C) 11-08: 3 slips, -3u (11-07 T: 2 slips, -2u). Season T+C: 34 slips, +4.5u, ROI +13.3%.
-- Strategies: no state/cap changes vs 11-07; CLEAN 5->6 on A_core_3power, A_regular_5power, A_wrebounds_4flex, A_wsteals_5flex, C_wstocks_4flex. B_demon_3flex / B_demon_5flex still red (REQUAL HOLD since 11-02).
-- Edge monitors: PP z 2.10, UD z 1.04, both RUNNING (19 slates), no ALARM.
-- Boards 11-09 (8 games): 0 rows yet - expected, first capture is P2B ~08:06 PT.
-
-## 2026-11-10 13:58 UTC ACTION
-- Market term: review revert. audit_market_coverage (run 42828974614) VERDICT NOT READY, 20 dates pooled: coverage 9.8% (ref 64.3%), depth 1.47 (ref 2.11), player match 14.6% (<95%). 11-09 alone: coverage 30.3%, depth 1.72. 11-09 window rungs 1,903, avg 1.72 books.
-- Pipelines: P2A 11-10 success (03:31-03:44 PT); P2A/P2B/P1/P3 11-09 all success; P3 11-09 no soft-step failures (P2A 11-10 note: soft-failed load-content-check). Scheduler tick 46s old.
-- PP 11-09: 6 slips, 6u staked, 0 returned, net -6u, ROI -100%. Season: 87 slips, 87u, 120u returned, +33u, ROI +37.9%.
-- UD P5 (shadow) 11-09: 3 slips, 3u, 0 returned, -3u, ROI -100%. Season P5: 66 slips, 60u, 67.27u, +7.27u, ROI +12.1%.
-- UD live (T+C) 11-09: 3 slips, 3u, 5.22u returned, +2.22u, ROI +74%. Season T+C: 37 slips, 37u, 42.74u, +5.74u, ROI +15.5%.
-- Strategies: no state/cap changes vs 11-08; CLEAN 6->7 on A_core_3power, A_regular_5power, A_wrebounds_4flex, A_wsteals_5flex, C_wstocks_4flex. B_demon_3flex / B_demon_5flex still red (REQUAL HOLD re-dated 11-02 -> 11-09). Rotation steals ewma 0.768 -> 0.652 (ok).
-- Edge monitors: PP z 2.02, UD z 1.01, both RUNNING (20 slates), no ALARM.
-- Boards 11-10 (6 games, routine snapshot): PrizePicks 965, Underdog 774, Sleeper 303, Fliff 140, novig 187, prophetx 148. Betr 0 so far (Betr is captured only in the P3 window, as on 11-09: 4,739).
-
-## 2026-11-11 13:57 UTC ACTION
-- Market term: review revert. audit_market_coverage (run 43033372214) VERDICT NOT READY, 21 dates pooled: coverage 10.7% (ref 64.3%), depth 1.52 (ref 2.11), player match 14.2% (<95%). 11-10 alone: coverage 36.3%, depth 1.90. 11-10 window rungs 1,691, avg 1.90 books.
-- Pipelines: P2A 11-11 success (03:31-03:42 PT); P2A/P2B/P3 11-10 all success; P3 11-10 no soft-step failures (P2A 11-10 note: soft-failed load-content-check). Scheduler tick 46s old.
-- PP 11-10 (PLAY): 2 slips (P_FB_U3power, 1 graded 3/3 + 1 graded_void), 2u staked, 6u returned, net +4u, ROI +200%. Season: 89 slips, 89u, 126u, +37u, ROI +41.6%.
-- UD P5 (shadow) 11-10: 3 slips, 3u, 3.5u returned, +0.5u, ROI +16.7%. Season P5 (graded, stake>0): 69 slips, 63u, 86.45u, +23.45u, ROI +37.2%.
-- UD live (T+C) 11-10: 3 slips, 3u, 0 returned, -3u, ROI -100%. Season T+C: 40 slips, 40u, 42.74u, +2.74u, ROI +6.9%.
-- Strategies: no state/cap changes vs 11-09; CLEAN 7->8 on A_core_3power, A_regular_5power, A_wrebounds_4flex, A_wsteals_5flex, C_wstocks_4flex. B_demon_3flex / B_demon_5flex still red (REQUAL HOLD 11-09). Rotation steals ewma 0.652 -> 0.637 (ok).
-- Edge monitors: PP z 2.34, UD z 1.21, both RUNNING (21 slates), no ALARM.
-- Boards 11-11 (10 games, routine snapshot): PrizePicks 1,163, Underdog 447. Sleeper/Fliff/Betr/sportsbooks 0 so far (P2B ~08:06 PT not yet run; Betr only in P3 window).
-
-## 2026-11-12 13:56 UTC ACTION
-- Market term: review revert. audit_market_coverage (run 43231638155) VERDICT NOT READY, 22 dates pooled: coverage 11.9% (ref 64.3%), depth 1.59 (ref 2.11), player match 13.8% (<95%). 11-11 alone: coverage 36.1%, depth 1.99. 11-11 window rungs 2,417, avg 1.99 books.
-- Pipelines: P2A 11-12 success (03:31-03:42 PT); P2A/P2B/P3 11-11 all success; P3 11-11 no soft-step failures. Scheduler tick 48s old.
-- PP 11-11 (PLAY): 6 slips, 6u staked, 18.5u returned, net +12.5u, ROI +208% (P_B9_6flex +9u, P_FB_U3power +4u). Season: 95 slips, 95u, 144.5u, +49.5u, ROI +52.1%.
-- UD P5 (shadow) 11-11: 4 slips, 4u, 7u returned, +3u, ROI +75%. Season P5 (graded, stake>0): 70 slips, 64.5u, 93.45u, +28.95u, ROI +44.9%.
-- UD live (T+C) 11-11: 6 slips, 6u, 21.42u returned, +15.42u, ROI +257%. Season T+C (graded): 45 slips, 45u, 64.16u, +19.16u, ROI +42.6%.
-- Strategies: no state/cap changes vs 11-10; CLEAN 8->9 on A_core_3power, A_regular_5power, A_wrebounds_4flex, A_wsteals_5flex, C_wstocks_4flex; H5 "opening-weeks" hurdle cleared from all five. B_demon_3flex / B_demon_5flex still red (REQUAL HOLD 11-09). Rotation steals ewma 0.637 -> 0.676 (ok).
-- Edge monitors: PP z 2.43, UD z 1.48, both RUNNING (22 slates), no ALARM.
-- Boards 11-12 (4 games, routine snapshot): PrizePicks 259, Underdog 467. Sleeper/Fliff/Betr/sportsbooks 0 so far (P2B ~08:06 PT not yet run; Betr only in P3 window).
-
 ## 2026-11-14 13:57 UTC ACTION
 - Market term: review revert. audit_market_coverage (run 43601986214) VERDICT NOT READY, 24 dates pooled: coverage 13.3% (ref 64.3%), depth 1.71 (ref 2.11), player match 13.6% (<95%). 11-13 alone: coverage 36.3%, depth 2.33. 11-13 window rungs 2,510, avg 2.33 books.
 - Pipelines: P2A 11-14 success (03:31-03:43 PT); P2A/P2B/P3 11-13 all success (P3 claimed 13:16 PT, workflow_dispatch); P3 11-13 no soft-step failures. Scheduler tick 48s old.
@@ -359,3 +319,11 @@
 - UD P5 12-19 (shadow, stake>0): 3 slips, 3u, 0 returned, -3u, ROI -100%. Other 12-19: H live 4 slips 4u, 1.4u returned (-2.6u); C 1 slip +0.09u; P4 3 slips -3u; T 2 slips -2u. Season P5 (stake>0, payout-based, overstates half-stake rows): 170 slips, 162.5u, 216.04u returned.
 - Strategies: no state/cap changes vs live_state_history (diff empty). A_core_3power/A_regular_5power/A_wrebounds_4flex yellow cap 1; A_wsteals_5flex red cap 0 (9 slips, +2.2u, H1_z 3.47, RED_CLEAN 0); C_wstocks_4flex paper cap 2 (3 slips, -3u); B_demon_3flex/5flex red (REQUAL HOLD 11-09); _ROTATION rotation cap 1 (steals cool 0.414, turnovers cool 0.499); H_* active cap 1.
 - Edge monitors: PP look-0 z 1.26 (57 slates, RUNNING information only; look-30 z 2.83 UNDECIDED), UD look-0 z 1.75 (55 slates, RUNNING; look-30 z 1.95 UNDECIDED). No ALARM.
+## 2026-12-21 13:57 UTC ACTION
+- Market term: review revert. audit_market_coverage (run 50815618531) VERDICT NOT READY, 59 dates pooled: coverage 21.8% (ref 64.3%), depth 2.54, >=4 26.6%, player match 6.9% (<95%). 12-20 alone: coverage 23.7%, depth 2.64. 12-20 window rungs 2,112, avg 2.64 books.
+- Pipelines: P2A 12-21 success (03:31-03:47 PT); P2A/P2B/P3 12-20 success. Scheduler tick 38s old. Yesterday's P3 soft-failed grep not run (log run id not located).
+- PP 12-20: 8 slips, 8u staked, 0 returned, net -8u, ROI -100%. Season: 256 slips, 256u, 331.55u returned, +75.55u, ROI +29.5%.
+- UD P5 12-20: 4 slips, 4u, 0 returned, net -4u, ROI -100%. Season P5 (graded): 167 slips, 160u staked, 216.04u returned, +56.04u, ROI +35.0%.
+- Strategies: no state/cap changes vs 12-20. A_wsteals_5flex RED (cap 0, sticky, H1 z 3.1); yellow: A_core_3power, A_regular_5power, A_wrebounds_4flex (cap 1); B_demon_3flex/5flex red (REQUAL HOLD).
+- Edge monitors: PP z 1.25 (58 slates), UD z 1.76 (56 slates), both RUNNING, no ALARM.
+- Boards 12-21 (10 games): 0 rows for every app at 05:55 PT (12-20 had all 15 books incl. prizepicks 33,783, underdog 23,169, sleeper 15,557, betr 7,298, fliff 9,110) - first capture expected ~08:06 PT; recheck.
