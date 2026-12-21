@@ -469,3 +469,13 @@
 - YouTube: 1 pending comment past its time (bqhLYRWVNB0, due 2026-12-20T20:06Z) -> yt-followup run 50676849063 success, log: comment posted bqhLYRWVNB0. Other 49 pending comments due 2026-12-21 or later.
 - yt-link.yml: no runs in last 30 workflow runs, no failures. Backup dispatch not applicable (this is the 12:35 PT run; dispatch is for the 18:35 PT run only).
 - Run ids used: 50676849063 (yt-followup), 50676029444, 50673555920, 50667277168, 50653574034 (social-post).
+
+## 2026-12-21 01:38 UTC ALERT
+- Missed social posts: 0. social_queue.json: 378 past-due items, all carry "done"; 0 past-due items without done and without hold; no overdue stories. Nothing forced, no only= overrides.
+- TikTok backlog: 0 past-due unscheduled unheld items.
+- V52 HELD: none.
+- YouTube comment pWWdsHS5aMs (due 01:06Z) was late by about 30 min. yt-followup run 50708672250 posted it (log: "comment posted pWWdsHS5aMs 128 chars"). Other pending comments are not yet due (earliest next 2026-12-21T20:06Z).
+- social-post latest runs 50705181251, 50696623856, 50676029444: all success, no failures.
+- yt-link run 50690584137 (2026-12-20 22:47Z) FAILED at step "Link", exit code 2. Studio status was "login", so the YouTube Studio session (content/private/yt_studio_session.enc) has expired. Needs a fresh login and session refresh by the owner.
+- yt-link backup dispatch: not done (this is the 17:35 PT run, not the 18:35 PT run).
+- Runs used: 50708672250 (yt-followup, success).
