@@ -30,29 +30,8 @@ Hourly idle runs: no new messages, answered 0, escalated 0, spam 0; all list run
 ## 2026-12-20 18:27 UTC to 2026-12-21 08:25 UTC OK (condensed)
 Hourly idle runs (last list run 50759376921): no new messages, answered 0, escalated 0, spam 0; all succeeded (~3-4 min slow checkout, items: []).
 
-## 2026-12-21 09:28 UTC OK
-Idle run (list run 50769074608): no new messages, answered 0, escalated 0, spam 0; succeeded (~5 min slow checkout, items: []).
+## 2026-12-21 09:28 UTC to 2026-12-21 17:29 UTC OK (condensed)
+Hourly idle runs (last list run 50857013382): no new messages, answered 0, escalated 0, spam 0; all succeeded (~3-5 min runs, items: []). A duplicate retry dispatch (run 50780449907) at 10:31 was cancelled.
 
-## 2026-12-21 10:31 UTC OK
-Idle run (list run 50779462829): no new messages, answered 0, escalated 0, spam 0; succeeded (queued ~6 min then ~3 min run, items: []). A duplicate retry dispatch (run 50780449907) was cancelled.
-
-## 2026-12-21 11:33 UTC OK
-Idle run (list run 50789618031): no new messages, answered 0, escalated 0, spam 0; succeeded (queued ~4 min then ~5 min run, items: []).
-
-## 2026-12-21 12:33 UTC OK
-Idle run (list run 50799649623): no new messages, answered 0, escalated 0, spam 0; succeeded (~3 min run, items: []).
-
-## 2026-12-21 13:30 UTC OK
-Idle run (list run 50810142350): no new messages, answered 0, escalated 0, spam 0; succeeded (~3 min run, items: []).
-
-## 2026-12-21 14:27 UTC OK
-Idle run (list run 50821228125): no new messages, answered 0, escalated 0, spam 0; succeeded (~4 min run, items: []).
-
-## 2026-12-21 15:25 UTC OK
-Idle run (list run 50833048469): no new messages, answered 0, escalated 0, spam 0; succeeded (~3 min run, items: []).
-
-## 2026-12-21 16:29 UTC OK
-Idle run (list run 50845073383): no new messages, answered 0, escalated 0, spam 0; succeeded (~5 min run, items: []).
-
-## 2026-12-21 17:29 UTC OK
-Idle run (list run 50857013382): no new messages, answered 0, escalated 0, spam 0; succeeded (~5 min run, items: []).
+## 2026-12-21 18:26 UTC OK
+Idle run (list run 50868369815): no new messages, answered 0, escalated 0, spam 0; succeeded (~3 min run, items: []).
