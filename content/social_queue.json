@@ -8527,14 +8527,29 @@
   "platform": "instagram_story",
   "file": "zion_p9_z9t4.mp4",
   "at": "2026-12-21T19:00:00Z",
-  "story_v2": "Nobody has been killed by rockfall in Zion | zion9"
+  "story_v2": "Nobody has been killed by rockfall in Zion | zion9",
+  "done": {
+   "media_id": "18047073269849264",
+   "story": true,
+   "at": "2026-12-21T19:13:36Z"
+  }
  },
  {
   "id": "z9t4_fb",
   "platform": "facebook_story",
   "file": "zion_p9_z9t4.mp4",
   "at": "2026-12-21T19:00:00Z",
-  "story_v2": "Nobody has been killed by rockfall in Zion | zion9"
+  "story_v2": "Nobody has been killed by rockfall in Zion | zion9",
+  "done": {
+   "video_id": "1858647695341559",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "4520649834733549"
+   },
+   "story": true,
+   "at": "2026-12-21T19:13:36Z"
+  }
  },
  {
   "id": "z9t5_ig",
