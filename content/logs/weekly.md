@@ -60,3 +60,14 @@
 - Applied: EDITING_RULES Hook playbook line (composition + number-event); COMPASS rows I02, I05, I06, I11, I14, I17, I20, I23, I25, I28, I29, I33 updated, I44 (ffmpeg, DONE), I45, I46 added, Last reviewed 12-14.
 - Next scripts: 6-10 GC/Zion film Shorts + 7 Stories NOW, video-heavy (<= 25 % stills, own clip first), 20-30 s, number + physical event or fate hook, payoff in 3 s, motion in first 3 s on IG, no photo-only Shorts.
 - Report: content/metrics/weekly_2026-12-14.md
+
+
+## 2026-12-21 21:55 UTC WEEKLY (ALERT)
+- ESCALATED: yt-link DOWN since 11-30, owner must re-export Studio/Google sessions (I17, 12th weekly; RELATED +17 views / +254 min in 7 d); composition shares still not logged (I45, 3rd weekly, V53 untestable); 7 GC Shorts > 30 s not re-cut (I50); Spotify session logged out, GC film + Zion ES not on Spotify (I30/I32).
+- YouTube: 56 subs (50 a week ago, +6), 65,182 views (+13.3k, 92 % Shorts). Long-form 106.3 h (+4.3 h in 7 d, 0.6 h/day vs ~22 needed) = 1.3 % of 8,000 h; YPP verdict of 12-14 unchanged (review 01-14, milestones 100 subs / 150 h). GC film 27 views, Yosemite P1 14.
+- YT Shorts top: "200 to 4,500 cfs" 1,910, "mountain fell at 112 mph" 1,742, "22 condors left" 1,625; bottom "Four ways a cliff lets go" 31, "Creating paradise through cataclysm" 115, 176. IG top: flash flood 2:22 p.m. 5,047 (record), "part that surprised us most" 3,748, dog 1,515; bottom 131-136. TikTok top 576 (112 mph), 396, 378; bottom 116-141. FB 0-2 plays.
+- Worked: HOOK number/dated event vs abstract: YT r24 1.05 vs 0.47 (2.2x), r72 2.9x; IG 2.1x/2.2x; TikTok 1.1x. IG avg watch >= 9 s = median 1,206 views vs 216 (5.6x). COMPOSITION: window all video-heavy, era contrast not refreshable, own-share untestable until I45. All Shorts 19-32 s.
+- Slots: not enough data (YT 12:00 n 11/9 vs 17:00 13/11, IG 11/13, TikTok 16:00 vs 19:00 11/13, need 30); gaps at 24 h only 4-16 % (last week's >30 % was noise). No change applied.
+- Applied: 11 private Yosemite/GC Shorts retitled with number/date from their spec captions (yt-settitle 50903910692); Hook playbook line (EDITING_RULES); scripts/weekly_analysis.py (I34 done); COMPASS rows I02 I14 I15 I17 I20 I23 I25 I28 I29 I30 (condensed) I33 I34 I43 I45 I46 I48 updated, new I49, I50. Queue lead 232 items to 2027-01-20, 0 holds.
+- Next scripts: date/number + physical event in line one and in the YT title; time-stamped disaster narration (Yosemite 1997 flood, Hetch Hetchy, Firefall); 20-30 s; motion + payoff in first 3 s; video-heavy, own clip first.
+- Report: content/metrics/weekly_2026-12-21.md
