@@ -1203,7 +1203,12 @@
   "file": "yo_p1_yos4.mp4",
   "due": "2026-12-25T00:00:00Z",
   "service": "tiktok",
-  "text": "The Ahwahneechee, a tribelet of the Southern Sierra Miwok, lived in Yosemite Valley long before it had its current name. For everything that followed, the valley was a home.\\n\\nPhoto: Ansel Adams (public domain). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Yosemite\\n\\n#Yosemite #YosemiteNationalPark #History #NationalParks"
+  "text": "The Ahwahneechee, a tribelet of the Southern Sierra Miwok, lived in Yosemite Valley long before it had its current name. For everything that followed, the valley was a home.\\n\\nPhoto: Ansel Adams (public domain). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Yosemite\\n\\n#Yosemite #YosemiteNationalPark #History #NationalParks",
+  "scheduled": {
+   "buffer_id": "6b287ba4544619e1604ed2d1",
+   "at": "2026-12-21T01:06:41Z",
+   "due": "2026-12-25T00:00:00Z"
+  }
  },
  {
   "mode": "post",
