@@ -751,3 +751,11 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback succeeded.
 - Overdue check: 236 queue items still open, none past due; no catch-up runs needed. Next due: z9t4 story 2026-12-21 19:00Z, z9s4 reel 20:00Z.
 - Run ids used: 50711821863.
+## 2026-12-21 19:16 UTC OK
+- Slot: 11:05 PT Stories (Sun Dec 21). Run 50876484259 (social-post, success; about 14 min).
+- Posted z9t4_ig (IG story, media 18047073269849264) and z9t4_fb (FB story, video 1858647695341559, post 4520649834733549).
+- V52 guard: "GUARD ok: nothing to hold". V52 HELD: none.
+- TikTok backlog -> Buffer: nothing to feed (no items due within 4 days). No DUPLICATE BLOCKED lines.
+- Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback step succeeded.
+- Overdue check: 382 past-due queue items all have a done record; 0 un-posted, 0 held. Next due: z9s4 reels 2026-12-21 20:00Z (12:05 PT run).
+- Log write: OK.
