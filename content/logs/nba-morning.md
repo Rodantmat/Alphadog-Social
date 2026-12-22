@@ -327,3 +327,11 @@
 - Strategies: no state/cap changes vs 12-20. A_wsteals_5flex RED (cap 0, sticky, H1 z 3.1); yellow: A_core_3power, A_regular_5power, A_wrebounds_4flex (cap 1); B_demon_3flex/5flex red (REQUAL HOLD).
 - Edge monitors: PP z 1.25 (58 slates), UD z 1.76 (56 slates), both RUNNING, no ALARM.
 - Boards 12-21 (10 games): 0 rows for every app at 05:55 PT (12-20 had all 15 books incl. prizepicks 33,783, underdog 23,169, sleeper 15,557, betr 7,298, fliff 9,110) - first capture expected ~08:06 PT; recheck.
+## 2026-12-22 13:58 UTC ACTION
+- Market term: review revert. audit_market_coverage (run 51074720413) VERDICT NOT READY, 60 dates pooled: coverage 21.8% (ref 64.3%), depth 2.55, >=4 26.7%, player match 6.8% (<95%). 12-21 alone: coverage 23.1%, depth 2.61; 12-21 window rungs 1,797, avg 2.61 books.
+- Pipelines (30h): P2A 12-21 and 12-22 success (12-22 03:31-03:48 PT); P2B 12-21 success; P3 12-21 success; P1 12-21 FAILED (failure/failure, 11:01-13:52 PT). Scheduler tick 33s old. P3 soft-failed grep not run (no run id available).
+- PP 12-21 (PLAY, k<100): 6 slips, 6u, 37.5u returned, net +31.5u (H_NP103_6p 6/6 hit; H_NP101_5p, H_NP102_6p, H_NP102_6p_2, H_NP104_6f lost; H_NP104_6f_2 void). Season (since 10-20): 262 slips, 369.05u returned, net +107.05u.
+- UD 12-21: live H 10 slips, 10u, 17.09u returned, +7.09u. P5 (shadow) 4 slips, 4u, 3.5u, -0.5u. Season P5 (stake>0): shadow 162 slips +44.66u, paper 16 slips -4.80u; live H 138 slips +11.63u. Unit per config: $1 (linear ladder from 11-25).
+- Strategies: no state/cap changes 12-20 vs 12-21. A_wsteals_5flex red (cap 0, sticky); A_core_3power/A_regular_5power/A_wrebounds_4flex yellow cap 1; B_demon_3flex/5flex red (REQUAL HOLD 11-09). Rotation steals/turnovers cool.
+- Edge monitors: PP z 1.24 (59 slates), UD z 1.08 (57 slates), both RUNNING, no ALARM.
+- Boards 12-22 (3 games): 0 rows for every app so far (latest board date 12-21 for all apps) - empty board flag; prior day boards populated.
