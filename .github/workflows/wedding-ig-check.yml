@@ -1,0 +1,37 @@
+name: wedding-ig-check
+# Read-only. Can our Instagram connection read posts that tag the account, and can it search a hashtag?
+# Never posts, never prints a token or anyone's post content.
+on:
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read-only checks
+        env:
+          IG_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER: ${{ secrets.IG_USER_ID }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.error, urllib.parse
+          T = os.environ["IG_TOKEN"].strip(); U = os.environ["IG_USER"].strip()
+          def get(host, path, **q):
+              q["access_token"] = T
+              try:
+                  with urllib.request.urlopen(f"https://{host}/{path}?" + urllib.parse.urlencode(q), timeout=30) as r:
+                      return r.status, json.loads(r.read())
+              except urllib.error.HTTPError as e:
+                  return e.code, e.read().decode()[:500].replace(T, "***")
+          def show(name, st, b):
+              if isinstance(b, dict):
+                  d = b.get("data", [])
+                  print(f"== {name}: HTTP {st} rows={len(d)} fields={sorted(d[0].keys()) if d else []}")
+              else:
+                  print(f"== {name}: HTTP {st} {b}")
+          f = "id,media_type,media_url,thumbnail_url,permalink,timestamp,username,caption"
+          show("tags via me", *get("graph.instagram.com", "me/tags", fields=f, limit="5"))
+          show("tags via id", *get("graph.instagram.com", f"{U}/tags", fields=f, limit="5"))
+          show("hashtag search (instagram host)", *get("graph.instagram.com", "ig_hashtag_search", user_id=U, q="wedding"))
+          show("hashtag search (facebook host)", *get("graph.facebook.com", "v25.0/ig_hashtag_search", user_id=U, q="wedding"))
+          PY
