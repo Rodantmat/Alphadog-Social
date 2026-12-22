@@ -1242,7 +1242,12 @@
   "file": "yo_p1_yos7.mp4",
   "due": "2026-12-26T03:00:00Z",
   "service": "tiktok",
-  "text": "In 1866 California appointed Galen Clark guardian of the Yosemite Grant, often called the first park ranger in the country. He died in 1910 at the age of 96.\\n\\nPhoto: Library of Congress (public domain). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Yosemite\\n\\n#Yosemite #YosemiteNationalPark #History #NationalParks"
+  "text": "In 1866 California appointed Galen Clark guardian of the Yosemite Grant, often called the first park ranger in the country. He died in 1910 at the age of 96.\\n\\nPhoto: Library of Congress (public domain). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Yosemite\\n\\n#Yosemite #YosemiteNationalPark #History #NationalParks",
+  "scheduled": {
+   "buffer_id": "6b2a48f262e8666bf39750f3",
+   "at": "2026-12-22T09:54:55Z",
+   "due": "2026-12-26T03:00:00Z"
+  }
  },
  {
   "mode": "post",
