@@ -1,21 +1,31 @@
 {
- "at": "2026-12-21T21:43:05Z",
+ "at": "2026-12-22T19:57:23Z",
  "youtube": {
   "channel": {
-   "viewCount": "65182",
+   "viewCount": "67292",
    "subscriberCount": "56",
    "hiddenSubscriberCount": false,
-   "videoCount": "125"
+   "videoCount": "126"
   },
   "videos": [
+   {
+    "id": "uKSoRX2Z5xQ",
+    "title": "In 1995 the old landslide moved again #Shorts",
+    "published": "2026-12-22T01:00:17Z",
+    "privacy": "public",
+    "duration": "PT31S",
+    "views": 1108,
+    "likes": 8,
+    "comments": 1
+   },
    {
     "id": "m60EQpLu6CQ",
     "title": "A burned lodge, rebuilt in 108 days #Shorts",
     "published": "2026-12-21T20:00:22Z",
     "privacy": "public",
     "duration": "PT25S",
-    "views": 316,
-    "likes": 0,
+    "views": 925,
+    "likes": 1,
     "comments": 1
    },
    {
@@ -24,7 +34,7 @@
     "published": "2026-12-21T01:00:20Z",
     "privacy": "public",
     "duration": "PT28S",
-    "views": 1023,
+    "views": 1031,
     "likes": 5,
     "comments": 1
    },
@@ -34,7 +44,7 @@
     "published": "2026-12-20T20:00:01Z",
     "privacy": "public",
     "duration": "PT32S",
-    "views": 1195,
+    "views": 1197,
     "likes": 11,
     "comments": 1
    },
@@ -44,7 +54,7 @@
     "published": "2026-12-20T16:00:17Z",
     "privacy": "public",
     "duration": "PT8M31S",
-    "views": 14,
+    "views": 20,
     "likes": 0,
     "comments": 0
    },
@@ -54,7 +64,7 @@
     "published": "2026-12-20T01:00:37Z",
     "privacy": "public",
     "duration": "PT20S",
-    "views": 1200,
+    "views": 1208,
     "likes": 6,
     "comments": 3
    },
@@ -64,7 +74,7 @@
     "published": "2026-12-19T20:00:26Z",
     "privacy": "public",
     "duration": "PT25S",
-    "views": 1207,
+    "views": 1212,
     "likes": 9,
     "comments": 1
    },
@@ -74,7 +84,7 @@
     "published": "2026-12-19T01:00:22Z",
     "privacy": "public",
     "duration": "PT26S",
-    "views": 1198,
+    "views": 1201,
     "likes": 10,
     "comments": 1
    },
@@ -84,7 +94,7 @@
     "published": "2026-12-18T20:00:22Z",
     "privacy": "public",
     "duration": "PT26S",
-    "views": 1288,
+    "views": 1293,
     "likes": 3,
     "comments": 1
    },
@@ -499,14 +509,14 @@
     "comments": 0
    },
    {
-    "id": "Oe72LIFPYzw",
-    "title": "In 1869 a one-armed veteran set out on a river named for red mud #Shorts",
-    "published": "2026-12-18T02:46:18Z",
-    "privacy": "private",
-    "duration": "PT29S",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
+    "id": "uKSoRX2Z5xQ",
+    "title": "In 1995 the old landslide moved again #Shorts",
+    "published": "2026-12-22T01:00:17Z",
+    "privacy": "public",
+    "duration": "PT31S",
+    "views": 1108,
+    "likes": 8,
+    "comments": 1
    },
    {
     "id": "m60EQpLu6CQ",
@@ -514,8 +524,8 @@
     "published": "2026-12-21T20:00:22Z",
     "privacy": "public",
     "duration": "PT25S",
-    "views": 316,
-    "likes": 0,
+    "views": 925,
+    "likes": 1,
     "comments": 1
    },
    {
@@ -524,7 +534,7 @@
     "published": "2026-12-21T01:00:20Z",
     "privacy": "public",
     "duration": "PT28S",
-    "views": 1023,
+    "views": 1031,
     "likes": 5,
     "comments": 1
    },
@@ -534,7 +544,7 @@
     "published": "2026-12-20T20:00:01Z",
     "privacy": "public",
     "duration": "PT32S",
-    "views": 1195,
+    "views": 1197,
     "likes": 11,
     "comments": 1
    },
@@ -544,7 +554,7 @@
     "published": "2026-12-20T16:00:17Z",
     "privacy": "public",
     "duration": "PT8M31S",
-    "views": 14,
+    "views": 20,
     "likes": 0,
     "comments": 0
    },
@@ -554,7 +564,7 @@
     "published": "2026-12-20T01:00:37Z",
     "privacy": "public",
     "duration": "PT20S",
-    "views": 1200,
+    "views": 1208,
     "likes": 6,
     "comments": 3
    },
@@ -564,7 +574,7 @@
     "published": "2026-12-19T20:00:26Z",
     "privacy": "public",
     "duration": "PT25S",
-    "views": 1207,
+    "views": 1212,
     "likes": 9,
     "comments": 1
    },
@@ -574,7 +584,7 @@
     "published": "2026-12-19T01:00:22Z",
     "privacy": "public",
     "duration": "PT26S",
-    "views": 1198,
+    "views": 1201,
     "likes": 10,
     "comments": 1
    },
@@ -584,7 +594,7 @@
     "published": "2026-12-18T20:00:22Z",
     "privacy": "public",
     "duration": "PT26S",
-    "views": 1288,
+    "views": 1293,
     "likes": 3,
     "comments": 1
    },
@@ -704,7 +714,7 @@
     "published": "2026-12-17T20:00:37Z",
     "privacy": "public",
     "duration": "PT28M53S",
-    "views": 27,
+    "views": 38,
     "likes": 1,
     "comments": 2
    },
@@ -717,16 +727,6 @@
     "views": 715,
     "likes": 1,
     "comments": 1
-   },
-   {
-    "id": "uKSoRX2Z5xQ",
-    "title": "In 1995 the old landslide moved again #Shorts",
-    "published": "2026-12-17T18:11:44Z",
-    "privacy": "private",
-    "duration": "PT31S",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
    },
    {
     "id": "OhEaLZNcnOE",
@@ -744,7 +744,7 @@
     "published": "2026-12-16T20:00:32Z",
     "privacy": "public",
     "duration": "PT22S",
-    "views": 1245,
+    "views": 1246,
     "likes": 7,
     "comments": 1
    },
@@ -774,7 +774,7 @@
     "published": "2026-12-15T01:00:27Z",
     "privacy": "public",
     "duration": "PT21S",
-    "views": 868,
+    "views": 870,
     "likes": 4,
     "comments": 1
    },
@@ -804,7 +804,7 @@
     "published": "2026-12-13T20:00:07Z",
     "privacy": "public",
     "duration": "PT28S",
-    "views": 1742,
+    "views": 1745,
     "likes": 12,
     "comments": 1
    },
@@ -844,7 +844,7 @@
     "published": "2026-12-11T01:00:13Z",
     "privacy": "public",
     "duration": "PT30S",
-    "views": 1625,
+    "views": 1627,
     "likes": 25,
     "comments": 1
    },
@@ -894,7 +894,7 @@
     "published": "2026-12-08T20:00:16Z",
     "privacy": "public",
     "duration": "PT22S",
-    "views": 1486,
+    "views": 1488,
     "likes": 20,
     "comments": 1
    },
@@ -924,7 +924,7 @@
     "published": "2026-12-06T20:00:12Z",
     "privacy": "public",
     "duration": "PT28S",
-    "views": 1807,
+    "views": 1813,
     "likes": 18,
     "comments": 3
    },
@@ -964,7 +964,7 @@
     "published": "2026-12-05T01:00:28Z",
     "privacy": "public",
     "duration": "PT26S",
-    "views": 1535,
+    "views": 1537,
     "likes": 8,
     "comments": 1
    },
@@ -1024,7 +1024,7 @@
     "published": "2026-12-06T20:00:12Z",
     "privacy": "public",
     "duration": "PT28S",
-    "views": 1807,
+    "views": 1813,
     "likes": 18,
     "comments": 3
    },
@@ -1054,7 +1054,7 @@
     "published": "2026-12-05T01:00:28Z",
     "privacy": "public",
     "duration": "PT26S",
-    "views": 1535,
+    "views": 1537,
     "likes": 8,
     "comments": 1
    },
@@ -1704,7 +1704,7 @@
     "published": "2026-11-21T00:56:05Z",
     "privacy": "public",
     "duration": "PT33M54S",
-    "views": 211,
+    "views": 219,
     "likes": 3,
     "comments": 6
    },
@@ -1864,7 +1864,7 @@
     "published": "2026-11-18T01:00:30Z",
     "privacy": "public",
     "duration": "PT24S",
-    "views": 1159,
+    "views": 1160,
     "likes": 15,
     "comments": 1
    },
@@ -2134,7 +2134,7 @@
     "published": "2026-11-05T20:00:12Z",
     "privacy": "public",
     "duration": "PT34M56S",
-    "views": 169,
+    "views": 170,
     "likes": 2,
     "comments": 4
    },
@@ -2214,7 +2214,7 @@
     "published": "2026-11-03T16:00:38Z",
     "privacy": "public",
     "duration": "PT11M1S",
-    "views": 15,
+    "views": 16,
     "likes": 1,
     "comments": 1
    },
@@ -2264,7 +2264,7 @@
     "published": "2026-11-01T16:00:03Z",
     "privacy": "public",
     "duration": "PT11M33S",
-    "views": 22,
+    "views": 23,
     "likes": 2,
     "comments": 2
    },
@@ -3930,8 +3930,8 @@
    ],
    [
     "YT_SEARCH",
-    996,
-    387
+    994,
+    385
    ],
    [
     "RELATED_VIDEO",
@@ -3940,7 +3940,7 @@
    ],
    [
     "YT_OTHER_PAGE",
-    489,
+    491,
     144
    ],
    [
@@ -3960,8 +3960,8 @@
    ],
    [
     "SHORTS",
-    59921,
-    11666
+    59916,
+    11668
    ],
    [
     "HASHTAGS",
@@ -3983,11 +3983,15 @@
    "reports": 14,
    "by_video": {
     "01CzvRv6sns": {
-     "impressions": 130,
-     "ctr": 0.0308
+     "impressions": 89,
+     "ctr": 0.0112
     },
-    "1KUANk1uGtU": {
-     "impressions": 4,
+    "0c8WvCxQWHY": {
+     "impressions": 3,
+     "ctr": 0.0
+    },
+    "0xmoyQ9hZsc": {
+     "impressions": 1,
      "ctr": 0.0
     },
     "30zzYRt_Mgk": {
@@ -3995,244 +3999,144 @@
      "ctr": 0.0
     },
     "46PosTaa_4E": {
-     "impressions": 266,
-     "ctr": 0.0075
+     "impressions": 196,
+     "ctr": 0.0
     },
     "4X1O7pEr_FQ": {
-     "impressions": 35,
-     "ctr": 0.0
-    },
-    "50XkGgJ5nNQ": {
-     "impressions": 7,
-     "ctr": 0.0
-    },
-    "5EbwZdHC9wg": {
-     "impressions": 8,
+     "impressions": 43,
      "ctr": 0.0
     },
     "6sIg9L_rgX4": {
-     "impressions": 21,
-     "ctr": 0.0
-    },
-    "Axme_jcjEDY": {
-     "impressions": 26,
-     "ctr": 0.0
-    },
-    "BUdpUHJhU9E": {
-     "impressions": 49,
-     "ctr": 0.0
-    },
-    "BuIp2REquPw": {
-     "impressions": 46,
-     "ctr": 0.0
-    },
-    "C8TXhVDX4TU": {
-     "impressions": 13,
-     "ctr": 0.0
-    },
-    "EC0WSr5j72o": {
-     "impressions": 10,
-     "ctr": 0.1
-    },
-    "EiuFtCXkB_I": {
-     "impressions": 7,
-     "ctr": 0.0
-    },
-    "G03Sxe_dD9k": {
-     "impressions": 22,
-     "ctr": 0.0
-    },
-    "G3-diOgRqZ4": {
-     "impressions": 6,
-     "ctr": 0.0
-    },
-    "GRAWb3Xymmw": {
-     "impressions": 2,
-     "ctr": 0.5
-    },
-    "Hlr80lyDlwA": {
      "impressions": 15,
-     "ctr": 0.1333
-    },
-    "J_uFe3-xCVQ": {
-     "impressions": 8,
-     "ctr": 0.0
-    },
-    "KHL0yC9n4OU": {
-     "impressions": 3,
-     "ctr": 0.0
-    },
-    "McdCi05pBzg": {
-     "impressions": 4,
-     "ctr": 0.0
-    },
-    "NtLVgTN1dKU": {
-     "impressions": 22,
-     "ctr": 0.0909
-    },
-    "Sereu4zaxUU": {
-     "impressions": 7,
-     "ctr": 0.0
-    },
-    "T8kNy8MihKU": {
-     "impressions": 31,
-     "ctr": 0.0
-    },
-    "TGu4GdZ-ZbA": {
-     "impressions": 10,
-     "ctr": 0.0
-    },
-    "U2fo4PZtsoE": {
-     "impressions": 13,
-     "ctr": 0.0
-    },
-    "VrWOyOk0urw": {
-     "impressions": 5,
-     "ctr": 0.0
-    },
-    "XoUUxcJuzms": {
-     "impressions": 48,
-     "ctr": 0.0833
-    },
-    "aNnsMZQJ3p8": {
-     "impressions": 15,
-     "ctr": 0.0
-    },
-    "bJgBuP716E8": {
-     "impressions": 4,
-     "ctr": 0.0
-    },
-    "bWSnXlwtW04": {
-     "impressions": 5,
-     "ctr": 0.0
-    },
-    "bYX9vKEZYRI": {
-     "impressions": 5,
-     "ctr": 0.4
-    },
-    "cJ6ZFKlq0Sg": {
-     "impressions": 2,
-     "ctr": 0.0
-    },
-    "jEeGZM93D5M": {
-     "impressions": 10,
-     "ctr": 0.1
-    },
-    "jbZbPS173wc": {
-     "impressions": 9,
-     "ctr": 0.0
-    },
-    "kcXKsniiWhA": {
-     "impressions": 11,
-     "ctr": 0.0
-    },
-    "l3Wsfo7k-Lo": {
-     "impressions": 32,
-     "ctr": 0.0
-    },
-    "nEf7KCM5Ors": {
-     "impressions": 10,
-     "ctr": 0.0
-    },
-    "rIThuclXBko": {
-     "impressions": 3,
-     "ctr": 0.0
-    },
-    "rM0Lx2rsEOA": {
-     "impressions": 46,
-     "ctr": 0.0
-    },
-    "scoizFsVLp8": {
-     "impressions": 163,
-     "ctr": 0.0
-    },
-    "tVb-NHcaKPk": {
-     "impressions": 33,
-     "ctr": 0.0
-    },
-    "uWLZ8itX-rM": {
-     "impressions": 10,
-     "ctr": 0.0
-    },
-    "ugASzW14E9s": {
-     "impressions": 56,
-     "ctr": 0.0
-    },
-    "x1PAl5B-IeI": {
-     "impressions": 3,
-     "ctr": 0.0
-    },
-    "y4Fa9S6DJ54": {
-     "impressions": 39,
-     "ctr": 0.0513
-    },
-    "zRvnfbEpOdc": {
-     "impressions": 22,
-     "ctr": 0.0
-    },
-    "0c8WvCxQWHY": {
-     "impressions": 4,
-     "ctr": 0.0
-    },
-    "0xmoyQ9hZsc": {
-     "impressions": 2,
      "ctr": 0.0
     },
     "75qUKWJzcX0": {
+     "impressions": 5,
+     "ctr": 0.0
+    },
+    "Axme_jcjEDY": {
+     "impressions": 22,
+     "ctr": 0.0
+    },
+    "BUdpUHJhU9E": {
+     "impressions": 28,
+     "ctr": 0.0
+    },
+    "BuIp2REquPw": {
+     "impressions": 44,
+     "ctr": 0.0
+    },
+    "C8TXhVDX4TU": {
      "impressions": 8,
      "ctr": 0.0
     },
     "De9PfjL5DPY": {
-     "impressions": 9,
+     "impressions": 10,
+     "ctr": 0.0
+    },
+    "EC0WSr5j72o": {
+     "impressions": 7,
+     "ctr": 0.1429
+    },
+    "EiuFtCXkB_I": {
+     "impressions": 5,
      "ctr": 0.0
     },
     "FJSzAZG_B78": {
-     "impressions": 42,
+     "impressions": 41,
      "ctr": 0.0
     },
     "FtSXblbpc3U": {
-     "impressions": 11,
+     "impressions": 16,
+     "ctr": 0.0
+    },
+    "G03Sxe_dD9k": {
+     "impressions": 18,
      "ctr": 0.0
     },
     "LsSYju3eoRE": {
-     "impressions": 22,
-     "ctr": 0.0909
+     "impressions": 23,
+     "ctr": 0.087
+    },
+    "NtLVgTN1dKU": {
+     "impressions": 19,
+     "ctr": 0.1053
     },
     "OaGTyy0wnak": {
-     "impressions": 6,
+     "impressions": 5,
+     "ctr": 0.0
+    },
+    "Sereu4zaxUU": {
+     "impressions": 5,
+     "ctr": 0.0
+    },
+    "T8kNy8MihKU": {
+     "impressions": 23,
+     "ctr": 0.0
+    },
+    "TGu4GdZ-ZbA": {
+     "impressions": 8,
      "ctr": 0.0
     },
     "TPB5_pBj50U": {
-     "impressions": 2,
-     "ctr": 0.0
+     "impressions": 3,
+     "ctr": 0.3333
     },
     "UENS_VxBS74": {
      "impressions": 14,
      "ctr": 0.0
     },
+    "XoUUxcJuzms": {
+     "impressions": 40,
+     "ctr": 0.075
+    },
     "Y3ztJLv8Igg": {
-     "impressions": 54,
-     "ctr": 0.0185
+     "impressions": 53,
+     "ctr": 0.0377
     },
     "YTQT_qQYGSQ": {
-     "impressions": 26,
+     "impressions": 29,
      "ctr": 0.0
     },
     "cpWUzLRok5I": {
-     "impressions": 27,
+     "impressions": 30,
+     "ctr": 0.0
+    },
+    "l3Wsfo7k-Lo": {
+     "impressions": 23,
      "ctr": 0.0
     },
     "mnWI2sG69YU": {
      "impressions": 9,
      "ctr": 0.0
     },
+    "nWccTvDItMk": {
+     "impressions": 4,
+     "ctr": 0.0
+    },
     "naMTvf4CXt0": {
-     "impressions": 10,
-     "ctr": 0.1
+     "impressions": 12,
+     "ctr": 0.1667
+    },
+    "rM0Lx2rsEOA": {
+     "impressions": 42,
+     "ctr": 0.0
+    },
+    "scoizFsVLp8": {
+     "impressions": 143,
+     "ctr": 0.0
     },
     "tLN9SN6m6rs": {
-     "impressions": 7,
+     "impressions": 8,
+     "ctr": 0.125
+    },
+    "tVb-NHcaKPk": {
+     "impressions": 24,
      "ctr": 0.0
+    },
+    "ugASzW14E9s": {
+     "impressions": 48,
+     "ctr": 0.0833
     },
     "w7bg-vJ-qoc": {
      "impressions": 6,
@@ -4243,15 +4147,15 @@
      "ctr": 0.0
     },
     "wL6AU_k6grM": {
-     "impressions": 121,
-     "ctr": 0.0165
+     "impressions": 88,
+     "ctr": 0.0227
+    },
+    "y4Fa9S6DJ54": {
+     "impressions": 28,
+     "ctr": 0.0357
     },
     "zcv2grwSUyw": {
-     "impressions": 8,
-     "ctr": 0.0
-    },
-    "nWccTvDItMk": {
-     "impressions": 3,
+     "impressions": 7,
      "ctr": 0.0
     },
     "0fT1Q3iBt-M": {
@@ -4259,15 +4163,27 @@
      "ctr": 0.0
     },
     "1AV0X6lkH34": {
-     "impressions": 2,
+     "impressions": 3,
+     "ctr": 0.0
+    },
+    "5EbwZdHC9wg": {
+     "impressions": 6,
      "ctr": 0.0
     },
     "AzJRwVa9nt8": {
      "impressions": 4,
      "ctr": 0.0
     },
+    "KHL0yC9n4OU": {
+     "impressions": 2,
+     "ctr": 0.0
+    },
+    "U2fo4PZtsoE": {
+     "impressions": 12,
+     "ctr": 0.0
+    },
     "V1kQP7DZLs8": {
-     "impressions": 10,
+     "impressions": 15,
      "ctr": 0.0
     },
     "XYvuD5a9tU8": {
@@ -4275,55 +4191,99 @@
      "ctr": 0.0
     },
     "YWKXvmVLD18": {
-     "impressions": 17,
+     "impressions": 22,
      "ctr": 0.0
     },
-    "hyXmhbcr1OI": {
-     "impressions": 70,
-     "ctr": 0.0571
-    },
-    "rhLUZNJEqFo": {
-     "impressions": 76,
-     "ctr": 0.0
-    },
-    "rxGpPtUx0h4": {
+    "aNnsMZQJ3p8": {
      "impressions": 14,
      "ctr": 0.0
     },
+    "bYX9vKEZYRI": {
+     "impressions": 4,
+     "ctr": 0.5
+    },
+    "hyXmhbcr1OI": {
+     "impressions": 73,
+     "ctr": 0.0548
+    },
+    "jEeGZM93D5M": {
+     "impressions": 7,
+     "ctr": 0.0
+    },
+    "kcXKsniiWhA": {
+     "impressions": 10,
+     "ctr": 0.0
+    },
+    "rIThuclXBko": {
+     "impressions": 2,
+     "ctr": 0.0
+    },
+    "rhLUZNJEqFo": {
+     "impressions": 85,
+     "ctr": 0.0
+    },
+    "rxGpPtUx0h4": {
+     "impressions": 16,
+     "ctr": 0.0
+    },
     "tb-0953M_T8": {
-     "impressions": 17,
-     "ctr": 0.1176
+     "impressions": 19,
+     "ctr": 0.1053
+    },
+    "uWLZ8itX-rM": {
+     "impressions": 10,
+     "ctr": 0.0
     },
     "vfEdsxIDZZ0": {
-     "impressions": 3,
+     "impressions": 6,
      "ctr": 0.0
     },
     "xEqDcOZYHMA": {
      "impressions": 3,
      "ctr": 0.0
     },
+    "zRvnfbEpOdc": {
+     "impressions": 20,
+     "ctr": 0.0
+    },
     "zscU0YPpl_Y": {
      "impressions": 7,
      "ctr": 0.0
     },
-    "GBtH7GfGO3o": {
-     "impressions": 11,
-     "ctr": 0.1818
-    },
-    "HSrgGisF3Kw": {
+    "50XkGgJ5nNQ": {
      "impressions": 6,
      "ctr": 0.0
     },
+    "GBtH7GfGO3o": {
+     "impressions": 12,
+     "ctr": 0.1667
+    },
+    "HSrgGisF3Kw": {
+     "impressions": 7,
+     "ctr": 0.0
+    },
+    "Hlr80lyDlwA": {
+     "impressions": 17,
+     "ctr": 0.1176
+    },
+    "J_uFe3-xCVQ": {
+     "impressions": 14,
+     "ctr": 0.0
+    },
     "L1mWMoJvt60": {
-     "impressions": 27,
-     "ctr": 0.1111
+     "impressions": 32,
+     "ctr": 0.0938
     },
     "RWwPTGQF82o": {
      "impressions": 4,
      "ctr": 0.0
     },
     "hjctJRYvXwY": {
-     "impressions": 4,
+     "impressions": 5,
+     "ctr": 0.0
+    },
+    "jbZbPS173wc": {
+     "impressions": 8,
      "ctr": 0.0
     },
     "uTzcrqnoa4I": {
@@ -4331,88 +4291,136 @@
      "ctr": 0.0
     },
     "wHS5lDl-rdI": {
-     "impressions": 40,
-     "ctr": 0.05
+     "impressions": 43,
+     "ctr": 0.0465
+    },
+    "1KUANk1uGtU": {
+     "impressions": 7,
+     "ctr": 0.1429
     },
     "8ewnkK3_Pik": {
-     "impressions": 11,
+     "impressions": 16,
      "ctr": 0.0
     },
     "Ay2qGG6UjqI": {
      "impressions": 4,
      "ctr": 0.0
     },
+    "G3-diOgRqZ4": {
+     "impressions": 5,
+     "ctr": 0.0
+    },
     "LfoM0KAi8Yo": {
-     "impressions": 4,
+     "impressions": 7,
      "ctr": 0.0
     },
     "QICPYzghiNc": {
      "impressions": 3,
      "ctr": 0.0
     },
+    "VrWOyOk0urw": {
+     "impressions": 4,
+     "ctr": 0.0
+    },
+    "bJgBuP716E8": {
+     "impressions": 4,
+     "ctr": 0.0
+    },
+    "bWSnXlwtW04": {
+     "impressions": 4,
+     "ctr": 0.0
+    },
     "jfFx5yB_qFA": {
-     "impressions": 6,
+     "impressions": 7,
+     "ctr": 0.0
+    },
+    "nEf7KCM5Ors": {
+     "impressions": 9,
      "ctr": 0.0
     },
     "u2ShH8jAZb8": {
      "impressions": 12,
      "ctr": 0.0
     },
+    "x1PAl5B-IeI": {
+     "impressions": 3,
+     "ctr": 0.0
+    },
     "xQYyW_gWogk": {
-     "impressions": 4,
+     "impressions": 10,
      "ctr": 0.0
     },
     "1JvChP18QoA": {
-     "impressions": 24,
-     "ctr": 0.0417
+     "impressions": 31,
+     "ctr": 0.0645
     },
     "OhEaLZNcnOE": {
-     "impressions": 13,
-     "ctr": 0.2308
+     "impressions": 21,
+     "ctr": 0.1905
     },
     "58XEQ2pWgXo": {
-     "impressions": 1261,
-     "ctr": 0.0079
+     "impressions": 2032,
+     "ctr": 0.0084
     },
     "PeSqdBWNoz8": {
      "impressions": 1,
      "ctr": 0.0
     },
     "iHu31E8tX_k": {
-     "impressions": 7,
+     "impressions": 11,
      "ctr": 0.0
     },
     "u8LEGQi_v-o": {
-     "impressions": 7,
+     "impressions": 12,
      "ctr": 0.0
     },
     "viQTj4DdzfU": {
-     "impressions": 44,
-     "ctr": 0.0227
+     "impressions": 77,
+     "ctr": 0.026
     },
     "IgQF68CMycI": {
-     "impressions": 3,
+     "impressions": 6,
      "ctr": 0.3333
     },
     "PeOxQ3F3vqE": {
-     "impressions": 11,
-     "ctr": 0.0909
+     "impressions": 24,
+     "ctr": 0.0833
+    },
+    "cJ6ZFKlq0Sg": {
+     "impressions": 2,
+     "ctr": 0.0
     },
     "eNV_qLTs2Js": {
-     "impressions": 4,
+     "impressions": 6,
      "ctr": 0.0
     },
     "sh1qNCbFiCs": {
-     "impressions": 20,
+     "impressions": 37,
      "ctr": 0.0
     },
     "VzibqTortIA": {
-     "impressions": 6,
-     "ctr": 0.1667
+     "impressions": 24,
+     "ctr": 0.0833
     },
     "YUlNZcDLG_s": {
-     "impressions": 17,
-     "ctr": 0.0588
+     "impressions": 25,
+     "ctr": 0.04
+    },
+    "3i2gQQ1wsXA": {
+     "impressions": 1,
+     "ctr": 0.0
+    },
+    "7DlePjGTv80": {
+     "impressions": 681,
+     "ctr": 0.0147
+    },
+    "bqhLYRWVNB0": {
+     "impressions": 33,
+     "ctr": 0.0606
+    },
+    "pWWdsHS5aMs": {
+     "impressions": 27,
+     "ctr": 0.0
     }
    }
   }
@@ -4420,23 +4428,36 @@
  "instagram": {
   "profile": {
    "username": "alphadog.studio",
-   "followers_count": 178,
-   "media_count": 151,
+   "followers_count": 180,
+   "media_count": 152,
    "id": "28926959546914399"
   },
   "media": [
    {
+    "id": "17989333677068724",
+    "at": "2026-12-22T01:09:27+0000",
+    "caption": "On the night of April twelfth, nineteen ninety-five, part of the old Sentinel sl",
+    "likes": 10,
+    "comments": 1,
+    "views": 1151,
+    "reach": 1034,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 12,
+    "ig_reels_avg_watch_time": 10856
+   },
+   {
     "id": "18651536572011503",
     "at": "2026-12-21T20:13:18+0000",
     "caption": "For more than forty years, Underwood's lodge stood on the lakebed. Then, on Janu",
-    "likes": 0,
+    "likes": 3,
     "comments": 1,
-    "views": 164,
-    "reach": 139,
+    "views": 452,
+    "reach": 407,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 9127
+    "total_interactions": 5,
+    "ig_reels_avg_watch_time": 8773
    },
    {
     "id": "17892681303690562",
@@ -4444,12 +4465,12 @@
     "caption": "On the Fourth of July, twenty twenty, a dog died about an hour after playing in ",
     "likes": 11,
     "comments": 1,
-    "views": 1515,
-    "reach": 1335,
+    "views": 1539,
+    "reach": 1358,
     "saved": 0,
     "shares": 0,
     "total_interactions": 12,
-    "ig_reels_avg_watch_time": 12611
+    "ig_reels_avg_watch_time": 12563
    },
    {
     "id": "18118082003611340",
@@ -4457,12 +4478,12 @@
     "caption": "And here's the part that surprised us most. The Park Service says a flow that hi",
     "likes": 19,
     "comments": 1,
-    "views": 3771,
-    "reach": 3296,
+    "views": 4129,
+    "reach": 3607,
     "saved": 3,
     "shares": 1,
     "total_interactions": 24,
-    "ig_reels_avg_watch_time": 15101
+    "ig_reels_avg_watch_time": 15186
    },
    {
     "id": "18133492066882451",
@@ -4470,12 +4491,12 @@
     "caption": "At two twenty-two that afternoon, the National Weather Service issues a flash fl",
     "likes": 19,
     "comments": 1,
-    "views": 5048,
-    "reach": 3795,
+    "views": 5084,
+    "reach": 3815,
     "saved": 5,
     "shares": 2,
     "total_interactions": 30,
-    "ig_reels_avg_watch_time": 14107
+    "ig_reels_avg_watch_time": 14097
    },
    {
     "id": "17877156072641341",
@@ -4496,12 +4517,12 @@
     "caption": "The hotel in the middle of Zion Canyon sits on the bottom of a lake that vanishe",
     "likes": 2,
     "comments": 1,
-    "views": 218,
-    "reach": 200,
+    "views": 219,
+    "reach": 201,
     "saved": 0,
     "shares": 0,
     "total_interactions": 3,
-    "ig_reels_avg_watch_time": 7748
+    "ig_reels_avg_watch_time": 7735
    },
    {
     "id": "18086444945353042",
@@ -4509,12 +4530,12 @@
     "caption": "In July 1993 a church group set out to descend Kolob Creek. The last adult and t",
     "likes": 4,
     "comments": 1,
-    "views": 433,
-    "reach": 381,
+    "views": 436,
+    "reach": 383,
     "saved": 0,
     "shares": 0,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 9082
+    "ig_reels_avg_watch_time": 9122
    },
    {
     "id": "18085292360735968",
@@ -4522,12 +4543,12 @@
     "caption": "The Virgin River drops 71 feet for every mile it runs through Zion. The Mississi",
     "likes": 3,
     "comments": 1,
-    "views": 425,
-    "reach": 502,
+    "views": 426,
+    "reach": 503,
     "saved": 0,
     "shares": 0,
     "total_interactions": 5,
-    "ig_reels_avg_watch_time": 7907
+    "ig_reels_avg_watch_time": 7896
    },
    {
     "id": "18135172441694863",
@@ -4548,12 +4569,12 @@
     "caption": "In September 2015, barely more than half an inch of rain fell in about an hour. ",
     "likes": 6,
     "comments": 1,
-    "views": 1445,
-    "reach": 1253,
+    "views": 1447,
+    "reach": 1255,
     "saved": 0,
     "shares": 0,
     "total_interactions": 8,
-    "ig_reels_avg_watch_time": 9450
+    "ig_reels_avg_watch_time": 9458
    },
    {
     "id": "18117016946138431",
@@ -4587,12 +4608,12 @@
     "caption": "The meadows, the cottonwoods, the road and the lodge lawn of Zion Canyon all sit",
     "likes": 1,
     "comments": 1,
-    "views": 191,
-    "reach": 176,
+    "views": 192,
+    "reach": 177,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 7580
+    "ig_reels_avg_watch_time": 7556
    },
    {
     "id": "18139186588743278",
@@ -4652,12 +4673,12 @@
     "caption": "Cyanobacteria help form the dark crust on Zion's soil, the living skin that hold",
     "likes": 14,
     "comments": 1,
-    "views": 1177,
-    "reach": 1064,
+    "views": 1179,
+    "reach": 1066,
     "saved": 1,
     "shares": 0,
     "total_interactions": 16,
-    "ig_reels_avg_watch_time": 13194
+    "ig_reels_avg_watch_time": 13219
    },
    {
     "id": "17999583422844555",
@@ -5061,19 +5082,6 @@
     "shares": 0,
     "total_interactions": 6,
     "ig_reels_avg_watch_time": 13706
-   },
-   {
-    "id": "18101137097545657",
-    "at": "2026-11-26T01:09:11+0000",
-    "caption": "Zion National Park history: Taller than 11 ft 4 in? This tunnel says no.\n\nZion's",
-    "likes": 3,
-    "comments": 1,
-    "views": 243,
-    "reach": 216,
-    "saved": 2,
-    "shares": 0,
-    "total_interactions": 7,
-    "ig_reels_avg_watch_time": 8301
    }
   ]
  },
@@ -5085,10 +5093,18 @@
   },
   "posts": [
    {
+    "id": "103210859154410_1158160790316246",
+    "at": "2026-12-22T01:10:06+0000",
+    "text": "On the night of April twelfth, nineteen ninety-five, part of the old Sentinel sl",
+    "reactions": 0,
+    "comments": 1,
+    "shares": 0
+   },
+   {
     "id": "103210859154410_1157924787006513",
     "at": "2026-12-21T20:14:00+0000",
     "text": "For more than forty years, Underwood's lodge stood on the lakebed. Then, on Janu",
-    "reactions": 0,
+    "reactions": 1,
     "comments": 1,
     "shares": 0
    },
@@ -5475,24 +5491,25 @@
     "reactions": 0,
     "comments": 1,
     "shares": 0
-   },
-   {
-    "id": "103210859154410_1129993266466332",
-    "at": "2026-11-26T01:09:45+0000",
-    "text": "Zion National Park history: Taller than 11 ft 4 in? This tunnel says no.\n\nZion's",
-    "reactions": 0,
-    "comments": 1,
-    "shares": 0
    }
   ],
   "reels": [
    {
+    "id": "1697627245362429",
+    "at": "2026-12-22T01:09:36+0000",
+    "text": "On the night of April twelfth, nineteen ninety-five, part of the old Sentinel sl",
+    "fb_reels_total_plays": 1,
+    "blue_reels_play_count": 1,
+    "post_video_avg_time_watched": 3763,
+    "post_video_followers": 0
+   },
+   {
     "id": "1025342516802794",
     "at": "2026-12-21T20:13:28+0000",
     "text": "For more than forty years, Underwood's lodge stood on the lakebed. Then, on Janu",
-    "fb_reels_total_plays": 0,
-    "blue_reels_play_count": 0,
-    "post_video_avg_time_watched": 0,
+    "fb_reels_total_plays": 1,
+    "blue_reels_play_count": 1,
+    "post_video_avg_time_watched": 2973,
     "post_video_followers": 0
    },
    {
@@ -5926,15 +5943,6 @@
     "blue_reels_play_count": 1,
     "post_video_avg_time_watched": 1481,
     "post_video_followers": 0
-   },
-   {
-    "id": "1510492490937876",
-    "at": "2026-11-26T01:09:21+0000",
-    "text": "Zion National Park history: Taller than 11 ft 4 in? This tunnel says no.\n\nZion's",
-    "fb_reels_total_plays": 2,
-    "blue_reels_play_count": 1,
-    "post_video_avg_time_watched": 1346,
-    "post_video_followers": 0
    }
   ]
  },
@@ -5942,12 +5950,32 @@
   "handle": "alphadogstudio",
   "videos": [
    {
+    "id": "7721958566554275086",
+    "at": "2026-12-22T03:03:07Z",
+    "title": "On the night of April twelfth, nineteen ninety-five, part of the old ...",
+    "duration": 30,
+    "views": 185,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0
+   },
+   {
+    "id": "7721912227267120398",
+    "at": "2026-12-22T00:03:17Z",
+    "title": "For more than forty years, Underwood's lodge stood on the lakebed. Th...",
+    "duration": 24,
+    "views": 190,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0
+   },
+   {
     "id": "7721587127221325070",
     "at": "2026-12-21T03:02:00Z",
     "title": "On the Fourth of July, twenty twenty, a dog died about an hour after ...",
     "duration": 27,
-    "views": 176,
-    "likes": 3,
+    "views": 225,
+    "likes": 5,
     "comments": 0,
     "shares": 0
    },
@@ -5956,8 +5984,8 @@
     "at": "2026-12-21T00:02:41Z",
     "title": "And here's the part that surprised us most. The Park Service says a f...",
     "duration": 31,
-    "views": 236,
-    "likes": 2,
+    "views": 352,
+    "likes": 6,
     "comments": 0,
     "shares": 0
    },
@@ -5966,7 +5994,7 @@
     "at": "2026-12-20T03:01:48Z",
     "title": "At two twenty-two that afternoon, the National Weather Service issues...",
     "duration": 19,
-    "views": 397,
+    "views": 421,
     "likes": 8,
     "comments": 0,
     "shares": 0
@@ -5976,7 +6004,7 @@
     "at": "2026-12-20T00:02:06Z",
     "title": "About 4,800 years ago a huge part of the canyon wall near a peak call...",
     "duration": 24,
-    "views": 220,
+    "views": 223,
     "likes": 4,
     "comments": 0,
     "shares": 0
@@ -5986,7 +6014,7 @@
     "at": "2026-12-19T03:01:51Z",
     "title": "The hotel in the middle of Zion Canyon sits on the bottom of a lake t...",
     "duration": 25,
-    "views": 146,
+    "views": 147,
     "likes": 1,
     "comments": 0,
     "shares": 1
@@ -6046,7 +6074,7 @@
     "at": "2026-12-16T03:02:07Z",
     "title": "University of Utah researchers dated the Zion slide using beryllium-1...",
     "duration": 22,
-    "views": 120,
+    "views": 121,
     "likes": 0,
     "comments": 0,
     "shares": 0
@@ -6106,7 +6134,7 @@
     "at": "2026-12-13T03:01:33Z",
     "title": "Cyanobacteria help form the dark crust on Zion's soil, the living ski...",
     "duration": 26,
-    "views": 149,
+    "views": 150,
     "likes": 5,
     "comments": 0,
     "shares": 0
@@ -6116,7 +6144,7 @@
     "at": "2026-12-13T00:01:36Z",
     "title": "The park closes the Narrows when the river runs above 150 cubic feet ...",
     "duration": 24,
-    "views": 199,
+    "views": 201,
     "likes": 5,
     "comments": 0,
     "shares": 0
@@ -6296,7 +6324,7 @@
     "at": "2026-12-03T22:02:48Z",
     "title": "The Narrows from the top down: 16 miles one way from Chamberlain's Ra...",
     "duration": 24,
-    "views": 355,
+    "views": 362,
     "likes": 8,
     "comments": 1,
     "shares": 0
@@ -6520,28 +6548,8 @@
     "likes": 9,
     "comments": 0,
     "shares": 0
-   },
-   {
-    "id": "7710408639902698766",
-    "at": "2026-11-21T00:03:28Z",
-    "title": "Five thousand tons of rock, and no visitor killed. In nineteen sixty-...",
-    "duration": 25,
-    "views": 246,
-    "likes": 3,
-    "comments": 0,
-    "shares": 0
-   },
-   {
-    "id": "7710083417337089294",
-    "at": "2026-11-20T03:01:46Z",
-    "title": "Fewer than eighty deer became six hundred. Two Oregon State ecologist...",
-    "duration": 35,
-    "views": 127,
-    "likes": 4,
-    "comments": 0,
-    "shares": 0
    }
   ],
-  "listed": 126
+  "listed": 128
  }
 }
