@@ -1229,7 +1229,12 @@
   "file": "yo_p1_yos6.mp4",
   "due": "2026-12-26T00:00:00Z",
   "service": "tiktok",
-  "text": "On 30 June 1864 President Abraham Lincoln signed the Yosemite Grant, handing the valley and the Mariposa Grove to California for public use, resort and recreation.\\n\\nPhoto: Diliff (CC BY-SA 3.0). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Yosemite\\n\\n#Yosemite #YosemiteNationalPark #History #NationalParks"
+  "text": "On 30 June 1864 President Abraham Lincoln signed the Yosemite Grant, handing the valley and the Mariposa Grove to California for public use, resort and recreation.\\n\\nPhoto: Diliff (CC BY-SA 3.0). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Yosemite\\n\\n#Yosemite #YosemiteNationalPark #History #NationalParks",
+  "scheduled": {
+   "buffer_id": "6b29cd0cb3b57be55d0a22c4",
+   "at": "2026-12-22T01:06:16Z",
+   "due": "2026-12-26T00:00:00Z"
+  }
  },
  {
   "mode": "post",
