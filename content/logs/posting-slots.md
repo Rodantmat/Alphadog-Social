@@ -703,3 +703,13 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - V52 guard: GUARD ok, nothing held (no V52 HELD). No DUPLICATE BLOCKED lines.
 - Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch step succeeded.
 - No overdue un-posted items in queue (230 undone, none due). Next due: z9t5 ig/fb 2026-12-22 02:00Z.
+
+## 2026-12-22 02:40 UTC OK
+- Run 18:05 PT slot (Stories). social-post run 50950661123: success, all steps green. Dispatched by scheduled task trig_01P4XyQLKcbLQf8uFgapxPvB.
+- Posted z9t5_ig (Instagram story) media_id 18382661848244213 at 02:15:54Z.
+- Posted z9t5_fb (Facebook story) video_id 1866394054506806, post_id 1558080449568404 (Facebook reports video processing).
+- Overdue items before run: z9t5_ig and z9t5_fb (both due 2026-12-22 02:00Z). Both now marked done. Re-check after run: 0 overdue, 0 undone-and-due.
+- TikTok backlog -> Buffer: nothing to feed (no unscheduled items due within 4 days).
+- V52 guard: no HELD lines, no holds in queue. No DUPLICATE BLOCKED lines.
+- Not this task: yt-link run 50948356339 concluded failure at 01:50Z; not touched.
+- Run ids used: 50950661123 (social-post, dispatched), 50948356339 (context only).
