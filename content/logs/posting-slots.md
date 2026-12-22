@@ -713,3 +713,13 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - V52 guard: no HELD lines, no holds in queue. No DUPLICATE BLOCKED lines.
 - Not this task: yt-link run 50948356339 concluded failure at 01:50Z; not touched.
 - Run ids used: 50950661123 (social-post, dispatched), 50948356339 (context only).
+
+## 2026-12-22 19:12 UTC OK
+- OK. Run 11:05 PT slot (Stories). social-post run 51144410150: success, all steps green. Dispatched by scheduled task trig_01P4XyQLKcbLQf8uFgapxPvB.
+- Posted z9t6_ig (Instagram story) media_id 18066037646534914 at 19:10:41Z.
+- Posted z9t6_fb (Facebook story) video_id 2482475555616517, post_id 1196122072835093 (Facebook reports video processing).
+- Overdue before run: none. After run: 0 items past due and undone (226 pending, all future; next yos1 ig/fb 2026-12-23 01:00Z = 17:00 PT).
+- TikTok backlog -> Buffer: nothing to feed (no unscheduled items due within 4 days).
+- V52 guard: no HELD lines, no holds hit this run. No DUPLICATE BLOCKED lines.
+- Download-artifact steps logged "Artifact not found" for shorts and promo (step conclusions still success; posts unaffected).
+- Run ids used: 51144410150 (social-post, dispatched).
