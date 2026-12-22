@@ -8464,7 +8464,13 @@
   "at": "2026-12-22T01:00:00Z",
   "caption": "On the night of April twelfth, nineteen ninety-five, part of the old Sentinel slide moved again. A landslide more than five hundred feet long, over a hundred thousand cubic yards of rock and soil, slid into the Virgin River and blocked it. A small lake began to form behind it.\n\nVideo: the channel's own footage from Zion, Kanarraville Falls and the Narrows (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "17989333677068724",
+   "permalink": "https://www.instagram.com/reel/DhO1rfMJWzP/",
+   "posted": "2026-12-22T01:09:27+0000",
+   "at": "2026-12-22T01:09:03Z"
+  }
  },
  {
   "id": "z9s5_fb",
@@ -8472,7 +8478,40 @@
   "file": "zion_p9_z9s5.mp4",
   "at": "2026-12-22T01:00:00Z",
   "caption": "On the night of April twelfth, nineteen ninety-five, part of the old Sentinel slide moved again. A landslide more than five hundred feet long, over a hundred thousand cubic yards of rock and soil, slid into the Virgin River and blocked it. A small lake began to form behind it.\n\nVideo: the channel's own footage from Zion, Kanarraville Falls and the Narrows (2021). Photos: NPS/NPGallery, USGS and Wikimedia Commons (public domain, CC0).\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Zion — link in the first comment 👇\n\n#Zion #ZionNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/ugASzW14E9s",
+  "done": {
+   "video_id": "1697627245362429",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1158160790316246"
+   },
+   "permalink": "https://www.facebook.com/reel/1697627245362429/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 31609150
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-22T01:09:36+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1697627245362429_29597076673283895"
+   },
+   "status_errors": null,
+   "at": "2026-12-22T01:09:03Z"
+  }
  },
  {
   "id": "z9t1_ig",
