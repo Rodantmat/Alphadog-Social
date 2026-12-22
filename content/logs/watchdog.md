@@ -457,3 +457,12 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - yt-followup: 50 comment_*.json pending. Earliest after=2026-12-22T20:06Z, not yet due; none more than 30 min past. No dispatch. Last yt-followup run 51114295067 success.
 - V52 holds: none among missed items.
 - Run ids: 51144410150, 51122644959, 51027409547, 51037204536, 51114295067. Log write via social_put_file.
+
+## 2026-12-22 20:36 UTC ALERT
+- Missed posts: none. 390 queue items are past due; all have a done receipt. No holds in the queue. Nothing posted this run.
+- TikTok backlog: 146 items, none past due without a scheduled field.
+- V52 holds: none.
+- social-post, last 4 runs: all success (51157117793, 51144410150, 51122644959, 51027409547). No step failures.
+- yt-link FAILED run 51037204536 (2026-12-22 10:43 UTC), step "Link": YouTube Studio session check returned status login (rolling session copy from 2026-11-29), exit code 2. The YouTube session needs refreshing. Not retried. No yt-link backup dispatch (this is not the 02:35Z run). No successful yt-link run since then.
+- yt-followup: 52 pending comment_*.json files. Earliest after=2026-12-22T20:06Z (NVHJqi6RVBs), 30 min at about 20:36Z. Not yet over 30 min at check time, so no dispatch. Last yt-followup run 51114295067 success.
+- Run ids used: 51157117793, 51144410150, 51122644959, 51027409547, 51037204536, 51114295067. Log write via social_put_file.
