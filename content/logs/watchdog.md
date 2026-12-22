@@ -449,3 +449,11 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - yt-link: 02:35Z backup dispatched once (no success in the last 12h). Run 50955516612 (02:36Z) FAILED in step "Link", exit code 2, same as prior runs (YouTube Studio session rejected, status: login). Earlier failures: 50948356339 (01:50Z), 50919634695 (2026-12-21 22:56Z). Owner action: fresh YouTube Studio login.
 - Other: spotify-keepalive 50928518877 (2026-12-21 23:47Z) failed; outside watchdog scope, not investigated.
 - Run ids: yt-link 50955516612 (dispatched, failure); yt-link 50948356339, 50919634695 (failure); social-post 50950661123, 50941306134 (success).
+## 2026-12-22 19:36 UTC ALERT
+- Missed posts: none. 390 queue items due in the past all have a done record; newest posted z9t6_ig and z9t6_fb at 2026-12-22T19:00Z. Nothing dispatched.
+- TikTok backlog: 89 past-due items, all have a scheduled field.
+- Latest social-post runs (51144410150 19:06Z, 51122644959 17:25Z, 51027409547 09:54Z): all success. No failures in the last 30 runs.
+- yt-link: last run 51037204536 (2026-12-22 10:43Z) conclusion failure. Failing step: Link, exit code 2, log line "studio status: login", so the YouTube Studio session needs refreshing. Backup dispatch not applicable: this is the 11:35 PT run, not the 18:35 PT run.
+- yt-followup: 50 comment_*.json pending. Earliest after=2026-12-22T20:06Z, not yet due; none more than 30 min past. No dispatch. Last yt-followup run 51114295067 success.
+- V52 holds: none among missed items.
+- Run ids: 51144410150, 51122644959, 51027409547, 51037204536, 51114295067. Log write via social_put_file.
