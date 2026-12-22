@@ -1,0 +1,36 @@
+name: queue-realign
+# One-shot: reorder pending reels/stories after 2026-12-26T02:00Z so Yosemite P2/P3/film Shorts run right after each release, other parks after. Slots and ig/fb pairs preserved.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: { group: social-post, cancel-in-progress: false }
+jobs:
+  realign:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import json,re,collections
+          p="content/social_queue.json"; q=json.load(open(p)); CUT="2026-12-26T02:00:00Z"
+          kind=lambda x:"story" if x["platform"].endswith("story") else ("reel" if x["platform"] in("instagram","facebook") else None)
+          gid=lambda x:re.sub(r"_(ig|fb)$","",x["id"])
+          def rank(x):
+              m=re.match(r"yo_p(\d)_",x["file"].split("/")[-1]); return int(m.group(1)) if m else 9
+          ch=0
+          for k in("reel","story"):
+              ents=[x for x in q if not x.get("done") and kind(x)==k and x["at"]>CUT]
+              g=collections.OrderedDict()
+              for x in sorted(ents,key=lambda x:x["at"]): g.setdefault(gid(x),[]).append(x)
+              slots=sorted({x["at"] for x in ents}); assert len(slots)==len(g)
+              for s,(_,es) in zip(slots,sorted(g.items(),key=lambda kv:(rank(kv[1][0]),kv[1][0]["at"]))):
+                  for e in es:
+                      if e["at"]!=s: e["at"]=s; ch+=1
+          json.dump(q,open(p,"w"),indent=1); print("changed",ch)
+          PY
+          git config user.name "alphadog-bot"; git config user.email "bot@users.noreply.github.com"
+          git add content/social_queue.json; git diff --cached --quiet && exit 0
+          git commit -qm "queue: realign Yosemite P2/P3/film shorts after releases"
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; git rebase --abort 2>/dev/null || true; sleep $((i*5)); done
