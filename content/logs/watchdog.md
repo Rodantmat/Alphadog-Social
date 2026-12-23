@@ -466,3 +466,13 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - yt-link FAILED run 51037204536 (2026-12-22 10:43 UTC), step "Link": YouTube Studio session check returned status login (rolling session copy from 2026-11-29), exit code 2. The YouTube session needs refreshing. Not retried. No yt-link backup dispatch (this is not the 02:35Z run). No successful yt-link run since then.
 - yt-followup: 52 pending comment_*.json files. Earliest after=2026-12-22T20:06Z (NVHJqi6RVBs), 30 min at about 20:36Z. Not yet over 30 min at check time, so no dispatch. Last yt-followup run 51114295067 success.
 - Run ids used: 51157117793, 51144410150, 51122644959, 51027409547, 51037204536, 51114295067. Log write via social_put_file.
+
+## 2026-12-23 01:36 UTC ALERT
+- ALERT: yt-link run 51202887063 (2026-12-22 23:56Z) FAILED in step "Link": exit 2, "status: login" (YouTube Studio session rejected; rolling copy from 2026-11-29). Owner action: manual YouTube Studio re-login. Not retried.
+- Posts missed: 0. social_queue.json: 616 items, 392 past-due; every past-due item has a "done" record with a success marker (posted / finish / media_id); none past-due without done and without hold. Nothing posted now, no only= overrides, queue not edited.
+- V52 holds on past-due items: none.
+- tiktok_backlog.json: 146 items, 89 past-due, every one has "scheduled"; none unscheduled, none held.
+- yt-followup: every pending comment_*.json read; none more than 30 min past its after-time. comment Oe72LIFPYzw is due 01:06Z (29 min at check), so it is overdue on the next run if still pending. Not dispatched this run.
+- yt-link: no success in the last 12 hours. Backup dispatch not applicable (this is the 17:36 PT run, not the 02:35Z slot). Not dispatched.
+- social-post, latest runs: 51214875437 (01:05Z), 51184587281 (22:18Z), 51157117793 (20:05Z) all success. The bridge list reaches about 31 runs, so the 4th-latest social-post run is not visible here.
+- Run ids used: social-post 51214875437, 51184587281, 51157117793 (success); yt-link 51202887063 (failure); no dispatches.
