@@ -486,3 +486,12 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - yt-followup 51227528155 (02:23Z) success: posted comment Oe72LIFPYzw; the rest are not yet due (after in the future). Nothing overdue.
 - FAILING yt-link 51202887063 (2026-12-22 23:56Z): step Link failed, scripts/yt_studio_link.py printed `status: login` (YouTube Studio rolling session from 2026-11-29 no longer logged in). Needs a fresh YT_STUDIO_SESSION.
 - Backup dispatch yt-link at 02:35Z (no successful yt-link in 12h): run 51229660088 queued.
+
+## 2026-12-23 19:36 UTC ALERT
+- Missed posts: none (queue 616 items; every item with "at" in the past has "done"; no holds; no V52 holds). Posted now: none.
+- social-post runs (latest in window): 51414486231 (19:05Z) success, 51389486942 (17:04Z) success, 51300171727 (09:39Z) success. The 30-run window holds only 3 social-post runs, so the 4th-latest is older than the window and was not checked.
+- TikTok backlog: 146 items, none past due, unscheduled and unheld.
+- yt-followup: sampled 3 of ~50 content/pending/comment_*.json (after 2027-01-03 to 2027-01-09, all future). Not every file was read; no dispatch.
+- ALERT yt-link: run 51313593718 (2026-12-23 10:49Z) failed at step "Link", exit code 2: YouTube Studio session not logged in (log: "status: login", rolling session copy from 2026-11-29). Needs a fresh YT Studio session login. No later yt-link run exists in the window.
+- yt-link backup dispatch: not due (runs only at the 02:35Z watchdog run); not dispatched.
+- Run ids used: 51414486231, 51389486942, 51300171727, 51313593718, 51392874123, 51305084395.
