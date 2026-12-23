@@ -8849,14 +8849,29 @@
   "platform": "instagram_story",
   "file": "yo_p1_yot1.mp4",
   "at": "2026-12-23T02:00:00Z",
-  "story_v2": "How Yosemite was made | yosemite1"
+  "story_v2": "How Yosemite was made | yosemite1",
+  "done": {
+   "media_id": "18106309100069163",
+   "story": true,
+   "at": "2026-12-23T02:14:49Z"
+  }
  },
  {
   "id": "yot1_fb",
   "platform": "facebook_story",
   "file": "yo_p1_yot1.mp4",
   "at": "2026-12-23T02:00:00Z",
-  "story_v2": "How Yosemite was made | yosemite1"
+  "story_v2": "How Yosemite was made | yosemite1",
+  "done": {
+   "video_id": "1134779656217992",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "962434150169456"
+   },
+   "story": true,
+   "at": "2026-12-23T02:14:49Z"
+  }
  },
  {
   "id": "yot2_ig",
