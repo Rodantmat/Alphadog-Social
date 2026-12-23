@@ -162,3 +162,14 @@ RUN START 2026-12-21 21:23 PT (scheduled catch-up agent)
 LAST_OK_DATE=2026-12-09
 
 RUN START 2026-12-22 21:23 PT (scheduled catch-up agent)
+
+### Daily agent run 2026-12-22 21:23-21:45 PT (days 12-10..12-22 NOT marked OK)
+1. POSTS: nothing overdue. social_queue.json: 222 not-done items, next 12-23T19:00Z (yot2_fb), last 2027-01-20T01:00Z (lead well above 5 days). Latest done yos1_ig/fb 12-23 01:00Z, yot1_ig/fb stories 02:00Z. social-post runs 12-23 01:05Z, 02:05Z, 02:45Z all success. Per-platform live check not done (no browser session).
+2. SHORTS -> FILM LINKS: BLOCKED. connectedFolders empty; folder access prompt for D:\_Organizer sent again and unanswered (unattended). Last full pass 12-11 09:35 PT. Cloud yt-link runs 51202887063 (12-22 23:56Z) and 51229660088 (12-23 02:36Z) failed (Studio login dead).
+3. AUDIO/SPOTIFY: not attempted (needs PC runner). Yosemite film 7DlePjGTv80 still has no film-map entry / ES+PT dubs. Spotify Creators session still needs interactive re-login (keepalive NOT_LOGGED_IN 12-21). Zion film PT still failed.
+4. METRICS (latest.json 12-22 19:57Z): subs 56; channel views 67,292; 126 videos. Studio-only numbers (28d views/hours, qualified hours) and Spotify plays not collectable unattended.
+5. HEALTH: only failures in last ~7 h visible: yt-link x2 (known login-dead). Rest success.
+- QA flag (V55): public Shorts over 30 s, e.g. uKSoRX2Z5xQ (31 s, 12-22 01:00Z) and many older ones (32-59 s). Not changed (no deletions allowed); builder should keep new Shorts <=30 s.
+- Owner action: 12th day pending; approve D:\_Organizer prompt or run an interactive session for the link pass, Yosemite film map/dubs, Spotify re-login.
+
+LAST_OK_DATE=2026-12-09
