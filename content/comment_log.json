@@ -78,5 +78,25 @@
   "action": "reply",
   "reason": "Friendly, short greeting reply fitting Rodo's persona.",
   "reply": "Hey Rhea! Thanks for dropping by. If you love stories about the parks, the full story is on our YouTube channel, AlphaDog Studio 🐺"
+ },
+ {
+  "t": "2026-12-23T10:57Z",
+  "platform": "youtube",
+  "comment_id": "Ugwjp4ujnaV3cl2qhRh4AaABAg",
+  "user": "garypalmer2066",
+  "comment": "And it was called The Grand River, before changed to the Colorado River",
+  "action": "reply",
+  "reason": "Acknowledges the viewer's correct historical fact warmly and briefly in Rodo's voice.",
+  "reply": "Spot on! The upper stretch actually kept the name Grand River until 1921, when Colorado petitioned to change it. 🌊"
+ },
+ {
+  "t": "2026-12-23T10:57Z",
+  "platform": "youtube",
+  "comment_id": "UgymaqXsQ_K-G1d80xx4AaABAg",
+  "user": "garypalmer2066",
+  "comment": "Took us 3 days with ropes in 1980",
+  "action": "reply",
+  "reason": "Warm and engaging acknowledgment of the user's personal climbing experience without inventing facts.",
+  "reply": "Three days is still an incredible achievement, Gary! El Cap is no joke with or without ropes. 🧗‍♂️"
  }
 ]
