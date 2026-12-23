@@ -160,3 +160,5 @@ RUN START 2026-12-21 21:23 PT (scheduled catch-up agent)
 - Owner action: 11th day pending; interactive session needed for link pass, Yosemite film map/dubs, Spotify re-login.
 
 LAST_OK_DATE=2026-12-09
+
+RUN START 2026-12-22 21:23 PT (scheduled catch-up agent)
