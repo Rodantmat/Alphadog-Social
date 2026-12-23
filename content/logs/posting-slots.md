@@ -569,7 +569,7 @@
 - Posted z8t4_fb (story) video 1187369750680203, post 1415646223790779, status Processing.
 - TikTok backlog -> Buffer: nothing to feed (no items due within 4 days).
 - V52 guard: GUARD ok, nothing held. No V52 HELD entries. No DUPLICATE BLOCKED lines seen.
-- Non-fatal: download-artifact \shorts\ and \promo\ not found; footage-branch fallback step succeeded (same as earlier runs).
+- Non-fatal: download-artifact "shorts" and "promo" not found; footage-branch fallback step succeeded (same as earlier runs).
 - No overdue un-posted items (queue checked; the only unposted items are future: z8s4 ig/fb due 2026-12-18 20:00Z, the 12:05 PT Reels slot). No catch-up runs needed.
 - Run ids used: 50367576650 (social-post), 50365866519 (yt-followup, context only).
 
