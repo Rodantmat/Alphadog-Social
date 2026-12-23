@@ -45,5 +45,5 @@ Hourly idle runs (last list run 51021253684): no new messages, answered 0, escal
 ## 2026-12-22 10:25 UTC to 2026-12-22 22:26 UTC OK (condensed)
 Hourly idle runs (last list run 51185392093): no new messages, answered 0, escalated 0, spam 0; all succeeded (~3-7 min runs, often slow checkout, items: []). A duplicate retry dispatch (run 51069575082) at 13:30 was cancelled.
 
-## 2026-12-22 23:26 UTC OK
-Idle run (list run 51196768535): no new messages, answered 0, escalated 0, spam 0; succeeded (~3 min run, items: []).
+## 2026-12-22 23:26 UTC to 2026-12-23 00:26 UTC OK (condensed)
+Idle runs (last list run 51207469098): no new messages, answered 0, escalated 0, spam 0; succeeded (~4 min run, items: []).
