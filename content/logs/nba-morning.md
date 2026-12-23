@@ -1,5 +1,6 @@
 # NBA morning monitor log
 
+
 ## 2026-11-14 13:57 UTC ACTION
 - Market term: review revert. audit_market_coverage (run 43601986214) VERDICT NOT READY, 24 dates pooled: coverage 13.3% (ref 64.3%), depth 1.71 (ref 2.11), player match 13.6% (<95%). 11-13 alone: coverage 36.3%, depth 2.33. 11-13 window rungs 2,510, avg 2.33 books.
 - Pipelines: P2A 11-14 success (03:31-03:43 PT); P2A/P2B/P3 11-13 all success (P3 claimed 13:16 PT, workflow_dispatch); P3 11-13 no soft-step failures. Scheduler tick 48s old.
@@ -319,6 +320,7 @@
 - UD P5 12-19 (shadow, stake>0): 3 slips, 3u, 0 returned, -3u, ROI -100%. Other 12-19: H live 4 slips 4u, 1.4u returned (-2.6u); C 1 slip +0.09u; P4 3 slips -3u; T 2 slips -2u. Season P5 (stake>0, payout-based, overstates half-stake rows): 170 slips, 162.5u, 216.04u returned.
 - Strategies: no state/cap changes vs live_state_history (diff empty). A_core_3power/A_regular_5power/A_wrebounds_4flex yellow cap 1; A_wsteals_5flex red cap 0 (9 slips, +2.2u, H1_z 3.47, RED_CLEAN 0); C_wstocks_4flex paper cap 2 (3 slips, -3u); B_demon_3flex/5flex red (REQUAL HOLD 11-09); _ROTATION rotation cap 1 (steals cool 0.414, turnovers cool 0.499); H_* active cap 1.
 - Edge monitors: PP look-0 z 1.26 (57 slates, RUNNING information only; look-30 z 2.83 UNDECIDED), UD look-0 z 1.75 (55 slates, RUNNING; look-30 z 1.95 UNDECIDED). No ALARM.
+
 ## 2026-12-21 13:57 UTC ACTION
 - Market term: review revert. audit_market_coverage (run 50815618531) VERDICT NOT READY, 59 dates pooled: coverage 21.8% (ref 64.3%), depth 2.54, >=4 26.6%, player match 6.9% (<95%). 12-20 alone: coverage 23.7%, depth 2.64. 12-20 window rungs 2,112, avg 2.64 books.
 - Pipelines: P2A 12-21 success (03:31-03:47 PT); P2A/P2B/P3 12-20 success. Scheduler tick 38s old. Yesterday's P3 soft-failed grep not run (log run id not located).
@@ -327,6 +329,7 @@
 - Strategies: no state/cap changes vs 12-20. A_wsteals_5flex RED (cap 0, sticky, H1 z 3.1); yellow: A_core_3power, A_regular_5power, A_wrebounds_4flex (cap 1); B_demon_3flex/5flex red (REQUAL HOLD).
 - Edge monitors: PP z 1.25 (58 slates), UD z 1.76 (56 slates), both RUNNING, no ALARM.
 - Boards 12-21 (10 games): 0 rows for every app at 05:55 PT (12-20 had all 15 books incl. prizepicks 33,783, underdog 23,169, sleeper 15,557, betr 7,298, fliff 9,110) - first capture expected ~08:06 PT; recheck.
+
 ## 2026-12-22 13:58 UTC ACTION
 - Market term: review revert. audit_market_coverage (run 51074720413) VERDICT NOT READY, 60 dates pooled: coverage 21.8% (ref 64.3%), depth 2.55, >=4 26.7%, player match 6.8% (<95%). 12-21 alone: coverage 23.1%, depth 2.61; 12-21 window rungs 1,797, avg 2.61 books.
 - Pipelines (30h): P2A 12-21 and 12-22 success (12-22 03:31-03:48 PT); P2B 12-21 success; P3 12-21 success; P1 12-21 FAILED (failure/failure, 11:01-13:52 PT). Scheduler tick 33s old. P3 soft-failed grep not run (no run id available).
@@ -335,3 +338,12 @@
 - Strategies: no state/cap changes 12-20 vs 12-21. A_wsteals_5flex red (cap 0, sticky); A_core_3power/A_regular_5power/A_wrebounds_4flex yellow cap 1; B_demon_3flex/5flex red (REQUAL HOLD 11-09). Rotation steals/turnovers cool.
 - Edge monitors: PP z 1.24 (59 slates), UD z 1.08 (57 slates), both RUNNING, no ALARM.
 - Boards 12-22 (3 games): 0 rows for every app so far (latest board date 12-21 for all apps) - empty board flag; prior day boards populated.
+
+## 2026-12-23 13:58 UTC ACTION
+- Market term: review revert. audit_market_coverage (run 51348834531) VERDICT NOT READY, 61 dates pooled: coverage 21.8% (ref 64.3%), depth 2.54, >=4 26.6%, player match 6.7% (<95%). 12-22 alone: coverage 23.7%, depth 2.31; 12-22 window rungs 674, avg 2.31 books.
+- Pipelines: P2A 12-22 / P2B 12-22 / P3 12-22 / P2A 12-23 all success; scheduler tick 39s old. P3 12-22 soft-failed grep not run.
+- PP 12-22 (PLAY statuses): 0 slips (38 rows only graded_shadow 35 / graded_quote_skip 3). Season: 262 slips, 262u, 369.05u back, +107.05u, ROI +40.9%.
+- UD P5 12-22: 2 slips, 2u, 7.0u back, +5.0u, ROI +250%. Season P5 (stake>0): 180 slips, 172.5u, 226.54u, +54.04u, ROI +31.3%.
+- Strategies: no state/cap changes vs previous slate. Red: A_wsteals_5flex (cap 0, RED_STICKY), B_demon_3flex/5flex (REQUAL HOLD 11-09). Rotation steals cool (ewma 0.438).
+- Edge monitors: PP z 1.36 (60 slates) UNDECIDED, UD z 1.28 (58 slates) RUNNING; no ALARM.
+- Boards 12-23 (14 games): prizepicks 1434, sleeper 913, fliff 410, underdog 223; betr 0 rows (empty); no sportsbook rows in board_snapshots.
