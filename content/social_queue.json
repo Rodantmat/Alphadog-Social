@@ -8749,7 +8749,13 @@
   "at": "2026-12-23T20:00:00Z",
   "caption": "Yosemite Valley's flat floor and steep walls were scraped out by glaciers that poured down the river canyons during the ice ages.\n\nPhoto: Pimlico27 (CC BY-SA 4.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/7DlePjGTv80",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18131099527905302",
+   "permalink": "https://www.instagram.com/reel/DhTdXH6BecG/",
+   "posted": "2026-12-23T20:13:14+0000",
+   "at": "2026-12-23T20:12:47Z"
+  }
  },
  {
   "id": "yos2_fb",
@@ -8757,7 +8763,40 @@
   "file": "yo_p1_yos2.mp4",
   "at": "2026-12-23T20:00:00Z",
   "caption": "Yosemite Valley's flat floor and steep walls were scraped out by glaciers that poured down the river canyons during the ice ages.\n\nPhoto: Pimlico27 (CC BY-SA 4.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/7DlePjGTv80"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/7DlePjGTv80",
+  "done": {
+   "video_id": "1984939305804693",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1160126353453023"
+   },
+   "permalink": "https://www.facebook.com/reel/1984939305804693/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 18384897
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-23T20:13:23+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1984939305804693_1179348338143853"
+   },
+   "status_errors": null,
+   "at": "2026-12-23T20:12:47Z"
+  }
  },
  {
   "id": "yos3_ig",
