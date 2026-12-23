@@ -449,6 +449,7 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - yt-link: 02:35Z backup dispatched once (no success in the last 12h). Run 50955516612 (02:36Z) FAILED in step "Link", exit code 2, same as prior runs (YouTube Studio session rejected, status: login). Earlier failures: 50948356339 (01:50Z), 50919634695 (2026-12-21 22:56Z). Owner action: fresh YouTube Studio login.
 - Other: spotify-keepalive 50928518877 (2026-12-21 23:47Z) failed; outside watchdog scope, not investigated.
 - Run ids: yt-link 50955516612 (dispatched, failure); yt-link 50948356339, 50919634695 (failure); social-post 50950661123, 50941306134 (success).
+
 ## 2026-12-22 19:36 UTC ALERT
 - Missed posts: none. 390 queue items due in the past all have a done record; newest posted z9t6_ig and z9t6_fb at 2026-12-22T19:00Z. Nothing dispatched.
 - TikTok backlog: 89 past-due items, all have a scheduled field.
@@ -476,3 +477,12 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - yt-link: no success in the last 12 hours. Backup dispatch not applicable (this is the 17:36 PT run, not the 02:35Z slot). Not dispatched.
 - social-post, latest runs: 51214875437 (01:05Z), 51184587281 (22:18Z), 51157117793 (20:05Z) all success. The bridge list reaches about 31 runs, so the 4th-latest social-post run is not visible here.
 - Run ids used: social-post 51214875437, 51184587281, 51157117793 (success); yt-link 51202887063 (failure); no dispatches.
+
+## 2026-12-23 02:36 UTC ALERT
+- Queue scan (social_queue.json, 616 items): 0 missed posts. Every past-due item has a done record; no unheld item is overdue. Latest: yos1_ig/yos1_fb 01:00Z, yot1_ig/yot1_fb 02:00Z (yot1_ig posted 02:14Z), z9t6 stories 19:00Z done.
+- Posted now: none needed. V52 holds past due: none.
+- TikTok backlog: every past-due item has a scheduled field (0 unscheduled).
+- social-post runs: 51224646434 (02:05Z), 51214875437 (01:05Z), 51184587281 (22:18Z) all success; no failure in the last 30 runs.
+- yt-followup 51227528155 (02:23Z) success: posted comment Oe72LIFPYzw; the rest are not yet due (after in the future). Nothing overdue.
+- FAILING yt-link 51202887063 (2026-12-22 23:56Z): step Link failed, scripts/yt_studio_link.py printed `status: login` (YouTube Studio rolling session from 2026-11-29 no longer logged in). Needs a fresh YT_STUDIO_SESSION.
+- Backup dispatch yt-link at 02:35Z (no successful yt-link in 12h): run 51229660088 queued.
