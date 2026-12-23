@@ -59,3 +59,8 @@
 - yt-link still DOWN (27th report): run 51037204536 (10:43Z) failed at step "Link", Studio login (session from 11-29); not retried. OWNER must re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION (I17); Spotify session also logged out (I47). All other workflows green in last 24 h.
 - Lead ~28 d: IG/FB Reels to 2027-01-20, Stories 01-19, TikTok 01-20 (226 pending, 0 past due, 0 holds, adjacent gate PASS). No overdue comments; no viewer-reply problems. I45 (8th report): no per-video composition file, V53 unverifiable. Repo size API 41.7 GB (was 31.6 GB 12-03; footage branch) vs GitHub soft limit: I18.
 - YouTube 56 subs (+6/7 d), 67,292 views (+15.3k), long-form ~106 h of 8,000 (+4.3 h/7 d vs ~22/day needed). Public Shorts median ~930, none >=3x; IG flash-flood Reel 5,084 (25x median 205). Details: content/metrics/health_2026-12-22.md.
+
+## 2026-12-23T23:05Z ALERT
+- yt-link still DOWN (28th report): no cron run today; manual dispatch 51457873312 (22:54Z) failed (Studio login, last cloud success 11-29). Not retried. OWNER must re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION (I17) and SPOTIFY_CREATORS_SESSION (I47). Other workflows green.
+- Lead ~28 d (IG/FB Reels to 2027-01-20, Stories 01-19, TikTok 01-20). 0 past due, 0 holds, 0 duplicates. I45 (9th report): no per-video composition file, V53 unverifiable.
+- YouTube 57 subs (+5/7 d), 68,882 views (+15.7k), long-form ~109 h of 8,000 (~1 h/day vs ~22 needed). Number hooks 1.6-1.9k vs narrative 489; IG flash-flood Reel 5,110 (24x median). Details: content/metrics/health_2026-12-23.md.
