@@ -569,7 +569,7 @@
 - Posted z8t4_fb (story) video 1187369750680203, post 1415646223790779, status Processing.
 - TikTok backlog -> Buffer: nothing to feed (no items due within 4 days).
 - V52 guard: GUARD ok, nothing held. No V52 HELD entries. No DUPLICATE BLOCKED lines seen.
-- Non-fatal: download-artifact \shorts\ and \promo\ not found; footage-branch fallback step succeeded (same as earlier runs).
+- Non-fatal: download-artifact "shorts" and "promo" not found; footage-branch fallback step succeeded (same as earlier runs).
 - No overdue un-posted items (queue checked; the only unposted items are future: z8s4 ig/fb due 2026-12-18 20:00Z, the 12:05 PT Reels slot). No catch-up runs needed.
 - Run ids used: 50367576650 (social-post), 50365866519 (yt-followup, context only).
 
@@ -724,7 +724,6 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - Download-artifact steps logged "Artifact not found" for shorts and promo (step conclusions still success; posts unaffected).
 - Run ids used: 51144410150 (social-post, dispatched).
 
-
 ## 2026-12-22 20:09 UTC OK
 - Run 51157117793 (social-post, dispatched 20:05Z) completed: success. Post step skipped: nothing due.
 - Overdue before/after run: none. 226 pending items, all in the future; earliest yos1 ig/fb 2026-12-23 01:00Z (17:00 PT). Nothing forced.
@@ -732,3 +731,14 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - TikTok backlog -> Buffer: nothing to feed (no unscheduled items due within 4 days).
 - No ALERT. Log step: this entry written to content/logs/posting-slots.md.
 - Run ids used: 51157117793 (social-post).
+
+## 2026-12-23 01:20 UTC OK
+- Slot: 17:05 PT Reels (Tue Dec 22). Run 51214875437 (social-post, success; dispatched 01:05:43Z, finished ~01:17Z). Post step success.
+- Posted yos1_ig https://www.instagram.com/reel/DhRbSmNAeYv/
+- Posted yos1_fb https://www.facebook.com/reel/1644921886845024/
+- Queue check: 224 open items, none past-due without done/hold; no retries needed. Next due: yot1_ig/yot1_fb 2026-12-23 02:00Z (18:00 PT).
+- V52 holds this run: none. No DUPLICATE BLOCKED lines.
+- TikTok backlog -> Buffer step succeeded (per-item count not visible in the log tail).
+- Non-fatal: download-artifact "shorts" and "promo" not found; the footage-branch fallback step succeeded.
+- Historical errored items (done with errors, not due, not retried): sh3_fb, sh2_ig, promo_ig, y1_ig, y2_ig (Oct 2026), z7t9_ig (Dec 16, Media ID not available).
+- Logged via Alphadog_Bridge social_* tools.
