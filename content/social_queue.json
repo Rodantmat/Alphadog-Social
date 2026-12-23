@@ -8878,14 +8878,29 @@
   "platform": "instagram_story",
   "file": "yo_p1_yot2.mp4",
   "at": "2026-12-23T19:00:00Z",
-  "story_v2": "Nearly 1,200 square miles | yosemite1"
+  "story_v2": "Nearly 1,200 square miles | yosemite1",
+  "done": {
+   "media_id": "17959165803351045",
+   "story": true,
+   "at": "2026-12-23T19:13:55Z"
+  }
  },
  {
   "id": "yot2_fb",
   "platform": "facebook_story",
   "file": "yo_p1_yot2.mp4",
   "at": "2026-12-23T19:00:00Z",
-  "story_v2": "Nearly 1,200 square miles | yosemite1"
+  "story_v2": "Nearly 1,200 square miles | yosemite1",
+  "done": {
+   "video_id": "1697084838530934",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1474578268215387"
+   },
+   "story": true,
+   "at": "2026-12-23T19:13:55Z"
+  }
  },
  {
   "id": "yot3_ig",
