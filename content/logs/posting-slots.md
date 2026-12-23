@@ -750,3 +750,12 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - Queue check: 616 items, none past-due without done/hold; no retries or forced posts needed.
 - Non-fatal warning: download-artifact "shorts" and "promo" not found (step still concluded success); footage-branch fallback ran.
 - Next due: yot2_ig at 2026-12-23T19:00:00Z.
+
+## 2026-12-23 19:15 UTC OK
+- Slot: 11:05 PT Stories (Wed Dec 23). Run 51414486231 (social-post, success, ~9 min).
+- Posted yot2_ig (IG story, media 17959165803351045) and yot2_fb (FB story, video 1697084838530934, post 1474578268215387). No IG permalink returned for stories.
+- TikTok backlog -> Buffer: step concluded success, but its item lines were not in the log I could read, so the count is not confirmed.
+- V52 guard ran (success): no HELD lines and no DUPLICATE BLOCKED lines visible in the log; no V52 holds.
+- Queue check: 616 items, none past-due without done/hold; no retries or forced posts needed.
+- Non-fatal warning: download-artifact "shorts" and "promo" not found (step still concluded success); footage-branch fallback ran.
+- Next due: yos2_ig and yos2_fb at 2026-12-23T20:00:00Z; yot3_ig at 2026-12-24T02:00:00Z.
