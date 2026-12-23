@@ -742,3 +742,11 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - Non-fatal: download-artifact "shorts" and "promo" not found; the footage-branch fallback step succeeded.
 - Historical errored items (done with errors, not due, not retried): sh3_fb, sh2_ig, promo_ig, y1_ig, y2_ig (Oct 2026), z7t9_ig (Dec 16, Media ID not available).
 - Logged via Alphadog_Bridge social_* tools.
+## 2026-12-23 02:18 UTC OK
+- Slot: 18:05 PT Stories (Mon Dec 22). Run 51224646434 (social-post, success, ~10 min).
+- Posted yot1_ig (IG story, media 18106309100069163) and yot1_fb (FB story, video 1134779656217992, post 962434150169456). No IG permalink returned for stories.
+- TikTok backlog -> Buffer: "nothing to feed" (no unscheduled items due within 4 days).
+- V52 guard ran: no HELD lines, no DUPLICATE BLOCKED lines, no V52 holds.
+- Queue check: 616 items, none past-due without done/hold; no retries or forced posts needed.
+- Non-fatal warning: download-artifact "shorts" and "promo" not found (step still concluded success); footage-branch fallback ran.
+- Next due: yot2_ig at 2026-12-23T19:00:00Z.
