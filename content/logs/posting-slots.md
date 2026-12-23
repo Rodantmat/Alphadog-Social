@@ -759,3 +759,14 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - Queue check: 616 items, none past-due without done/hold; no retries or forced posts needed.
 - Non-fatal warning: download-artifact "shorts" and "promo" not found (step still concluded success); footage-branch fallback ran.
 - Next due: yos2_ig and yos2_fb at 2026-12-23T20:00:00Z; yot3_ig at 2026-12-24T02:00:00Z.
+
+## 2026-12-23 20:17 UTC OK
+- Slots: 12:05 PT Reels (run 51426470004, social-post, success, created 20:05:48Z).
+- Posted yos2_ig https://www.instagram.com/reel/DhTdXH6BecG/
+- Posted yos2_fb https://www.facebook.com/reel/1984939305804693/
+- Queue check (20:13Z): only overdue item was yos2_ig/yos2_fb (now done). No other past-due items without done/hold; no retries needed.
+- V52 guard: no HELD lines, no holds in queue. V47 DUPLICATE BLOCKED: none.
+- TikTok backlog -> Buffer: nothing to feed (no unscheduled items due within 4 days).
+- Non-fatal: download-artifact shorts and promo not found (expired); footage-branch fallback succeeded.
+- Next due: yos3_ig/yos3_fb (pending in queue).
+
