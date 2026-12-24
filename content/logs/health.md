@@ -64,3 +64,9 @@
 - yt-link still DOWN (28th report): no cron run today; manual dispatch 51457873312 (22:54Z) failed (Studio login, last cloud success 11-29). Not retried. OWNER must re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION (I17) and SPOTIFY_CREATORS_SESSION (I47). Other workflows green.
 - Lead ~28 d (IG/FB Reels to 2027-01-20, Stories 01-19, TikTok 01-20). 0 past due, 0 holds, 0 duplicates. I45 (9th report): no per-video composition file, V53 unverifiable.
 - YouTube 57 subs (+5/7 d), 68,882 views (+15.7k), long-form ~109 h of 8,000 (~1 h/day vs ~22 needed). Number hooks 1.6-1.9k vs narrative 489; IG flash-flood Reel 5,110 (24x median). Details: content/metrics/health_2026-12-23.md.
+
+## 2026-12-24T23:00Z ALERT
+- yt-link still DOWN (29th report): no cron run in the visible window; dispatched once 22:54Z (run 51681846649, result pending at write time; Studio login failing since 11-29). Not retried. OWNER must re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION (I17). spotify-keepalive 22:09Z also failed NOT_LOGGED_IN (I47: SPOTIFY_CREATORS_SESSION). Other workflows green (social-post x3, yt-followup, comment-sweep, metrics-daily).
+- Lead ~26 d: IG/FB Reels 53 pending to 2027-01-20, Stories 52 to 01-19, TikTok 54 future to 01-20. 0 past due, 0 holds (no V52/V53), 0 duplicate files. I45 (10th report): no per-video composition file, V53 unverifiable.
+- YouTube 57 subs (+4/7 d), 70,789 views (+14.9k), long-form ~114 h of 8,000 (~2 h/day vs ~22 needed). Yosemite Part 2 public 20:00Z. IG 1,542 and 1,171 (dog-death / 1995 landslide, 5-7x median 216). Details: content/metrics/health_2026-12-24.md.
+
