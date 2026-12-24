@@ -707,3 +707,13 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - V52 holds: none (guard: nothing to hold).
 - Notes: download-artifact steps logged "Artifact not found" for shorts and promo; the step still concluded success and no post was affected.
 - Run ids used: 51479163419 (social-post). Queue read at 01:13 UTC, 616 items.
+
+## 2026-12-24 02:12 UTC OK
+- Run social-post.yml (dispatch 02:05 UTC = 18:05 PT Stories slot): success, run 51488298749. V52 guard: nothing to hold.
+- Posted: yot3_ig (Story, media 18118759253463445) and yot3_fb (Story, post 1928149181842350), both OK, 02:09-02:10 UTC.
+- Due items still unposted after the run: none (scan of 616 queue items: no past-due item without done or hold; no retry needed).
+- TikTok backlog -> Buffer: nothing to feed (0 items due within 4 days).
+- V52 holds: none.
+- Upcoming pending: yot4 (19:00 UTC) and yos4 (20:00 UTC) on 2026-12-24 not yet due; left for the next runs.
+- Notes: download-artifact steps logged "Artifact not found" for shorts and promo; steps still concluded success and no post was affected.
+- Run ids used: 51488298749 (social-post). Queue read at 02:12 UTC.
