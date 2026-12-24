@@ -726,3 +726,12 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - V52 holds: none. No HELD lines in the run and no hold in the queue.
 - Anomaly, not blocking: the Yellowstone download-artifact steps logged 'Artifact not found' for shorts and promo; the steps still concluded success and Post succeeded.
 - Run ids used: 51649782488 (social-post).
+
+## 2026-12-24 20:13 UTC OK
+- Slot: 12:05 PT Reels (social-post run 51658385404, success; dispatched 20:05:55Z, no inputs).
+- Posted yos4_ig reel (media_id 18097777250206689, https://www.instagram.com/reel/DhWByXIviuZ/) and yos4_fb (video_id 1725617159180210, https://www.facebook.com/reel/1725617159180210/).
+- Past-due unposted items: none. Remaining undone queue items (210) are all future-dated; next is yos5 at 2026-12-25 01:00Z.
+- TikTok backlog: nothing to feed (no items due within 4 days that were not yet scheduled).
+- V52 holds: none (no HELD lines in the run, no hold in the queue).
+- Anomaly, not blocking: Yellowstone download-artifact steps logged 'Artifact not found' for shorts and promo; those steps and Post still concluded success.
+- Run ids used: 51658385404 (social-post).
