@@ -484,3 +484,11 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - yt-link: latest run 51313593718 (2026-12-23 10:49Z) FAILED in the "Link" step, exit 2, "status: login" (YouTube Studio session rejected; rolling copy from 2026-11-29 23:11 UTC). No yt-link run since, including the 19:37Z slot. No backup dispatch: this run is 12:35 PT, not the 02:35Z slot. Owner action: manual YouTube Studio re-login (I17), same failure as the 2026-12-05 entries.
 - social-post latest 3 in the 30-run listing: 51426470004 (20:05Z), 51414486231 (19:05Z), 51389486942 (17:04Z) all success. No failures visible; the 4th-latest is outside the listing.
 - Run ids: social-post 51426470004, 51414486231, 51389486942 (success); yt-link 51313593718 (failure); yt-followup 51392874123 (17:20Z, success, last seen).
+
+## 2026-12-24 01:40 UTC ALERT
+- Missed posts: none. Queue: 0 past-due unposted, 0 holds; tiktok_backlog: 0 past-due unscheduled.
+- V52 HELD: none.
+- social-post runs (latest 3): 51479163419, 51448732560, 51426470004 all success.
+- yt-followup dispatched: run 51484009899 success; posted comment iPPOUz_F0Z4 (log: comment posted iPPOUz_F0Z4). Other pending comments not yet due.
+- yt-link FAILED: runs 51467241058 (23:50Z) and 51457873312 (22:54Z), step Link failure (scripts/yt_studio_link.py exit 2, studio status login). Rolling session copy from 2026-11-29 has expired; needs a fresh YT_STUDIO_SESSION secret. Not dispatched (backup runs at 02:35Z only).
+- Stray: a send_later reminder trig_01PsNcHLUhn61586HKLcnJnz (message placeholder, fires 02:36Z) was created by mistake; delete_trigger was refused in this run (needs owner approval). Owner: please delete it.
