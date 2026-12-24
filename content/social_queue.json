@@ -9014,14 +9014,29 @@
   "platform": "instagram_story",
   "file": "yo_p1_yot4.mp4",
   "at": "2026-12-24T19:00:00Z",
-  "story_v2": "Seven tribes are associated with Yosemite | yosemite1"
+  "story_v2": "Seven tribes are associated with Yosemite | yosemite1",
+  "done": {
+   "media_id": "18086179916717495",
+   "story": true,
+   "at": "2026-12-24T19:12:53Z"
+  }
  },
  {
   "id": "yot4_fb",
   "platform": "facebook_story",
   "file": "yo_p1_yot4.mp4",
   "at": "2026-12-24T19:00:00Z",
-  "story_v2": "Seven tribes are associated with Yosemite | yosemite1"
+  "story_v2": "Seven tribes are associated with Yosemite | yosemite1",
+  "done": {
+   "video_id": "3310657315771585",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1226901486430776"
+   },
+   "story": true,
+   "at": "2026-12-24T19:12:53Z"
+  }
  },
  {
   "id": "yot5_ig",
