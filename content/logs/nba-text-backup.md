@@ -134,3 +134,6 @@ Slate 3 games; P3 run_key 2026-12-22 was status "claimed" from 13:16 PT through 
 
 ## 2026-12-23T21:58Z FALLBACK
 Slate 15 games; P3 run_key 2026-12-23 reached status success at 13:46 PT (finished_at 21:46:40Z), then waited 3 min. Pipeline text step did NOT deliver today: no rodo or friend rows in text_alert_log for 2026-12-23 at 13:50 PT and again at 13:58 PT, and no sent Voice text today in Gmail. Slips exist (live 57, Underdog 25, Sleeper 16, Betr 5, Fliff 17). Gmail account confirmed as rodolfoaamattos@gmail.com. Fallback sent: rodo received "AlphaDog Slips are ready 🔥" at ~13:51 PT (Voice thread reply). Friend snapshot present, so friend received "AlphaDog Slips are ready in https://is.gd/jstacks 🔥" at ~13:52 PT (Voice thread reply). Pipeline job log not inspected in detail: run 51439955098 shows only claim and afternoon jobs, with no text job found. Logging step succeeded.
+
+## 2026-12-24T21:20Z OK
+No slate: nba_calendar.slate_games has 0 games for 2026-12-24 (PT), so no P3 wait, no texts needed. P3 pipeline_runs row for today showed "claimed" at the 13:19 PT check; not polled further since there are no games. No fallback texts sent. Gmail not used (no send).
