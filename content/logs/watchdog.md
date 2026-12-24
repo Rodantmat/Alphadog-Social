@@ -492,3 +492,12 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - yt-followup dispatched: run 51484009899 success; posted comment iPPOUz_F0Z4 (log: comment posted iPPOUz_F0Z4). Other pending comments not yet due.
 - yt-link FAILED: runs 51467241058 (23:50Z) and 51457873312 (22:54Z), step Link failure (scripts/yt_studio_link.py exit 2, studio status login). Rolling session copy from 2026-11-29 has expired; needs a fresh YT_STUDIO_SESSION secret. Not dispatched (backup runs at 02:35Z only).
 - Stray: a send_later reminder trig_01PsNcHLUhn61586HKLcnJnz (message placeholder, fires 02:36Z) was created by mistake; delete_trigger was refused in this run (needs owner approval). Owner: please delete it.
+
+## 2026-12-24 02:40 UTC ALERT
+- Missed posts: 0. social_queue.json: 616 items, 402 past-due; every past-due item has a done record (none dry-run); no hold field anywhere. Nothing posted, no only= override, queue not edited.
+- social-post: no run needed. Latest runs 51488298749 (02:05Z), 51479163419 (01:05Z), 51448732560 (22:03Z), all success. Only 3 social-post runs in the last 30 runs, so the 4th-latest is outside the window; not checked further.
+- V52 holds: none.
+- tiktok_backlog.json: 91 past-due items, all have scheduled. Nothing unscheduled.
+- YouTube comments: 53 pending files, earliest after 2026-12-25T01:06Z, none overdue. yt-followup not dispatched.
+- yt-link FAILING: runs 51467241058 (23:50Z), 51457873312 (22:54Z) and my backup dispatch 51493048793 (02:37Z) all failed at step Link: "***studio*** status: login", then "Process completed with exit code 2". The YouTube Studio session is expired. Needs a fresh YT_STUDIO_SESSION secret from the owner. Backup dispatch was made once on this 02:35Z run.
+- Watchdog log: appended here; log had 52 entries, under the 150 cap, so nothing trimmed.
