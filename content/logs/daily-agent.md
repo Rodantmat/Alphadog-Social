@@ -175,3 +175,14 @@ RUN START 2026-12-22 21:23 PT (scheduled catch-up agent)
 LAST_OK_DATE=2026-12-09
 
 RUN START 2026-12-23 21:23 PT (scheduled catch-up agent)
+
+### Daily agent run 2026-12-23 21:23-21:40 PT (days 12-10..12-23 NOT marked OK)
+1. POSTS: nothing overdue. social_queue.json: 214 not-done items, next 12-24T19:00Z, last 2027-01-20T01:00Z (lead well above 5 days). social-post runs 12-24 01:05Z, 02:05Z, 02:52Z all success. Latest public Short Oe72LIFPYzw 12-23 01:00Z. Per-platform live check not done (no browser session).
+2. SHORTS -> FILM LINKS: BLOCKED. connectedFolders empty (D:\_Organizer not connected, unattended). Last full pass 12-11 09:35 PT. Cloud yt-link runs 51457873312, 51467241058, 51493048793 failed (Studio login dead).
+3. AUDIO/SPOTIFY: not attempted (needs PC runner). Yosemite film 7DlePjGTv80 (8:31) still has no film-map entry / ES+PT dubs. Spotify Creators session still needs interactive re-login. Zion film PT still failed.
+4. METRICS (latest.json 12-23 19:38Z): subs 57; channel views 68,882; 128 videos. Studio-only numbers (28d views/hours, qualified hours) and Spotify plays not collectable unattended.
+5. HEALTH: only failures in last ~7 h visible: yt-link x3 (known login-dead). Rest success.
+- Note: first RUN START attempt was blocked by the permission classifier (placeholder content would have overwritten the log); re-sent as a true append (commit fd871ab), no data lost.
+- Owner action: 14th day pending; interactive session with D:\_Organizer for the link pass, Yosemite film map/dubs, Spotify re-login.
+
+LAST_OK_DATE=2026-12-09
