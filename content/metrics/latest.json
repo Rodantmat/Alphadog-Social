@@ -1,20 +1,30 @@
 {
- "at": "2026-12-24T19:37:06Z",
+ "at": "2026-12-24T21:03:02Z",
  "youtube": {
   "channel": {
    "viewCount": "70789",
    "subscriberCount": "57",
    "hiddenSubscriberCount": false,
-   "videoCount": "130"
+   "videoCount": "131"
   },
   "videos": [
+   {
+    "id": "p2HPcGsLNyQ",
+    "title": "Yosemite, Part 2: John Muir, Hetch Hetchy and the Fight to Protect the Valley",
+    "published": "2026-12-24T20:00:22Z",
+    "privacy": "public",
+    "duration": "PT6M24S",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
    {
     "id": "iPPOUz_F0Z4",
     "title": "The U-shape is the fingerprint of a glacier #Shorts",
     "published": "2026-12-24T01:00:23Z",
     "privacy": "public",
     "duration": "PT26S",
-    "views": 842,
+    "views": 845,
     "likes": 2,
     "comments": 1
    },
@@ -44,7 +54,7 @@
     "published": "2026-12-22T20:00:12Z",
     "privacy": "public",
     "duration": "PT29S",
-    "views": 967,
+    "views": 968,
     "likes": 6,
     "comments": 3
    },
@@ -499,11 +509,11 @@
     "comments": 0
    },
    {
-    "id": "EJsq_IiKRHQ",
-    "title": "1871: Muir found living glaciers in the Sierra #Shorts",
-    "published": "2026-12-18T02:51:01Z",
-    "privacy": "private",
-    "duration": "PT30S",
+    "id": "p2HPcGsLNyQ",
+    "title": "Yosemite, Part 2: John Muir, Hetch Hetchy and the Fight to Protect the Valley",
+    "published": "2026-12-24T20:00:22Z",
+    "privacy": "public",
+    "duration": "PT6M24S",
     "views": 0,
     "likes": 0,
     "comments": 0
@@ -689,16 +699,6 @@
     "comments": 0
    },
    {
-    "id": "p2HPcGsLNyQ",
-    "title": "Yosemite, Part 2: John Muir, Hetch Hetchy and the Fight to Protect the Valley",
-    "published": "2026-12-17T20:28:42Z",
-    "privacy": "private",
-    "duration": "PT6M24S",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
-   },
-   {
     "id": "2dYBfdbyqs4",
     "title": "Yosemite, Part 3: Firefall, El Capitan and the Crowds",
     "published": "2026-12-17T20:15:15Z",
@@ -844,7 +844,7 @@
     "published": "2026-12-11T01:00:13Z",
     "privacy": "public",
     "duration": "PT30S",
-    "views": 1636,
+    "views": 1639,
     "likes": 25,
     "comments": 1
    },
@@ -924,7 +924,7 @@
     "published": "2026-12-06T20:00:12Z",
     "privacy": "public",
     "duration": "PT28S",
-    "views": 1835,
+    "views": 1836,
     "likes": 18,
     "comments": 3
    },
@@ -1024,7 +1024,7 @@
     "published": "2026-12-06T20:00:12Z",
     "privacy": "public",
     "duration": "PT28S",
-    "views": 1835,
+    "views": 1836,
     "likes": 18,
     "comments": 3
    },
@@ -1704,7 +1704,7 @@
     "published": "2026-11-21T00:56:05Z",
     "privacy": "public",
     "duration": "PT33M54S",
-    "views": 219,
+    "views": 220,
     "likes": 3,
     "comments": 6
    },
@@ -1974,7 +1974,7 @@
     "published": "2026-11-12T20:00:33Z",
     "privacy": "public",
     "duration": "PT13M5S",
-    "views": 149,
+    "views": 152,
     "likes": 2,
     "comments": 2
    },
@@ -2014,7 +2014,7 @@
     "published": "2026-11-12T20:00:33Z",
     "privacy": "public",
     "duration": "PT13M5S",
-    "views": 149,
+    "views": 152,
     "likes": 2,
     "comments": 2
    },
@@ -2526,10 +2526,10 @@
     ],
     [
      "jEeGZM93D5M",
-     1812,
+     1821,
      478,
      24,
-     86.34,
+     86.16,
      18,
      2,
      0,
@@ -2537,10 +2537,10 @@
     ],
     [
      "rhLUZNJEqFo",
-     1742,
-     361,
+     1745,
+     362,
      19,
-     69.37,
+     69.3,
      12,
      1,
      0,
@@ -2713,7 +2713,7 @@
     ],
     [
      "1JvChP18QoA",
-     1245,
+     1246,
      163,
      12,
      57.550000000000004,
@@ -2724,10 +2724,10 @@
     ],
     [
      "YUlNZcDLG_s",
-     1211,
+     1213,
      191,
      14,
-     59.27,
+     59.209999999999994,
      9,
      1,
      1,
@@ -2735,21 +2735,32 @@
     ],
     [
      "VzibqTortIA",
-     1208,
+     1211,
      171,
      14,
-     72.73,
+     72.59,
      6,
      2,
      0,
      0
     ],
     [
+     "m60EQpLu6CQ",
+     1207,
+     175,
+     14,
+     59.37,
+     4,
+     0,
+     0,
+     1
+    ],
+    [
      "bqhLYRWVNB0",
-     1201,
-     304,
+     1205,
+     305,
      20,
-     64.45,
+     64.46,
      11,
      0,
      0,
@@ -2757,14 +2768,25 @@
     ],
     [
      "sh1qNCbFiCs",
-     1198,
-     212,
+     1202,
+     213,
      16,
-     64.52,
+     64.62,
      10,
      1,
      0,
      0
+    ],
+    [
+     "V1kQP7DZLs8",
+     1163,
+     199,
+     14,
+     59.5,
+     15,
+     1,
+     0,
+     2
     ],
     [
      "LsSYju3eoRE",
@@ -2778,17 +2800,6 @@
      1
     ],
     [
-     "V1kQP7DZLs8",
-     1161,
-     199,
-     14,
-     59.5,
-     15,
-     1,
-     0,
-     2
-    ],
-    [
      "HSrgGisF3Kw",
      1147,
      217,
@@ -2800,6 +2811,17 @@
      2
     ],
     [
+     "uKSoRX2Z5xQ",
+     1123,
+     227,
+     18,
+     61.199999999999996,
+     8,
+     0,
+     1,
+     0
+    ],
+    [
      "zcv2grwSUyw",
      1118,
      183,
@@ -2807,17 +2829,6 @@
      77.53,
      18,
      1,
-     1,
-     0
-    ],
-    [
-     "uKSoRX2Z5xQ",
-     1102,
-     222,
-     18,
-     60.99,
-     8,
-     0,
      1,
      0
     ],
@@ -2867,7 +2878,7 @@
     ],
     [
      "pWWdsHS5aMs",
-     1038,
+     1040,
      226,
      19,
      69.15,
@@ -2932,19 +2943,8 @@
      0
     ],
     [
-     "m60EQpLu6CQ",
-     926,
-     127,
-     14,
-     58.540000000000006,
-     1,
-     0,
-     0,
-     1
-    ],
-    [
      "L1mWMoJvt60",
-     870,
+     871,
      134,
      16,
      77.32,
@@ -2996,6 +2996,17 @@
      2,
      0,
      2
+    ],
+    [
+     "NVHJqi6RVBs",
+     732,
+     140,
+     21,
+     73.89,
+     3,
+     1,
+     0,
+     1
     ],
     [
      "u8LEGQi_v-o",
@@ -3095,6 +3106,17 @@
      0,
      0,
      1
+    ],
+    [
+     "Oe72LIFPYzw",
+     474,
+     62,
+     16,
+     55.720000000000006,
+     4,
+     2,
+     0,
+     0
     ],
     [
      "6sIg9L_rgX4",
@@ -3218,6 +3240,17 @@
      0
     ],
     [
+     "XYvuD5a9tU8",
+     236,
+     27,
+     15,
+     61.370000000000005,
+     1,
+     1,
+     0,
+     0
+    ],
+    [
      "nWccTvDItMk",
      235,
      52,
@@ -3229,22 +3262,11 @@
      0
     ],
     [
-     "XYvuD5a9tU8",
-     234,
-     26,
-     15,
-     60.95,
-     1,
-     1,
-     0,
-     0
-    ],
-    [
      "ugASzW14E9s",
-     218,
+     219,
      1716,
-     671,
-     33,
+     666,
+     32.75,
      3,
      1,
      4,
@@ -3515,26 +3537,37 @@
      0
     ],
     [
+     "58XEQ2pWgXo",
+     47,
+     422,
+     787,
+     45.45,
+     1,
+     1,
+     0,
+     1
+    ],
+    [
      "Y3ztJLv8Igg",
-     40,
-     5,
-     19,
-     71.02,
+     44,
+     7,
+     20,
+     74.22,
      0,
      1,
      0,
      0
     ],
     [
-     "58XEQ2pWgXo",
-     39,
-     358,
-     758,
-     43.77,
-     1,
-     1,
+     "7DlePjGTv80",
+     43,
+     29,
+     98,
+     19.31,
      0,
-     1
+     0,
+     0,
+     0
     ],
     [
      "30zzYRt_Mgk",
@@ -3647,12 +3680,12 @@
      0
     ],
     [
-     "7DlePjGTv80",
-     20,
-     26,
-     111,
-     21.81,
-     0,
+     "jbZbPS173wc",
+     17,
+     22,
+     221,
+     33.56,
+     1,
      0,
      0,
      0
@@ -3663,17 +3696,6 @@
      16,
      80,
      10.3,
-     1,
-     0,
-     0,
-     0
-    ],
-    [
-     "jbZbPS173wc",
-     16,
-     11,
-     134,
-     20.36,
      1,
      0,
      0,
@@ -3975,8 +3997,8 @@
    ],
    [
     "SUBSCRIBER",
-    532,
-    348
+    561,
+    351
    ],
    [
     "YT_CHANNEL",
@@ -3985,18 +4007,18 @@
    ],
    [
     "YT_SEARCH",
-    1053,
-    423
+    1085,
+    439
    ],
    [
     "RELATED_VIDEO",
-    445,
-    5264
+    449,
+    5328
    ],
    [
     "YT_OTHER_PAGE",
-    546,
-    231
+    565,
+    234
    ],
    [
     "EXT_URL",
@@ -4015,8 +4037,8 @@
    ],
    [
     "SHORTS",
-    64471,
-    12597
+    65964,
+    12848
    ],
    [
     "HASHTAGS",
@@ -4030,7 +4052,7 @@
    ],
    [
     "SHORTS_CONTENT_LINKS",
-    14,
+    15,
     85
    ]
   ],
@@ -4496,22 +4518,35 @@
   "profile": {
    "username": "alphadog.studio",
    "followers_count": 179,
-   "media_count": 155,
+   "media_count": 156,
    "id": "28926959546914399"
   },
   "media": [
+   {
+    "id": "18097777250206689",
+    "at": "2026-12-24T20:10:00+0000",
+    "caption": "The Ahwahneechee, a tribelet of the Southern Sierra Miwok, lived in Yosemite Val",
+    "likes": 1,
+    "comments": 1,
+    "views": 99,
+    "reach": 59,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2,
+    "ig_reels_avg_watch_time": 5984
+   },
    {
     "id": "18436677004144398",
     "at": "2026-12-24T01:12:11+0000",
     "caption": "Half Dome rises about 4,700 feet from its base, and Yosemite Falls drops 2,425 f",
     "likes": 5,
     "comments": 1,
-    "views": 159,
-    "reach": 149,
+    "views": 160,
+    "reach": 150,
     "saved": 0,
     "shares": 0,
     "total_interactions": 7,
-    "ig_reels_avg_watch_time": 5659
+    "ig_reels_avg_watch_time": 5666
    },
    {
     "id": "18131099527905302",
@@ -4582,14 +4617,14 @@
     "id": "18118082003611340",
     "at": "2026-12-20T20:11:51+0000",
     "caption": "And here's the part that surprised us most. The Park Service says a flow that hi",
-    "likes": 20,
+    "likes": 21,
     "comments": 1,
-    "views": 4365,
-    "reach": 3783,
+    "views": 4374,
+    "reach": 3789,
     "saved": 3,
     "shares": 1,
-    "total_interactions": 25,
-    "ig_reels_avg_watch_time": 15190
+    "total_interactions": 26,
+    "ig_reels_avg_watch_time": 15194
    },
    {
     "id": "18133492066882451",
@@ -4597,12 +4632,12 @@
     "caption": "At two twenty-two that afternoon, the National Weather Service issues a flash fl",
     "likes": 19,
     "comments": 1,
-    "views": 5127,
+    "views": 5129,
     "reach": 3821,
     "saved": 5,
     "shares": 2,
     "total_interactions": 30,
-    "ig_reels_avg_watch_time": 14101
+    "ig_reels_avg_watch_time": 14103
    },
    {
     "id": "17877156072641341",
@@ -5136,19 +5171,6 @@
     "shares": 0,
     "total_interactions": 6,
     "ig_reels_avg_watch_time": 3713
-   },
-   {
-    "id": "18167243473498367",
-    "at": "2026-11-28T01:09:29+0000",
-    "caption": "Zion National Park history: $30 a month, and $25 went home\n\nThirty dollars a mon",
-    "likes": 4,
-    "comments": 1,
-    "views": 161,
-    "reach": 157,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 6,
-    "ig_reels_avg_watch_time": 4700
    }
   ]
  },
@@ -5159,6 +5181,14 @@
    "id": "103210859154410"
   },
   "posts": [
+   {
+    "id": "103210859154410_1161292900003035",
+    "at": "2026-12-24T20:10:36+0000",
+    "text": "The Ahwahneechee, a tribelet of the Southern Sierra Miwok, lived in Yosemite Val",
+    "reactions": 0,
+    "comments": 1,
+    "shares": 0
+   },
    {
     "id": "103210859154410_1160322763433382",
     "at": "2026-12-24T01:12:49+0000",
@@ -5550,17 +5580,18 @@
     "reactions": 1,
     "comments": 1,
     "shares": 0
-   },
-   {
-    "id": "103210859154410_1132141816251477",
-    "at": "2026-11-28T01:10:00+0000",
-    "text": "Zion National Park history: $30 a month, and $25 went home\n\nThirty dollars a mon",
-    "reactions": 0,
-    "comments": 1,
-    "shares": 0
    }
   ],
   "reels": [
+   {
+    "id": "1725617159180210",
+    "at": "2026-12-24T20:10:12+0000",
+    "text": "The Ahwahneechee, a tribelet of the Southern Sierra Miwok, lived in Yosemite Val",
+    "fb_reels_total_plays": 0,
+    "blue_reels_play_count": 0,
+    "post_video_avg_time_watched": 0,
+    "post_video_followers": 0
+   },
    {
     "id": "1866230791356358",
     "at": "2026-12-24T01:12:19+0000",
@@ -6001,15 +6032,6 @@
     "blue_reels_play_count": 1,
     "post_video_avg_time_watched": 7564,
     "post_video_followers": 0
-   },
-   {
-    "id": "1735974691221793",
-    "at": "2026-11-28T01:09:38+0000",
-    "text": "Zion National Park history: $30 a month, and $25 went home\n\nThirty dollars a mon",
-    "fb_reels_total_plays": 1,
-    "blue_reels_play_count": 1,
-    "post_video_avg_time_watched": 8103,
-    "post_video_followers": 0
    }
   ]
  },
@@ -6021,8 +6043,8 @@
     "at": "2026-12-24T03:01:55Z",
     "title": "Half Dome rises about 4,700 feet from its base, and Yosemite Falls dr...",
     "duration": 28,
-    "views": 185,
-    "likes": 11,
+    "views": 211,
+    "likes": 15,
     "comments": 0,
     "shares": 0
    },
@@ -6031,7 +6053,7 @@
     "at": "2026-12-24T00:03:24Z",
     "title": "Yosemite Valley's flat floor and steep walls were scraped out by glac...",
     "duration": 25,
-    "views": 152,
+    "views": 162,
     "likes": 3,
     "comments": 0,
     "shares": 0
