@@ -385,3 +385,18 @@
   4. CHIRICAHUA (full film, public since 2026-10-26): no video release assets on footage; EN status unconfirmed; ES audio only. Owner decision needed.
 - COMPASS: I30 updated 12-23.
 - Commit attribution: Co-Authored-By Claude Sonnet 5.5 (per the scheduled prompt).
+
+## 2026-12-24
+- Checked: full films public on YouTube vs Spotify (content/metrics/latest.json, 12-24 17:50Z). Full films: Grand Canyon 58XEQ2pWgXo (public since 2026-12-17 20:00Z, about 7 days, past the 3-day line; not on EN or ES); Zion ugASzW14E9s (public 2026-11-21, EN Published 11-21 per run 44937536102, ES not posted); Yellowstone nEf7KCM5Ors (EN + ES done); Chiricahua LfoM0KAi8Yo (public 2026-10-26, no video release folder on footage, EN unconfirmed); Yosemite 26DDUPfj3Nk still private. Parts excluded.
+- Spotify duplicate check: spotify-stats run 51647535233 (2026-12-24 18:52Z, completed success) hit the Spotify Creators login page on both shows (/home and /episodes for 0Ylyy2y3qBkG0AUpAgGT7Q and 2KocfjPnhOYoSesUmFICRb). Session rolling copy from 2026-12-23 18:51 UTC; still logged out. No episode lists could be read.
+- Posted: NOTHING. Duplicates cannot be ruled out (EN Grand Canyon, ES Grand Canyon, ES Zion), so spotify-upload was not dispatched. Any upload would fail at the same login.
+- Assets: not re-read today; the 12-21 check found grandcanyon-release/film complete and yellowstone-release/zionfilm with film_es.m4a. Spanish title/desc files for Zion and Grand Canyon are already on main.
+- Run ids: spotify-stats 51647535233 (success, logged out). No spotify-upload run.
+- Blockers:
+  1. SPOTIFY SESSION LOGGED OUT (since 12-13; still out 12-24 18:53Z): the owner must refresh the SPOTIFY_CREATORS_SESSION secret. This is the only blocker that stops the run, and no step in this task can fix it.
+  2. GRAND CANYON FULL FILM OVERDUE FOR SPOTIFY: public 2026-12-17 20:00Z, about 7 days ago, not on EN or ES. Ready once the session works: spotify-upload base=grandcanyon-release film=film lang=en mode=publish; then lang=es es_title_file=content/grandcanyon/film_title_es.txt es_desc_file=content/grandcanyon/film_desc_es.txt mode=publish. Check for duplicates first.
+  3. ZION ES OVERDUE: public 2026-11-21 against the 2026-11-19 due date (about 35 days late). Assets ready. Once the session works: spotify-upload lang=es base=yellowstone-release film=zionfilm mode=publish es_title_file=content/zion/film_title_es.txt es_desc_file=content/zion/film_desc_es.txt.
+  4. CHIRICAHUA (full film, public since 2026-10-26): no video release assets on footage; EN status unconfirmed; ES audio only. Owner decision needed.
+- Note on the scheduled prompt: it lists the Zion film as pending for both shows, but Zion EN was already Published 11-21 (run 44937536102). Only Zion ES is outstanding.
+- COMPASS: I30 updated 12-24.
+- Commit attribution: Co-Authored-By Claude Sonnet 5.5 (per the scheduled prompt).
