@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T17:50:54Z",
+ "at": "2026-12-24T19:37:06Z",
  "youtube": {
   "channel": {
    "viewCount": "70789",
@@ -14,7 +14,7 @@
     "published": "2026-12-24T01:00:23Z",
     "privacy": "public",
     "duration": "PT26S",
-    "views": 825,
+    "views": 842,
     "likes": 2,
     "comments": 1
    },
@@ -24,7 +24,7 @@
     "published": "2026-12-23T20:00:12Z",
     "privacy": "public",
     "duration": "PT21S",
-    "views": 820,
+    "views": 837,
     "likes": 4,
     "comments": 1
    },
@@ -34,7 +34,7 @@
     "published": "2026-12-23T01:00:34Z",
     "privacy": "public",
     "duration": "PT29S",
-    "views": 595,
+    "views": 599,
     "likes": 5,
     "comments": 3
    },
@@ -804,7 +804,7 @@
     "published": "2026-12-13T20:00:07Z",
     "privacy": "public",
     "duration": "PT28S",
-    "views": 1747,
+    "views": 1749,
     "likes": 12,
     "comments": 1
    },
@@ -2499,7 +2499,7 @@
     "comments": 1
    }
   ],
-  "scopes": "https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/yt-analytics.readonly",
+  "scopes": "https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
   "analytics_by_video": {
    "columns": [
     "video",
@@ -4506,12 +4506,12 @@
     "caption": "Half Dome rises about 4,700 feet from its base, and Yosemite Falls drops 2,425 f",
     "likes": 5,
     "comments": 1,
-    "views": 157,
-    "reach": 147,
+    "views": 159,
+    "reach": 149,
     "saved": 0,
     "shares": 0,
     "total_interactions": 7,
-    "ig_reels_avg_watch_time": 5686
+    "ig_reels_avg_watch_time": 5659
    },
    {
     "id": "18131099527905302",
@@ -4519,12 +4519,12 @@
     "caption": "Yosemite Valley's flat floor and steep walls were scraped out by glaciers that p",
     "likes": 1,
     "comments": 1,
-    "views": 156,
-    "reach": 134,
+    "views": 158,
+    "reach": 135,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2,
-    "ig_reels_avg_watch_time": 8175
+    "ig_reels_avg_watch_time": 8164
    },
    {
     "id": "18168529831495633",
@@ -4584,12 +4584,12 @@
     "caption": "And here's the part that surprised us most. The Park Service says a flow that hi",
     "likes": 20,
     "comments": 1,
-    "views": 4359,
+    "views": 4365,
     "reach": 3783,
     "saved": 3,
     "shares": 1,
     "total_interactions": 25,
-    "ig_reels_avg_watch_time": 15195
+    "ig_reels_avg_watch_time": 15190
    },
    {
     "id": "18133492066882451",
@@ -4597,12 +4597,12 @@
     "caption": "At two twenty-two that afternoon, the National Weather Service issues a flash fl",
     "likes": 19,
     "comments": 1,
-    "views": 5126,
+    "views": 5127,
     "reach": 3821,
     "saved": 5,
     "shares": 2,
     "total_interactions": 30,
-    "ig_reels_avg_watch_time": 14100
+    "ig_reels_avg_watch_time": 14101
    },
    {
     "id": "17877156072641341",
@@ -5720,7 +5720,8 @@
     "text": "The Weeping Rock Trail stayed closed for three years after the 2019 rockfall and",
     "fb_reels_total_plays": 1,
     "blue_reels_play_count": 1,
-    "post_video_avg_time_watched": 4936
+    "post_video_avg_time_watched": 4936,
+    "post_video_followers": 0
    },
    {
     "id": "2308873949675710",
@@ -6020,8 +6021,8 @@
     "at": "2026-12-24T03:01:55Z",
     "title": "Half Dome rises about 4,700 feet from its base, and Yosemite Falls dr...",
     "duration": 28,
-    "views": 152,
-    "likes": 8,
+    "views": 185,
+    "likes": 11,
     "comments": 0,
     "shares": 0
    },
@@ -6030,7 +6031,7 @@
     "at": "2026-12-24T00:03:24Z",
     "title": "Yosemite Valley's flat floor and steep walls were scraped out by glac...",
     "duration": 25,
-    "views": 151,
+    "views": 152,
     "likes": 3,
     "comments": 0,
     "shares": 0
@@ -6040,7 +6041,7 @@
     "at": "2026-12-23T03:02:00Z",
     "title": "On 3 June 2017 Alex Honnold climbed El Capitan, a granite wall about ...",
     "duration": 28,
-    "views": 155,
+    "views": 158,
     "likes": 3,
     "comments": 0,
     "shares": 0
