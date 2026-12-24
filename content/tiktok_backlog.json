@@ -1294,7 +1294,12 @@
   "file": "gc_p4_gs34.mp4",
   "due": "2026-12-28T05:00:00Z",
   "service": "tiktok",
-  "text": "In 1903 the President told the crowd the canyon should be left as it was. Within two years a luxury hotel was opening on that very rim, and a railroad had already brought the crowds.\\n\\nPhoto: Grand Canyon National Park (public domain). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Grand Canyon\\n\\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks"
+  "text": "In 1903 the President told the crowd the canyon should be left as it was. Within two years a luxury hotel was opening on that very rim, and a railroad had already brought the crowds.\\n\\nPhoto: Grand Canyon National Park (public domain). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Grand Canyon\\n\\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
+  "scheduled": {
+   "buffer_id": "6b2cec4df3f624c49fd22ed1",
+   "at": "2026-12-24T09:56:25Z",
+   "due": "2026-12-28T05:00:00Z"
+  }
  },
  {
   "mode": "post",
