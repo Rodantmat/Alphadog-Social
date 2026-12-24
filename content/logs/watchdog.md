@@ -462,3 +462,12 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - YouTube comments: 51 pending files. yt-followup 51646490401 (18:45Z) logged "not yet" for all of them, so none is due. Not dispatched.
 - yt-link FAILING: run 51569740971 (10:53Z), step Link: "***studio*** status: login", then exit code 2. The YT Studio session is expired and needs a fresh YT_STUDIO_SESSION secret from the owner. Backup dispatch applies only to the 02:35Z run, so none this run.
 - tiktok-stats run 51637938572 (17:50Z) failed; not investigated in this run.
+
+## 2026-12-24 20:36 UTC OK
+- Posts missed: 0. social_queue.json: 616 items; 210 undone, all future (next: yos5_ig/yos5_fb 2026-12-25 01:00Z). No undone past-due item; no hold fields, so no V52 holds. Nothing posted, no only= overrides, queue not edited.
+- tiktok_backlog.json: 146 items; every past-due item has "scheduled".
+- yt-followup: not dispatched. All content/pending comment_*.json have after-times from 2026-12-25 01:06Z onward; none overdue.
+- yt-link: no runs visible in the bridge listing (30 most recent runs reach back only to 2026-12-24 11:29Z). Backup dispatch not applicable: this is the 12:35 PT run, not the 18:35 PT slot. Not dispatched.
+- social-post: 3 most recent visible runs all success: 51658385404 (20:05Z), 51649782488 (19:07Z), 51630744839 (17:04Z). The 4th-latest run is outside the visible window, so that check is incomplete.
+- Not in scope, FYI: tiktok-stats run 51637938572 (17:50Z) failed at step "Buffer post metrics": buffer_post.py line 29, IndexError on sys.argv[1] (no command argument passed). Stats job, no post affected.
+- Run ids: social-post 51658385404, 51649782488, 51630744839 (success); tiktok-stats 51637938572 (failure).
