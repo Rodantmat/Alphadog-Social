@@ -717,3 +717,12 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - Upcoming pending: yot4 (19:00 UTC) and yos4 (20:00 UTC) on 2026-12-24 not yet due; left for the next runs.
 - Notes: download-artifact steps logged "Artifact not found" for shorts and promo; steps still concluded success and no post was affected.
 - Run ids used: 51488298749 (social-post). Queue read at 02:12 UTC.
+
+## 2026-12-24 19:14 UTC OK
+- Slot: 11:05 PT Stories (Thu Dec 24). Run 51649782488 (social-post, success; dispatched 19:07Z, no inputs).
+- Posted yot4_ig story (media_id 18086179916717495) and yot4_fb story (video_id 3310657315771585, post_id 1226901486430776). Both were due 19:00Z.
+- Past-due check on the queue: no other unposted due items, so no only= re-runs were needed. Nothing still missing.
+- TikTok backlog: nothing to feed (no items due within 4 days that were not yet scheduled).
+- V52 holds: none. No HELD lines in the run and no hold in the queue.
+- Anomaly, not blocking: the Yellowstone download-artifact steps logged 'Artifact not found' for shorts and promo; the steps still concluded success and Post succeeded.
+- Run ids used: 51649782488 (social-post).
