@@ -746,3 +746,13 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - Anomaly, not blocking: Yellowstone download-artifact steps logged 'Artifact not found' for shorts and promo; those steps and Post still concluded success.
 - Unrelated: yt-link run 51688551444 failed 2026-12-24 23:45Z (not part of this task).
 - Run ids used: 51698956418 (social-post).
+
+## 2026-12-25 02:12 UTC OK
+- Slot: 18:05 PT Stories (Thu Dec 24). Run 51706631669 (social-post, success; dispatched 02:05:49Z, no inputs).
+- Posted yot5_ig story (media_id 18295023232288229; stories have no permalink)
+- Posted yot5_fb story (video_id 2928475584213549, post_id 975088248874904; FB reports the video as processing)
+- V52 guard: "GUARD ok: nothing to hold". No HELD lines. No DUPLICATE BLOCKED lines; no errors.
+- TikTok backlog -> Buffer: "nothing to feed" (no unscheduled items due within 4 days).
+- Queue check: no past-due items without done or hold. No retries needed. Next due: yot6 stories 2026-12-25 19:00Z (11:00 PT), then yos6 reels 2026-12-25 20:00Z (12:05 PT).
+- Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback step succeeded.
+- Run ids used: 51706631669.
