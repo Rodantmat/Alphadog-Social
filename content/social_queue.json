@@ -8917,7 +8917,13 @@
   "at": "2026-12-25T01:00:00Z",
   "caption": "Lafayette Bunnell suggested the name Yosemite in 1851. It came from what neighboring people called the Ahwahneechee, and historians still disagree on its exact meaning.\n\nPhoto: Library of Congress (public domain). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/7DlePjGTv80",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "17960189469389307",
+   "permalink": "https://www.instagram.com/reel/DhWkflJsa5f/",
+   "posted": "2026-12-25T01:13:17+0000",
+   "at": "2026-12-25T01:12:48Z"
+  }
  },
  {
   "id": "yos5_fb",
@@ -8925,7 +8931,40 @@
   "file": "yo_p1_yos5.mp4",
   "at": "2026-12-25T01:00:00Z",
   "caption": "Lafayette Bunnell suggested the name Yosemite in 1851. It came from what neighboring people called the Ahwahneechee, and historians still disagree on its exact meaning.\n\nPhoto: Library of Congress (public domain). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/7DlePjGTv80"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/7DlePjGTv80",
+  "done": {
+   "video_id": "2583223492164038",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1161497209982604"
+   },
+   "permalink": "https://www.facebook.com/reel/2583223492164038/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 24922151
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-25T01:13:28+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "2583223492164038_1196034862951281"
+   },
+   "status_errors": null,
+   "at": "2026-12-25T01:12:48Z"
+  }
  },
  {
   "id": "yos6_ig",
