@@ -70,3 +70,8 @@
 - Lead ~26 d: IG/FB Reels 53 pending to 2027-01-20, Stories 52 to 01-19, TikTok 54 future to 01-20. 0 past due, 0 holds (no V52/V53), 0 duplicate files. I45 (10th report): no per-video composition file, V53 unverifiable.
 - YouTube 57 subs (+4/7 d), 70,789 views (+14.9k), long-form ~114 h of 8,000 (~2 h/day vs ~22 needed). Yosemite Part 2 public 20:00Z. IG 1,542 and 1,171 (dog-death / 1995 landslide, 5-7x median 216). Details: content/metrics/health_2026-12-24.md.
 
+## 2026-12-25T23:00Z ALERT
+- NEW: Instagram metrics token expired (OAuthException 190, 12-24 17:54 PST): metrics-daily 19:21Z has no IG data (I51). Posting unaffected (yos6_ig/fb posted 20:00Z). OWNER must refresh the token.
+- yt-link still DOWN (30th report): no cron run today, dispatched once 22:56Z (run 51860663637); Studio login failing since 11-29; not retried. OWNER must re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION (I17). Other workflows green (social-post x4, yt-followup, comment-sweep, metrics-daily).
+- Lead ~26 d: IG/FB Reels 51 pending to 2027-01-20, Stories 50 to 01-19, TikTok 52 future to 01-20; 0 past due, 0 holds (no V52/V53), no duplicates.
+- YouTube 58 subs, 72,241 views (+7.1k since 12-21), long-form ~114 h of 8,000 (~1.9 h/day vs ~22 needed). Public Shorts median ~620, newest 947-987, none >=3x. Details: content/metrics/health_2026-12-25.md.
