@@ -502,3 +502,10 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - yt-link.yml run 51774557693 (11:01Z) FAILED at step "Link" (exit code 2, status: login): the stored YouTube Studio session is no longer logged in. Needs a fresh session capture.
 - yt-link backup dispatch: not applicable (this is not the 18:35 PT run).
 - Run ids used: 51833779511, 51819310460, 51766736255, 51795087539, 51774557693.
+## 2026-12-25 20:35 UTC ALERT
+- Posts missed: 0. social_queue.json: 616 items; every past-due item carries "done"; no past-due item without done; none held. Nothing posted, no only= overrides, queue not edited. V52 HELD: none.
+- tiktok_backlog.json (146 items): every past-due item has "scheduled".
+- social-post: latest 3 runs visible in the bridge listing, all success: 51840912019 (20:05Z), 51833779511 (19:05Z), 51819310460 (17:06Z). The 4th-latest run is not in the listing, so that check is incomplete.
+- yt-link: run 51774557693 (2026-12-25 11:01Z) FAILED in the "Link" step, "status: login" (YouTube Studio session rejected), exit code 2. Owner action: manual YouTube Studio re-login (COMPASS I17). Not the 02:35Z backup slot, so no dispatch.
+- yt-followup: not dispatched. 46 pending comment files; none more than 30 min overdue. vsSCVLqGQqk (after 20:06Z) becomes eligible on the next run. Last yt-followup run 51839160777 success.
+- Run ids: social-post 51840912019, 51833779511, 51819310460 (success); yt-link 51774557693 (failure); yt-followup 51839160777 (success).
