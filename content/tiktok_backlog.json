@@ -1320,7 +1320,12 @@
   "file": "gc_p4_gs36.mp4",
   "due": "2026-12-29T05:00:00Z",
   "service": "tiktok",
-  "text": "The Bright Angel Trail follows natural breaks in the cliffs. Park Service materials say the route roughly matches a path used for thousands of years by Native people, and follows an older Havasupai route.\\n\\nPhoto: 燃灯 (CC BY-SA 4.0). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Grand Canyon\\n\\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks"
+  "text": "The Bright Angel Trail follows natural breaks in the cliffs. Park Service materials say the route roughly matches a path used for thousands of years by Native people, and follows an older Havasupai route.\\n\\nPhoto: 燃灯 (CC BY-SA 4.0). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Grand Canyon\\n\\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
+  "scheduled": {
+   "buffer_id": "6b2e3e629150bd720a30db4e",
+   "at": "2026-12-25T09:58:52Z",
+   "due": "2026-12-29T05:00:00Z"
+  }
  },
  {
   "mode": "post",
