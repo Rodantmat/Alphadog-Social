@@ -482,3 +482,14 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - yt-link backup dispatch not due (window is the 02:35Z run); not dispatched.
 - Other: spotify-keepalive run 51675818461 (22:09Z) failed; not inspected (outside social-post scope).
 
+## 2026-12-25 02:35 UTC ALERT
+- Missed posts: none. Queue: all past items have 'done', no 'hold'. TikTok backlog: no past unscheduled, unheld items.
+- Posted now: none. V52 holds: none among past items.
+- FAILING yt-link.yml: runs 51688551444 (23:45Z) and 51681846649 (22:54Z) failed at step 'Link', 'Process completed with exit code 2', log 'status: login' (YouTube Studio session not valid; rolling session copy from 2026-11-29). Needs a fresh Studio login / session refresh.
+- social-post: last 3 visible runs 51706631669, 51698956418, 51675473688 all success. No failures.
+- yt-followup: 52 pending comment files, none more than 30 min past 'after'. Not dispatched. Last yt-followup 51702956651 success.
+- yt-link backup dispatch (18:35 PT run): no successful yt-link in the visible run list (window 20:51Z-02:25Z; 14:35-20:51Z could not be checked). Dispatched once: run 51710532558 (queued at 02:36Z).
+- Other: spotify-keepalive run 51675818461 (22:09Z) failed; not inspected (outside social-post scope).
+- Runs used: 51706631669, 51698956418, 51675473688, 51688551444, 51681846649, 51702956651, 51710532558.
+- Log write: this entry.
+
