@@ -87,11 +87,8 @@ Idle runs (last list run 51633684615): no new messages, answered 0, escalated 0,
 ## 2026-12-24 18:26 UTC to 2026-12-24 20:28 UTC OK (condensed)
 Idle runs (last list run 51660777797): no new messages, answered 0, escalated 0, spam 0; succeeded (~3.5-5 min, slow checkout, items: []).
 
-## 2026-12-24 21:30 UTC OK
-Idle run (list run 51669274641): no new messages, answered 0, escalated 0, spam 0; succeeded (~4 min, slow checkout, items: []).
+## 2026-12-24 21:30 UTC to 2026-12-24 23:27 UTC OK (condensed)
+Idle runs (last list run 51685597899): no new messages, answered 0, escalated 0, spam 0; all succeeded (~4-5 min, slow checkout, items: []).
 
-## 2026-12-24 22:27 UTC OK
-Idle run (list run 51677585812): no new messages, answered 0, escalated 0, spam 0; succeeded (~5 min, slow checkout, items: []).
-
-## 2026-12-24 23:27 UTC OK
-Idle run (list run 51685597899): no new messages, answered 0, escalated 0, spam 0; succeeded (~4 min, slow checkout, items: []).
+## 2026-12-25 00:27 UTC OK
+Idle run (list run 51693290802): no new messages, answered 0, escalated 0, spam 0; succeeded (~4.5 min, slow checkout, items: []).
