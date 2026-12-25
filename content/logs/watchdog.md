@@ -493,3 +493,12 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - Runs used: 51706631669, 51698956418, 51675473688, 51688551444, 51681846649, 51702956651, 51710532558.
 - Log write: this entry.
 
+## 2026-12-25 19:35 UTC OK
+- Missed posts: none. All 412 past-due queue items have a real post record (no hold, no dry_run); no V52 holds in the past-due set.
+- Posted now: none (no dispatch of social-post.yml needed).
+- Latest social-post runs: 51833779511 (19:05Z) success; 51819310460 (17:06Z) success; 51766736255 (09:58Z) success. No failures among them.
+- tiktok_backlog.json: no past-due unheld item lacks a "scheduled" field.
+- YouTube: pending comment files (content/pending/comment_*.json, 50 files) show future "after" times in the samples checked (e.g. 2026-12-28, 2027-01-03); last yt-followup run 51795087539 (13:50Z) success, all 50 reported "not yet". Not all 50 re-read this run.
+- yt-link.yml run 51774557693 (11:01Z) FAILED at step "Link" (exit code 2, status: login): the stored YouTube Studio session is no longer logged in. Needs a fresh session capture.
+- yt-link backup dispatch: not applicable (this is not the 18:35 PT run).
+- Run ids used: 51833779511, 51819310460, 51766736255, 51795087539, 51774557693.
