@@ -188,3 +188,13 @@ RUN START 2026-12-23 21:23 PT (scheduled catch-up agent)
 LAST_OK_DATE=2026-12-09
 
 RUN START 2026-12-24 21:23 PT (scheduled catch-up agent)
+
+### Daily agent run 2026-12-24 21:23-21:40 PT (days 12-10..12-24 NOT marked OK)
+1. POSTS: nothing overdue. social_queue.json: 616 items, 206 not done, next 12-25T19:00Z, last 2027-01-20T01:00Z (lead well above 5 days). social-post runs 12-25 01:05Z, 02:05Z, 02:42Z success. Latest public YT: Yosemite Part 2 p2HPcGsLNyQ (6:24, 12-24 20:00Z), Short iPPOUz_F0Z4 12-24 01:00Z. IG 12-24 20:10Z and FB 12-24 20:10Z posts present in latest.json. Per-platform live check not done (no browser session).
+2. SHORTS -> FILM LINKS: BLOCKED. connectedFolders empty (D:\_Organizer not connected, unattended). Last full pass 12-11 09:35 PT. Cloud yt-link runs 51681846649, 51688551444, 51710532558 failed (Studio login dead).
+3. AUDIO/SPOTIFY: not attempted (needs PC runner). Yosemite film 7DlePjGTv80 and new Yosemite Part 2 p2HPcGsLNyQ have no film-map entry / ES+PT dubs. Spotify Creators session dead (keepalive 51675818461 failed). Zion film PT still failed.
+4. METRICS (latest.json 12-24 21:03Z): subs 57; channel views 70,789; 131 videos; IG followers 179 (156 media); FB followers 151. Studio-only numbers (28d views/hours, qualified hours) and Spotify plays not collectable unattended.
+5. HEALTH: failures last ~7 h: yt-link x3 (login dead), spotify-keepalive x1 (not logged in). Rest success.
+- Owner action: 15th day pending; interactive session with D:\_Organizer for link pass, Yosemite film map/dubs, Spotify re-login.
+
+LAST_OK_DATE=2026-12-09
