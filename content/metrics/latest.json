@@ -1,20 +1,30 @@
 {
- "at": "2026-12-24T21:03:02Z",
+ "at": "2026-12-25T19:21:58Z",
  "youtube": {
   "channel": {
-   "viewCount": "70789",
-   "subscriberCount": "57",
+   "viewCount": "72241",
+   "subscriberCount": "58",
    "hiddenSubscriberCount": false,
-   "videoCount": "131"
+   "videoCount": "132"
   },
   "videos": [
+   {
+    "id": "xwF1wVxkbgU",
+    "title": "In 1869 he called the sheep \"hoofed locusts\" #Shorts",
+    "published": "2026-12-25T01:00:21Z",
+    "privacy": "public",
+    "duration": "PT25S",
+    "views": 987,
+    "likes": 4,
+    "comments": 1
+   },
    {
     "id": "p2HPcGsLNyQ",
     "title": "Yosemite, Part 2: John Muir, Hetch Hetchy and the Fight to Protect the Valley",
     "published": "2026-12-24T20:00:22Z",
     "privacy": "public",
     "duration": "PT6M24S",
-    "views": 0,
+    "views": 3,
     "likes": 0,
     "comments": 0
    },
@@ -24,7 +34,7 @@
     "published": "2026-12-24T01:00:23Z",
     "privacy": "public",
     "duration": "PT26S",
-    "views": 845,
+    "views": 947,
     "likes": 2,
     "comments": 1
    },
@@ -34,8 +44,8 @@
     "published": "2026-12-23T20:00:12Z",
     "privacy": "public",
     "duration": "PT21S",
-    "views": 837,
-    "likes": 4,
+    "views": 979,
+    "likes": 5,
     "comments": 1
    },
    {
@@ -44,7 +54,7 @@
     "published": "2026-12-23T01:00:34Z",
     "privacy": "public",
     "duration": "PT29S",
-    "views": 599,
+    "views": 627,
     "likes": 5,
     "comments": 3
    },
@@ -54,7 +64,7 @@
     "published": "2026-12-22T20:00:12Z",
     "privacy": "public",
     "duration": "PT29S",
-    "views": 968,
+    "views": 972,
     "likes": 6,
     "comments": 3
    },
@@ -64,7 +74,7 @@
     "published": "2026-12-22T01:00:17Z",
     "privacy": "public",
     "duration": "PT31S",
-    "views": 1126,
+    "views": 1129,
     "likes": 8,
     "comments": 1
    },
@@ -74,7 +84,7 @@
     "published": "2026-12-21T20:00:22Z",
     "privacy": "public",
     "duration": "PT25S",
-    "views": 1205,
+    "views": 1204,
     "likes": 4,
     "comments": 1
    },
@@ -499,22 +509,12 @@
     "comments": 0
    },
    {
-    "id": "ZLWSZUtM000",
-    "title": "\"Leave it as it is\": then came the hotel #Shorts",
-    "published": "2026-12-18T02:51:04Z",
-    "privacy": "private",
-    "duration": "PT22S",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
-   },
-   {
     "id": "p2HPcGsLNyQ",
     "title": "Yosemite, Part 2: John Muir, Hetch Hetchy and the Fight to Protect the Valley",
     "published": "2026-12-24T20:00:22Z",
     "privacy": "public",
     "duration": "PT6M24S",
-    "views": 0,
+    "views": 3,
     "likes": 0,
     "comments": 0
    },
@@ -524,7 +524,7 @@
     "published": "2026-12-22T01:00:17Z",
     "privacy": "public",
     "duration": "PT31S",
-    "views": 1126,
+    "views": 1129,
     "likes": 8,
     "comments": 1
    },
@@ -534,7 +534,7 @@
     "published": "2026-12-21T20:00:22Z",
     "privacy": "public",
     "duration": "PT25S",
-    "views": 1205,
+    "views": 1204,
     "likes": 4,
     "comments": 1
    },
@@ -714,7 +714,7 @@
     "published": "2026-12-17T20:00:37Z",
     "privacy": "public",
     "duration": "PT28M53S",
-    "views": 51,
+    "views": 60,
     "likes": 1,
     "comments": 2
    },
@@ -804,7 +804,7 @@
     "published": "2026-12-13T20:00:07Z",
     "privacy": "public",
     "duration": "PT28S",
-    "views": 1749,
+    "views": 1750,
     "likes": 12,
     "comments": 1
    },
@@ -924,7 +924,7 @@
     "published": "2026-12-06T20:00:12Z",
     "privacy": "public",
     "duration": "PT28S",
-    "views": 1836,
+    "views": 1840,
     "likes": 18,
     "comments": 3
    },
@@ -1024,7 +1024,7 @@
     "published": "2026-12-06T20:00:12Z",
     "privacy": "public",
     "duration": "PT28S",
-    "views": 1836,
+    "views": 1840,
     "likes": 18,
     "comments": 3
    },
@@ -1694,7 +1694,7 @@
     "published": "2026-11-22T01:00:17Z",
     "privacy": "public",
     "duration": "PT32S",
-    "views": 793,
+    "views": 794,
     "likes": 13,
     "comments": 3
    },
@@ -1704,7 +1704,7 @@
     "published": "2026-11-21T00:56:05Z",
     "privacy": "public",
     "duration": "PT33M54S",
-    "views": 220,
+    "views": 221,
     "likes": 3,
     "comments": 6
    },
@@ -1804,7 +1804,7 @@
     "published": "2026-11-20T18:31:28Z",
     "privacy": "public",
     "duration": "PT10M37S",
-    "views": 38,
+    "views": 40,
     "likes": 2,
     "comments": 4
    },
@@ -2756,23 +2756,23 @@
      1
     ],
     [
-     "bqhLYRWVNB0",
-     1205,
-     305,
-     20,
-     64.46,
-     11,
-     0,
-     0,
-     0
-    ],
-    [
      "sh1qNCbFiCs",
      1202,
      213,
      16,
      64.62,
      10,
+     1,
+     0,
+     0
+    ],
+    [
+     "bqhLYRWVNB0",
+     1201,
+     304,
+     20,
+     64.51,
+     11,
      1,
      0,
      0
@@ -2877,17 +2877,6 @@
      3
     ],
     [
-     "pWWdsHS5aMs",
-     1040,
-     226,
-     19,
-     69.15,
-     5,
-     0,
-     1,
-     0
-    ],
-    [
      "0xmoyQ9hZsc",
      1032,
      185,
@@ -2897,6 +2886,17 @@
      1,
      0,
      1
+    ],
+    [
+     "pWWdsHS5aMs",
+     1032,
+     226,
+     19,
+     69.1,
+     5,
+     1,
+     1,
+     0
     ],
     [
      "U2fo4PZtsoE",
@@ -3538,10 +3538,10 @@
     ],
     [
      "58XEQ2pWgXo",
-     47,
-     422,
-     787,
-     45.45,
+     45,
+     394,
+     785,
+     45.35,
      1,
      1,
      0,
@@ -3997,7 +3997,7 @@
    ],
    [
     "SUBSCRIBER",
-    561,
+    560,
     351
    ],
    [
@@ -4007,17 +4007,17 @@
    ],
    [
     "YT_SEARCH",
-    1085,
-    439
+    1088,
+    440
    ],
    [
     "RELATED_VIDEO",
-    449,
-    5328
+    448,
+    5316
    ],
    [
     "YT_OTHER_PAGE",
-    565,
+    567,
     234
    ],
    [
@@ -4037,8 +4037,8 @@
    ],
    [
     "SHORTS",
-    65964,
-    12848
+    65947,
+    12847
    ],
    [
     "HASHTAGS",
@@ -4060,207 +4060,39 @@
    "reports": 14,
    "by_video": {
     "01CzvRv6sns": {
-     "impressions": 36,
-     "ctr": 0.0
-    },
-    "30zzYRt_Mgk": {
-     "impressions": 30,
-     "ctr": 0.0
-    },
-    "46PosTaa_4E": {
-     "impressions": 107,
-     "ctr": 0.0
-    },
-    "4X1O7pEr_FQ": {
-     "impressions": 42,
-     "ctr": 0.0
-    },
-    "50XkGgJ5nNQ": {
-     "impressions": 4,
-     "ctr": 0.0
-    },
-    "5EbwZdHC9wg": {
-     "impressions": 3,
-     "ctr": 0.0
-    },
-    "6sIg9L_rgX4": {
-     "impressions": 9,
-     "ctr": 0.0
-    },
-    "Axme_jcjEDY": {
-     "impressions": 16,
-     "ctr": 0.0
-    },
-    "BUdpUHJhU9E": {
-     "impressions": 17,
-     "ctr": 0.0
-    },
-    "BuIp2REquPw": {
-     "impressions": 40,
-     "ctr": 0.0
-    },
-    "C8TXhVDX4TU": {
-     "impressions": 5,
-     "ctr": 0.0
-    },
-    "De9PfjL5DPY": {
-     "impressions": 10,
-     "ctr": 0.0
-    },
-    "FJSzAZG_B78": {
-     "impressions": 21,
-     "ctr": 0.0
-    },
-    "GBtH7GfGO3o": {
-     "impressions": 11,
-     "ctr": 0.0909
-    },
-    "HSrgGisF3Kw": {
-     "impressions": 9,
-     "ctr": 0.0
-    },
-    "Hlr80lyDlwA": {
      "impressions": 23,
-     "ctr": 0.087
-    },
-    "J_uFe3-xCVQ": {
-     "impressions": 19,
-     "ctr": 0.0
-    },
-    "L1mWMoJvt60": {
-     "impressions": 34,
-     "ctr": 0.1176
-    },
-    "NtLVgTN1dKU": {
-     "impressions": 28,
-     "ctr": 0.0714
-    },
-    "OaGTyy0wnak": {
-     "impressions": 3,
-     "ctr": 0.0
-    },
-    "RWwPTGQF82o": {
-     "impressions": 2,
-     "ctr": 0.0
-    },
-    "T8kNy8MihKU": {
-     "impressions": 10,
-     "ctr": 0.0
-    },
-    "U2fo4PZtsoE": {
-     "impressions": 8,
-     "ctr": 0.0
-    },
-    "UENS_VxBS74": {
-     "impressions": 15,
-     "ctr": 0.0
-    },
-    "XoUUxcJuzms": {
-     "impressions": 17,
-     "ctr": 0.0588
-    },
-    "Y3ztJLv8Igg": {
-     "impressions": 59,
-     "ctr": 0.0508
-    },
-    "YTQT_qQYGSQ": {
-     "impressions": 26,
-     "ctr": 0.0
-    },
-    "aNnsMZQJ3p8": {
-     "impressions": 21,
-     "ctr": 0.0
-    },
-    "cpWUzLRok5I": {
-     "impressions": 40,
-     "ctr": 0.0
-    },
-    "hjctJRYvXwY": {
-     "impressions": 4,
-     "ctr": 0.0
-    },
-    "hyXmhbcr1OI": {
-     "impressions": 39,
-     "ctr": 0.0513
-    },
-    "jbZbPS173wc": {
-     "impressions": 8,
-     "ctr": 0.125
-    },
-    "kcXKsniiWhA": {
-     "impressions": 9,
-     "ctr": 0.0
-    },
-    "l3Wsfo7k-Lo": {
-     "impressions": 18,
-     "ctr": 0.0
-    },
-    "rM0Lx2rsEOA": {
-     "impressions": 36,
-     "ctr": 0.0
-    },
-    "rhLUZNJEqFo": {
-     "impressions": 42,
-     "ctr": 0.0
-    },
-    "scoizFsVLp8": {
-     "impressions": 87,
-     "ctr": 0.0
-    },
-    "tVb-NHcaKPk": {
-     "impressions": 10,
-     "ctr": 0.0
-    },
-    "tb-0953M_T8": {
-     "impressions": 17,
-     "ctr": 0.0588
-    },
-    "uTzcrqnoa4I": {
-     "impressions": 2,
-     "ctr": 0.0
-    },
-    "uWLZ8itX-rM": {
-     "impressions": 8,
-     "ctr": 0.0
-    },
-    "ugASzW14E9s": {
-     "impressions": 62,
-     "ctr": 0.1774
-    },
-    "w7bg-vJ-qoc": {
-     "impressions": 3,
-     "ctr": 0.0
-    },
-    "wHS5lDl-rdI": {
-     "impressions": 37,
-     "ctr": 0.027
-    },
-    "wL6AU_k6grM": {
-     "impressions": 11,
-     "ctr": 0.0
-    },
-    "y4Fa9S6DJ54": {
-     "impressions": 14,
-     "ctr": 0.0
-    },
-    "zRvnfbEpOdc": {
-     "impressions": 4,
-     "ctr": 0.0
-    },
-    "zscU0YPpl_Y": {
-     "impressions": 5,
      "ctr": 0.0
     },
     "1KUANk1uGtU": {
-     "impressions": 12,
-     "ctr": 0.1667
+     "impressions": 11,
+     "ctr": 0.1818
+    },
+    "46PosTaa_4E": {
+     "impressions": 80,
+     "ctr": 0.0
+    },
+    "4X1O7pEr_FQ": {
+     "impressions": 35,
+     "ctr": 0.0
+    },
+    "6sIg9L_rgX4": {
+     "impressions": 8,
+     "ctr": 0.0
     },
     "8ewnkK3_Pik": {
      "impressions": 22,
      "ctr": 0.0
     },
     "Ay2qGG6UjqI": {
-     "impressions": 4,
+     "impressions": 2,
+     "ctr": 0.0
+    },
+    "BUdpUHJhU9E": {
+     "impressions": 13,
+     "ctr": 0.0
+    },
+    "BuIp2REquPw": {
+     "impressions": 35,
      "ctr": 0.0
     },
     "FtSXblbpc3U": {
@@ -4271,44 +4103,100 @@
      "impressions": 9,
      "ctr": 0.0
     },
+    "GBtH7GfGO3o": {
+     "impressions": 9,
+     "ctr": 0.0
+    },
+    "Hlr80lyDlwA": {
+     "impressions": 19,
+     "ctr": 0.0526
+    },
+    "J_uFe3-xCVQ": {
+     "impressions": 19,
+     "ctr": 0.0
+    },
+    "L1mWMoJvt60": {
+     "impressions": 24,
+     "ctr": 0.125
+    },
     "LfoM0KAi8Yo": {
      "impressions": 14,
      "ctr": 0.0
     },
     "LsSYju3eoRE": {
-     "impressions": 14,
+     "impressions": 13,
      "ctr": 0.0
     },
+    "NtLVgTN1dKU": {
+     "impressions": 32,
+     "ctr": 0.0625
+    },
     "QICPYzghiNc": {
-     "impressions": 5,
+     "impressions": 6,
      "ctr": 0.0
     },
     "Sereu4zaxUU": {
-     "impressions": 2,
+     "impressions": 1,
+     "ctr": 0.0
+    },
+    "T8kNy8MihKU": {
+     "impressions": 5,
+     "ctr": 0.0
+    },
+    "U2fo4PZtsoE": {
+     "impressions": 6,
      "ctr": 0.0
     },
     "VrWOyOk0urw": {
-     "impressions": 6,
+     "impressions": 4,
      "ctr": 0.0
     },
     "XYvuD5a9tU8": {
      "impressions": 5,
      "ctr": 0.2
     },
+    "XoUUxcJuzms": {
+     "impressions": 9,
+     "ctr": 0.0
+    },
+    "Y3ztJLv8Igg": {
+     "impressions": 58,
+     "ctr": 0.0517
+    },
+    "YTQT_qQYGSQ": {
+     "impressions": 23,
+     "ctr": 0.0
+    },
     "bJgBuP716E8": {
-     "impressions": 5,
+     "impressions": 4,
      "ctr": 0.0
     },
     "bWSnXlwtW04": {
-     "impressions": 5,
+     "impressions": 4,
      "ctr": 0.0
+    },
+    "cpWUzLRok5I": {
+     "impressions": 39,
+     "ctr": 0.0
+    },
+    "hyXmhbcr1OI": {
+     "impressions": 28,
+     "ctr": 0.0714
     },
     "jEeGZM93D5M": {
-     "impressions": 5,
+     "impressions": 4,
      "ctr": 0.0
     },
+    "jbZbPS173wc": {
+     "impressions": 4,
+     "ctr": 0.25
+    },
     "jfFx5yB_qFA": {
-     "impressions": 10,
+     "impressions": 8,
+     "ctr": 0.0
+    },
+    "l3Wsfo7k-Lo": {
+     "impressions": 20,
      "ctr": 0.0
     },
     "mnWI2sG69YU": {
@@ -4316,59 +4204,139 @@
      "ctr": 0.0
     },
     "nEf7KCM5Ors": {
-     "impressions": 10,
+     "impressions": 8,
+     "ctr": 0.0
+    },
+    "rM0Lx2rsEOA": {
+     "impressions": 28,
+     "ctr": 0.0
+    },
+    "rhLUZNJEqFo": {
+     "impressions": 36,
+     "ctr": 0.0
+    },
+    "scoizFsVLp8": {
+     "impressions": 59,
+     "ctr": 0.0
+    },
+    "tVb-NHcaKPk": {
+     "impressions": 9,
+     "ctr": 0.0
+    },
+    "tb-0953M_T8": {
+     "impressions": 14,
      "ctr": 0.0
     },
     "u2ShH8jAZb8": {
-     "impressions": 12,
+     "impressions": 8,
+     "ctr": 0.0
+    },
+    "ugASzW14E9s": {
+     "impressions": 69,
+     "ctr": 0.2174
+    },
+    "wHS5lDl-rdI": {
+     "impressions": 23,
+     "ctr": 0.0
+    },
+    "wL6AU_k6grM": {
+     "impressions": 4,
      "ctr": 0.0
     },
     "x1PAl5B-IeI": {
-     "impressions": 6,
+     "impressions": 5,
      "ctr": 0.0
     },
     "xQYyW_gWogk": {
-     "impressions": 19,
+     "impressions": 21,
+     "ctr": 0.0
+    },
+    "zRvnfbEpOdc": {
+     "impressions": 2,
      "ctr": 0.0
     },
     "1JvChP18QoA": {
-     "impressions": 39,
-     "ctr": 0.0769
+     "impressions": 41,
+     "ctr": 0.0732
+    },
+    "30zzYRt_Mgk": {
+     "impressions": 28,
+     "ctr": 0.0
+    },
+    "Axme_jcjEDY": {
+     "impressions": 12,
+     "ctr": 0.0
     },
     "AzJRwVa9nt8": {
      "impressions": 3,
+     "ctr": 0.0
+    },
+    "FJSzAZG_B78": {
+     "impressions": 22,
      "ctr": 0.0
     },
     "G03Sxe_dD9k": {
      "impressions": 10,
      "ctr": 0.0
     },
+    "HSrgGisF3Kw": {
+     "impressions": 11,
+     "ctr": 0.0
+    },
+    "OaGTyy0wnak": {
+     "impressions": 3,
+     "ctr": 0.0
+    },
     "OhEaLZNcnOE": {
-     "impressions": 30,
-     "ctr": 0.1333
+     "impressions": 31,
+     "ctr": 0.129
+    },
+    "UENS_VxBS74": {
+     "impressions": 14,
+     "ctr": 0.0
     },
     "YWKXvmVLD18": {
      "impressions": 24,
      "ctr": 0.0
     },
+    "aNnsMZQJ3p8": {
+     "impressions": 29,
+     "ctr": 0.0
+    },
     "rxGpPtUx0h4": {
-     "impressions": 18,
+     "impressions": 19,
+     "ctr": 0.0
+    },
+    "y4Fa9S6DJ54": {
+     "impressions": 14,
      "ctr": 0.0
     },
     "zcv2grwSUyw": {
-     "impressions": 4,
+     "impressions": 6,
+     "ctr": 0.0
+    },
+    "C8TXhVDX4TU": {
+     "impressions": 5,
+     "ctr": 0.0
+    },
+    "50XkGgJ5nNQ": {
+     "impressions": 3,
      "ctr": 0.0
     },
     "58XEQ2pWgXo": {
-     "impressions": 2399,
+     "impressions": 2525,
      "ctr": 0.0075
+    },
+    "5EbwZdHC9wg": {
+     "impressions": 2,
+     "ctr": 0.0
     },
     "EC0WSr5j72o": {
      "impressions": 2,
      "ctr": 0.5
     },
     "EiuFtCXkB_I": {
-     "impressions": 7,
+     "impressions": 9,
      "ctr": 0.0
     },
     "PeSqdBWNoz8": {
@@ -4376,19 +4344,27 @@
      "ctr": 0.0
     },
     "V1kQP7DZLs8": {
-     "impressions": 17,
+     "impressions": 21,
+     "ctr": 0.0
+    },
+    "hjctJRYvXwY": {
+     "impressions": 3,
      "ctr": 0.0
     },
     "iHu31E8tX_k": {
-     "impressions": 15,
+     "impressions": 17,
+     "ctr": 0.0588
+    },
+    "kcXKsniiWhA": {
+     "impressions": 11,
      "ctr": 0.0
     },
     "tLN9SN6m6rs": {
-     "impressions": 11,
-     "ctr": 0.1818
+     "impressions": 13,
+     "ctr": 0.1538
     },
     "u8LEGQi_v-o": {
-     "impressions": 17,
+     "impressions": 20,
      "ctr": 0.0
     },
     "vfEdsxIDZZ0": {
@@ -4396,8 +4372,8 @@
      "ctr": 0.0
     },
     "viQTj4DdzfU": {
-     "impressions": 102,
-     "ctr": 0.0196
+     "impressions": 107,
+     "ctr": 0.0187
     },
     "wBQ0FKBps08": {
      "impressions": 3,
@@ -4408,15 +4384,15 @@
      "ctr": 0.3333
     },
     "PeOxQ3F3vqE": {
-     "impressions": 34,
-     "ctr": 0.0588
+     "impressions": 39,
+     "ctr": 0.0513
     },
     "TGu4GdZ-ZbA": {
-     "impressions": 4,
+     "impressions": 8,
      "ctr": 0.0
     },
     "cJ6ZFKlq0Sg": {
-     "impressions": 2,
+     "impressions": 7,
      "ctr": 0.0
     },
     "eNV_qLTs2Js": {
@@ -4424,35 +4400,47 @@
      "ctr": 0.0
     },
     "nWccTvDItMk": {
-     "impressions": 3,
+     "impressions": 4,
      "ctr": 0.0
     },
     "naMTvf4CXt0": {
-     "impressions": 8,
-     "ctr": 0.25
+     "impressions": 11,
+     "ctr": 0.2727
     },
     "sh1qNCbFiCs": {
-     "impressions": 74,
+     "impressions": 87,
+     "ctr": 0.0
+    },
+    "uWLZ8itX-rM": {
+     "impressions": 6,
      "ctr": 0.0
     },
     "75qUKWJzcX0": {
      "impressions": 4,
      "ctr": 0.0
     },
+    "De9PfjL5DPY": {
+     "impressions": 8,
+     "ctr": 0.0
+    },
     "VzibqTortIA": {
-     "impressions": 47,
-     "ctr": 0.0638
+     "impressions": 53,
+     "ctr": 0.0755
     },
     "YUlNZcDLG_s": {
-     "impressions": 63,
-     "ctr": 0.0317
+     "impressions": 78,
+     "ctr": 0.0256
     },
     "xEqDcOZYHMA": {
      "impressions": 2,
      "ctr": 0.0
     },
+    "zscU0YPpl_Y": {
+     "impressions": 5,
+     "ctr": 0.0
+    },
     "0c8WvCxQWHY": {
-     "impressions": 3,
+     "impressions": 4,
      "ctr": 0.0
     },
     "1AV0X6lkH34": {
@@ -4464,715 +4452,78 @@
      "ctr": 0.0
     },
     "7DlePjGTv80": {
-     "impressions": 1534,
-     "ctr": 0.015
+     "impressions": 1672,
+     "ctr": 0.0144
     },
     "TPB5_pBj50U": {
      "impressions": 4,
      "ctr": 0.5
     },
     "bqhLYRWVNB0": {
-     "impressions": 92,
-     "ctr": 0.0435
+     "impressions": 114,
+     "ctr": 0.0439
     },
     "pWWdsHS5aMs": {
-     "impressions": 91,
+     "impressions": 130,
+     "ctr": 0.0
+    },
+    "w7bg-vJ-qoc": {
+     "impressions": 2,
      "ctr": 0.0
     },
     "GRAWb3Xymmw": {
-     "impressions": 1,
+     "impressions": 2,
      "ctr": 0.0
     },
     "NNK2KmB2RIg": {
-     "impressions": 1,
+     "impressions": 2,
      "ctr": 0.0
     },
     "UIScDxTtq3k": {
-     "impressions": 1,
+     "impressions": 2,
      "ctr": 0.0
     },
     "m60EQpLu6CQ": {
-     "impressions": 23,
-     "ctr": 0.087
+     "impressions": 46,
+     "ctr": 0.0435
     },
     "uKSoRX2Z5xQ": {
-     "impressions": 102,
-     "ctr": 0.0196
+     "impressions": 167,
+     "ctr": 0.024
     },
     "2Ge5FJpCz3c": {
      "impressions": 1,
      "ctr": 0.0
     },
     "NVHJqi6RVBs": {
-     "impressions": 21,
-     "ctr": 0.0476
+     "impressions": 83,
+     "ctr": 0.0482
     },
     "R-V4lG2dEfU": {
      "impressions": 1,
+     "ctr": 0.0
+    },
+    "E-izx81EvAE": {
+     "impressions": 1,
+     "ctr": 0.0
+    },
+    "Oe72LIFPYzw": {
+     "impressions": 14,
+     "ctr": 0.0
+    },
+    "esJnwRpzuyU": {
+     "impressions": 3,
+     "ctr": 0.0
+    },
+    "iPPOUz_F0Z4": {
+     "impressions": 6,
      "ctr": 0.0
     }
    }
   }
  },
  "instagram": {
-  "profile": {
-   "username": "alphadog.studio",
-   "followers_count": 179,
-   "media_count": 156,
-   "id": "28926959546914399"
-  },
-  "media": [
-   {
-    "id": "18097777250206689",
-    "at": "2026-12-24T20:10:00+0000",
-    "caption": "The Ahwahneechee, a tribelet of the Southern Sierra Miwok, lived in Yosemite Val",
-    "likes": 1,
-    "comments": 1,
-    "views": 99,
-    "reach": 59,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 5984
-   },
-   {
-    "id": "18436677004144398",
-    "at": "2026-12-24T01:12:11+0000",
-    "caption": "Half Dome rises about 4,700 feet from its base, and Yosemite Falls drops 2,425 f",
-    "likes": 5,
-    "comments": 1,
-    "views": 160,
-    "reach": 150,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 7,
-    "ig_reels_avg_watch_time": 5666
-   },
-   {
-    "id": "18131099527905302",
-    "at": "2026-12-23T20:13:14+0000",
-    "caption": "Yosemite Valley's flat floor and steep walls were scraped out by glaciers that p",
-    "likes": 1,
-    "comments": 1,
-    "views": 158,
-    "reach": 135,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 8164
-   },
-   {
-    "id": "18168529831495633",
-    "at": "2026-12-23T01:16:39+0000",
-    "caption": "On 3 June 2017 Alex Honnold climbed El Capitan, a granite wall about 3,600 feet ",
-    "likes": 4,
-    "comments": 1,
-    "views": 310,
-    "reach": 273,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 5,
-    "ig_reels_avg_watch_time": 7668
-   },
-   {
-    "id": "17989333677068724",
-    "at": "2026-12-22T01:09:27+0000",
-    "caption": "On the night of April twelfth, nineteen ninety-five, part of the old Sentinel sl",
-    "likes": 10,
-    "comments": 1,
-    "views": 1171,
-    "reach": 1056,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 12,
-    "ig_reels_avg_watch_time": 10853
-   },
-   {
-    "id": "18651536572011503",
-    "at": "2026-12-21T20:13:18+0000",
-    "caption": "For more than forty years, Underwood's lodge stood on the lakebed. Then, on Janu",
-    "likes": 3,
-    "comments": 1,
-    "views": 456,
-    "reach": 412,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 5,
-    "ig_reels_avg_watch_time": 8781
-   },
-   {
-    "id": "17892681303690562",
-    "at": "2026-12-21T01:10:05+0000",
-    "caption": "On the Fourth of July, twenty twenty, a dog died about an hour after playing in ",
-    "likes": 11,
-    "comments": 1,
-    "views": 1542,
-    "reach": 1360,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 12,
-    "ig_reels_avg_watch_time": 12575
-   },
-   {
-    "id": "18118082003611340",
-    "at": "2026-12-20T20:11:51+0000",
-    "caption": "And here's the part that surprised us most. The Park Service says a flow that hi",
-    "likes": 21,
-    "comments": 1,
-    "views": 4374,
-    "reach": 3789,
-    "saved": 3,
-    "shares": 1,
-    "total_interactions": 26,
-    "ig_reels_avg_watch_time": 15194
-   },
-   {
-    "id": "18133492066882451",
-    "at": "2026-12-20T01:11:05+0000",
-    "caption": "At two twenty-two that afternoon, the National Weather Service issues a flash fl",
-    "likes": 19,
-    "comments": 1,
-    "views": 5129,
-    "reach": 3821,
-    "saved": 5,
-    "shares": 2,
-    "total_interactions": 30,
-    "ig_reels_avg_watch_time": 14103
-   },
-   {
-    "id": "17877156072641341",
-    "at": "2026-12-19T20:11:21+0000",
-    "caption": "About 4,800 years ago a huge part of the canyon wall near a peak called the Sent",
-    "likes": 7,
-    "comments": 1,
-    "views": 1314,
-    "reach": 1147,
-    "saved": 1,
-    "shares": 1,
-    "total_interactions": 11,
-    "ig_reels_avg_watch_time": 11778
-   },
-   {
-    "id": "18077564081606274",
-    "at": "2026-12-19T01:15:05+0000",
-    "caption": "The hotel in the middle of Zion Canyon sits on the bottom of a lake that vanishe",
-    "likes": 2,
-    "comments": 1,
-    "views": 219,
-    "reach": 201,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 7735
-   },
-   {
-    "id": "18086444945353042",
-    "at": "2026-12-18T20:26:20+0000",
-    "caption": "In July 1993 a church group set out to descend Kolob Creek. The last adult and t",
-    "likes": 4,
-    "comments": 1,
-    "views": 436,
-    "reach": 383,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 5,
-    "ig_reels_avg_watch_time": 9122
-   },
-   {
-    "id": "18085292360735968",
-    "at": "2026-12-18T01:09:26+0000",
-    "caption": "The Virgin River drops 71 feet for every mile it runs through Zion. The Mississi",
-    "likes": 3,
-    "comments": 1,
-    "views": 427,
-    "reach": 503,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 5,
-    "ig_reels_avg_watch_time": 7891
-   },
-   {
-    "id": "18135172441694863",
-    "at": "2026-12-17T20:16:23+0000",
-    "caption": "Zion's cliffs are Navajo Sandstone, petrified dunes more than two thousand feet ",
-    "likes": 1,
-    "comments": 1,
-    "views": 142,
-    "reach": 130,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 6012
-   },
-   {
-    "id": "18050713370829985",
-    "at": "2026-12-17T01:10:00+0000",
-    "caption": "In September 2015, barely more than half an inch of rain fell in about an hour. ",
-    "likes": 6,
-    "comments": 1,
-    "views": 1450,
-    "reach": 1258,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 8,
-    "ig_reels_avg_watch_time": 9460
-   },
-   {
-    "id": "18117016946138431",
-    "at": "2026-12-16T20:08:02+0000",
-    "caption": "The lake cut into the crest of its dam and dropped to a lower, steadier level. I",
-    "likes": 0,
-    "comments": 1,
-    "views": 140,
-    "reach": 130,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 5749
-   },
-   {
-    "id": "18115398116264812",
-    "at": "2026-12-16T01:08:10+0000",
-    "caption": "University of Utah researchers dated the Zion slide using beryllium-10, a rare f",
-    "likes": 2,
-    "comments": 1,
-    "views": 338,
-    "reach": 293,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 6995
-   },
-   {
-    "id": "18114817388265802",
-    "at": "2026-12-15T20:16:18+0000",
-    "caption": "The meadows, the cottonwoods, the road and the lodge lawn of Zion Canyon all sit",
-    "likes": 1,
-    "comments": 1,
-    "views": 192,
-    "reach": 177,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 7556
-   },
-   {
-    "id": "18139186588743278",
-    "at": "2026-12-15T01:15:19+0000",
-    "caption": "The Weeping Rock Trail stayed closed for three years after the 2019 rockfall and",
-    "likes": 0,
-    "comments": 1,
-    "views": 247,
-    "reach": 219,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 7790
-   },
-   {
-    "id": "17955318402056799",
-    "at": "2026-12-14T20:13:26+0000",
-    "caption": "Water seeps into cracks and freezes, wedging them apart. The sun heats the rock ",
-    "likes": 1,
-    "comments": 1,
-    "views": 136,
-    "reach": 126,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 6045
-   },
-   {
-    "id": "17879142987593366",
-    "at": "2026-12-14T01:12:43+0000",
-    "caption": "In 1998 a flash flood sent the Virgin River from 200 to 4,500 cubic feet per sec",
-    "likes": 3,
-    "comments": 1,
-    "views": 1439,
-    "reach": 1304,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 6,
-    "ig_reels_avg_watch_time": 8878
-   },
-   {
-    "id": "17999622120099371",
-    "at": "2026-12-13T20:11:00+0000",
-    "caption": "Models suggest the Zion rockslide averaged about 112 miles per hour. The main ma",
-    "likes": 11,
-    "comments": 1,
-    "views": 1160,
-    "reach": 1076,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 13,
-    "ig_reels_avg_watch_time": 7940
-   },
-   {
-    "id": "18101207279691418",
-    "at": "2026-12-13T01:15:54+0000",
-    "caption": "Cyanobacteria help form the dark crust on Zion's soil, the living skin that hold",
-    "likes": 14,
-    "comments": 1,
-    "views": 1180,
-    "reach": 1066,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 16,
-    "ig_reels_avg_watch_time": 13208
-   },
-   {
-    "id": "17999583422844555",
-    "at": "2026-12-12T20:14:31+0000",
-    "caption": "The park closes the Narrows when the river runs above 150 cubic feet per second,",
-    "likes": 6,
-    "comments": 1,
-    "views": 760,
-    "reach": 672,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 7,
-    "ig_reels_avg_watch_time": 20831
-   },
-   {
-    "id": "18120386414110606",
-    "at": "2026-12-12T01:13:06+0000",
-    "caption": "Geologist Grove Karl Gilbert, who came through in 1872 with the Wheeler Survey, ",
-    "likes": 1,
-    "comments": 1,
-    "views": 136,
-    "reach": 131,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2,
-    "ig_reels_avg_watch_time": 6691
-   },
-   {
-    "id": "18100059158151142",
-    "at": "2026-12-11T01:10:56+0000",
-    "caption": "In 1987 only 22 California condors were left, and the last wild one was captured",
-    "likes": 1,
-    "comments": 1,
-    "views": 133,
-    "reach": 120,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 7030
-   },
-   {
-    "id": "18104918054639269",
-    "at": "2026-12-10T20:42:38+0000",
-    "caption": "Below Glen Canyon Dam, the Colorado now runs year-round within a few degrees of ",
-    "likes": 3,
-    "comments": 1,
-    "views": 291,
-    "reach": 247,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 7,
-    "ig_reels_avg_watch_time": 8536
-   },
-   {
-    "id": "17902863660681425",
-    "at": "2026-12-10T01:12:57+0000",
-    "caption": "On 30 June 1956 a TWA Super Constellation and a United DC-7 collided over the Gr",
-    "likes": 0,
-    "comments": 1,
-    "views": 292,
-    "reach": 251,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1,
-    "ig_reels_avg_watch_time": 11196
-   },
-   {
-    "id": "18006502844798406",
-    "at": "2026-12-09T20:11:19+0000",
-    "caption": "Emery and Ellsworth Kolb filmed the Colorado River through the canyon, then were",
-    "likes": 5,
-    "comments": 1,
-    "views": 701,
-    "reach": 605,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 6,
-    "ig_reels_avg_watch_time": 12230
-   },
-   {
-    "id": "18002157264047117",
-    "at": "2026-12-09T01:12:18+0000",
-    "caption": "The Santa Fe Railway partnered with the Fred Harvey Company, and El Tovar opened",
-    "likes": 5,
-    "comments": 1,
-    "views": 284,
-    "reach": 261,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 6,
-    "ig_reels_avg_watch_time": 8407
-   },
-   {
-    "id": "18019878482752110",
-    "at": "2026-12-08T20:13:52+0000",
-    "caption": "In 1882 the government set aside a Havasupai reservation of roughly 518 acres, f",
-    "likes": 3,
-    "comments": 1,
-    "views": 214,
-    "reach": 192,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 5,
-    "ig_reels_avg_watch_time": 8194
-   },
-   {
-    "id": "18103832417426182",
-    "at": "2026-12-08T01:11:18+0000",
-    "caption": "The oldest human artifacts found in the Grand Canyon area are nearly 12,000 year",
-    "likes": 10,
-    "comments": 1,
-    "views": 1206,
-    "reach": 1084,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 13,
-    "ig_reels_avg_watch_time": 9688
-   },
-   {
-    "id": "18130721777319878",
-    "at": "2026-12-07T01:12:21+0000",
-    "caption": "Powell gave the canyon a map, the Kolb brothers gave it a face, and the Grand Ca",
-    "likes": 3,
-    "comments": 1,
-    "views": 131,
-    "reach": 123,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 5,
-    "ig_reels_avg_watch_time": 6192
-   },
-   {
-    "id": "18094753676240531",
-    "at": "2026-12-06T20:11:01+0000",
-    "caption": "Grand Canyon National Park counted 4,919,163 recreation visits in 2024. Most of ",
-    "likes": 2,
-    "comments": 1,
-    "views": 377,
-    "reach": 338,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 5,
-    "ig_reels_avg_watch_time": 8206
-   },
-   {
-    "id": "18345709027302245",
-    "at": "2026-12-06T01:11:56+0000",
-    "caption": "The Grand Canyon runs about 277 miles along the Colorado River.\n\nPhotos: NASA Jo",
-    "likes": 4,
-    "comments": 1,
-    "views": 145,
-    "reach": 130,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 5,
-    "ig_reels_avg_watch_time": 4969
-   },
-   {
-    "id": "17959104411281529",
-    "at": "2026-12-05T20:10:38+0000",
-    "caption": "Oramel Howland, Seneca Howland and William Dunn were never seen again after leav",
-    "likes": 2,
-    "comments": 2,
-    "views": 147,
-    "reach": 120,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 4,
-    "ig_reels_avg_watch_time": 9019
-   },
-   {
-    "id": "18386270326241075",
-    "at": "2026-12-05T01:11:38+0000",
-    "caption": "On 28 August 1869 three of Powell's men left the river at what is now called Sep",
-    "likes": 5,
-    "comments": 1,
-    "views": 257,
-    "reach": 225,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 8,
-    "ig_reels_avg_watch_time": 9734
-   },
-   {
-    "id": "17901872136654785",
-    "at": "2026-12-04T20:13:18+0000",
-    "caption": "The Kaibab Limestone that forms the Grand Canyon's rim was laid down about 270 m",
-    "likes": 14,
-    "comments": 1,
-    "views": 944,
-    "reach": 814,
-    "saved": 2,
-    "shares": 0,
-    "total_interactions": 19,
-    "ig_reels_avg_watch_time": 11766
-   },
-   {
-    "id": "18128169532935039",
-    "at": "2026-12-04T01:11:41+0000",
-    "caption": "In 1869 ten men set out down the Green River into an unmapped Grand Canyon. Thre",
-    "likes": 2,
-    "comments": 1,
-    "views": 176,
-    "reach": 151,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 4,
-    "ig_reels_avg_watch_time": 8941
-   },
-   {
-    "id": "17980062813156086",
-    "at": "2026-12-03T20:14:02+0000",
-    "caption": "The Narrows from the top down: 16 miles one way from Chamberlain's Ranch, walls ",
-    "likes": 4,
-    "comments": 1,
-    "views": 183,
-    "reach": 161,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 7,
-    "ig_reels_avg_watch_time": 7402
-   },
-   {
-    "id": "17937514458161335",
-    "at": "2026-12-03T01:13:10+0000",
-    "caption": "Walter's Wiggles: 21 steep switchbacks cut into solid rock in 1926, named for Wa",
-    "likes": 3,
-    "comments": 1,
-    "views": 179,
-    "reach": 166,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 6,
-    "ig_reels_avg_watch_time": 6552
-   },
-   {
-    "id": "18184227898431351",
-    "at": "2026-12-03T01:12:02+0000",
-    "caption": "Springdale began in 1862 as a cotton mission farm town at the mouth of Zion Cany",
-    "likes": 3,
-    "comments": 1,
-    "views": 170,
-    "reach": 160,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 5,
-    "ig_reels_avg_watch_time": 5549
-   },
-   {
-    "id": "18081601334738217",
-    "at": "2026-12-03T01:10:38+0000",
-    "caption": "Rockville, Utah: a red sandstone house with a telegraph and post office, listed ",
-    "likes": 2,
-    "comments": 1,
-    "views": 130,
-    "reach": 125,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 4,
-    "ig_reels_avg_watch_time": 4418
-   },
-   {
-    "id": "17962002885272582",
-    "at": "2026-12-02T20:09:07+0000",
-    "caption": "In 1924 there were no chains and no Walter's Wiggles on the way up Angels Landin",
-    "likes": 6,
-    "comments": 1,
-    "views": 172,
-    "reach": 161,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 8,
-    "ig_reels_avg_watch_time": 7626
-   },
-   {
-    "id": "18108844001647613",
-    "at": "2026-12-01T01:09:21+0000",
-    "caption": "A slow fade, almost everyone gone by the mid 1940s, then a film location and a r",
-    "likes": 3,
-    "comments": 1,
-    "views": 150,
-    "reach": 142,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 5,
-    "ig_reels_avg_watch_time": 6050
-   },
-   {
-    "id": "18115496840087028",
-    "at": "2026-11-30T20:10:44+0000",
-    "caption": "Evacuated in 1866 during the Black Hawk War, then back to a census peak of 106 i",
-    "likes": 2,
-    "comments": 1,
-    "views": 197,
-    "reach": 172,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 3,
-    "ig_reels_avg_watch_time": 6803
-   },
-   {
-    "id": "18200122030395741",
-    "at": "2026-11-30T01:10:29+0000",
-    "caption": "Founded in 1859, wrecked by the Great Flood of 1862, then rebuilt a mile upriver",
-    "likes": 7,
-    "comments": 1,
-    "views": 155,
-    "reach": 146,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 12,
-    "ig_reels_avg_watch_time": 5734
-   },
-   {
-    "id": "18118270676272754",
-    "at": "2026-11-29T20:07:40+0000",
-    "caption": "Zion National Park history: From 14 sheep to more than 500\n\nFourteen desert bigh",
-    "likes": 2,
-    "comments": 1,
-    "views": 152,
-    "reach": 139,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 4,
-    "ig_reels_avg_watch_time": 7770
-   },
-   {
-    "id": "18403483507206163",
-    "at": "2026-11-29T01:09:26+0000",
-    "caption": "Zion National Park history: Zion's bighorn vanished. Then 14 came back.\n\nDesert ",
-    "likes": 4,
-    "comments": 1,
-    "views": 170,
-    "reach": 153,
-    "saved": 2,
-    "shares": 0,
-    "total_interactions": 9,
-    "ig_reels_avg_watch_time": 5602
-   },
-   {
-    "id": "17908670577356769",
-    "at": "2026-11-28T20:10:01+0000",
-    "caption": "Zion National Park history: The switchbacks Zion's CCC crews built\n\nBelow the Zi",
-    "likes": 3,
-    "comments": 1,
-    "views": 137,
-    "reach": 123,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 6,
-    "ig_reels_avg_watch_time": 3713
-   }
-  ]
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 24-Dec-26 17:54:35 PST. The current time is Friday, 25-Dec-26 11:22:08 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AznQdbMycCFkzJjICSi-ZLZ\"}}"
  },
  "facebook": {
   "page": {
@@ -5181,6 +4532,14 @@
    "id": "103210859154410"
   },
   "posts": [
+   {
+    "id": "103210859154410_1161497209982604",
+    "at": "2026-12-25T01:13:54+0000",
+    "text": "Lafayette Bunnell suggested the name Yosemite in 1851. It came from what neighbo",
+    "reactions": 0,
+    "comments": 1,
+    "shares": 0
+   },
    {
     "id": "103210859154410_1161292900003035",
     "at": "2026-12-24T20:10:36+0000",
@@ -5572,17 +4931,18 @@
     "reactions": 1,
     "comments": 1,
     "shares": 0
-   },
-   {
-    "id": "103210859154410_1133066122825713",
-    "at": "2026-11-28T20:10:40+0000",
-    "text": "Zion National Park history: The switchbacks Zion's CCC crews built\n\nBelow the Zi",
-    "reactions": 1,
-    "comments": 1,
-    "shares": 0
    }
   ],
   "reels": [
+   {
+    "id": "2583223492164038",
+    "at": "2026-12-25T01:13:28+0000",
+    "text": "Lafayette Bunnell suggested the name Yosemite in 1851. It came from what neighbo",
+    "fb_reels_total_plays": 1,
+    "blue_reels_play_count": 1,
+    "post_video_avg_time_watched": 995,
+    "post_video_followers": 0
+   },
    {
     "id": "1725617159180210",
     "at": "2026-12-24T20:10:12+0000",
@@ -6023,15 +5383,6 @@
     "blue_reels_play_count": 1,
     "post_video_avg_time_watched": 2677,
     "post_video_followers": 0
-   },
-   {
-    "id": "29161763143446528",
-    "at": "2026-11-28T20:10:11+0000",
-    "text": "Zion National Park history: The switchbacks Zion's CCC crews built\n\nBelow the Zi",
-    "fb_reels_total_plays": 1,
-    "blue_reels_play_count": 1,
-    "post_video_avg_time_watched": 7564,
-    "post_video_followers": 0
    }
   ]
  },
@@ -6039,12 +5390,32 @@
   "handle": "alphadogstudio",
   "videos": [
    {
+    "id": "7723071627595877646",
+    "at": "2026-12-25T03:02:32Z",
+    "title": "Lafayette Bunnell suggested the name Yosemite in 1851. It came from w...",
+    "duration": 27,
+    "views": 104,
+    "likes": 1,
+    "comments": 0,
+    "shares": 0
+   },
+   {
+    "id": "7723025343648517389",
+    "at": "2026-12-25T00:02:57Z",
+    "title": "The Ahwahneechee, a tribelet of the Southern Sierra Miwok, lived in Y...",
+    "duration": 24,
+    "views": 147,
+    "likes": 3,
+    "comments": 0,
+    "shares": 0
+   },
+   {
     "id": "7722700364541103373",
     "at": "2026-12-24T03:01:55Z",
     "title": "Half Dome rises about 4,700 feet from its base, and Yosemite Falls dr...",
     "duration": 28,
-    "views": 211,
-    "likes": 15,
+    "views": 327,
+    "likes": 25,
     "comments": 0,
     "shares": 0
    },
@@ -6053,8 +5424,8 @@
     "at": "2026-12-24T00:03:24Z",
     "title": "Yosemite Valley's flat floor and steep walls were scraped out by glac...",
     "duration": 25,
-    "views": 162,
-    "likes": 3,
+    "views": 181,
+    "likes": 5,
     "comments": 0,
     "shares": 0
    },
@@ -6063,7 +5434,7 @@
     "at": "2026-12-23T03:02:00Z",
     "title": "On 3 June 2017 Alex Honnold climbed El Capitan, a granite wall about ...",
     "duration": 28,
-    "views": 158,
+    "views": 162,
     "likes": 3,
     "comments": 0,
     "shares": 0
@@ -6073,7 +5444,7 @@
     "at": "2026-12-22T03:03:07Z",
     "title": "On the night of April twelfth, nineteen ninety-five, part of the old ...",
     "duration": 30,
-    "views": 316,
+    "views": 321,
     "likes": 4,
     "comments": 0,
     "shares": 1
@@ -6083,8 +5454,8 @@
     "at": "2026-12-22T00:03:17Z",
     "title": "For more than forty years, Underwood's lodge stood on the lakebed. Th...",
     "duration": 24,
-    "views": 213,
-    "likes": 3,
+    "views": 216,
+    "likes": 5,
     "comments": 0,
     "shares": 0
    },
@@ -6103,7 +5474,7 @@
     "at": "2026-12-21T00:02:41Z",
     "title": "And here's the part that surprised us most. The Park Service says a f...",
     "duration": 31,
-    "views": 381,
+    "views": 382,
     "likes": 6,
     "comments": 0,
     "shares": 0
@@ -6173,7 +5544,7 @@
     "at": "2026-12-17T03:02:25Z",
     "title": "In September 2015, barely more than half an inch of rain fell in abou...",
     "duration": 21,
-    "views": 225,
+    "views": 226,
     "likes": 4,
     "comments": 1,
     "shares": 0
@@ -6203,7 +5574,7 @@
     "at": "2026-12-16T00:03:36Z",
     "title": "The meadows, the cottonwoods, the road and the lodge lawn of Zion Can...",
     "duration": 22,
-    "views": 183,
+    "views": 184,
     "likes": 3,
     "comments": 0,
     "shares": 0
@@ -6413,7 +5784,7 @@
     "at": "2026-12-04T10:13:31Z",
     "title": "Rockville, Utah: a red sandstone house with a telegraph and post offi...",
     "duration": 29,
-    "views": 160,
+    "views": 161,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -6443,7 +5814,7 @@
     "at": "2026-12-03T22:02:48Z",
     "title": "The Narrows from the top down: 16 miles one way from Chamberlain's Ra...",
     "duration": 24,
-    "views": 362,
+    "views": 367,
     "likes": 8,
     "comments": 1,
     "shares": 0
@@ -6617,28 +5988,8 @@
     "likes": 11,
     "comments": 0,
     "shares": 0
-   },
-   {
-    "id": "7711521522552179982",
-    "at": "2026-11-24T00:02:09Z",
-    "title": "Zion National Park history: 1.1 miles. 6 windows. $500,000. Save this...",
-    "duration": 40,
-    "views": 200,
-    "likes": 4,
-    "comments": 0,
-    "shares": 0
-   },
-   {
-    "id": "7711196409533435149",
-    "at": "2026-11-23T03:00:43Z",
-    "title": "A logger strung fifty thousand feet of wire up Zion's east rim, and a...",
-    "duration": 37,
-    "views": 141,
-    "likes": 4,
-    "comments": 0,
-    "shares": 0
    }
   ],
-  "listed": 131
+  "listed": 133
  }
 }
