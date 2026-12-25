@@ -471,3 +471,14 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - social-post: 3 most recent visible runs all success: 51658385404 (20:05Z), 51649782488 (19:07Z), 51630744839 (17:04Z). The 4th-latest run is outside the visible window, so that check is incomplete.
 - Not in scope, FYI: tiktok-stats run 51637938572 (17:50Z) failed at step "Buffer post metrics": buffer_post.py line 29, IndexError on sys.argv[1] (no command argument passed). Stats job, no post affected.
 - Run ids: social-post 51658385404, 51649782488, 51630744839 (success); tiktok-stats 51637938572 (failure).
+
+## 2026-12-25 01:39 UTC ALERT
+- Missed posts: none. All 408 queue items due in the past have a done record; no held item is overdue.
+- Posted now: none needed for social posts. TikTok backlog: 0 past-due unscheduled items.
+- V52 HELD: none found among past-due items.
+- yt-followup dispatched once (run 51702956651, success): comment posted for xwF1wVxkbgU (log line "comment posted xwF1wVxkbgU 138 chars"). All other pending comments have future "after" times (earliest remaining 2026-12-25 20:06Z).
+- social-post: latest runs 51698956418 (01:05Z), 51675473688 (22:07Z), 51658385404 (20:05Z) all success. No failures in the 30 most recent runs.
+- yt-link FAILING: run 51688551444 (2026-12-24 23:45Z) failed at step "Link": log shows "***studio*** status: login" then exit code 2, i.e. the YouTube Studio session needs re-login. Run 51681846649 (22:54Z) also failed; its step not inspected.
+- yt-link backup dispatch not due (window is the 02:35Z run); not dispatched.
+- Other: spotify-keepalive run 51675818461 (22:09Z) failed; not inspected (outside social-post scope).
+
