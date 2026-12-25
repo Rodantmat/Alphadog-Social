@@ -9150,14 +9150,29 @@
   "platform": "instagram_story",
   "file": "yo_p1_yot6.mp4",
   "at": "2026-12-25T19:00:00Z",
-  "story_v2": "It was the idea of a national park | yosemite1"
+  "story_v2": "It was the idea of a national park | yosemite1",
+  "done": {
+   "media_id": "18129351097929032",
+   "story": true,
+   "at": "2026-12-25T19:12:15Z"
+  }
  },
  {
   "id": "yot6_fb",
   "platform": "facebook_story",
   "file": "yo_p1_yot6.mp4",
   "at": "2026-12-25T19:00:00Z",
-  "story_v2": "It was the idea of a national park | yosemite1"
+  "story_v2": "It was the idea of a national park | yosemite1",
+  "done": {
+   "video_id": "2409295549917173",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1931435827849438"
+   },
+   "story": true,
+   "at": "2026-12-25T19:12:15Z"
+  }
  },
  {
   "id": "yot7_ig",
