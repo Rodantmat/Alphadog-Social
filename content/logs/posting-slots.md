@@ -726,3 +726,12 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - No DUPLICATE BLOCKED or HELD lines in the log; no V52 holds in the queue.
 - Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback step succeeded.
 - Run ids used: 51881564100.
+
+## 2026-12-26 19:20 UTC OK
+- Slot: 11:05 PT Stories (Fri Dec 26). Run 51994411651 (social-post, success; dispatched 19:05:46Z, no inputs).
+- Posted yot8_ig story (IG media_id 18000544203070033) and yot8_fb story (FB video_id 1187728284248843, post_id 1496313406009259; FB reported video still processing). Both were the only due items (19:00Z) without done/hold.
+- V52 guard: ran first, no HELD lines; no V52 holds reported. V48 gate passed. No DUPLICATE BLOCKED lines. No retries needed.
+- TikTok backlog -> Buffer: "nothing to feed" (no unscheduled items due within 4 days).
+- Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback step succeeded.
+- Run ids used: 51994411651.
+
