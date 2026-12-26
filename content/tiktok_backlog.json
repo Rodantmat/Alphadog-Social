@@ -1346,7 +1346,12 @@
   "file": "gc_p4_gs38.mp4",
   "due": "2026-12-30T05:00:00Z",
   "service": "tiktok",
-  "text": "Researchers estimate that the river below Glen Canyon Dam now carries perhaps only five to twenty percent of the sand it historically did. Without that sand, beaches shrink, and the habitat they provide shrinks with them.\\n\\nPhoto: Vulturesong (CC0). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Grand Canyon\\n\\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks"
+  "text": "Researchers estimate that the river below Glen Canyon Dam now carries perhaps only five to twenty percent of the sand it historically did. Without that sand, beaches shrink, and the habitat they provide shrinks with them.\\n\\nPhoto: Vulturesong (CC0). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Grand Canyon\\n\\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
+  "scheduled": {
+   "buffer_id": "6b2f819c3b7750b7eae9a1d6",
+   "at": "2026-12-26T08:58:00Z",
+   "due": "2026-12-30T05:00:00Z"
+  }
  },
  {
   "mode": "post",
