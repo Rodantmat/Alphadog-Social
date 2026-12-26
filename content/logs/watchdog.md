@@ -499,3 +499,13 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - yt-link: 19:37Z is not the 02:35Z backup slot, so no dispatch. Latest run 51935326645 (2026-12-26 10:33Z) FAILED in the "Link" step: exit code 2, log "status: login" (YouTube Studio rolling session no longer logs in). Same cause as the 12-25 failures and the 12-09 failures. Owner action: re-save the YouTube Studio session (I17); until then every yt-link run fails.
 - social-post: 3 runs in the latest 30-run listing, all success: 51994411651 (19:05Z), 51968852583 (15:33Z), 51924894997 (08:57Z). The 4th-latest run is outside the listing, so that check is incomplete. No social-post failure visible.
 - Run ids used: social-post 51994411651, 51968852583, 51924894997 (success); yt-link 51935326645 (failure); yt-followup 51987142848, 51952077003 (success, reference).
+
+## 2026-12-26 20:35 UTC ALERT
+- Missed posts: none. All queue items with a past 'at' have a 'done' record and no hold (616 items checked).
+- Posted now: none (nothing to force). No V52 holds are past due.
+- TikTok backlog: no past-due unheld item lacks 'scheduled'.
+- Failing: yt-link run 51935326645 (2026-12-26 10:33Z) failed at step 'Link' (exit code 2). Studio session status was 'login', so the saved YouTube Studio session needs a fresh login.
+- social-post: last 4 runs succeeded (includes 52001534313, 52000571733, 51994411651). No failures.
+- yt-followup: no comment_*.json past its 'after' time by more than 30 min (50 files checked). Not dispatched.
+- yt-link backup dispatch: not the 18:35 PT run. Not dispatched.
+- Runs used: 52001534313, 52000571733, 51994411651, 51935326645 (failed), 52003678303 (pages build, ok).
