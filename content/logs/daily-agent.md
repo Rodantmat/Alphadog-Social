@@ -200,3 +200,13 @@ RUN START 2026-12-24 21:23 PT (scheduled catch-up agent)
 LAST_OK_DATE=2026-12-09
 
 RUN START 2026-12-25 21:23 PT (scheduled catch-up agent)
+
+### Daily agent run 2026-12-25 21:23-21:40 PT (days 12-10..12-25 NOT marked OK)
+1. POSTS: nothing overdue. social_queue.json: 616 items, 198 not done, next 2027-01-06 earliest pending in file order (lead well above 5 days). social-post run 12-26 01:05Z posted yos7 IG+FB reel OK (IG upload + permalink confirmed in log); 02:05Z and 02:30Z success. Per-platform live check not done (no browser session).
+2. SHORTS -> FILM LINKS: BLOCKED. get_device_info connectedFolders empty (D:\_Organizer not connected, unattended). Last full pass 12-11 09:35 PT. Cloud yt-link runs 51860663637, 51864746505, 51884958045 failed (Studio login dead).
+3. AUDIO/SPOTIFY: not attempted (needs PC runner). Yosemite film 7DlePjGTv80 and Yosemite Part 2 p2HPcGsLNyQ have no film-map entry / ES+PT dubs. Spotify Creators session dead. Zion film PT still failed.
+4. METRICS (latest.json 12-25 19:21Z): subs 58; channel views 72,241; 132 videos; FB followers 151. NEW: Instagram metrics read fails, metrics token "Session has expired on 24-Dec-26 17:54 PST" (OAuthException 190). Posting itself still works (IG reel posted 12-26 01:09Z). Studio-only numbers (28d views/hours, qualified hours) and Spotify plays not collectable unattended.
+5. HEALTH: failures last ~7 h: yt-link x3 (login dead). Rest success.
+- Owner action: 16th day pending; interactive session with D:\_Organizer for link pass, Yosemite film map/dubs, Spotify re-login; refresh the Instagram metrics token.
+
+LAST_OK_DATE=2026-12-09
