@@ -9029,7 +9029,13 @@
   "at": "2026-12-26T01:00:00Z",
   "caption": "In 1866 California appointed Galen Clark guardian of the Yosemite Grant, often called the first park ranger in the country. He died in 1910 at the age of 96.\n\nPhoto: Library of Congress (public domain). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/7DlePjGTv80",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "17970609860984117",
+   "permalink": "https://www.instagram.com/reel/DhZI4q9iVdP/",
+   "posted": "2026-12-26T01:09:50+0000",
+   "at": "2026-12-26T01:09:17Z"
+  }
  },
  {
   "id": "yos7_fb",
@@ -9037,7 +9043,40 @@
   "file": "yo_p1_yos7.mp4",
   "at": "2026-12-26T01:00:00Z",
   "caption": "In 1866 California appointed Galen Clark guardian of the Yosemite Grant, often called the first park ranger in the country. He died in 1910 at the age of 96.\n\nPhoto: Library of Congress (public domain). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/7DlePjGTv80"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/7DlePjGTv80",
+  "done": {
+   "video_id": "2225253134735846",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1162619243203734"
+   },
+   "permalink": "https://www.facebook.com/reel/2225253134735846/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 19452780
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-26T01:09:59+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "2225253134735846_1473767961075157"
+   },
+   "status_errors": null,
+   "at": "2026-12-26T01:09:17Z"
+  }
  },
  {
   "id": "yot1_ig",
