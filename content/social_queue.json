@@ -10528,14 +10528,29 @@
   "platform": "instagram_story",
   "file": "yo_p2_yot8.mp4",
   "at": "2026-12-26T19:00:00Z",
-  "story_v2": "The man who walked into the mountains | yosemite2"
+  "story_v2": "The man who walked into the mountains | yosemite2",
+  "done": {
+   "media_id": "18000544203070033",
+   "story": true,
+   "at": "2026-12-26T19:11:46Z"
+  }
  },
  {
   "id": "yot8_fb",
   "platform": "facebook_story",
   "file": "yo_p2_yot8.mp4",
   "at": "2026-12-26T19:00:00Z",
-  "story_v2": "The man who walked into the mountains | yosemite2"
+  "story_v2": "The man who walked into the mountains | yosemite2",
+  "done": {
+   "video_id": "1187728284248843",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1496313406009259"
+   },
+   "story": true,
+   "at": "2026-12-26T19:11:46Z"
+  }
  },
  {
   "id": "yot9_ig",
