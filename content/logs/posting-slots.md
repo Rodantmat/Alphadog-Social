@@ -735,3 +735,11 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback step succeeded.
 - Run ids used: 51994411651.
 
+## 2026-12-26 20:20 UTC OK
+- Slot: 12:05 PT Reels (Sat Dec 26). Run 52001534313 (social-post, success; dispatched 20:05:46Z, triggered with no inputs).
+- Posted yos8_ig https://www.instagram.com/reel/DhbMItFxKPv/ (IG media_id 18124221616772196) and yos8_fb https://www.facebook.com/reel/978089315389096/ (FB post_id 1163507453114913). No retries needed.
+- Queue check: yos8 ig/fb were the only past-due items without done/hold; no past-due pending items remain. Next due: yos9 reels 2026-12-27 01:00Z (17:00 PT).
+- V52 guard: ran first, no HELD lines; no V52 holds.
+- TikTok backlog -> Buffer: step succeeded; no new items reported in the log.
+- No DUPLICATE BLOCKED lines; no errors. Non-fatal: download-artifact "shorts" and "promo" not found; footage-branch fallback step succeeded.
+- Run ids used: 52001534313.
