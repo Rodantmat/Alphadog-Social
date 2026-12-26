@@ -491,3 +491,11 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - yt-followup: 0 comment files due (all pending after-times are in the future); not dispatched.
 - TikTok backlog: 95 past-due items, all have scheduled; none unscheduled, none held.
 - Run ids used: 51884321484, 51881564100, 51875086569, 51854744185, 51864746505, 51860663637, 51884958045.
+
+## 2026-12-26 19:37 UTC ALERT
+- Posts missed: 0. social_queue.json: 616 items; all 420 past-due items carry "done" (no dry_run); none has a "hold"; no V52 holds (V52 HELD: none). Nothing posted by this run, no only= overrides, no forced posts, queue not edited.
+- tiktok_backlog.json: 146 items, 96 past due, all carry "scheduled"; none past due unscheduled.
+- yt-followup: not dispatched. 50 pending comment files (fetched via gh api); earliest after-time 2026-12-26 20:06Z, none overdue.
+- yt-link: 19:37Z is not the 02:35Z backup slot, so no dispatch. Latest run 51935326645 (2026-12-26 10:33Z) FAILED in the "Link" step: exit code 2, log "status: login" (YouTube Studio rolling session no longer logs in). Same cause as the 12-25 failures and the 12-09 failures. Owner action: re-save the YouTube Studio session (I17); until then every yt-link run fails.
+- social-post: 3 runs in the latest 30-run listing, all success: 51994411651 (19:05Z), 51968852583 (15:33Z), 51924894997 (08:57Z). The 4th-latest run is outside the listing, so that check is incomplete. No social-post failure visible.
+- Run ids used: social-post 51994411651, 51968852583, 51924894997 (success); yt-link 51935326645 (failure); yt-followup 51987142848, 51952077003 (success, reference).
