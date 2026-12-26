@@ -10173,7 +10173,13 @@
   "at": "2026-12-26T20:00:00Z",
   "caption": "In the summer of 1869 a young Scottish wanderer took a job herding sheep into the high country above Yosemite Valley. He called them hoofed locusts, and within a few years he would be arguing with the most powerful geologist in California, and winning.\n\nPhoto: Moppet65535 (CC BY-SA 3.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/p2HPcGsLNyQ",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18124221616772196",
+   "permalink": "https://www.instagram.com/reel/DhbMItFxKPv/",
+   "posted": "2026-12-26T20:16:40+0000",
+   "at": "2026-12-26T20:16:09Z"
+  }
  },
  {
   "id": "yos8_fb",
@@ -10181,7 +10187,40 @@
   "file": "yo_p2_yos8.mp4",
   "at": "2026-12-26T20:00:00Z",
   "caption": "In the summer of 1869 a young Scottish wanderer took a job herding sheep into the high country above Yosemite Valley. He called them hoofed locusts, and within a few years he would be arguing with the most powerful geologist in California, and winning.\n\nPhoto: Moppet65535 (CC BY-SA 3.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/p2HPcGsLNyQ"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/p2HPcGsLNyQ",
+  "done": {
+   "video_id": "978089315389096",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1163507453114913"
+   },
+   "permalink": "https://www.facebook.com/reel/978089315389096/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 23549712
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-26T20:16:52+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "978089315389096_1709632897218467"
+   },
+   "status_errors": null,
+   "at": "2026-12-26T20:16:09Z"
+  }
  },
  {
   "id": "yos9_ig",
