@@ -717,3 +717,12 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - Note: two download-artifact steps logged 'Artifact not found' (shorts, promo) but finished as success; no post affected.
 - Next due: yot7_ig and yot7_fb at 2026-12-26 02:00Z (18:00 PT).
 - Run ids used: 51875086569
+
+## 2026-12-26 02:12 UTC OK
+- Slot: 18:05 PT Stories (Fri Dec 25). Run 51881564100 (social-post, success; dispatched 02:05:41Z, triggered with no inputs).
+- Posted yot7_ig story (IG media_id 18023849846967105; stories have no permalink) and yot7_fb story (video_id 1939740523873034, post_id 1814212617380774; FB reported video still processing).
+- TikTok backlog -> Buffer: step succeeded; no scheduled items captured in the log.
+- Queue check: no past-due items without done/hold (earliest undone is 2026-12-26 19:00Z). No retries needed.
+- No DUPLICATE BLOCKED or HELD lines in the log; no V52 holds in the queue.
+- Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback step succeeded.
+- Run ids used: 51881564100.
