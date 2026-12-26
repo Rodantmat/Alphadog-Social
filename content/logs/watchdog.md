@@ -509,3 +509,13 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - yt-link: run 51774557693 (2026-12-25 11:01Z) FAILED in the "Link" step, "status: login" (YouTube Studio session rejected), exit code 2. Owner action: manual YouTube Studio re-login (COMPASS I17). Not the 02:35Z backup slot, so no dispatch.
 - yt-followup: not dispatched. 46 pending comment files; none more than 30 min overdue. vsSCVLqGQqk (after 20:06Z) becomes eligible on the next run. Last yt-followup run 51839160777 success.
 - Run ids: social-post 51840912019, 51833779511, 51819310460 (success); yt-link 51774557693 (failure); yt-followup 51839160777 (success).
+
+## 2026-12-26 01:38 UTC ALERT
+- ALERT: 0 missed posts. social_queue.json: 416 past-due items, all done (incl. all stories), none with a hold, so no V52 holds, no only= overrides, no forced posts, queue not edited.
+- Posted now (YouTube comment, not a social-post item): EJsq_IiKRHQ (after 2026-12-26 01:06Z, 30 min slack) via yt-followup, log line "comment posted EJsq_IiKRHQ 138 chars". Other pending comments are due 2026-12-26 20:06Z or later.
+- Failing: yt-link 51864746505 (2026-12-25 23:32Z) and 51860663637 (22:56Z) FAILED in the "Link" step: "status: login" (YouTube Studio session rejected), exit code 2. Owner action: manual YouTube Studio re-login (COMPASS I17). Not a social-post failure.
+- social-post: latest 3 visible runs all success: 51875086569 (01:05Z), 51854744185 (2026-12-25 22:04Z), 51840912019 (20:05Z). The 4th-latest run is outside the 30-run listing, so that check is incomplete.
+- yt-link: 02:35Z backup slot not reached; not dispatched.
+- tiktok_backlog.json: 95 past-due items, every one has "scheduled".
+- Run ids: yt-followup 51878475326 (success); social-post 51875086569, 51854744185, 51840912019 (success); yt-link 51864746505, 51860663637 (failure).
+
