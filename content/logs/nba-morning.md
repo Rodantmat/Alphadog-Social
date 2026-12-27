@@ -336,3 +336,11 @@
 - Strategies: no state/cap changes vs previous live_state_history (diff empty).
 - Edge monitors: PP look-60 z 1.36 UNDECIDED (look-30 z 2.83 UNDECIDED); UD look-60 z 1.39 UNDECIDED (look-30 z 1.95 UNDECIDED); no ALARM.
 - Boards 12-26 (8 games): underdog 263, prizepicks 113. Sleeper, Betr, Fliff and sportsbooks 0 at 05:52 PT - empty-board flag for those apps; same early-morning pattern as prior days (fill after P2B ~08:06 PT; Betr in P3 window).
+## 2026-12-27 13:58 UTC ACTION
+- Pipelines: P2A 12-27 success (03:31-03:44 PT); P2A/P2B/P3 12-26 all success (P3 09:31-10:17 PT). Scheduler tick 40s old. P3 soft-failed grep not run (log unavailable via tool). FAIL: NBA Final Chain run 52103500776 failed at step 5 Verifier (grade): grade.health_rows 12-26 evening=FAIL (f=1,w=4) at 12-27 02:36Z; grade.daily_table PEND (no live-scope x_extra_daily rows 12-26).
+- PP 12-26 PLAY (graded, k<100, $1 unit): 6 slips, 6u staked, 7.4u returned, +1.4u, ROI +23%. Season: 284 slips, 284u, 376.85u, +92.85u, ROI +32.7%.
+- UD P5 12-26 (stake>0): 4 slips, 4u, 0 returned, -4u, ROI -100%. Season: 191 slips, 183.5u, 230.04u, +46.54u, ROI +25.4%.
+- Strategies vs 12-26 history: no state/cap changes. A_wsteals_5flex red (cap 0), A_core_3power / A_regular_5power / A_wrebounds_4flex yellow cap 1, C_wstocks_4flex paper cap 2; B_demon_3flex/5flex red (REQUAL HOLD). _ROTATION steals cool (ewma 0.469), turnovers ok.
+- Edge monitors: PP z 1.55 (63 slates), UD z 1.29 (61 slates), both RUNNING (information only), no ALARM.
+- Market term: audit run 52118559503 VERDICT: NOT READY - coverage 21.9% < 85% of ref 64.3%; player match 6.4% < 95%. LIVE pooled 64 dates: coverage 21.9%, depth 2.54, >=4 books 26.7%. 12-26 window rungs 1540, avg 2.61 books. FLAG: market term: review revert.
+- Boards 12-27 (12 games): 0 rows for every bookmaker at 05:52 PT (12-26 had all apps populated; likely pre-snapshot, recheck after P2B/P3). Flag: empty board.
