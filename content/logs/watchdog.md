@@ -509,3 +509,13 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - yt-followup: no comment_*.json past its 'after' time by more than 30 min (50 files checked). Not dispatched.
 - yt-link backup dispatch: not the 18:35 PT run. Not dispatched.
 - Runs used: 52001534313, 52000571733, 51994411651, 51935326645 (failed), 52003678303 (pages build, ok).
+
+## 2026-12-27 01:35 UTC ALERT
+- Missed posts: none. social_queue.json: 616 items, 424 done, 192 future, 0 past-due without done, 0 past-due held. Nothing forced, nothing posted now.
+- TikTok backlog: 146 items, 97 past due, all have a scheduled field, 0 missing, 0 held.
+- V52 HELD: none among past-due items.
+- social-post, last 4 runs: 52035677212 (01:05Z), 52024700270 (23:26Z), 52001534313 (20:05Z), 52000571733 (19:57Z): all success. No failures to explain.
+- yt-followup 52038294569 (01:30Z): success; posted comment fYszCA0tMHY; the other pending comment files reported "not yet" (after time in future).
+- yt-link FAILING: runs 52021094660 (22:54Z) and 52021633124 (22:59Z), conclusion failure. Failed step: "Link", exit code 2. Log shows "status: login", i.e. the YouTube Studio session is not logged in. Needs a fresh Studio login/session refresh; not a workflow code error. Still unresolved.
+- yt-link backup dispatch: not due (this run is before the 02:35Z slot); not dispatched.
+- Runs used: 52038294569, 52035677212, 52024700270, 52001534313, 52000571733, 52021094660, 52021633124.
