@@ -10664,14 +10664,29 @@
   "platform": "instagram_story",
   "file": "yo_p2_yot10.mp4",
   "at": "2026-12-27T19:00:00Z",
-  "story_v2": "Many geologists mocked it | yosemite2"
+  "story_v2": "Many geologists mocked it | yosemite2",
+  "done": {
+   "media_id": "18037264010860695",
+   "story": true,
+   "at": "2026-12-27T19:12:16Z"
+  }
  },
  {
   "id": "yot10_fb",
   "platform": "facebook_story",
   "file": "yo_p2_yot10.mp4",
   "at": "2026-12-27T19:00:00Z",
-  "story_v2": "Many geologists mocked it | yosemite2"
+  "story_v2": "Many geologists mocked it | yosemite2",
+  "done": {
+   "video_id": "2666737260436156",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1731041085474149"
+   },
+   "story": true,
+   "at": "2026-12-27T19:12:16Z"
+  }
  },
  {
   "id": "yot11_ig",
