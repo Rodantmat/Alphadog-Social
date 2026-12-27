@@ -762,3 +762,13 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - Non-fatal: download-artifact steps logged 'Artifact not found' for shorts and promo; the steps still concluded success.
 - Log write-back: queue log committed by the run (social: post log).
 - Log note: run log fetch was unavailable while the run was in progress; the final log was read after completion.
+
+## 2026-12-27 19:14 UTC OK
+- Slot: 11:05 PT Stories (Fri Dec 27). Run 52157054401 (social-post, success; dispatched 19:05:56Z, triggered with no inputs).
+- Posted yot10_ig story (media_id 18037264010860695) and yot10_fb story (video_id 2666737260436156, post_id 1731041085474149; FB reported video still processing). Stories have no permalink.
+- V52 guard: "GUARD ok: nothing to hold". No HELD lines.
+- TikTok backlog -> Buffer: "nothing to feed" (no unscheduled items due within 4 days).
+- Queue check after run: 0 past-due items without done/hold; no retries needed. Next due: yos10 ig/fb 2026-12-27 20:00Z (12:05 PT).
+- No DUPLICATE BLOCKED lines; no errors. Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback step succeeded.
+- Run ids used: 52157054401.
+- Log write: this entry saved to content/logs/posting-slots.md.
