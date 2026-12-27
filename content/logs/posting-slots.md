@@ -743,3 +743,12 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - TikTok backlog -> Buffer: step succeeded; no new items reported in the log.
 - No DUPLICATE BLOCKED lines; no errors. Non-fatal: download-artifact "shorts" and "promo" not found; footage-branch fallback step succeeded.
 - Run ids used: 52001534313.
+
+## 2026-12-27 01:16 UTC OK
+- Run 52035677212 (social-post, conclusion success, 01:05-01:12 UTC). Reels slot 17:05 PT posted: yos9 IG https://www.instagram.com/reel/Dhbt6qIATME/ and yos9 FB https://www.facebook.com/reel/1205492671994775/
+- Retries: none needed. No past-due open queue items (every item with at <= now has done).
+- TikTok backlog: nothing new to schedule this run (no unscheduled item due within 4 days). 8 already in Buffer, due Dec 27-30: gc_p4_gs32 to gs38, gc_p2_gs15.
+- V52 holds: none. No DUPLICATE BLOCKED lines.
+- Not posted: none.
+- Non-fatal: download-artifact steps logged 'Artifact not found' for shorts and promo; the steps still concluded success.
+- Log write-back: queue log committed by the run (social: post log).
