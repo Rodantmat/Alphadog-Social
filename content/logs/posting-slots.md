@@ -752,3 +752,13 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - Not posted: none.
 - Non-fatal: download-artifact steps logged 'Artifact not found' for shorts and promo; the steps still concluded success.
 - Log write-back: queue log committed by the run (social: post log).
+
+## 2026-12-27 02:18 UTC OK
+- Run 52042028878 (social-post, conclusion success, 02:05-02:13 UTC). Stories slot 18:05 PT posted: yot9 IG story (media_id 17939980674147233) and yot9 FB story (post_id 1740210321067278).
+- Retries: none needed. Re-checked queue after run: no past-due open items (every item with at <= now has done); no holds.
+- TikTok backlog: step ran OK and fed items due within 4 days to Buffer. Backlog now 105 of 146 scheduled; none unscheduled within 4 days.
+- V52 holds: none. No DUPLICATE BLOCKED lines.
+- Not posted: none.
+- Non-fatal: download-artifact steps logged 'Artifact not found' for shorts and promo; the steps still concluded success.
+- Log write-back: queue log committed by the run (social: post log).
+- Log note: run log fetch was unavailable while the run was in progress; the final log was read after completion.
