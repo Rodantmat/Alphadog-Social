@@ -519,3 +519,12 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - yt-link FAILING: runs 52021094660 (22:54Z) and 52021633124 (22:59Z), conclusion failure. Failed step: "Link", exit code 2. Log shows "status: login", i.e. the YouTube Studio session is not logged in. Needs a fresh Studio login/session refresh; not a workflow code error. Still unresolved.
 - yt-link backup dispatch: not due (this run is before the 02:35Z slot); not dispatched.
 - Runs used: 52038294569, 52035677212, 52024700270, 52001534313, 52000571733, 52021094660, 52021633124.
+
+## 2026-12-27 19:36 UTC ALERT
+- Missed posts: 0. social_queue.json: 616 items, every past-due item has "done", none has a "hold"; nothing posted, no only= overrides, queue not edited.
+- tiktok_backlog.json: 146 items, no past-due item without "scheduled".
+- V52 holds: none.
+- Pending comments: 48 comment_*.json files, none more than 30 min past "after"; yt-followup not dispatched.
+- social-post latest runs: 52157054401 (19:05Z) success, 52140338733 (16:49Z) success, 52091055839 (09:54Z) success.
+- yt-link: run 52096356140 (10:40Z) FAILED at step "Link": log shows "status: login" then exit code 2, i.e. the YouTube Studio session looks expired (content/private/yt_studio_session.enc). Owner needs to refresh the session. 02:35Z backup dispatch not due at this run (11:35 PT), so not dispatched.
+- Runs used: social-post 52157054401, 52140338733, 52091055839; yt-link 52096356140.
