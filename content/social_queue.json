@@ -10229,7 +10229,13 @@
   "at": "2026-12-27T01:00:00Z",
   "caption": "California's state geologist, Josiah Whitney, said the valley floor had collapsed in a catastrophic earthquake. Muir looked at the polished rock and the long scratches on the granite, and in 1871 he found living glaciers in the Sierra and became sure that ice had carved the valley.\n\nPhoto: NPS Natural Resources (public domain). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/p2HPcGsLNyQ",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18019640832000338",
+   "permalink": "https://www.instagram.com/reel/Dhbt6qIATME/",
+   "posted": "2026-12-27T01:11:49+0000",
+   "at": "2026-12-27T01:11:21Z"
+  }
  },
  {
   "id": "yos9_fb",
@@ -10237,7 +10243,40 @@
   "file": "yo_p2_yos9.mp4",
   "at": "2026-12-27T01:00:00Z",
   "caption": "California's state geologist, Josiah Whitney, said the valley floor had collapsed in a catastrophic earthquake. Muir looked at the polished rock and the long scratches on the granite, and in 1871 he found living glaciers in the Sierra and became sure that ice had carved the valley.\n\nPhoto: NPS Natural Resources (public domain). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/p2HPcGsLNyQ"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/p2HPcGsLNyQ",
+  "done": {
+   "video_id": "1205492671994775",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1163670686431923"
+   },
+   "permalink": "https://www.facebook.com/reel/1205492671994775/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 35495071
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-27T01:12:00+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1205492671994775_1167876705847768"
+   },
+   "status_errors": null,
+   "at": "2026-12-27T01:11:21Z"
+  }
  },
  {
   "id": "yos10_ig",
