@@ -10285,7 +10285,13 @@
   "at": "2026-12-27T20:00:00Z",
   "caption": "By the 1880s sheep were stripping the high meadows around Yosemite, and logging was spreading. In 1889 Muir took magazine editor Robert Underwood Johnson to Tuolumne Meadows and showed him the damage.\n\nPhoto: Almonroth (CC BY-SA 3.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/p2HPcGsLNyQ",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18124796065785964",
+   "permalink": "https://www.instagram.com/reel/DhdwyAGK5pH/",
+   "posted": "2026-12-27T20:15:22+0000",
+   "at": "2026-12-27T20:14:47Z"
+  }
  },
  {
   "id": "yos10_fb",
@@ -10293,7 +10299,40 @@
   "file": "yo_p2_yos10.mp4",
   "at": "2026-12-27T20:00:00Z",
   "caption": "By the 1880s sheep were stripping the high meadows around Yosemite, and logging was spreading. In 1889 Muir took magazine editor Robert Underwood Johnson to Tuolumne Meadows and showed him the damage.\n\nPhoto: Almonroth (CC BY-SA 3.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/p2HPcGsLNyQ"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/p2HPcGsLNyQ",
+  "done": {
+   "video_id": "1238408448886090",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1164520169680308"
+   },
+   "permalink": "https://www.facebook.com/reel/1238408448886090/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 41103998
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-27T20:15:32+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1238408448886090_1026879233350351"
+   },
+   "status_errors": null,
+   "at": "2026-12-27T20:14:47Z"
+  }
  },
  {
   "id": "yos11_ig",
