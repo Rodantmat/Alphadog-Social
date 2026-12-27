@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T17:01:06Z",
+ "at": "2026-12-27T18:30:27Z",
  "youtube": {
   "channel": {
    "viewCount": "74744",
@@ -44,7 +44,7 @@
     "published": "2026-12-26T01:00:27Z",
     "privacy": "public",
     "duration": "PT30S",
-    "views": 1140,
+    "views": 1142,
     "likes": 6,
     "comments": 1
    },
@@ -164,7 +164,7 @@
     "published": "2026-12-20T16:00:17Z",
     "privacy": "public",
     "duration": "PT8M31S",
-    "views": 51,
+    "views": 53,
     "likes": 1,
     "comments": 0
    },
@@ -574,7 +574,7 @@
     "published": "2026-12-20T16:00:17Z",
     "privacy": "public",
     "duration": "PT8M31S",
-    "views": 51,
+    "views": 53,
     "likes": 1,
     "comments": 0
    },
@@ -924,7 +924,7 @@
     "published": "2026-12-06T20:00:12Z",
     "privacy": "public",
     "duration": "PT28S",
-    "views": 1845,
+    "views": 1846,
     "likes": 18,
     "comments": 3
    },
@@ -1024,7 +1024,7 @@
     "published": "2026-12-06T20:00:12Z",
     "privacy": "public",
     "duration": "PT28S",
-    "views": 1845,
+    "views": 1846,
     "likes": 18,
     "comments": 3
    },
@@ -2499,7 +2499,7 @@
     "comments": 1
    }
   ],
-  "scopes": "https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
+  "scopes": "https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.force-ssl",
   "analytics_by_video": {
    "columns": [
     "video",
@@ -4639,7 +4639,7 @@
   }
  },
  "instagram": {
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 24-Dec-26 17:54:35 PST. The current time is Sunday, 27-Dec-26 09:01:25 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AUj-DoUU9UjATnjExM5tTIc\"}}"
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 24-Dec-26 17:54:35 PST. The current time is Sunday, 27-Dec-26 10:30:38 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A2IH3EJSLCYkLdrhDWiZBnD\"}}"
  },
  "facebook": {
   "page": {
@@ -5510,8 +5510,8 @@
     "at": "2026-12-27T05:01:19Z",
     "title": "Geologists call it the Great Unconformity. The park describes about 1...",
     "duration": 20,
-    "views": 148,
-    "likes": 3,
+    "views": 157,
+    "likes": 5,
     "comments": 0,
     "shares": 0
    },
@@ -5560,7 +5560,7 @@
     "at": "2026-12-25T00:02:57Z",
     "title": "The Ahwahneechee, a tribelet of the Southern Sierra Miwok, lived in Y...",
     "duration": 24,
-    "views": 195,
+    "views": 196,
     "likes": 3,
     "comments": 0,
     "shares": 0
@@ -5570,7 +5570,7 @@
     "at": "2026-12-24T03:01:55Z",
     "title": "Half Dome rises about 4,700 feet from its base, and Yosemite Falls dr...",
     "duration": 28,
-    "views": 345,
+    "views": 346,
     "likes": 25,
     "comments": 0,
     "shares": 0
