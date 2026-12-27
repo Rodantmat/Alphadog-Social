@@ -10635,14 +10635,29 @@
   "platform": "instagram_story",
   "file": "yo_p2_yot9.mp4",
   "at": "2026-12-27T02:00:00Z",
-  "story_v2": "A notebook, a little bread, and tea | yosemite2"
+  "story_v2": "A notebook, a little bread, and tea | yosemite2",
+  "done": {
+   "media_id": "17939980674147233",
+   "story": true,
+   "at": "2026-12-27T02:13:14Z"
+  }
  },
  {
   "id": "yot9_fb",
   "platform": "facebook_story",
   "file": "yo_p2_yot9.mp4",
   "at": "2026-12-27T02:00:00Z",
-  "story_v2": "A notebook, a little bread, and tea | yosemite2"
+  "story_v2": "A notebook, a little bread, and tea | yosemite2",
+  "done": {
+   "video_id": "2215726215681990",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1740210321067278"
+   },
+   "story": true,
+   "at": "2026-12-27T02:13:14Z"
+  }
  },
  {
   "id": "yot10_ig",
