@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T21:24:57Z",
+ "at": "2026-12-28T23:25:35Z",
  "youtube": {
   "channel": {
    "viewCount": "77863",
@@ -14,8 +14,8 @@
     "published": "2026-12-28T20:00:01Z",
     "privacy": "public",
     "duration": "PT30S",
-    "views": 192,
-    "likes": 1,
+    "views": 390,
+    "likes": 5,
     "comments": 1
    },
    {
@@ -34,7 +34,7 @@
     "published": "2026-12-27T20:00:20Z",
     "privacy": "public",
     "duration": "PT25S",
-    "views": 645,
+    "views": 658,
     "likes": 3,
     "comments": 3
    },
@@ -64,7 +64,7 @@
     "published": "2026-12-26T20:00:17Z",
     "privacy": "public",
     "duration": "PT22S",
-    "views": 512,
+    "views": 513,
     "likes": 0,
     "comments": 1
    },
@@ -144,7 +144,7 @@
     "published": "2026-12-22T20:00:12Z",
     "privacy": "public",
     "duration": "PT29S",
-    "views": 979,
+    "views": 980,
     "likes": 6,
     "comments": 3
    },
@@ -524,7 +524,7 @@
     "published": "2026-12-24T20:00:22Z",
     "privacy": "public",
     "duration": "PT6M24S",
-    "views": 7,
+    "views": 8,
     "likes": 0,
     "comments": 0
    },
@@ -714,7 +714,7 @@
     "published": "2026-12-17T20:00:37Z",
     "privacy": "public",
     "duration": "PT28M53S",
-    "views": 76,
+    "views": 79,
     "likes": 1,
     "comments": 2
    },
@@ -924,7 +924,7 @@
     "published": "2026-12-06T20:00:12Z",
     "privacy": "public",
     "duration": "PT28S",
-    "views": 1849,
+    "views": 1850,
     "likes": 18,
     "comments": 3
    },
@@ -946,7 +946,7 @@
     "duration": "PT20S",
     "views": 1565,
     "likes": 10,
-    "comments": 1
+    "comments": 2
    },
    {
     "id": "rM0Lx2rsEOA",
@@ -1024,7 +1024,7 @@
     "published": "2026-12-06T20:00:12Z",
     "privacy": "public",
     "duration": "PT28S",
-    "views": 1849,
+    "views": 1850,
     "likes": 18,
     "comments": 3
    },
@@ -1046,7 +1046,7 @@
     "duration": "PT20S",
     "views": 1565,
     "likes": 10,
-    "comments": 1
+    "comments": 2
    },
    {
     "id": "mnWI2sG69YU",
@@ -2499,7 +2499,7 @@
     "comments": 1
    }
   ],
-  "scopes": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/yt-analytics.readonly",
+  "scopes": "https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
   "analytics_by_video": {
    "columns": [
     "video",
@@ -4691,7 +4691,7 @@
   }
  },
  "instagram": {
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 24-Dec-26 17:54:35 PST. The current time is Monday, 28-Dec-26 13:25:09 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Ah0lK1BOy2d95mxSqoaKwfZ\"}}"
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 24-Dec-26 17:54:35 PST. The current time is Monday, 28-Dec-26 15:25:45 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ADdUXQLwmotP0I4Lk8w_oSJ\"}}"
  },
  "facebook": {
   "page": {
@@ -5558,11 +5558,21 @@
   "handle": "alphadogstudio",
   "videos": [
    {
+    "id": "7724478883747187981",
+    "at": "2026-12-28T22:03:33Z",
+    "title": "The 1975 law recognized roughly 95,000 more acres of traditional use ...",
+    "duration": 28,
+    "views": 116,
+    "likes": 0,
+    "comments": 0,
+    "shares": 0
+   },
+   {
     "id": "7724215508056280334",
     "at": "2026-12-28T05:01:28Z",
     "title": "In 1903 the President told the crowd the canyon should be left as it ...",
     "duration": 21,
-    "views": 173,
+    "views": 178,
     "likes": 1,
     "comments": 0,
     "shares": 0
@@ -5572,7 +5582,7 @@
     "at": "2026-12-27T22:03:03Z",
     "title": "The men who climbed out were only a few days from the end of the rapi...",
     "duration": 25,
-    "views": 242,
+    "views": 261,
     "likes": 5,
     "comments": 0,
     "shares": 0
@@ -5622,7 +5632,7 @@
     "at": "2026-12-25T03:02:32Z",
     "title": "Lafayette Bunnell suggested the name Yosemite in 1851. It came from w...",
     "duration": 27,
-    "views": 143,
+    "views": 144,
     "likes": 2,
     "comments": 0,
     "shares": 0
@@ -5702,7 +5712,7 @@
     "at": "2026-12-21T00:02:41Z",
     "title": "And here's the part that surprised us most. The Park Service says a f...",
     "duration": 31,
-    "views": 386,
+    "views": 388,
     "likes": 6,
     "comments": 0,
     "shares": 0
@@ -6042,7 +6052,7 @@
     "at": "2026-12-03T22:02:48Z",
     "title": "The Narrows from the top down: 16 miles one way from Chamberlain's Ra...",
     "duration": 24,
-    "views": 377,
+    "views": 378,
     "likes": 9,
     "comments": 1,
     "shares": 0
@@ -6146,18 +6156,8 @@
     "likes": 10,
     "comments": 0,
     "shares": 1
-   },
-   {
-    "id": "7712680972046617870",
-    "at": "2026-11-27T03:01:18Z",
-    "title": "Zion National Park history: July 4, 1930: a governor, a prayer and li...",
-    "duration": 26,
-    "views": 223,
-    "likes": 6,
-    "comments": 0,
-    "shares": 0
    }
   ],
-  "listed": 139
+  "listed": 140
  }
 }
