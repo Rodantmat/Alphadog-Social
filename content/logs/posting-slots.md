@@ -741,3 +741,12 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - TikTok backlog: nothing to feed (no items due within 4 days unscheduled).
 - Note: download-artifact steps logged 'Artifact not found' for shorts and promo; steps still concluded success and posting was unaffected.
 - Run ids: 52364978908
+
+## 2026-12-28 20:17 UTC OK
+- Slot: 12:05 PT Reels (Mon Dec 28). Run 52375256270 (social-post, success; created 20:05:55Z, triggered with no inputs).
+- Posted yos12_ig https://www.instagram.com/reel/DhgVoTKMQCr/ (IG media_id 18098220131202597) and yos12_fb https://www.facebook.com/reel/2163977337590627/ (FB video_id 2163977337590627). No retries needed.
+- Queue check: yos12 ig/fb were the only past-due items without done/hold (both due 20:00Z). Both now done.
+- V52 holds: none in this run's log. No DUPLICATE BLOCKED lines.
+- TikTok backlog -> Buffer: step succeeded; no scheduled-item lines were found in the grep I ran, so not verified.
+- Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback succeeded (same as prior runs).
+- Run ids used: 52375256270.
