@@ -733,3 +733,11 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - Needs owner attention: cancel stuck run 52206943449 so the queued run can start, then confirm yot11_ig / yot11_fb.
 - Run ids used: 52206943449, 52210213317, 52210218882, 52210696970.
 - Note: 12:05/17:05 PT Reels and 11:05 PT Stories slots not checked here; this run's dispatch was the 18:05 PT Stories slot.
+
+## 2026-12-28 19:13 UTC OK
+- Run 52364978908 (social-post, dispatched 19:06Z): completed, conclusion success. Guard: nothing to hold. No V52 holds. No DUPLICATE BLOCKED lines.
+- Posted: yot12_ig (Story, media 18137359955503255), yot12_fb (Story, video 2100705510646911, post 2266067490640785).
+- Nothing overdue after the run; no retries or forced posts needed. Still pending in queue: yos12 Reels due 20:00Z (12:00 PT, next 12:05 PT run).
+- TikTok backlog: nothing to feed (no items due within 4 days unscheduled).
+- Note: download-artifact steps logged 'Artifact not found' for shorts and promo; steps still concluded success and posting was unaffected.
+- Run ids: 52364978908
