@@ -400,3 +400,17 @@
 - Note on the scheduled prompt: it lists the Zion film as pending for both shows, but Zion EN was already Published 11-21 (run 44937536102). Only Zion ES is outstanding.
 - COMPASS: I30 updated 12-24.
 - Commit attribution: Co-Authored-By Claude Sonnet 5.5 (per the scheduled prompt).
+
+## 2026-12-28 (scheduled run, ~18:55Z)
+- Checked: full films public on YouTube vs Spotify (content/metrics/latest.json, 12-28 01:27Z). Grand Canyon 58XEQ2pWgXo: public since 2026-12-17 20:00Z, now about 11 days past its YouTube release, not on EN or ES. Zion ugASzW14E9s: public since 2026-11-21, EN Published 11-21 (run 44937536102), ES not posted. Yellowstone nEf7KCM5Ors: EN + ES done. Chiricahua LfoM0KAi8Yo: no video release folder, EN unconfirmed. Yosemite 26DDUPfj3Nk: still private. Parts excluded.
+- Spotify duplicate check: spotify-stats run 52362765936 (2026-12-28 18:54Z, completed success). The Spotify Creators login page was returned for both shows (0Ylyy2y3qBkG0AUpAgGT7Q and 2KocfjPnhOYoSesUmFICRb, on /home and /episodes). No episode lists could be read, so duplicates cannot be ruled out.
+- Posted: NOTHING. spotify-upload was not dispatched. The session has been logged out since 2026-12-13; posting without a verified duplicate check is not allowed.
+- Assets: not re-read this run (no upload possible).
+- Blockers:
+  1. SPOTIFY SESSION LOGGED OUT since 2026-12-13 (still out at 2026-12-28 18:56Z). The owner must refresh the SPOTIFY_CREATORS_SESSION secret. No step in this task can fix it.
+  2. GRAND CANYON FULL FILM OVERDUE on Spotify EN and ES: about 11 days past its YouTube release (2026-12-17). Ready once the session works: spotify-upload base=grandcanyon-release film=film lang=en mode=publish, then lang=es es_title_file=content/grandcanyon/film_title_es.txt es_desc_file=content/grandcanyon/film_desc_es.txt mode=publish. Check for duplicates first.
+  3. ZION ES OVERDUE: public 2026-11-21 against the 2026-11-19 due date (about 37 days late). Assets are on footage. Once the session works: spotify-upload lang=es base=yellowstone-release film=zionfilm mode=publish es_title_file=content/zion/film_title_es.txt es_desc_file=content/zion/film_desc_es.txt.
+  4. CHIRICAHUA: no video release assets on footage; EN status unconfirmed. Owner decision needed.
+- Yosemite full film 26DDUPfj3Nk is still private, so nothing is due for it yet.
+- COMPASS: I30 updated 12-28.
+- Commit attribution: Co-Authored-By Claude Haiku 5.5 (this session's model line).
