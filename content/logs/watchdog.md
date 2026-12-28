@@ -520,3 +520,13 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - yt-link backup dispatch: not due (this run is before the 02:35Z slot); not dispatched.
 - social-post latest 4 runs: 52202573967, 52199676604, 52172703848, 52164249278, all success.
 - Runs used: social-post 52202573967, 52199676604, 52172703848, 52164249278 (success); yt-followup 52199876310 (success); yt-link 52186535270, 52184229883 (failure).
+
+## 2026-12-28 02:56 UTC ALERT
+- Missed (past due, unposted, not held): yot11_ig (instagram_story) and yot11_fb (facebook_story), both due 2026-12-28 02:00Z. Both posted now.
+- Posted now: yot11_ig OK (run 52210696970, media 17913583401332414). yot11_fb OK (run 52212008884, video 1696371682271208, post 1898103168200501).
+- V52 holds: none in the queue. Nothing held.
+- Broken step (non-fatal): social-post "Run actions/download-artifact@v4" fails with "Artifact not found for name: shorts" and "promo"; posting continued. Seen in runs 52210696970 and 52212008884.
+- Latest social-post runs: no failures. Cancelled: 52206943449, 52210213317, 52210218882.
+- YouTube pending comments: about 50 comment_*.json files. Sampled 10, all after-times in the future (earliest 2026-12-28T20:06Z). Not all read. yt-followup not dispatched.
+- yt-link: no success in the last 12h (every run since 12-25 failed). Last failure run 52186535270 (2026-12-27 23:13Z), step "Link", exit code 2, log "status: login" (YouTube Studio session needs re-login). Backup dispatch done: run 52213048777 (in progress).
+- Stray scheduled reminder trig_01DhmcB6xmhZgkt98BHMVMsm (sent by mistake, text "placeholder") could not be deleted in this run; owner must remove it.
