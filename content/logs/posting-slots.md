@@ -725,3 +725,11 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - Non-fatal: download-artifact "shorts" and "promo" not found; footage-branch fallback step succeeded (same as prior runs).
 - Run ids used: 52199676604.
 
+## 2026-12-28 02:45 UTC ALERT
+- ALERT: run 52206943449 (social-post, dispatched 02:06:07Z, no inputs) is still in_progress after ~40 min; its log returns 404, so no OK/DUPLICATE/HELD lines could be read. Not a failure conclusion, but stuck.
+- Queue check (content/social_queue.json, 616 items): 2 past-due items without done/hold: yot11_ig and yot11_fb (instagram_story / facebook_story, yo_p2_yot11.mp4, due 2026-12-28T02:00Z = 18:00 PT, Stories slot). Neither is confirmed posted. No V52 hold applied to either.
+- Retry: triggered only=yot11_ig and only=yot11_fb at ~02:32Z. Runs 52210213317 and 52210218882 were cancelled (concurrency); run 52210696970 is pending behind the stuck run. Nothing verified yet.
+- Posted permalinks: none confirmed. TikTok backlog: not reported (no log readable).
+- Needs owner attention: cancel stuck run 52206943449 so the queued run can start, then confirm yot11_ig / yot11_fb.
+- Run ids used: 52206943449, 52210213317, 52210218882, 52210696970.
+- Note: 12:05/17:05 PT Reels and 11:05 PT Stories slots not checked here; this run's dispatch was the 18:05 PT Stories slot.
