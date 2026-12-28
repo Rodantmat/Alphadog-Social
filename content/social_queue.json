@@ -10771,7 +10771,12 @@
   "platform": "instagram_story",
   "file": "yo_p2_yot11.mp4",
   "at": "2026-12-28T02:00:00Z",
-  "story_v2": "1,500 square miles became a national park | yosemite2"
+  "story_v2": "1,500 square miles became a national park | yosemite2",
+  "done": {
+   "media_id": "17913583401332414",
+   "story": true,
+   "at": "2026-12-28T02:44:52Z"
+  }
  },
  {
   "id": "yot11_fb",
