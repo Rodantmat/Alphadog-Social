@@ -1,52 +1,6 @@
 # NBA morning monitor log
 
 
-## 2026-11-18 14:00 UTC ACTION
-- Market term: review revert. audit_market_coverage (run 44318475729) VERDICT NOT READY, 28 dates pooled: coverage 14.9% (ref 64.3%), depth 1.86, >=4 books 13.7%, player match 12.3% (<95%). 11-17 alone: coverage 26.2%, depth 2.41. 11-17 window rungs 1,151, avg 2.41 books.
-- Pipelines: P2A 11-18 success (03:32-03:43 PT); P2A/P2B/P3 11-17 all success (P3 claimed 13:17 PT, Afternoon Light). P3 11-17 soft-failed step: slips-screen-warm (run stays green). Scheduler tick 3s old. Outside the pipeline: NBA Friend Page Run failed 11-17 14:50 PT (next run 18:32 PT success).
-- PP 11-17 (PLAY, $10 unit): 4 slips (P_B5_3power 3/3 +5u, P_T6_flex +2u, P_B3_3power -1u, P_B4_4flex -1u), 4u staked, 9u returned, net +5u, ROI +125%. Season: 120 slips, 120u, 167u, +47u, ROI +39.2%.
-- UD live 11-17: 3 slips (T 2, C 1), 3u, 5.35u returned, +2.35u, ROI +78%. Season live T+C: 59 slips, 59u, +22.74u (profit column), ROI +38.5%; 1 T slip (11-01) payout still null.
-- UD P5 (shadow) 11-17: 3 slips, 3u, 3.5u returned, +0.5u, ROI +16.7%. Season P5 (paper+shadow, stake>0, profit column): 93 slips, 87u, +16.25u, ROI +18.7%; 3 older slips (11-02, 11-06, 11-07) payout null.
-- Strategies: no state/cap changes on the 12 strategies vs 11-16; CLEAN 14->15 on A_core_3power, A_regular_5power, A_wrebounds_4flex, A_wsteals_5flex, C_wstocks_4flex. B_demon_3flex / B_demon_5flex still red (REQUAL HOLD 11-09). CHANGE: _ROTATION state normal -> rotation, live_cap 0 -> 1; steals ok -> cool (ewma 0.548 -> 0.466, trail10 0.475); turnovers ok (0.620).
-- Edge monitors: PP z 2.37, UD z 2.25, both RUNNING (28 slates), no ALARM.
-- Boards 11-18 (12 games, routine snapshot): PrizePicks 675, Underdog 411, Sleeper 221, Fliff 84. Betr and sportsbooks 0 so far (Betr only in P3 window; books after P2B ~08:06 PT).
-
-## 2026-11-19 13:55 UTC ACTION
-- Market term: review revert (carried). Could not run audit_market_coverage today: github_trigger_workflow returned 403 (token lacks actions:write). Last verdict 11-18 (run 44318475729) NOT READY, 28 dates. 11-18 window rungs 2,511, avg 2.40 books.
-- Pipelines: P2A 11-19 success (03:31-03:47 PT); P2A/P2B/P3 11-18 all success (P3 claimed 13:17 PT, finished 13:35 PT). Scheduler tick 58s old. P3 11-18 soft-failed grep NOT done: run is outside the last-100-runs window of github_list_workflow_runs. Outside the pipeline: NBA Friend Page Run failed 11-18 17:56 PT.
-- PP 11-18 (PLAY, $10 unit): 7 slips (P_B3_3power, P_B5_3power, P_B7_3power 0; P_F5_5flex 0.4u; void P_B4_4flex 0, P_B9_6flex 0.4u, P_FB_U6flex 0), 7u staked, 0.8u returned, net -6.2u (-$62), ROI -88.6%. Season: 127 slips, 127u, 167.8u, +40.8u, ROI +32.1%.
-- UD P5 (paper+shadow) 11-18: 4 slips, 4u, +3u (profit col), ROI +75%. Season P5: 97 slips, 91u, +19.25u, ROI +21.2%.
-- Strategies: no state/cap changes on the 12 strategies vs 11-17; CLEAN 15->16 on A_core_3power, A_regular_5power, A_wrebounds_4flex, A_wsteals_5flex, C_wstocks_4flex. B_demon_3flex / B_demon_5flex still red (REQUAL HOLD 11-09). CHANGE: _ROTATION state rotation -> normal, live_cap 1 -> 0; steals cool -> ok (ewma 0.466 -> 0.507, trail10 0.465); turnovers ok (0.607).
-- Edge monitors: PP z 2.71, UD z 2.23, both RUNNING (29 slates), no ALARM.
-- Boards 11-19 (4 games): 0 rows for every app so far (11-18 filled later: PrizePicks 38,011, Underdog 26,131, Sleeper 17,777, Betr 8,001, Fliff 10,102, 9 sportsbooks). Watch P2B ~08:06 PT.
-
-## 2026-11-20 13:58 UTC ACTION
-- Market term: review revert (carried). audit_market_coverage not run: github_trigger_workflow 403 again (token lacks actions:write). Last verdict 11-18 (run 44318475729) NOT READY, 28 dates. 11-19 window rungs 985, avg 2.40 books.
-- Pipelines: P2A 11-20 success (03:31-03:42 PT); P2A/P2B/P3 11-19 all success (P3 claimed 13:17 PT, finished 13:28 PT). Scheduler tick 51s old. P3 11-19 soft-failed grep NOT done (run outside last-100-runs window).
-- PP 11-19 (PLAY, 4 games... 3 slips): P_FB_U3power x2 (0 hits-short), P_FB_U4flex x1; 3u staked, 0 returned, net -3u, ROI -100%. Season: 130 slips, 130u, 167.8u, +37.8u, ROI +29.1%.
-- UD live 11-19: T 1 slip +2.13u, C 1 slip -1u (net +1.13u). UD P5 shadow 11-19: 3 slips, -3u. Season live T+C: 61 slips, 61u, +22.87u, ROI +37.5%. Season P5 (paper+shadow, graded): 97 slips, 91.5u, +16.25u, ROI +17.8%.
-- Strategies: no state/cap changes on the 12 strategies vs 11-18; CLEAN 16->17 on the five A/C strategies. B_demon_3flex / B_demon_5flex still red (REQUAL HOLD 11-09). CHANGE: _ROTATION state normal -> rotation, live_cap 0 -> 1; steals ok -> cool (ewma 0.459, trail10 0.483); turnovers ok (0.634).
-- Edge monitors: PP z 2.83 (UNDECIDED, 30 slates), UD z 1.95 (UNDECIDED, 30 slates), no ALARM.
-- Boards 11-20 (slate day, 4+ games): PrizePicks 2,258, Underdog 901, Sleeper 346, Fliff 150. Betr and sportsbooks 0 so far (Betr only in P3 window; books after P2B ~08:06 PT) - same pattern as prior mornings.
-
-## 2026-11-21 13:58 UTC ACTION
-- Market term: review revert (carried). audit_market_coverage not run: github_trigger_workflow 403 (token lacks actions:write), third day running. Last verdict 11-18 (run 44318475729) NOT READY, 28 dates. 11-20 window rungs 2,069, avg 2.44 books. Today is slate date 32 of the season.
-- Pipelines: P2A 11-21 success (03:31-03:44 PT); P2A/P2B/P3 11-20 all success (P3 claimed 13:17 PT, finished 13:32 PT). Scheduler tick 31s old. P3 11-20 soft-failed grep NOT done (run outside last-100-runs window). Outside the pipeline: NBA Replay Downstream (parallel store) run 44910191119 failed 11-21 05:42 PT; later runs in progress/success.
-- PP 11-20 (PLAY): 9 slips (6 graded_void, 3 graded; only H_P4/H_P5 etc. partial hits), 9u staked, 0 returned, net -9u (-$90), ROI -100%. Season: 139 slips, 139u, 167.8u, +28.8u, ROI +20.7%.
-- UD P5 (shadow) 11-20: 3 slips, 3u, 3.5u returned, +0.5u, ROI +16.7%. Season P5 (stake>0, profit col): 103 slips, 97u, +16.75u, ROI +17.3%. UD live 11-20: H 9 slips (live) 9u, 3.5u returned, -5.5u; T 2 slips -1u and C 2 slips -1.75u (both shadow). Season live (T+C+H, status live/graded): 71 slips, 71u, +17.37u, ROI +24.5%.
-- Strategies: no state/cap changes on the 12 strategies vs previous history; CLEAN 18 on the five A/C strategies. B_demon_3flex / B_demon_5flex still red (REQUAL HOLD 11-09, 0 slips). _ROTATION rotation (cap 1) unchanged: steals cool (ewma 0.399, trail10 0.434), turnovers ok (0.663). Ten H_P* strategies active, cap 1.
-- Edge monitors: PP z 3.23, UD z 2.23, both RUNNING (31 slates), no ALARM.
-- Boards 11-21 (6 games): 0 rows for every app so far (same pattern as prior mornings; 11-20 filled later: PrizePicks 32,929, Underdog 20,175, Sleeper 13,982, Betr 6,314, Fliff 8,004, 9 sportsbooks). Watch P2B ~08:06 PT.
-
-## 2026-11-22 13:55 UTC ACTION
-- Market term: review revert (carried). audit_market_coverage not run: github_trigger_workflow 403 (token lacks actions:write), 4th day running. Last verdict 11-18 NOT READY, 28 dates. 11-21 window rungs 1,249, avg 3.10 books. Slate date 33.
-- Pipelines: P2A 11-22 success (03:31-03:43 PT); P2A/P2B/P3 11-21 all success (P3 claimed 09:32 PT, finished 09:57 PT). P3 11-21 soft-failed step: slips-screen-warm (run green; also 11-17). Scheduler tick 22s old. Outside the pipeline: one NBA Research Run failed 05:51 PT (others in progress).
-- PP 11-21 (PLAY): 9 slips, 9u staked, 3.6u returned, net -5.4u, ROI -60% (H_P4 +2u, six others 0-0.4u). Season: 148 slips, 148u, 171.4u, +23.4u, ROI +15.8%.
-- UD P5 (shadow) 11-21: 3 slips, 2.5u staked, +1.0u (profit col). Season P5 (stake>0, profit col): 106 slips, 99.5u, +17.75u, ROI +17.8%. UD live 11-21: H 9 slips (live) 9u, +30.1u; T 1 and C 1 shadow (-1u, +0.4u); P4 shadow 3 slips +1.67u.
-- Strategies: no state/cap changes; A_wsteals_5flex yellow cap 4 (9 slips, +2.2u), A_regular_5power yellow cap 1 (-2u), A_wrebounds_4flex yellow cap 1, A_core_3power yellow cap 1 (+3u); C_wstocks_4flex paper (-3u). B_demon_3flex / B_demon_5flex red (REQUAL HOLD 11-09). Rotation: steals cool (ewma 0.399), turnovers ok (0.656).
-- Edge monitors: PP z 3.12 (32 slates), UD z 2.53 (32 slates), both RUNNING, no ALARM.
-- Boards 11-22 (7 games): 0 rows for PrizePicks, Underdog, Sleeper, Betr, Fliff so far; 9 sportsbooks present (e.g. draftkings 73,611). Same early-morning pattern as prior days (apps fill later, P2B ~08:06 PT).
-
 ## 2026-11-23 13:58 UTC ACTION
 - Market term: review revert (carried). audit_market_coverage not run: github_trigger_workflow 403 (token lacks actions:write), 5th day running. Last verdict 11-18 NOT READY, 28 dates. 11-22 window rungs 1,403, avg 2.50 books. Slate date 34 (33 slate dates completed).
 - Pipelines: P2A 11-23 success (03:31-03:46 PT); P2A/P2B/P3 11-22 all success (P3 claimed 12:02 PT, finished 12:20 PT). Scheduler tick 46s old. P3 11-22 soft-failed grep NOT done (P3 run not in the visible GitHub run window). Outside the pipeline: ~8 NBA Research Run failures 07:48-07:49 UTC window (00:48 PT), later runs success.
@@ -344,3 +298,12 @@
 - Edge monitors: PP z 1.55 (63 slates), UD z 1.29 (61 slates), both RUNNING (information only), no ALARM.
 - Market term: audit run 52118559503 VERDICT: NOT READY - coverage 21.9% < 85% of ref 64.3%; player match 6.4% < 95%. LIVE pooled 64 dates: coverage 21.9%, depth 2.54, >=4 books 26.7%. 12-26 window rungs 1540, avg 2.61 books. FLAG: market term: review revert.
 - Boards 12-27 (12 games): 0 rows for every bookmaker at 05:52 PT (12-26 had all apps populated; likely pre-snapshot, recheck after P2B/P3). Flag: empty board.
+
+## 2026-12-28 13:58 UTC ACTION
+- Market term: review revert. audit_market_coverage (run 52309162760) VERDICT NOT READY - LIVE pooled 65 dates: coverage 21.9% (ref 64.3%), depth 2.54, >=4 books 26.7%, player match 6.3% (<95%). 12-27 alone: coverage 22.5%, depth 2.64. 12-27 window rungs 2,182, avg 2.64 books.
+- Pipelines: no failed/missing. P2A 12-27 / P2B 12-27 / P3 12-27 (12:01-12:31 PT) / P2A 12-28 (03:36-03:58 PT) all success. Scheduler tick 42s old. P3 12-27 soft-failed grep NOT done (run outside visible run window). Verifier not checked.
+- PP 12-27 (PLAY, k<100, $1 unit): 8 slips (6 graded + 2 void), 8u staked, 0.4u returned, net -7.6u, ROI -95%. Season PLAY: 292 slips, 292u, 377.25u, +85.25u, ROI +29.2%. (37 graded_shadow, 34u back, not PLAY.)
+- UD P5 12-27 (stake>0, shadow): 4 slips, 2.5u staked, 0.29u returned, -2.36u. Season P5 (stake>0, profit col, paper+shadow): 195 slips, 186u, +35.0u, ROI +18.8%. Other 12-27: H live 12 slips 12u, 8.18u back (-3.82u); T 3 slips +1.08u; C 3 slips -3u; P4 4 slips -0.3u.
+- Strategies: no state/cap changes vs live_state_history (latest 12-27). Red cap 0: A_wsteals_5flex (RED_STICKY 1, H1_z 2.02), B_demon_3flex/5flex (REQUAL HOLD 11-09). Yellow cap 1: A_core_3power, A_regular_5power, A_wrebounds_4flex. C_wstocks_4flex paper cap 2. _ROTATION rotation cap 1 (steals cool 0.478, turnovers ok 0.561).
+- Edge monitors: PP look-60 z 1.36 UNDECIDED, look-0 z 1.41 RUNNING (64 slates); UD look-60 z 1.39 UNDECIDED, look-0 z 1.27 RUNNING (62 slates); no ALARM.
+- Boards 12-28 (4 games): 0 rows for every app and sportsbook at 05:52 PT - empty-board flag; same early-morning pattern as prior days (12-27 filled: PP 37,350, UD 24,078, Sleeper 17,055, Betr 7,511, Fliff 9,966, 11 sportsbooks).
