@@ -501,3 +501,12 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - Old queue items with recorded errors (sh3_fb, sh2_ig, promo_ig, y1_ig, y2_ig, z7t9_ig) all carry a done record, so they are not counted as missed.
 - Next due: yos12_ig and yos12_fb at 2026-12-28 20:00Z.
 - Runs used: social_list_workflow_runs (per_page 100, 30 returned); social-post 52364978908, 52259158463; yt-followup 52364331102; yt-link 52293881481; comment-sweep 52295387462; spotify-stats 52362765936.
+
+## 2026-12-28 20:41 UTC ALERT
+- Posts missed: 0. social_queue.json: 616 items, 438 past-due; every past-due item carries "done" (no dry_run, no hold, none undone). Nothing posted by social-post this run; no only= overrides, queue not edited. No V52 holds.
+- tiktok_backlog.json: 146 items, 100 due in the past, all carry "scheduled" (0 unscheduled, unheld).
+- YouTube comments: 46 pending comment files; one overdue (CAjEj4T0HyY, after 2026-12-28 20:06Z). Dispatched yt-followup once: run 52380559755 success, log line "comment posted CAjEj4T0HyY 138 chars"; the rest "not yet".
+- yt-link FAILED: run 52293881481 (2026-12-28 12:21Z), job go, step "Link" exit code 2; log: "***studio*** status: login" with the rolling session from 2026-11-29. The YouTube Studio session has expired; the owner must refresh the Studio session. No backup dispatch (this run is 12:35 PT, not the 18:35 PT slot).
+- social-post latest 4 runs (52375256270, 52372645332, 52364978908, 52259158463): all success. No failure to explain.
+- Pages build runs: all success except 52363121695 (cancelled, 18:56Z).
+- Runs used: social-post 52375256270, 52372645332, 52364978908; yt-followup 52380559755, 52364331102; yt-link 52293881481; comment-sweep 52295387462.
