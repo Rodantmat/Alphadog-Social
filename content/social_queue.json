@@ -10800,14 +10800,29 @@
   "platform": "instagram_story",
   "file": "yo_p2_yot12.mp4",
   "at": "2026-12-28T19:00:00Z",
-  "story_v2": "Muir: first president of the Sierra Club | yosemite2"
+  "story_v2": "Muir: first president of the Sierra Club | yosemite2",
+  "done": {
+   "media_id": "18137359955503255",
+   "story": true,
+   "at": "2026-12-28T19:10:37Z"
+  }
  },
  {
   "id": "yot12_fb",
   "platform": "facebook_story",
   "file": "yo_p2_yot12.mp4",
   "at": "2026-12-28T19:00:00Z",
-  "story_v2": "Muir: first president of the Sierra Club | yosemite2"
+  "story_v2": "Muir: first president of the Sierra Club | yosemite2",
+  "done": {
+   "video_id": "2100705510646911",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2266067490640785"
+   },
+   "story": true,
+   "at": "2026-12-28T19:10:37Z"
+  }
  },
  {
   "id": "yot13_ig",
