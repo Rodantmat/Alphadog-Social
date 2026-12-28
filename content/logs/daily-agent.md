@@ -224,3 +224,13 @@ RUN START 2026-12-26 21:23 PT (scheduled catch-up agent)
 LAST_OK_DATE=2026-12-09
 
 RUN START 2026-12-27 21:23 PT (scheduled catch-up agent)
+
+### Daily agent run 2026-12-27 21:23-21:45 PT (days 12-10..12-27 NOT marked OK)
+1. POSTS: nothing overdue. social_queue.json: 616 items, 182 not done, next 12-28T19:00Z, last 2027-01-20T01:00Z (lead well above 5 days). social-post runs 12-28 01:05Z, 01:29Z, 02:36Z, 02:45Z, 02:47Z success (3 superseded runs cancelled). Latest public Short 9CFSvOCrLis 12-28 01:00Z. Per-platform live check not done (no browser session).
+2. SHORTS -> FILM LINKS: BLOCKED. connectedFolders empty; device_request_folder_access failed (Claude desktop window not available on the device). Last full pass 12-11 09:35 PT. Cloud yt-link run 52213048777 (12-28 02:55Z) failed (Studio login dead).
+3. AUDIO/SPOTIFY: not attempted (needs PC runner). NEW public film: Yosemite Part 3 2dYBfdbyqs4 (6:16, 12-27 16:00Z). Yosemite 7DlePjGTv80, Part 2 p2HPcGsLNyQ and Part 3 have no film-map entry / ES+PT dubs. Spotify Creators session dead. Zion film PT still failed.
+4. METRICS (latest.json 12-28 01:27Z): subs 59; channel views 74,744; 139 videos (158 public items in list); FB followers 151; TikTok 137 listed. Instagram metrics read still fails (token expired 12-24, OAuthException 190). Studio-only numbers (28d views/hours, qualified hours) and Spotify plays not collectable unattended.
+5. HEALTH: failures last ~4 h: yt-link x1 (login dead). Rest success/cancelled-superseded.
+- Owner action: 18th day pending; open the Claude desktop app and run an interactive session with D:\_Organizer for link pass, Yosemite film map/dubs (3 films), Spotify re-login; refresh Instagram metrics token.
+
+LAST_OK_DATE=2026-12-09
