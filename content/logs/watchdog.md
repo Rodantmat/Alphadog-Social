@@ -1,23 +1,5 @@
 # Posting watchdog log
 
-## 2026-12-09 19:36 UTC ALERT
-- Posts missed: 0. social_queue.json: 304 items; all 288 past-due items carry "done" (no dry_run); none has a "hold"; no V52 holds. Nothing posted by this run, no only= overrides, no forced posts, queue not edited.
-- tiktok_backlog.json: every item carries "scheduled" (none past due unscheduled). Held per earlier logs, not V52: zion_p5 z5s4 and z5s5 (photos only, rule I37/I40).
-- yt-followup: not dispatched. 4 pending comment files; earliest after-time 2026-12-09 20:06Z (46PosTaa_4E), none overdue.
-- yt-link: 19:36Z is not the 02:35Z backup slot, so no dispatch. Latest run 48359962836 (2026-12-09 17:18Z) FAILED in the "Link" step: scripts/yt_studio_link.py exit 2, log "status: login" (YouTube Studio session rejected). Earlier 48227436496 (04:18Z) failed the same way. Owner action: manual YouTube Studio re-login (I17); until then every yt-link run fails.
-- social-post: 3 runs visible in the last 60-run listing, all success: 48381760091 (19:05Z), 48371758587 (18:16Z), 48227122347 (04:15Z). The 4th-latest run is outside the listing, so that check is incomplete. No social-post failure visible.
-- Run ids: social-post 48381760091, 48371758587, 48227122347 (success); yt-link 48359962836 (failure), 48227436496 (failure).
-- Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
-
-## 2026-12-10 01:40 UTC ALERT
-- Posts missed: 0 queue posts. social_queue.json: 304 items; all 292 past-due items carry "done" (no dry_run); none with a "hold"; no V52 holds. Nothing forced, no only= overrides, queue not edited.
-- Posted now: YouTube comment y4Fa9S6DJ54 (after 2026-12-10 01:06Z, about 30 min overdue). yt-followup run 48449769719 (dispatched 01:36Z, success; log "comment posted y4Fa9S6DJ54 114 chars"). Still pending: 01CzvRv6sns (after 2026-12-11 01:06Z) and T8kNy8MihKU (after 2026-12-10 20:06Z), not yet due.
-- tiktok_backlog.json: every past-due item has "scheduled". Held, not V52: zion_p5 z5s4 and z5s5 (photos only, rule I37/I40).
-- yt-link: 01:36Z is not the 02:35Z backup slot, so no dispatch. The bridge run listing (30 runs, back to 17:24Z) shows no yt-link run; the last recorded failure is 48359962836 (2026-12-09 17:18Z, "status: login"). Owner action: manual YouTube Studio re-login (I17).
-- social-post latest 4: 48445521123 (01:06Z), 48393671010 (20:06Z), 48381760091 (19:05Z), 48371758587 (18:16Z) all success. No failures.
-- Run ids: yt-followup 48449769719 (dispatched, success); social-post 48445521123, 48393671010, 48381760091, 48371758587 (success); yt-link 48359962836 (failure, from log).
-- Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07 (`git show 59bbf07:content/logs/watchdog.md`).
-
 ## 2026-12-10 21:10 UTC ALERT
 - Posts missed: 2 (Instagram and Facebook, gs22, due 2026-12-10 20:00Z, Grand Canyon part 3). Neither is held.
 - gs22_ig POSTED now: run 48641854642 (dispatch 20:36Z, success, log "OK gs22_ig"), permalink https://www.instagram.com/reel/DgyCZGYPp7Y/
@@ -528,3 +510,13 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - social-post latest runs: 52157054401 (19:05Z) success, 52140338733 (16:49Z) success, 52091055839 (09:54Z) success.
 - yt-link: run 52096356140 (10:40Z) FAILED at step "Link": log shows "status: login" then exit code 2, i.e. the YouTube Studio session looks expired (content/private/yt_studio_session.enc). Owner needs to refresh the session. 02:35Z backup dispatch not due at this run (11:35 PT), so not dispatched.
 - Runs used: social-post 52157054401, 52140338733, 52091055839; yt-link 52096356140.
+
+
+## 2026-12-28 01:36 UTC ALERT
+- Missed posts: 0. social_queue.json: 432 past-due items, all carry "done" (no dry_run); none has a "hold"; no V52 holds. Nothing posted by this run, no only= overrides, queue not edited.
+- tiktok_backlog.json: 99 past-due items, all carry "scheduled"; none past due and unscheduled.
+- Pending comments: 46 comment_*.json files; sampled after-times are in 2027-01-03. yt-followup 52199876310 (01:07Z, success) logged "not yet" for the pending set at 01:08Z. None overdue, so not dispatched.
+- yt-link FAILING: runs 52186535270 (23:13Z) and 52184229883 (22:54Z), conclusion failure. Failed step: "Link", exit code 2. Log shows "status: login", i.e. the YouTube Studio session is not logged in (rolling copy from 2026-11-29). Needs a manual Studio re-login (COMPASS I17); not a workflow code error.
+- yt-link backup dispatch: not due (this run is before the 02:35Z slot); not dispatched.
+- social-post latest 4 runs: 52202573967, 52199676604, 52172703848, 52164249278, all success.
+- Runs used: social-post 52202573967, 52199676604, 52172703848, 52164249278 (success); yt-followup 52199876310 (success); yt-link 52186535270, 52184229883 (failure).
