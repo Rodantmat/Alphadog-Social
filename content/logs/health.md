@@ -86,3 +86,7 @@
 - Lead ~23 d: IG/FB Reels 47 pending to 2027-01-20, Stories 46 to 01-19, TikTok 47 future to 01-20; 0 past due, 0 holds (no V52/V53), no duplicate files. Yosemite Part 3 public 16:00Z. I45 (12th report): no per-video composition file, V53 unverifiable.
 - YouTube 58 subs (+4/7 d), 74,744 views (+12.2k), long-form ~116 h of 8,000 (~1 h/day vs ~22 needed). Shorts median 627, newest-20 median 1,129; none new >=3x. RELATED_VIDEO 460 views / 5,424 min. Details: content/metrics/health_2026-12-27.md.
 
+## 2026-12-28T23:00Z ALERT
+- Studio session still rejected (I17, 33rd report): yt-link cron did not run; dispatched once 22:54Z, not retried. OWNER: re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION.
+- IG metrics token still expired (I51, 5th report): OWNER refresh needed; posting fine.
+- No failed runs, 0 past due, 0 holds, lead ~22 days all platforms. Subs 60, views 77,863, long-form ~117 h of 8,000 (~1 h/day vs ~22 needed). No post newly >=3x median; low: sheep Short 192 (I48).
