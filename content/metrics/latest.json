@@ -1,13 +1,33 @@
 {
- "at": "2026-12-27T18:30:27Z",
+ "at": "2026-12-28T01:27:35Z",
  "youtube": {
   "channel": {
    "viewCount": "74744",
-   "subscriberCount": "58",
+   "subscriberCount": "59",
    "hiddenSubscriberCount": false,
-   "videoCount": "137"
+   "videoCount": "139"
   },
   "videos": [
+   {
+    "id": "9CFSvOCrLis",
+    "title": "28 July 1915: Mather dedicated the Tioga Road #Shorts",
+    "published": "2026-12-28T01:00:04Z",
+    "privacy": "public",
+    "duration": "PT28S",
+    "views": 24,
+    "likes": 0,
+    "comments": 1
+   },
+   {
+    "id": "HHet_NXmSd4",
+    "title": "\"Let the fire fall\" #Shorts",
+    "published": "2026-12-27T20:00:20Z",
+    "privacy": "public",
+    "duration": "PT25S",
+    "views": 466,
+    "likes": 2,
+    "comments": 2
+   },
    {
     "id": "2dYBfdbyqs4",
     "title": "Yosemite, Part 3: Firefall, El Capitan and the Crowds",
@@ -24,7 +44,7 @@
     "published": "2026-12-27T01:00:31Z",
     "privacy": "public",
     "duration": "PT29S",
-    "views": 938,
+    "views": 941,
     "likes": 2,
     "comments": 1
    },
@@ -34,7 +54,7 @@
     "published": "2026-12-26T20:00:17Z",
     "privacy": "public",
     "duration": "PT22S",
-    "views": 483,
+    "views": 504,
     "likes": 0,
     "comments": 1
    },
@@ -54,7 +74,7 @@
     "published": "2026-12-25T20:00:15Z",
     "privacy": "public",
     "duration": "PT26S",
-    "views": 1169,
+    "views": 1172,
     "likes": 6,
     "comments": 1
    },
@@ -64,7 +84,7 @@
     "published": "2026-12-25T01:00:21Z",
     "privacy": "public",
     "duration": "PT25S",
-    "views": 1121,
+    "views": 1126,
     "likes": 4,
     "comments": 1
    },
@@ -154,7 +174,7 @@
     "published": "2026-12-20T20:00:01Z",
     "privacy": "public",
     "duration": "PT32S",
-    "views": 1204,
+    "views": 1206,
     "likes": 11,
     "comments": 1
    },
@@ -164,7 +184,7 @@
     "published": "2026-12-20T16:00:17Z",
     "privacy": "public",
     "duration": "PT8M31S",
-    "views": 53,
+    "views": 54,
     "likes": 1,
     "comments": 0
    },
@@ -489,26 +509,6 @@
     "comments": 0
    },
    {
-    "id": "4va5X3d9Cis",
-    "title": "The valley was never empty #Shorts",
-    "published": "2026-12-18T02:51:31Z",
-    "privacy": "private",
-    "duration": "PT25S",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
-   },
-   {
-    "id": "Oh-Z9w6TqxU",
-    "title": "300 times the land, and still not the whole story #Shorts",
-    "published": "2026-12-18T02:51:28Z",
-    "privacy": "private",
-    "duration": "PT29S",
-    "views": 0,
-    "likes": 0,
-    "comments": 0
-   },
-   {
     "id": "2dYBfdbyqs4",
     "title": "Yosemite, Part 3: Firefall, El Capitan and the Crowds",
     "published": "2026-12-27T16:00:35Z",
@@ -564,7 +564,7 @@
     "published": "2026-12-20T20:00:01Z",
     "privacy": "public",
     "duration": "PT32S",
-    "views": 1204,
+    "views": 1206,
     "likes": 11,
     "comments": 1
    },
@@ -574,7 +574,7 @@
     "published": "2026-12-20T16:00:17Z",
     "privacy": "public",
     "duration": "PT8M31S",
-    "views": 53,
+    "views": 54,
     "likes": 1,
     "comments": 0
    },
@@ -714,7 +714,7 @@
     "published": "2026-12-17T20:00:37Z",
     "privacy": "public",
     "duration": "PT28M53S",
-    "views": 66,
+    "views": 69,
     "likes": 1,
     "comments": 2
    },
@@ -1074,7 +1074,7 @@
     "published": "2026-12-03T20:00:00Z",
     "privacy": "public",
     "duration": "PT25S",
-    "views": 1163,
+    "views": 1164,
     "likes": 18,
     "comments": 1
    },
@@ -2004,7 +2004,7 @@
     "published": "2026-11-11T18:00:00Z",
     "privacy": "public",
     "duration": "PT24S",
-    "views": 94,
+    "views": 95,
     "likes": 0,
     "comments": 1
    },
@@ -2499,7 +2499,7 @@
     "comments": 1
    }
   ],
-  "scopes": "https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.force-ssl",
+  "scopes": "https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
   "analytics_by_video": {
    "columns": [
     "video",
@@ -2526,10 +2526,10 @@
     ],
     [
      "jEeGZM93D5M",
-     1839,
+     1842,
      479,
      24,
-     85.93,
+     85.87,
      18,
      2,
      0,
@@ -2735,7 +2735,7 @@
     ],
     [
      "VzibqTortIA",
-     1211,
+     1212,
      171,
      14,
      72.59,
@@ -2789,6 +2789,17 @@
      2
     ],
     [
+     "vsSCVLqGQqk",
+     1164,
+     215,
+     17,
+     66.59,
+     6,
+     0,
+     0,
+     0
+    ],
+    [
      "LsSYju3eoRE",
      1161,
      214,
@@ -2811,6 +2822,17 @@
      2
     ],
     [
+     "xwF1wVxkbgU",
+     1131,
+     218,
+     18,
+     75.55,
+     4,
+     0,
+     2,
+     1
+    ],
+    [
      "uKSoRX2Z5xQ",
      1129,
      229,
@@ -2818,6 +2840,17 @@
      61.45,
      8,
      1,
+     1,
+     0
+    ],
+    [
+     "EJsq_IiKRHQ",
+     1126,
+     221,
+     17,
+     58.93999999999999,
+     6,
+     0,
      1,
      0
     ],
@@ -2867,10 +2900,10 @@
     ],
     [
      "C8TXhVDX4TU",
-     1044,
+     1045,
      285,
-     23,
-     65.76,
+     22,
+     65.68,
      7,
      1,
      0,
@@ -2878,7 +2911,7 @@
     ],
     [
      "pWWdsHS5aMs",
-     1035,
+     1036,
      227,
      19,
      69.2,
@@ -2910,17 +2943,6 @@
      1
     ],
     [
-     "xwF1wVxkbgU",
-     996,
-     145,
-     13,
-     55.97,
-     4,
-     0,
-     2,
-     1
-    ],
-    [
      "NtLVgTN1dKU",
      991,
      152,
@@ -2932,24 +2954,35 @@
      1
     ],
     [
+     "esJnwRpzuyU",
+     984,
+     149,
+     16,
+     77.74,
+     5,
+     1,
+     0,
+     0
+    ],
+    [
      "NVHJqi6RVBs",
-     969,
-     182,
+     975,
+     183,
      20,
-     71.26,
+     71.22,
      6,
      2,
      0,
      1
     ],
     [
-     "esJnwRpzuyU",
-     957,
-     146,
-     16,
-     78.58,
-     5,
-     0,
+     "iPPOUz_F0Z4",
+     949,
+     114,
+     11,
+     45.38,
+     2,
+     1,
      0,
      0
     ],
@@ -2976,22 +3009,11 @@
      0
     ],
     [
-     "iPPOUz_F0Z4",
-     912,
-     110,
-     11,
-     45.65,
-     2,
-     0,
-     0,
-     0
-    ],
-    [
      "L1mWMoJvt60",
-     871,
+     872,
      134,
      16,
-     77.32,
+     77.36,
      4,
      1,
      2,
@@ -3032,7 +3054,7 @@
     ],
     [
      "GRAWb3Xymmw",
-     793,
+     794,
      127,
      16,
      52.7,
@@ -3066,9 +3088,9 @@
     [
      "Oe72LIFPYzw",
      627,
-     84,
+     85,
      15,
-     54.2,
+     54.36,
      5,
      2,
      0,
@@ -3296,7 +3318,7 @@
     ],
     [
      "ugASzW14E9s",
-     220,
+     221,
      1719,
      662,
      32.56,
@@ -3406,7 +3428,7 @@
     ],
     [
      "YTQT_qQYGSQ",
-     112,
+     113,
      38,
      33,
      65.93,
@@ -3537,6 +3559,17 @@
      0
     ],
     [
+     "58XEQ2pWgXo",
+     64,
+     542,
+     750,
+     43.3,
+     1,
+     1,
+     0,
+     1
+    ],
+    [
      "IgQF68CMycI",
      62,
      18,
@@ -3546,17 +3579,6 @@
      0,
      0,
      0
-    ],
-    [
-     "58XEQ2pWgXo",
-     57,
-     507,
-     776,
-     44.79,
-     1,
-     1,
-     0,
-     1
     ],
     [
      "rM0Lx2rsEOA",
@@ -3571,10 +3593,10 @@
     ],
     [
      "7DlePjGTv80",
-     49,
-     37,
-     113,
-     22.23,
+     50,
+     39,
+     114,
+     22.32,
      0,
      0,
      0,
@@ -3604,7 +3626,7 @@
     ],
     [
      "30zzYRt_Mgk",
-     38,
+     40,
      181,
      360,
      56.55,
@@ -3801,6 +3823,17 @@
      0
     ],
     [
+     "p2HPcGsLNyQ",
+     7,
+     13,
+     259,
+     67.62,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
      "3i2gQQ1wsXA",
      6,
      1,
@@ -3894,17 +3927,6 @@
      0,
      0,
      0,
-     0,
-     0,
-     0,
-     0
-    ],
-    [
-     "p2HPcGsLNyQ",
-     3,
-     12,
-     259,
-     67.62,
      0,
      0,
      0,
@@ -4041,8 +4063,8 @@
    ],
    [
     "SUBSCRIBER",
-    573,
-    352
+    581,
+    353
    ],
    [
     "YT_CHANNEL",
@@ -4051,23 +4073,23 @@
    ],
    [
     "YT_SEARCH",
-    1137,
-    448
+    1160,
+    452
    ],
    [
     "RELATED_VIDEO",
-    460,
-    5424
+    465,
+    5461
    ],
    [
     "YT_OTHER_PAGE",
-    627,
-    242
+    651,
+    249
    ],
    [
     "EXT_URL",
-    24,
-    53
+    27,
+    54
    ],
    [
     "NOTIFICATION",
@@ -4081,8 +4103,8 @@
    ],
    [
     "SHORTS",
-    69133,
-    13305
+    71604,
+    13815
    ],
    [
     "HASHTAGS",
@@ -4104,19 +4126,19 @@
    "reports": 14,
    "by_video": {
     "01CzvRv6sns": {
-     "impressions": 5,
+     "impressions": 6,
      "ctr": 0.0
     },
     "1JvChP18QoA": {
-     "impressions": 24,
-     "ctr": 0.0833
+     "impressions": 22,
+     "ctr": 0.0909
     },
     "30zzYRt_Mgk": {
      "impressions": 27,
      "ctr": 0.0
     },
     "46PosTaa_4E": {
-     "impressions": 48,
+     "impressions": 47,
      "ctr": 0.0
     },
     "4X1O7pEr_FQ": {
@@ -4124,63 +4146,63 @@
      "ctr": 0.0
     },
     "58XEQ2pWgXo": {
-     "impressions": 2358,
-     "ctr": 0.0076
+     "impressions": 1693,
+     "ctr": 0.0077
     },
     "8ewnkK3_Pik": {
-     "impressions": 18,
+     "impressions": 17,
      "ctr": 0.0
     },
     "BuIp2REquPw": {
-     "impressions": 30,
+     "impressions": 28,
      "ctr": 0.0
     },
     "FJSzAZG_B78": {
-     "impressions": 24,
+     "impressions": 21,
      "ctr": 0.0
     },
     "FtSXblbpc3U": {
-     "impressions": 16,
-     "ctr": 0.0
-    },
-    "G03Sxe_dD9k": {
-     "impressions": 9,
-     "ctr": 0.0
-    },
-    "IgQF68CMycI": {
-     "impressions": 7,
-     "ctr": 0.2857
-    },
-    "J_uFe3-xCVQ": {
-     "impressions": 20,
-     "ctr": 0.0
-    },
-    "L1mWMoJvt60": {
-     "impressions": 29,
-     "ctr": 0.1034
-    },
-    "LsSYju3eoRE": {
-     "impressions": 13,
-     "ctr": 0.0
-    },
-    "NtLVgTN1dKU": {
-     "impressions": 35,
-     "ctr": 0.0
-    },
-    "OhEaLZNcnOE": {
-     "impressions": 28,
-     "ctr": 0.0714
-    },
-    "PeOxQ3F3vqE": {
-     "impressions": 44,
-     "ctr": 0.0455
-    },
-    "TGu4GdZ-ZbA": {
      "impressions": 14,
      "ctr": 0.0
     },
+    "G03Sxe_dD9k": {
+     "impressions": 8,
+     "ctr": 0.0
+    },
+    "IgQF68CMycI": {
+     "impressions": 4,
+     "ctr": 0.25
+    },
+    "J_uFe3-xCVQ": {
+     "impressions": 18,
+     "ctr": 0.0
+    },
+    "L1mWMoJvt60": {
+     "impressions": 28,
+     "ctr": 0.1071
+    },
+    "LsSYju3eoRE": {
+     "impressions": 12,
+     "ctr": 0.0833
+    },
+    "NtLVgTN1dKU": {
+     "impressions": 37,
+     "ctr": 0.0
+    },
+    "OhEaLZNcnOE": {
+     "impressions": 25,
+     "ctr": 0.04
+    },
+    "PeOxQ3F3vqE": {
+     "impressions": 39,
+     "ctr": 0.0256
+    },
+    "TGu4GdZ-ZbA": {
+     "impressions": 16,
+     "ctr": 0.0
+    },
     "V1kQP7DZLs8": {
-     "impressions": 27,
+     "impressions": 24,
      "ctr": 0.0
     },
     "XoUUxcJuzms": {
@@ -4188,19 +4210,19 @@
      "ctr": 0.0
     },
     "Y3ztJLv8Igg": {
-     "impressions": 52,
-     "ctr": 0.0769
+     "impressions": 58,
+     "ctr": 0.069
     },
     "YTQT_qQYGSQ": {
-     "impressions": 25,
+     "impressions": 29,
      "ctr": 0.0
     },
     "YWKXvmVLD18": {
-     "impressions": 19,
+     "impressions": 17,
      "ctr": 0.0
     },
     "cJ6ZFKlq0Sg": {
-     "impressions": 13,
+     "impressions": 12,
      "ctr": 0.0
     },
     "cpWUzLRok5I": {
@@ -4208,20 +4230,20 @@
      "ctr": 0.0
     },
     "eNV_qLTs2Js": {
-     "impressions": 11,
+     "impressions": 10,
      "ctr": 0.0
     },
     "hjctJRYvXwY": {
-     "impressions": 3,
+     "impressions": 5,
      "ctr": 0.0
     },
     "hyXmhbcr1OI": {
-     "impressions": 11,
+     "impressions": 10,
      "ctr": 0.0
     },
     "iHu31E8tX_k": {
-     "impressions": 21,
-     "ctr": 0.0952
+     "impressions": 19,
+     "ctr": 0.1053
     },
     "kcXKsniiWhA": {
      "impressions": 13,
@@ -4232,52 +4254,52 @@
      "ctr": 0.0
     },
     "nEf7KCM5Ors": {
-     "impressions": 8,
+     "impressions": 7,
      "ctr": 0.0
     },
     "nWccTvDItMk": {
-     "impressions": 8,
+     "impressions": 7,
      "ctr": 0.0
     },
     "naMTvf4CXt0": {
-     "impressions": 16,
+     "impressions": 12,
      "ctr": 0.25
     },
     "rM0Lx2rsEOA": {
-     "impressions": 18,
+     "impressions": 16,
      "ctr": 0.0
     },
     "rhLUZNJEqFo": {
-     "impressions": 29,
+     "impressions": 22,
      "ctr": 0.0
     },
     "scoizFsVLp8": {
-     "impressions": 20,
+     "impressions": 14,
      "ctr": 0.0
     },
     "sh1qNCbFiCs": {
      "impressions": 96,
-     "ctr": 0.0
+     "ctr": 0.0104
     },
     "tVb-NHcaKPk": {
-     "impressions": 8,
-     "ctr": 0.0
-    },
-    "tb-0953M_T8": {
-     "impressions": 18,
-     "ctr": 0.0
-    },
-    "u8LEGQi_v-o": {
-     "impressions": 21,
-     "ctr": 0.0
-    },
-    "uWLZ8itX-rM": {
      "impressions": 7,
      "ctr": 0.0
     },
+    "tb-0953M_T8": {
+     "impressions": 20,
+     "ctr": 0.0
+    },
+    "u8LEGQi_v-o": {
+     "impressions": 19,
+     "ctr": 0.0
+    },
+    "uWLZ8itX-rM": {
+     "impressions": 6,
+     "ctr": 0.0
+    },
     "viQTj4DdzfU": {
-     "impressions": 101,
-     "ctr": 0.0198
+     "impressions": 78,
+     "ctr": 0.0128
     },
     "wBQ0FKBps08": {
      "impressions": 5,
@@ -4304,15 +4326,15 @@
      "ctr": 0.0
     },
     "C8TXhVDX4TU": {
-     "impressions": 7,
+     "impressions": 8,
      "ctr": 0.0
     },
     "De9PfjL5DPY": {
-     "impressions": 14,
+     "impressions": 15,
      "ctr": 0.0
     },
     "EiuFtCXkB_I": {
-     "impressions": 11,
+     "impressions": 12,
      "ctr": 0.0
     },
     "GBtH7GfGO3o": {
@@ -4324,7 +4346,7 @@
      "ctr": 0.0
     },
     "LfoM0KAi8Yo": {
-     "impressions": 16,
+     "impressions": 17,
      "ctr": 0.0
     },
     "QICPYzghiNc": {
@@ -4336,11 +4358,11 @@
      "ctr": 0.0678
     },
     "YUlNZcDLG_s": {
-     "impressions": 85,
-     "ctr": 0.0235
+     "impressions": 88,
+     "ctr": 0.0227
     },
     "aNnsMZQJ3p8": {
-     "impressions": 32,
+     "impressions": 34,
      "ctr": 0.0
     },
     "mnWI2sG69YU": {
@@ -4348,12 +4370,12 @@
      "ctr": 0.0
     },
     "rxGpPtUx0h4": {
-     "impressions": 19,
+     "impressions": 24,
      "ctr": 0.0
     },
     "tLN9SN6m6rs": {
-     "impressions": 16,
-     "ctr": 0.125
+     "impressions": 18,
+     "ctr": 0.1111
     },
     "ugASzW14E9s": {
      "impressions": 60,
@@ -4364,7 +4386,7 @@
      "ctr": 0.0
     },
     "xEqDcOZYHMA": {
-     "impressions": 3,
+     "impressions": 4,
      "ctr": 0.0
     },
     "zscU0YPpl_Y": {
@@ -4388,20 +4410,20 @@
      "ctr": 0.0
     },
     "7DlePjGTv80": {
-     "impressions": 1873,
-     "ctr": 0.0155
+     "impressions": 1898,
+     "ctr": 0.0158
     },
     "G3-diOgRqZ4": {
      "impressions": 11,
      "ctr": 0.0
     },
     "HSrgGisF3Kw": {
-     "impressions": 11,
+     "impressions": 12,
      "ctr": 0.0
     },
     "TPB5_pBj50U": {
-     "impressions": 6,
-     "ctr": 0.3333
+     "impressions": 8,
+     "ctr": 0.25
     },
     "UENS_VxBS74": {
      "impressions": 11,
@@ -4416,8 +4438,8 @@
      "ctr": 0.0
     },
     "bqhLYRWVNB0": {
-     "impressions": 139,
-     "ctr": 0.0432
+     "impressions": 147,
+     "ctr": 0.0408
     },
     "jEeGZM93D5M": {
      "impressions": 5,
@@ -4428,11 +4450,11 @@
      "ctr": 0.0
     },
     "pWWdsHS5aMs": {
-     "impressions": 145,
+     "impressions": 147,
      "ctr": 0.0
     },
     "vfEdsxIDZZ0": {
-     "impressions": 7,
+     "impressions": 9,
      "ctr": 0.0
     },
     "w7bg-vJ-qoc": {
@@ -4448,7 +4470,7 @@
      "ctr": 0.0
     },
     "zcv2grwSUyw": {
-     "impressions": 7,
+     "impressions": 8,
      "ctr": 0.0
     },
     "GRAWb3Xymmw": {
@@ -4460,7 +4482,7 @@
      "ctr": 0.0
     },
     "U2fo4PZtsoE": {
-     "impressions": 3,
+     "impressions": 4,
      "ctr": 0.0
     },
     "UIScDxTtq3k": {
@@ -4468,12 +4490,12 @@
      "ctr": 0.0
     },
     "m60EQpLu6CQ": {
-     "impressions": 73,
-     "ctr": 0.0548
+     "impressions": 76,
+     "ctr": 0.0526
     },
     "uKSoRX2Z5xQ": {
-     "impressions": 233,
-     "ctr": 0.0172
+     "impressions": 237,
+     "ctr": 0.0169
     },
     "2Ge5FJpCz3c": {
      "impressions": 3,
@@ -4484,8 +4506,8 @@
      "ctr": 0.0
     },
     "NVHJqi6RVBs": {
-     "impressions": 214,
-     "ctr": 0.0374
+     "impressions": 226,
+     "ctr": 0.0354
     },
     "R-V4lG2dEfU": {
      "impressions": 3,
@@ -4516,7 +4538,7 @@
      "ctr": 0.0
     },
     "Oe72LIFPYzw": {
-     "impressions": 45,
+     "impressions": 48,
      "ctr": 0.0
     },
     "esJnwRpzuyU": {
@@ -4524,15 +4546,15 @@
      "ctr": 0.0
     },
     "iPPOUz_F0Z4": {
-     "impressions": 32,
+     "impressions": 37,
      "ctr": 0.0
     },
     "u2ShH8jAZb8": {
-     "impressions": 3,
+     "impressions": 4,
      "ctr": 0.0
     },
     "zRvnfbEpOdc": {
-     "impressions": 3,
+     "impressions": 4,
      "ctr": 0.0
     },
     "-vkXqMrSljM": {
@@ -4540,19 +4562,19 @@
      "ctr": 0.0
     },
     "PeSqdBWNoz8": {
-     "impressions": 4,
+     "impressions": 6,
      "ctr": 0.0
     },
     "p2HPcGsLNyQ": {
-     "impressions": 129,
-     "ctr": 0.0155
+     "impressions": 135,
+     "ctr": 0.0148
     },
     "uTzcrqnoa4I": {
      "impressions": 3,
      "ctr": 0.0
     },
     "xwF1wVxkbgU": {
-     "impressions": 18,
+     "impressions": 20,
      "ctr": 0.0
     },
     "0fT1Q3iBt-M": {
@@ -4560,11 +4582,11 @@
      "ctr": 0.0
     },
     "0xmoyQ9hZsc": {
-     "impressions": 2,
+     "impressions": 4,
      "ctr": 0.0
     },
     "5EbwZdHC9wg": {
-     "impressions": 1,
+     "impressions": 3,
      "ctr": 0.0
     },
     "Ay2qGG6UjqI": {
@@ -4572,12 +4594,12 @@
      "ctr": 0.0
     },
     "EC0WSr5j72o": {
-     "impressions": 1,
+     "impressions": 2,
      "ctr": 0.0
     },
     "EJsq_IiKRHQ": {
-     "impressions": 25,
-     "ctr": 0.08
+     "impressions": 47,
+     "ctr": 0.0426
     },
     "EuS8OlyY9I4": {
      "impressions": 1,
@@ -4604,11 +4626,11 @@
      "ctr": 0.0
     },
     "Sereu4zaxUU": {
-     "impressions": 1,
+     "impressions": 2,
      "ctr": 0.0
     },
     "T5BjlD54g9Y": {
-     "impressions": 1,
+     "impressions": 2,
      "ctr": 0.0
     },
     "T8kNy8MihKU": {
@@ -4628,18 +4650,26 @@
      "ctr": 0.0
     },
     "vsSCVLqGQqk": {
-     "impressions": 27,
+     "impressions": 41,
      "ctr": 0.0
     },
     "wL6AU_k6grM": {
      "impressions": 1,
      "ctr": 0.0
+    },
+    "ZLWSZUtM000": {
+     "impressions": 3,
+     "ctr": 0.0
+    },
+    "fYszCA0tMHY": {
+     "impressions": 30,
+     "ctr": 0.0333
     }
    }
   }
  },
  "instagram": {
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 24-Dec-26 17:54:35 PST. The current time is Sunday, 27-Dec-26 10:30:38 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A2IH3EJSLCYkLdrhDWiZBnD\"}}"
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 24-Dec-26 17:54:35 PST. The current time is Sunday, 27-Dec-26 17:27:53 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AzM1okNNhd0bw1izy4ON0OQ\"}}"
  },
  "facebook": {
   "page": {
@@ -4648,6 +4678,22 @@
    "id": "103210859154410"
   },
   "posts": [
+   {
+    "id": "103210859154410_1164691939663131",
+    "at": "2026-12-28T01:10:48+0000",
+    "text": "The new national park surrounded the valley, while the valley itself stayed unde",
+    "reactions": 0,
+    "comments": 1,
+    "shares": 0
+   },
+   {
+    "id": "103210859154410_1164520169680308",
+    "at": "2026-12-27T20:16:05+0000",
+    "text": "By the 1880s sheep were stripping the high meadows around Yosemite, and logging ",
+    "reactions": 0,
+    "comments": 1,
+    "shares": 0
+   },
    {
     "id": "103210859154410_1163670686431923",
     "at": "2026-12-27T01:12:35+0000",
@@ -5031,25 +5077,27 @@
     "reactions": 1,
     "comments": 1,
     "shares": 0
-   },
-   {
-    "id": "103210859154410_1137307635734895",
-    "at": "2026-12-02T20:09:40+0000",
-    "text": "In 1924 there were no chains and no Walter's Wiggles on the way up Angels Landin",
-    "reactions": 0,
-    "comments": 1,
-    "shares": 0
-   },
-   {
-    "id": "103210859154410_1135338902598435",
-    "at": "2026-12-01T01:09:54+0000",
-    "text": "A slow fade, almost everyone gone by the mid 1940s, then a film location and a r",
-    "reactions": 0,
-    "comments": 1,
-    "shares": 0
    }
   ],
   "reels": [
+   {
+    "id": "1528125416073960",
+    "at": "2026-12-28T01:10:23+0000",
+    "text": "The new national park surrounded the valley, while the valley itself stayed unde",
+    "fb_reels_total_plays": 1,
+    "blue_reels_play_count": 1,
+    "post_video_avg_time_watched": 0,
+    "post_video_followers": 0
+   },
+   {
+    "id": "1238408448886090",
+    "at": "2026-12-27T20:15:32+0000",
+    "text": "By the 1880s sheep were stripping the high meadows around Yosemite, and logging ",
+    "fb_reels_total_plays": 1,
+    "blue_reels_play_count": 1,
+    "post_video_avg_time_watched": 1349,
+    "post_video_followers": 0
+   },
    {
     "id": "1205492671994775",
     "at": "2026-12-27T01:12:00+0000",
@@ -5481,24 +5529,6 @@
     "blue_reels_play_count": 1,
     "post_video_avg_time_watched": 4989,
     "post_video_followers": 0
-   },
-   {
-    "id": "1720958123083547",
-    "at": "2026-12-02T20:09:17+0000",
-    "text": "In 1924 there were no chains and no Walter's Wiggles on the way up Angels Landin",
-    "fb_reels_total_plays": 1,
-    "blue_reels_play_count": 1,
-    "post_video_avg_time_watched": 5174,
-    "post_video_followers": 0
-   },
-   {
-    "id": "1470027278618499",
-    "at": "2026-12-01T01:09:31+0000",
-    "text": "A slow fade, almost everyone gone by the mid 1940s, then a film location and a r",
-    "fb_reels_total_plays": 1,
-    "blue_reels_play_count": 1,
-    "post_video_avg_time_watched": 1003,
-    "post_video_followers": 0
    }
   ]
  },
@@ -5506,11 +5536,21 @@
   "handle": "alphadogstudio",
   "videos": [
    {
+    "id": "7724107670172585230",
+    "at": "2026-12-27T22:03:03Z",
+    "title": "The men who climbed out were only a few days from the end of the rapi...",
+    "duration": 25,
+    "views": 136,
+    "likes": 2,
+    "comments": 0,
+    "shares": 0
+   },
+   {
     "id": "7723844375804988685",
     "at": "2026-12-27T05:01:19Z",
     "title": "Geologists call it the Great Unconformity. The park describes about 1...",
     "duration": 20,
-    "views": 157,
+    "views": 172,
     "likes": 5,
     "comments": 0,
     "shares": 0
@@ -5520,7 +5560,7 @@
     "at": "2026-12-26T22:03:31Z",
     "title": "Before the dams the Colorado ran warm, red and muddy. Its name means ...",
     "duration": 28,
-    "views": 145,
+    "views": 149,
     "likes": 5,
     "comments": 0,
     "shares": 0
@@ -5530,7 +5570,7 @@
     "at": "2026-12-26T03:02:04Z",
     "title": "In 1866 California appointed Galen Clark guardian of the Yosemite Gra...",
     "duration": 26,
-    "views": 192,
+    "views": 193,
     "likes": 2,
     "comments": 0,
     "shares": 0
@@ -5540,7 +5580,7 @@
     "at": "2026-12-26T00:03:02Z",
     "title": "On 30 June 1864 President Abraham Lincoln signed the Yosemite Grant, ...",
     "duration": 26,
-    "views": 159,
+    "views": 160,
     "likes": 4,
     "comments": 0,
     "shares": 0
@@ -5560,7 +5600,7 @@
     "at": "2026-12-25T00:02:57Z",
     "title": "The Ahwahneechee, a tribelet of the Southern Sierra Miwok, lived in Y...",
     "duration": 24,
-    "views": 196,
+    "views": 197,
     "likes": 3,
     "comments": 0,
     "shares": 0
@@ -5570,7 +5610,7 @@
     "at": "2026-12-24T03:01:55Z",
     "title": "Half Dome rises about 4,700 feet from its base, and Yosemite Falls dr...",
     "duration": 28,
-    "views": 346,
+    "views": 347,
     "likes": 25,
     "comments": 0,
     "shares": 0
@@ -5660,7 +5700,7 @@
     "at": "2026-12-19T03:01:51Z",
     "title": "The hotel in the middle of Zion Canyon sits on the bottom of a lake t...",
     "duration": 25,
-    "views": 149,
+    "views": 150,
     "likes": 1,
     "comments": 0,
     "shares": 1
@@ -5946,16 +5986,6 @@
     "shares": 0
    },
    {
-    "id": "7715389933707382030",
-    "at": "2026-12-04T10:13:31Z",
-    "title": "Springdale began in 1862 as a cotton mission farm town at the mouth o...",
-    "duration": 29,
-    "views": 176,
-    "likes": 6,
-    "comments": 0,
-    "shares": 0
-   },
-   {
     "id": "7715278466232454414",
     "at": "2026-12-04T03:01:03Z",
     "title": "In 1869 ten men set out down the Green River into an unmapped Grand C...",
@@ -5970,7 +6000,7 @@
     "at": "2026-12-03T22:02:48Z",
     "title": "The Narrows from the top down: 16 miles one way from Chamberlain's Ra...",
     "duration": 24,
-    "views": 374,
+    "views": 376,
     "likes": 9,
     "comments": 1,
     "shares": 0
