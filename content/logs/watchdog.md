@@ -1,46 +1,5 @@
 # Posting watchdog log
 
-## 2026-12-10 21:10 UTC ALERT
-- Posts missed: 2 (Instagram and Facebook, gs22, due 2026-12-10 20:00Z, Grand Canyon part 3). Neither is held.
-- gs22_ig POSTED now: run 48641854642 (dispatch 20:36Z, success, log "OK gs22_ig"), permalink https://www.instagram.com/reel/DgyCZGYPp7Y/
-- gs22_fb NOT POSTED: run 48643198780 (20:43Z) and retry 48644837526 (20:52Z) both FAILED at the step "ffmpeg (needed by the V46 silent-audio guard)"; Post was skipped. Retry error: "E: Unable to locate package ffmpeg" (exit 100). The first attempt's error was "E: Failed to fetch .../libsndfile1 ... 404 Not Found" (apt mirror). The step is broken on the runner (apt), not the post itself. Owner or ops action needed; the retry allowance is used up. gs22_fb must be posted once the runner's ffmpeg install works (social-post with only=gs22_fb).
-- V52 HELD: none. No queue hold mentions V52.
-- Other queue items: gs23, st23 and st24 are not yet due.
-- Latest 4 social-post runs: 48644837526 (20:52Z) FAILURE and 48643198780 (20:43Z) FAILURE, both at the apt ffmpeg step; 48641854642 (20:36Z) success; 48638686470 (20:20Z) FAILURE at the same apt ffmpeg step, error "E: Failed to fetch ... libsndfile1 ... 404 Not Found". Earlier failures 48624048793 (19:05Z), 48635883570 (20:05Z) and 48637186093 (20:12Z) had the same step.
-- yt-followup: dispatched once, run 48646269588 (20:59Z) success; log "comment posted T8kNy8MihKU". Posted now: T8kNy8MihKU (after 2026-12-10 20:06Z, 50+ min overdue). The other pending comment 01CzvRv6sns (after 2026-12-11 01:06Z) is not yet due.
-- yt-link: latest 48621384632 (2026-12-10 18:52Z) FAILED in the "Link" step, exit 2, "status: login" (YouTube Studio session rejected). No backup dispatch: this run is 12:36 PT, not the 02:35Z slot. Owner action: manual YouTube Studio re-login (I17).
-- Held, not posted (not V52): zion_p5 z5s4 and z5s5 (photos only, rule I37/I40); grand-canyon gs11-gs14 and gs21-gs23 under hold V53 (stills share over 25%).
-- Run ids: social-post 48641854642 (success, posted gs22_ig); 48643198780, 48644837526, 48638686470 (failure, apt ffmpeg step); yt-followup 48646269588 (success); yt-link 48621384632 (failure).
-- Log note: this entry was written with social_put_file (full file re-sent). The 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07.
-
-## 2026-12-11 01:40 UTC ALERT
-- Posts missed: 0 unposted queue items at 01:35Z. One missed item was found in the 21:10 window and has since been posted: gs22_fb (Facebook, Grand Canyon part 3), permalink https://www.facebook.com/reel/1200109639118446/. social_queue.json: 304 items; every past-due item carries "done"; none with a "hold"; no V52 holds. Nothing forced, no only= overrides, queue not edited.
-- Posted now: YouTube comment 01CzvRv6sns (after 2026-12-11 01:06Z, 30+ min overdue). yt-followup run 48691483974 (dispatched 01:36Z, success; log "comment posted 01CzvRv6sns 114 chars").
-- social-post latest 4: 48688443783 (01:14Z) success, 48687332409 (01:06Z) success, 48667183066 (22:54Z) success, 48644837526 (20:52Z) FAILURE: step "ffmpeg (needed by the V46 silent-audio guard)", error "E: Unable to locate package ffmpeg" (exit 100); Post skipped. Its item gs22_fb was later posted; the step passes in the 01:06Z and 01:14Z runs.
-- V52 HELD: none.
-- tiktok_backlog.json: every past-due item has "scheduled". Owner to confirm: zion_p5 z5s4 and z5s5 carry buffer schedule fields in tiktok_backlog.json while COMPASS status lists them as held (photos only, rule I37/I40).
-- yt-link: no yt-link run in the 30-run listing (back to 17:37Z); last recorded failure 48621384632 (2026-12-10 18:52Z, "status: login"). Not the 02:35Z slot, so no dispatch. Owner action: manual YouTube Studio re-login (I17).
-- Run ids: yt-followup 48691483974 (dispatched, success); social-post 48688443783, 48687332409, 48667183066 (success), 48644837526 (failure); yt-link 48621384632 (failure, from log).
-- Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07.
-
-## 2026-12-11 02:37 UTC OK
-- Posts missed: 0. social_queue.json: 304 items; every past-due item carries "done"; none has a "hold"; no V52 holds. Nothing posted, no only= overrides, no forced posts, queue not edited.
-- tiktok_backlog.json: every past-due item has "scheduled". zion_p5 z5s4 and z5s5 carry buffer schedule fields while COMPASS and earlier logs list them as held (photos only, rule I37/I40). Owner to confirm.
-- yt-followup: not dispatched. content/pending has no comment_*.json files (only ctext_*.txt comment texts, which carry no schedule field), so no overdue comment is visible to act on.
-- yt-link: 02:35Z backup slot. No yt-link success in the last 12 h and none queued or in progress, so dispatched once: run 48699410639 (02:36Z, queued). Recent yt-link runs all failed with "status: login" (YouTube Studio session rejected). Owner action: manual YouTube Studio re-login (I17); until then the dispatch will fail the same way.
-- social-post latest 4: 48695415963 (02:05Z) success, 48688443783 (01:14Z) success, 48687332409 (01:06Z) success, 48644837526 (20:52Z) FAILURE at the "ffmpeg (needed by the V46 silent-audio guard)" step, "E: Unable to locate package ffmpeg" (exit 100), Post skipped. Its item gs22_fb was posted later. Earlier 48643198780 (20:43Z) failed at the same step with an apt 404 on libsndfile1. The step passes in the later runs; the apt install on the runner is flaky.
-- Run ids: yt-link 48699410639 (dispatched, queued), 48621384632 (failure); social-post 48695415963, 48688443783, 48687332409 (success), 48644837526 (failure).
-- Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07.
-
-## 2026-12-11 20:37 UTC ALERT
-- Posts missed: 0. social_queue.json: 304 items; every past-due item carries "done"; none has a "hold" (no V52 holds); no past-due item without done. Nothing posted, no only= overrides, no forced posts, queue not edited.
-- tiktok_backlog.json: 78 items; all 68 past-due carry "scheduled"; no past-due unscheduled item; no holds.
-- yt-followup: not dispatched. 10 comment_*.json files in content/pending, all with after-times in the future; earliest BUdpUHJhU9E (after 2026-12-12 01:06Z), none overdue.
-- yt-link: 20:37Z is not the 02:35Z backup slot, so no dispatch. Latest failure 48864623558 (2026-12-11 20:02Z) FAILED in the "Link" step: scripts/yt_studio_link.py exit 2, "status: login" (YouTube Studio session rejected). Earlier 48758040409 (09:51Z) failed the same way. Owner action: manual YouTube Studio re-login (I17); until then every yt-link run fails.
-- social-post latest visible: 48865200467 (20:06Z), 48854567759 (19:06Z), 48830735228 (16:57Z) all success. The 4th-latest run is outside the 30-run listing, so that check is incomplete. No social-post failures visible.
-- Run ids: social-post 48865200467, 48854567759, 48830735228 (success); yt-link 48864623558 (failure), 48758040409 (failure).
-- Log note: the 63 entries lost in commit e013bb6 are still not restored. Recovery source is commit 59bbf07.
-
 ## 2026-12-12 02:37 UTC OK
 - Posts missed: 0. social_queue.json: 368 items; every past-due item carries "done" (the 6 items in the last 12 h, st24_ig/fb, z7s1_ig/fb, z7t1_ig/fb, all posted); none has a "hold"; no past-due item without done or dry_run. Nothing posted by this run, no only= overrides, no forced posts, queue not edited. No V52 holds.
 - tiktok_backlog.json: 84 items; 0 past-due unscheduled, 0 held. Held per COMPASS, not re-verified here: zion_p5 z5s4 and z5s5.
@@ -530,3 +489,15 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - YouTube pending comments: about 50 comment_*.json files. Sampled 10, all after-times in the future (earliest 2026-12-28T20:06Z). Not all read. yt-followup not dispatched.
 - yt-link: no success in the last 12h (every run since 12-25 failed). Last failure run 52186535270 (2026-12-27 23:13Z), step "Link", exit code 2, log "status: login" (YouTube Studio session needs re-login). Backup dispatch done: run 52213048777 (in progress).
 - Stray scheduled reminder trig_01DhmcB6xmhZgkt98BHMVMsm (sent by mistake, text "placeholder") could not be deleted in this run; owner must remove it.
+
+## 2026-12-28 19:40 UTC ALERT
+- Missed posts found: 0. All 436 queue items with "at" in the past have a done record; none held, none dry-run. Nothing posted by this run.
+- TikTok backlog: 146 items, none past-due without a "scheduled" field.
+- V52 HELD: none among past-due items.
+- Failing: yt-link run 52293881481 (2026-12-28 12:21Z) failed at the "Link" step, exit 2, log "status: login" (YouTube Studio session rejected; rolling session copy from 2026-11-29). Needs manual YouTube Studio re-login by the owner. No Studio-session fix attempted.
+- Latest social-post runs: the API returned only the 30 most recent workflow runs, so only two social-post runs were visible: 52364978908 (2026-12-28 19:06Z) success and 52259158463 (08:43Z) success. No social-post failures among them. The four most recent could not be fully confirmed.
+- yt-followup: run 52364331102 (19:03Z) success. All 38 pending comment files were "not yet"; the earliest due is after 2026-12-28 20:06Z. None overdue, no dispatch.
+- yt-link backup dispatch: not applicable, this run is 11:35 PT, not the 18:35 PT slot. Not dispatched.
+- Old queue items with recorded errors (sh3_fb, sh2_ig, promo_ig, y1_ig, y2_ig, z7t9_ig) all carry a done record, so they are not counted as missed.
+- Next due: yos12_ig and yos12_fb at 2026-12-28 20:00Z.
+- Runs used: social_list_workflow_runs (per_page 100, 30 returned); social-post 52364978908, 52259158463; yt-followup 52364331102; yt-link 52293881481; comment-sweep 52295387462; spotify-stats 52362765936.
