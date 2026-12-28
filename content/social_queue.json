@@ -10783,7 +10783,17 @@
   "platform": "facebook_story",
   "file": "yo_p2_yot11.mp4",
   "at": "2026-12-28T02:00:00Z",
-  "story_v2": "1,500 square miles became a national park | yosemite2"
+  "story_v2": "1,500 square miles became a national park | yosemite2",
+  "done": {
+   "video_id": "1886347876024032",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2152085168777820"
+   },
+   "story": true,
+   "at": "2026-12-28T02:50:56Z"
+  }
  },
  {
   "id": "yot12_ig",
