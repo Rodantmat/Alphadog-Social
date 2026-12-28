@@ -716,3 +716,12 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - Queue check: 0 past-due items without done/hold after the run. Next due: yos11_ig and yos11_fb 2026-12-28 01:00Z (17:05 PT).
 - Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback step succeeded.
 - Run ids used: 52164249278.
+
+## 2026-12-28 01:15 UTC OK
+- Slot: 17:05 PT Reels (Sun Dec 27). Run 52199676604 (social-post, success; dispatched 01:05:51Z, no inputs). Posted yos11_ig https://www.instagram.com/reel/DheSh45B8za/ (IG media_id 17909046384610494) and yos11_fb https://www.facebook.com/reel/1528125416073960/ (FB post_id 1164691939663131). No retries needed.
+- Queue check: 0 past-due items without done/hold. Next queued 2026-12-28T02:00Z.
+- TikTok backlog -> Buffer: step succeeded. Buffer scheduled gc_p2_gs17.mp4 for 2026-12-31T22:00Z (Buffer 6b31b62131208f43e1c7e66f); 39 pending remain in backlog.
+- V52 guard: GUARD ok, nothing to hold. No V52 HELD items. No DUPLICATE BLOCKED lines.
+- Non-fatal: download-artifact "shorts" and "promo" not found; footage-branch fallback step succeeded (same as prior runs).
+- Run ids used: 52199676604.
+
