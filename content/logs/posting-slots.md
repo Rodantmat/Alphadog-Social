@@ -760,3 +760,12 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback succeeded (same as prior runs).
 - Next due: stories 18:05 PT (2026-12-29 02:05Z) run.
 - Run ids used: 52422304487.
+
+## ## 2026-12-29 02:10 UTC OK
+Run 52430366249 (social-post, dispatched 02:05Z = 18:05 PT Stories). Conclusion: success; V52 guard, V48 gate, TikTok backlog, Post all green.
+Posted (Stories): yot13_ig media 18120294815466090; yot13_fb video 2269078263992198 (post 1069820269510718, Page video processing).
+Due and not posted after run: none. Retries: none needed.
+V52 holds: none (guard log: nothing to hold). No DUPLICATE BLOCKED lines.
+TikTok backlog -> Buffer: nothing to feed (0 items scheduled this run).
+Not posted: none due. Next pending: yot14_ig/fb 2026-12-29 19:00Z, yos14 20:00Z.
+Logging: this entry written OK.
