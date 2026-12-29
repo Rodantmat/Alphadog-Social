@@ -527,3 +527,14 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - spotify-keepalive: run 52423392070 (01:13Z) FAILED earlier (NOT_LOGGED_IN); still not re-logged, outside this watchdog's scope.
 - social-post: latest runs 52430366249 (02:05Z) and 52422304487 (01:05Z) success; no failed social-post run visible in the last 30 runs.
 - Runs used: 52430366249, 52422304487, 52432869447, 52403244039, 52434257750, 52423392070.
+
+## 2026-12-29 19:36 UTC ALERT
+- Missed post found: yot14_fb (Facebook story, due 19:00Z, Yosemite part 2). Not posted by this run: it was already posted during this watchdog run by social-post run 52595028580 (ONLY=yot14_fb, DRY_RUN=0), OK at 19:35:52Z, FB story post_id 1914269370250623. Its sibling yot14_ig was posted at 19:27:11Z by run 52595020193 (media 18115498798933638). No watchdog dispatch was needed.
+- V52 holds: none in content/social_queue.json.
+- Failing run: social-post 52592611961 (19:05Z) conclusion failure. Step 'ffmpeg (needed by the V46 silent-audio guard)' timed out after 6 minutes; Post skipped, so nothing posted by it. Artifact-download errors 'Artifact not found for name: shorts/promo' in the same run were non-fatal. Later runs 52595020193 and 52595028580 succeeded with ffmpeg passing.
+- Other social-post runs in the last 10: 52583594477 (18:15Z) success, 52501771681 (10:32Z) success.
+- yt-followup: no due comments. All 44 pending comment_*.json have 'after' >= 2026-12-29T20:06Z. Last run 52590004394 (18:51Z) success. Not dispatched.
+- yt-link.yml: last run 52511871469 (2026-12-29 11:34Z) conclusion failure, step 'Link' exit code 2, status 'login' (YouTube Studio session expired; session saved from 2026-11-29). Owner must re-login to refresh content/private/yt_studio_session.enc. Backup dispatch applies only on the 02:35Z run; not dispatched now.
+- tiktok_backlog check skipped (only when no missed posts).
+- Runs used: 52595020193, 52595028580, 52592611961, 52590004394, 52511871469.
+
