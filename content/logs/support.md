@@ -36,14 +36,8 @@ Hourly idle runs (last list run 52346618354): no new messages, answered 0, escal
 ## 2026-12-28 18:32 UTC to 2026-12-29 01:29 UTC OK (condensed)
 Idle runs (last list run 52424579215): no new messages, answered 0, escalated 0, spam 0; all succeeded (~3-6 min, items: []).
 
-## 2026-12-29 02:30 UTC OK
-No new messages (list run 52432539678, ~4 min): answered 0, escalated 0, spam 0.
+## 2026-12-29 02:30 UTC to 2026-12-29 05:30 UTC OK (condensed)
+Idle runs (last list run 52455876010): no new messages, answered 0, escalated 0, spam 0; all succeeded (~3-5.5 min, items: []).
 
-## 2026-12-29 03:29 UTC OK
-No new messages (list run 52440404330, ~5.5 min, slow checkout): answered 0, escalated 0, spam 0.
-
-## 2026-12-29 04:26 UTC OK
-No new messages (list run 52448169409, ~3 min): answered 0, escalated 0, spam 0.
-
-## 2026-12-29 05:30 UTC OK
-No new messages (list run 52455876010, ~4.5 min, slow checkout): answered 0, escalated 0, spam 0.
+## 2026-12-29 06:36 UTC OK
+No new messages (list run 52465054691, ~2 min): answered 0, escalated 0, spam 0. First dispatch (run 52463782431, 06:22 UTC) stayed queued 10+ min and was not used; the single retry succeeded.
