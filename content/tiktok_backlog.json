@@ -1424,7 +1424,12 @@
   "file": "gc_p3_gs26.mp4",
   "due": "2027-01-02T05:00:00Z",
   "service": "tiktok",
-  "text": "In 2025, the park recorded about 4.4 million recreation visits, down from nearly 4.9 million the year before.\\n\\nPhoto: Grand Canyon National Park (public domain). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Grand Canyon\\n\\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks"
+  "text": "In 2025, the park recorded about 4.4 million recreation visits, down from nearly 4.9 million the year before.\\n\\nPhoto: Grand Canyon National Park (public domain). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Grand Canyon\\n\\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
+  "scheduled": {
+   "buffer_id": "6b338c6e800a22049c08b965",
+   "at": "2026-12-29T10:33:13Z",
+   "due": "2027-01-02T05:00:00Z"
+  }
  },
  {
   "mode": "post",
