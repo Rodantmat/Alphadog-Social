@@ -538,3 +538,13 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - tiktok_backlog check skipped (only when no missed posts).
 - Runs used: 52595020193, 52595028580, 52592611961, 52590004394, 52511871469.
 
+
+## 2026-12-29 20:35 UTC ALERT
+- ALERT: no missed posts. All queue items due in the past carry done (no hold, no dry_run). TikTok backlog: 0 past-due unscheduled non-held items.
+- Failure (social-post, run 52592611961, 19:05 UTC): step "ffmpeg (needed by the V46 silent-audio guard)" timed out after 6 min; Post skipped. Items due 19:00 UTC (yot14_ig/fb) were posted by later runs (yot14_ig 19:27:11 UTC). Runs 52595020193, 52595028580, 52603180597 succeeded.
+- Failure (yt-link, run 52511871469, 11:34 UTC): step "Link" exit 2, status: login. YouTube Studio session expired (rolling copy from 2026-11-29). Manual re-login required.
+- yt-followup: content/pending has 40 comment_*.json; sampled 4 (after 2027-01-03 to 2027-01-16), none overdue. Last yt-followup run 52590004394 (18:51 UTC) success. No dispatch.
+- yt-link backup dispatch: not applicable (not the 18:35 PT run). Not dispatched.
+- V52 holds: none (no held items). No forced posts.
+- Posted by this run: none.
+- Runs used: 52603180597, 52595028580, 52595020193, 52592611961, 52590004394, 52511871469.
