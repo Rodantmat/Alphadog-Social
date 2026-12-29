@@ -1,48 +1,5 @@
 # Posting slots report log
 
-## 2026-11-30 01:12 UTC OK
-- Slot: 17:05 PT Reels (Sun Nov 29). Run 46332816192 (social-post, success; created 01:06:03Z, triggered with no inputs). Posted z5s1_ig https://www.instagram.com/reel/DgWMTamxdKX/ (IG media_id 18200122030395741) and z5s1_fb https://www.facebook.com/reel/4609520105962644/ (FB post_id 1134303806035278). No retries needed.
-- TikTok backlog -> Buffer: step succeeded. Buffer scheduled zion_p6_z6s3.mp4 for 2026-12-03T22:00Z (Buffer 6b0ccc14fdca5b48941db440).
-- Queue check: z5s1 ig/fb were the only past-due items without done/hold; both now done. No retries needed.
-- No DUPLICATE BLOCKED lines. Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback step succeeded (same as prior runs).
-- Next due: z5s2 ig/fb reels 2026-11-30 20:00Z (12:05 PT).
-- Run ids used: 46332816192.
-
-## 2026-11-30 02:08 UTC OK
-- Slot: 18:05 PT Stories (Sun Nov 29). Run 46338755104 (social-post, success; created 02:05:57Z, triggered once with no inputs). "Anything due?" = no; Post step skipped.
-- Nothing posted: no queue item due this slot. Queue: 246 items; 0 past-due without done/hold (z6t1 ig/fb already done); no retries needed.
-- TikTok backlog -> Buffer: step succeeded; nothing reported as scheduled.
-- Anomaly, no post impact: a second social-post run 46338850999 (created 02:06:54Z, success, Post skipped) appeared although only one dispatch was sent by this task; source not identified.
-- No DUPLICATE BLOCKED lines; no errors.
-- Next due: z5s2 ig/fb reels 2026-11-30 20:00Z (12:05 PT).
-- Run ids used: 46338755104, 46338850999.
-
-## 2026-11-30 20:12 UTC OK
-- Slot: 12:05 PT Reels (Mon Nov 30). Run 46502390485 (social-post, success; dispatched 20:05:54Z, triggered with no inputs).
-- Posted z5s2_ig https://www.instagram.com/reel/DgYOxpatCSH/ (IG media_id 18115496840087028) and z5s2_fb https://www.facebook.com/reel/1827069025222545/ (FB post_id 1135157392616586). No retries needed.
-- TikTok backlog -> Buffer: "nothing to feed" (no unscheduled items due within 4 days).
-- Queue check: 246 items; z5s2 ig/fb were the only past-due items without done/hold; both now done. z5s3 (2026-12-01 01:00Z) onward not yet due.
-- Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback step succeeded. No DUPLICATE BLOCKED lines.
-- Run ids used: 46502390485.
-
-## 2026-12-01 02:10 UTC OK
-- Slot: 18:05 PT Stories (Mon Nov 30). Run 46558485750 (social-post, success; created 02:06:07Z, triggered with no inputs). "Anything due?" = no; Post step skipped.
-- Nothing posted: no queue item due this slot. Queue: 246 items; 0 past-due without done/hold; no retries needed.
-- TikTok backlog -> Buffer: "nothing to feed" (no unscheduled items due within 4 days).
-- No DUPLICATE BLOCKED lines; no errors.
-- Next due: z5s3 ig/fb reels 2026-12-01 01:00Z was already done; next pending is z5s4 (not yet due).
-- Log written via local clone (social_put_file would require resending the full ~44KB file); commit to main.
-- Run ids used: 46558485750.
-
-## 2026-12-01 19:12 UTC ALERT
-- Slot: 11:05 PT Stories (Mon Dec 1). Run 46722425527 (social-post, success; created 19:06:07Z, triggered with no inputs). Nothing posted: "Anything due?" = no, Post step skipped.
-- Guard: "GUARD ok: nothing to hold"; V48 adjacent gate PASS (6 pending, 0 problems). V52 HELD: none reported this run.
-- HELD, not posted (owner hold note "photos only, no own clips (rule I37/I40)", not V52 text): z5s4 ig/fb (due 2026-12-01 20:00Z) and z5s5 ig/fb (due 2026-12-02 01:00Z). Not forced, not un-held. They stay missing until rebuilt with own D: clips or the owner decides.
-- Queue check: 246 items; 0 past-due without done/hold; no retries needed. Next pending: z5s4 (held), z6s1 ig/fb 2026-12-02 20:00Z.
-- TikTok backlog -> Buffer: "nothing to feed" (no unscheduled items due within 4 days).
-- No DUPLICATE BLOCKED lines; no errors.
-- Run ids used: 46722425527.
-
 ## 2026-12-01 20:10 UTC ALERT
 - Slot: 12:05 PT Reels (Tue Dec 1). Run 46733883873 (social-post, success; created 20:06:17Z, triggered with no inputs).
 - ALERT (held, not missed by the bot): z5s4 ig/fb (due 2026-12-01 20:00Z) and z5s5 ig/fb (due 2026-12-02 01:00Z) are HELD by the publish guard: "HOLD 2026-11-30 owner: photos only, no own clips (rule I37/I40); rebuild with own D: clips before posting". The hold text does not say V52, but these are the known COMPASS holds. Not posted, not forced, not un-held. Needs own D: clips rebuild or owner decision.
@@ -779,3 +736,12 @@ V52 HELD: none.
 Still not posted: none due. Next due: yos14 ig/fb at 20:00Z.
 Non-fatal: download-artifact "shorts"/"promo" not found in both runs (the Post step still ran).
 Runs used: 52592611961 (failed), 52595020193, 52595028580.
+
+## 2026-12-29 20:18 UTC OK
+- Slot: 12:05 PT Reels (Tue Dec 29). Run 52603180597 (social-post, success; created 20:05:50Z, no inputs).
+- Posted yos14_ig https://www.instagram.com/reel/Dhi6M7jhOI8/ (IG media_id 17996638466858405) and yos14_fb (FB video_id 1864393081477091, reported Processing).
+- Queue re-read after the run: no other past-due item without done/hold, so no forced reposts were needed.
+- TikTok backlog: nothing new to feed into Buffer ("Anything due?" step ran, no items logged).
+- V52 HELD: none.
+- Still not posted: none due. Next queued: yos15 ig/fb 2026-12-30 01:00Z, yot15 ig/fb 2026-12-30 02:00Z.
+- Runs used: 52603180597.
