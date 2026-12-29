@@ -769,3 +769,13 @@ V52 holds: none (guard log: nothing to hold). No DUPLICATE BLOCKED lines.
 TikTok backlog -> Buffer: nothing to feed (0 items scheduled this run).
 Not posted: none due. Next pending: yot14_ig/fb 2026-12-29 19:00Z, yos14 20:00Z.
 Logging: this entry written OK.
+## 2026-12-29 19:36 UTC ALERT
+ALERT: social-post run 52592611961 (19:05Z) FAILED at step "ffmpeg (needed by the V46 silent-audio guard)": apt-get install timed out after 6 min; Post step skipped, nothing posted in that run.
+Retry run 52595020193 (only=yot14_ig): OK yot14_ig, Instagram story, media_id 18115498798933638 (permalink not returned by the log).
+Retry run 52595028580 (only=yot14_fb): OK yot14_fb, Facebook story, video_id 1132674369820288 (status Processing; post_id 1914269370250623).
+Live queue checked after retries: yot14_ig and yot14_fb both marked done.
+TikTok backlog: nothing new to feed into Buffer (no unscheduled items due within 4 days).
+V52 HELD: none.
+Still not posted: none due. Next due: yos14 ig/fb at 20:00Z.
+Non-fatal: download-artifact "shorts"/"promo" not found in both runs (the Post step still ran).
+Runs used: 52592611961 (failed), 52595020193, 52595028580.
