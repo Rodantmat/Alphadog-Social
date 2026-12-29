@@ -518,3 +518,12 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - spotify-keepalive: run 52423392070 (01:13Z) FAILED at step spotify_session.py keepalive: NOT_LOGGED_IN. Spotify session needs re-login.
 - social-post: latest run 52422304487 success (01:05Z); no failed social-post run in last 30 runs.
 - Runs used: 52422304487, 52403244039, 52426437912, 52423392070.
+
+## 2026-12-29 02:37 UTC ALERT
+- Missed posts: none. Queue has 442 past-due items, all with a done record; no held items, no V52 holds. Nothing posted by watchdog this run.
+- tiktok_backlog: 101 due items, all scheduled; none missed.
+- yt-followup: run 52432869447 (02:24Z) success; 40 pending comments all not yet due (after 2027-01-03 etc.). Nothing overdue.
+- yt-link: run 52403244039 (2026-12-28 22:54Z) still FAILED at step Link: studio status login, exit 2. YouTube Studio session expired, needs re-login (YT_STUDIO_SESSION). Newer run 52434257750 (02:35Z) is in progress, so backup dispatch skipped; no successful yt-link in the last 12 h.
+- spotify-keepalive: run 52423392070 (01:13Z) FAILED earlier (NOT_LOGGED_IN); still not re-logged, outside this watchdog's scope.
+- social-post: latest runs 52430366249 (02:05Z) and 52422304487 (01:05Z) success; no failed social-post run visible in the last 30 runs.
+- Runs used: 52430366249, 52422304487, 52432869447, 52403244039, 52434257750, 52423392070.
