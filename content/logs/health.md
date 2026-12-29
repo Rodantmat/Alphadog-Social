@@ -90,3 +90,9 @@
 - Studio session still rejected (I17, 33rd report): yt-link cron did not run; dispatched once 22:54Z, not retried. OWNER: re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION.
 - IG metrics token still expired (I51, 5th report): OWNER refresh needed; posting fine.
 - No failed runs, 0 past due, 0 holds, lead ~22 days all platforms. Subs 60, views 77,863, long-form ~117 h of 8,000 (~1 h/day vs ~22 needed). No post newly >=3x median; low: sheep Short 192 (I48).
+
+## 2026-12-29T23:05Z ALERT
+- Studio session still rejected (I17, 34th report): yt-link cron did not run; dispatched once 22:54Z, failed "status: login", not retried. OWNER: re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION.
+- IG metrics token still expired (I51, 6th report). NEW: metrics-daily TikTok section returns 0 videos (I52, 20:50Z and re-run 22:55Z); TikTok numbers blind.
+- One real failure: social-post 19:05Z ffmpeg apt step timed out (I53); next runs green, all items posted. yt-followup dispatched once for a late comment on Oh-Z9w6TqxU (success). 0 past due, 0 holds, lead ~21 d all platforms.
+- Subs 60 (+4/7 d), views 80,199 (+12.9k/7 d), long-form ~119.5 h of 8,000 (~1.9 h/day vs ~22 needed). Shorts median 711; nothing >= 3x median.
