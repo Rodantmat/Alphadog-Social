@@ -10509,7 +10509,13 @@
   "at": "2026-12-29T20:00:00Z",
   "caption": "Today Hetch Hetchy Reservoir supplies drinking water to the San Francisco Bay Area, and the valley beneath it is under water. People still argue about whether it should be restored. The loss convinced many Americans that the parks needed a single, permanent protector.\n\nPhoto: pi.zwsk (CC BY 2.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/p2HPcGsLNyQ",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "17996638466858405",
+   "permalink": "https://www.instagram.com/reel/Dhi6M7jhOI8/",
+   "posted": "2026-12-29T20:13:49+0000",
+   "at": "2026-12-29T20:13:23Z"
+  }
  },
  {
   "id": "yos14_fb",
@@ -10517,7 +10523,40 @@
   "file": "yo_p2_yos14.mp4",
   "at": "2026-12-29T20:00:00Z",
   "caption": "Today Hetch Hetchy Reservoir supplies drinking water to the San Francisco Bay Area, and the valley beneath it is under water. People still argue about whether it should be restored. The loss convinced many Americans that the parks needed a single, permanent protector.\n\nPhoto: pi.zwsk (CC BY 2.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/p2HPcGsLNyQ"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/p2HPcGsLNyQ",
+  "done": {
+   "video_id": "1864393081477091",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1166572662808392"
+   },
+   "permalink": "https://www.facebook.com/reel/1864393081477091/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 28691799
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-29T20:13:59+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1864393081477091_2956730628042814"
+   },
+   "status_errors": null,
+   "at": "2026-12-29T20:13:23Z"
+  }
  },
  {
   "id": "yos15_ig",
