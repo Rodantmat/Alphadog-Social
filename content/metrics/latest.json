@@ -1,5 +1,5 @@
 {
- "at": "2026-12-29T20:50:40Z",
+ "at": "2026-12-29T22:56:23Z",
  "youtube": {
   "channel": {
    "viewCount": "80199",
@@ -14,9 +14,9 @@
     "published": "2026-12-29T20:00:34Z",
     "privacy": "public",
     "duration": "PT29S",
-    "views": 239,
-    "likes": 0,
-    "comments": 0
+    "views": 622,
+    "likes": 3,
+    "comments": 1
    },
    {
     "id": "mTM4e--Eaxo",
@@ -54,7 +54,7 @@
     "published": "2026-12-27T20:00:20Z",
     "privacy": "public",
     "duration": "PT25S",
-    "views": 746,
+    "views": 750,
     "likes": 3,
     "comments": 3
    },
@@ -74,7 +74,7 @@
     "published": "2026-12-27T01:00:31Z",
     "privacy": "public",
     "duration": "PT29S",
-    "views": 1011,
+    "views": 1013,
     "likes": 3,
     "comments": 1
    },
@@ -84,7 +84,7 @@
     "published": "2026-12-26T20:00:17Z",
     "privacy": "public",
     "duration": "PT22S",
-    "views": 513,
+    "views": 511,
     "likes": 0,
     "comments": 1
    },
@@ -604,7 +604,7 @@
     "published": "2026-12-19T01:00:22Z",
     "privacy": "public",
     "duration": "PT26S",
-    "views": 1209,
+    "views": 1210,
     "likes": 10,
     "comments": 1
    },
@@ -2499,7 +2499,7 @@
     "comments": 1
    }
   ],
-  "scopes": "https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/yt-analytics.readonly",
+  "scopes": "https://www.googleapis.com/auth/youtube.force-ssl https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.upload",
   "analytics_by_video": {
    "columns": [
     "video",
@@ -4736,7 +4736,7 @@
   }
  },
  "instagram": {
-  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 24-Dec-26 17:54:35 PST. The current time is Tuesday, 29-Dec-26 12:50:50 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A9aXXXLceTvAnDze2d5EULI\"}}"
+  "error": "400 {\"error\":{\"message\":\"Error validating access token: Session has expired on Thursday, 24-Dec-26 17:54:35 PST. The current time is Tuesday, 29-Dec-26 14:56:41 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A5DHFUzgr6piJ_MsCeQ2KPn\"}}"
  },
  "facebook": {
   "page": {
