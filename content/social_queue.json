@@ -10453,7 +10453,13 @@
   "at": "2026-12-29T01:00:00Z",
   "caption": "The fight lasted more than a decade. The Raker Act passed the Senate on 6 December 1913 by 43 votes to 25, and President Woodrow Wilson signed it on 19 December. Hetch Hetchy would be dammed. Muir died the next year.\n\nPhoto: Isaiah West Taber (public domain). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/p2HPcGsLNyQ",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18138637144689057",
+   "permalink": "https://www.instagram.com/reel/Dhg3T5-KR59/",
+   "posted": "2026-12-29T01:10:11+0000",
+   "at": "2026-12-29T01:09:33Z"
+  }
  },
  {
   "id": "yos13_fb",
@@ -10461,7 +10467,40 @@
   "file": "yo_p2_yos13.mp4",
   "at": "2026-12-29T01:00:00Z",
   "caption": "The fight lasted more than a decade. The Raker Act passed the Senate on 6 December 1913 by 43 votes to 25, and President Woodrow Wilson signed it on 19 December. Hetch Hetchy would be dammed. Muir died the next year.\n\nPhoto: Isaiah West Taber (public domain). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/p2HPcGsLNyQ"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/p2HPcGsLNyQ",
+  "done": {
+   "video_id": "1744583843889606",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1165715236227468"
+   },
+   "permalink": "https://www.facebook.com/reel/1744583843889606/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 40225521
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-29T01:10:24+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1744583843889606_1133008326446093"
+   },
+   "status_errors": null,
+   "at": "2026-12-29T01:09:33Z"
+  }
  },
  {
   "id": "yos14_ig",
