@@ -750,3 +750,13 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - TikTok backlog -> Buffer: step succeeded; no scheduled-item lines were found in the grep I ran, so not verified.
 - Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback succeeded (same as prior runs).
 - Run ids used: 52375256270.
+
+## 2026-12-29 01:12 UTC OK
+- Slot: 17:05 PT Reels (Sun Dec 28). Run 52422304487 (social-post, success; dispatched 01:05:59Z, triggered with no inputs).
+- Posted yos13_ig https://www.instagram.com/reel/Dhg3T5-KR59/ (IG media_id 18138637144689057) and yos13_fb https://www.facebook.com/reel/1744583843889606/ (FB video_id 1744583843889606). No retries needed.
+- Queue check: yos13 ig/fb were the only past-due items without done/hold. After the run, 0 past-due items remain without done/hold.
+- V52 holds: none in this run's log. No DUPLICATE BLOCKED lines.
+- TikTok backlog -> Buffer: 1 item scheduled, gc_p3_gs25 (due 2027-01-01T22:00Z, Buffer 6b3307a26e771785420328a8); 37 still pending in the backlog.
+- Non-fatal: download-artifact "shorts" and "promo" not found (expired); footage-branch fallback succeeded (same as prior runs).
+- Next due: stories 18:05 PT (2026-12-29 02:05Z) run.
+- Run ids used: 52422304487.
