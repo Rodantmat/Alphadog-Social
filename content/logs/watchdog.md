@@ -470,7 +470,6 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - yt-link: run 52096356140 (10:40Z) FAILED at step "Link": log shows "status: login" then exit code 2, i.e. the YouTube Studio session looks expired (content/private/yt_studio_session.enc). Owner needs to refresh the session. 02:35Z backup dispatch not due at this run (11:35 PT), so not dispatched.
 - Runs used: social-post 52157054401, 52140338733, 52091055839; yt-link 52096356140.
 
-
 ## 2026-12-28 01:36 UTC ALERT
 - Missed posts: 0. social_queue.json: 432 past-due items, all carry "done" (no dry_run); none has a "hold"; no V52 holds. Nothing posted by this run, no only= overrides, queue not edited.
 - tiktok_backlog.json: 99 past-due items, all carry "scheduled"; none past due and unscheduled.
@@ -510,3 +509,12 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - social-post latest 4 runs (52375256270, 52372645332, 52364978908, 52259158463): all success. No failure to explain.
 - Pages build runs: all success except 52363121695 (cancelled, 18:56Z).
 - Runs used: social-post 52375256270, 52372645332, 52364978908; yt-followup 52380559755, 52364331102; yt-link 52293881481; comment-sweep 52295387462.
+
+## 2026-12-29 01:38 UTC ALERT
+- Missed posts: none. Queue has 440 past-due items, all completed; tiktok_backlog: 101 due, all scheduled. Nothing posted by watchdog this run.
+- V52 holds: none.
+- yt-followup: dispatched once, run 52426437912 success; comment mTM4e--Eaxo posted (130 chars). Pending comments otherwise not yet due.
+- yt-link: run 52403244039 (2026-12-28 22:54Z) FAILED at step Link: studio status login, exit 2. YouTube Studio session expired, needs re-login. Backup dispatch not due (02:35Z run); not dispatched.
+- spotify-keepalive: run 52423392070 (01:13Z) FAILED at step spotify_session.py keepalive: NOT_LOGGED_IN. Spotify session needs re-login.
+- social-post: latest run 52422304487 success (01:05Z); no failed social-post run in last 30 runs.
+- Runs used: 52422304487, 52403244039, 52426437912, 52423392070.
