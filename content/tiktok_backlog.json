@@ -1437,7 +1437,12 @@
   "file": "gc_p3_gs27.mp4",
   "due": "2027-01-02T22:00:00Z",
   "service": "tiktok",
-  "text": "The dam's power units were installed by 1966. Together with Lake Powell behind it, the dam became the canyon's biggest human-made influence, even though it sits outside the park.\\n\\nPhoto: Tuxyso (CC BY-SA 3.0). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Grand Canyon\\n\\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks"
+  "text": "The dam's power units were installed by 1966. Together with Lake Powell behind it, the dam became the canyon's biggest human-made influence, even though it sits outside the park.\\n\\nPhoto: Tuxyso (CC BY-SA 3.0). Video: the creator's own footage.\\n\\n▶ Full documentary on YouTube: search AlphaDog Studio, Grand Canyon\\n\\n#GrandCanyon #GrandCanyonNationalPark #History #NationalParks",
+  "scheduled": {
+   "buffer_id": "6b3447ed83506ddaddfd487d",
+   "at": "2026-12-29T23:53:10Z",
+   "due": "2027-01-02T22:00:00Z"
+  }
  },
  {
   "mode": "post",
