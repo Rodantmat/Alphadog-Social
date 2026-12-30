@@ -96,3 +96,8 @@
 - IG metrics token still expired (I51, 6th report). NEW: metrics-daily TikTok section returns 0 videos (I52, 20:50Z and re-run 22:55Z); TikTok numbers blind.
 - One real failure: social-post 19:05Z ffmpeg apt step timed out (I53); next runs green, all items posted. yt-followup dispatched once for a late comment on Oh-Z9w6TqxU (success). 0 past due, 0 holds, lead ~21 d all platforms.
 - Subs 60 (+4/7 d), views 80,199 (+12.9k/7 d), long-form ~119.5 h of 8,000 (~1.9 h/day vs ~22 needed). Shorts median 711; nothing >= 3x median.
+
+## 2026-12-30T23:00Z ALERT
+- Studio session still rejected (I17, 35th report): yt-link cron did not run today; dispatched once 22:54Z (run 52857060415), failed at step "Link" (login); not retried. OWNER: re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION.
+- IG metrics token still expired (I51, 7th report); TikTok metrics still 0 videos (I52). Posting fine. All other runs green; 0 past due, 0 holds, 0 duplicates, lead ~20 d on all platforms (IG/FB Reels to 2027-01-20, Stories 01-19, TikTok 01-20).
+- Subs 61 (+4/7 d), views 82,019 (+13.1k/7 d), long-form ~122.8 h of 8,000 (~2 h/day vs ~22 needed). Shorts median 563; nothing newly >=3x. Details: content/metrics/health_2026-12-30.md.
