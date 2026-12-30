@@ -16,6 +16,7 @@
 - social-post: 3 runs in the latest 30, all success. 52651537380 (01:05Z) posted yos15_ig https://www.instagram.com/reel/DhjcVsCpGtC/ and yos15_fb https://www.facebook.com/reel/1133256556381884/. Non-fatal warning in that run: download-artifact steps "Artifact not found" for shorts and promo.
 - yt-link FAILING: 52650219930 (00:56Z) and 52631723814 (22:54Z), Link step, studio status "login" = YouTube Studio session expired. Owner must re-login and refresh content/private/yt_studio_session.enc. Backup dispatch is only for the 02:35Z run, so not dispatched.
 - Runs used: 52651537380, 52650219930, 52647718308, 52640554312, 52631723814, 52603180597.
+
 ## 2026-12-12 02:37 UTC OK
 - Posts missed: 0. social_queue.json: 368 items; every past-due item carries "done" (the 6 items in the last 12 h, st24_ig/fb, z7s1_ig/fb, z7t1_ig/fb, all posted); none has a "hold"; no past-due item without done or dry_run. Nothing posted by this run, no only= overrides, no forced posts, queue not edited. No V52 holds.
 - tiktok_backlog.json: 84 items; 0 past-due unscheduled, 0 held. Held per COMPASS, not re-verified here: zion_p5 z5s4 and z5s5.
@@ -504,4 +505,13 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - YouTube pending comments: about 50 comment_*.json files. Sampled 10, all after-times in the future (earliest 2026-12-28T20:06Z). Not all read. yt-followup not dispatched.
 - yt-link: no success in the last 12h (every run since 12-25 failed). Last failure run 52186535270 (2026-12-27 23:13Z), step "Link", exit code 2, log "status: login" (YouTube Studio session needs re-login). Backup dispatch done: run 52213048777 (in progress).
 - Stray scheduled reminder trig_01DhmcB6xmhZgkt98BHMVMsm (sent by mistake, text "placeholder") could not be deleted in this run; owner must remove it.
+
+## 2026-12-30 19:37 UTC ALERT
+- Missed posts: none. All past-due queue items carry done (616 items checked); no holds, so no V52 holds. Nothing posted by the watchdog this run.
+- TikTok backlog: every past-due item has a scheduled buffer_id.
+- social-post: no failures in the 30 latest runs; 52819689603 (19:05Z) success.
+- YouTube comments: 40 pending comment files; none more than 30 min past its "after" (earliest 2026-12-30T20:06Z). yt-followup not dispatched.
+- yt-link FAILING: run 52738039208 (11:12Z), step "Link" exit code 2; studio status: login (YouTube Studio session expired, same cause as earlier entries). Owner must log in to YouTube Studio and refresh content/private/yt_studio_session.enc. Backup dispatch not due (02:35Z window); not dispatched.
+- Runs used: 52819689603, 52738039208, 52788010671.
+- Log write: this entry written with social_put_file.
 
