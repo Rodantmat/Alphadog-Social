@@ -10620,7 +10620,13 @@
   "at": "2026-12-30T20:00:00Z",
   "caption": "After the National Park Service took charge, Stephen Mather wanted visitors, and the roads brought them. The Tioga Road across the high country was dedicated by Mather himself on 28 July 1915. The reconstructed central section reopened in 1961.\n\nPhoto: Brocken Inaglory (CC BY-SA 3.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/2dYBfdbyqs4",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18121583945015685",
+   "permalink": "https://www.instagram.com/reel/DhlemGvBX1g/",
+   "posted": "2026-12-30T20:10:20+0000",
+   "at": "2026-12-30T20:09:51Z"
+  }
  },
  {
   "id": "yos16_fb",
@@ -10628,7 +10634,39 @@
   "file": "yo_p3_yos16.mp4",
   "at": "2026-12-30T20:00:00Z",
   "caption": "After the National Park Service took charge, Stephen Mather wanted visitors, and the roads brought them. The Tioga Road across the high country was dedicated by Mather himself on 28 July 1915. The reconstructed central section reopened in 1961.\n\nPhoto: Brocken Inaglory (CC BY-SA 3.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/2dYBfdbyqs4"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/2dYBfdbyqs4",
+  "done": {
+   "video_id": "1176058191977375",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1167585739373751"
+   },
+   "permalink": "https://www.facebook.com/reel/1176058191977375/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 25097795
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-30T20:10:30+0000"
+    },
+    "copyright_check_status": {
+     "status": "in_progress"
+    }
+   },
+   "comment": {
+    "id": "1176058191977375_1161710426755280"
+   },
+   "status_errors": null,
+   "at": "2026-12-30T20:09:51Z"
+  }
  },
  {
   "id": "yos17_ig",
