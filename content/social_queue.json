@@ -11042,14 +11042,29 @@
   "platform": "instagram_story",
   "file": "yo_p3_yot15.mp4",
   "at": "2026-12-30T02:00:00Z",
-  "story_v2": "The last firefall: 25 January 1968 | yosemite3"
+  "story_v2": "The last firefall: 25 January 1968 | yosemite3",
+  "done": {
+   "media_id": "18407373103205443",
+   "story": true,
+   "at": "2026-12-30T02:12:22Z"
+  }
  },
  {
   "id": "yot15_fb",
   "platform": "facebook_story",
   "file": "yo_p3_yot15.mp4",
   "at": "2026-12-30T02:00:00Z",
-  "story_v2": "The last firefall: 25 January 1968 | yosemite3"
+  "story_v2": "The last firefall: 25 January 1968 | yosemite3",
+  "done": {
+   "video_id": "2073245456694429",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1878948450083772"
+   },
+   "story": true,
+   "at": "2026-12-30T02:12:22Z"
+  }
  },
  {
   "id": "yot16_ig",
