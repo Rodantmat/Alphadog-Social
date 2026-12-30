@@ -745,3 +745,12 @@ Runs used: 52592611961 (failed), 52595020193, 52595028580.
 - V52 HELD: none.
 - Still not posted: none due. Next queued: yos15 ig/fb 2026-12-30 01:00Z, yot15 ig/fb 2026-12-30 02:00Z.
 - Runs used: 52603180597.
+## 2026-12-30 01:13 UTC OK
+- Run 52651537380 (social-post, dispatched 01:05 UTC): success. Publish guard ran: "GUARD ok: nothing to hold", so no V52 holds. Duplicate guard: no DUPLICATE BLOCKED lines.
+- Due at 01:00 UTC and posted: yos15_ig https://www.instagram.com/reel/DhjcVsCpGtC/ and yos15_fb https://www.facebook.com/reel/1133256556381884/ (both "OK").
+- Retries: none needed. Nothing else due and unposted.
+- TikTok backlog -> Buffer: nothing to feed (no items due within 4 days).
+- V52 HELD: none.
+- Non-fatal: artifact downloads "shorts" and "promo" not found; the step still passed.
+- Log saved: queue commit "social: post log" pushed to main.
+Run ids: 52651537380
