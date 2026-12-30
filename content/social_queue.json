@@ -10565,7 +10565,13 @@
   "at": "2026-12-30T01:00:00Z",
   "caption": "Every summer evening for nearly a century a crowd gathered in Yosemite Valley and looked up at a cliff, waiting for one phrase: let the fire fall. High above at Glacier Point, a huge pile of glowing red embers would be pushed over the edge.\n\nPhoto: Scfry (public domain). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/2dYBfdbyqs4",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18107706695430300",
+   "permalink": "https://www.instagram.com/reel/DhjcVsCpGtC/",
+   "posted": "2026-12-30T01:12:08+0000",
+   "at": "2026-12-30T01:11:41Z"
+  }
  },
  {
   "id": "yos15_fb",
@@ -10573,7 +10579,39 @@
   "file": "yo_p3_yos15.mp4",
   "at": "2026-12-30T01:00:00Z",
   "caption": "Every summer evening for nearly a century a crowd gathered in Yosemite Valley and looked up at a cliff, waiting for one phrase: let the fire fall. High above at Glacier Point, a huge pile of glowing red embers would be pushed over the edge.\n\nPhoto: Scfry (public domain). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/2dYBfdbyqs4"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/2dYBfdbyqs4",
+  "done": {
+   "video_id": "1133256556381884",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1166742286124763"
+   },
+   "permalink": "https://www.facebook.com/reel/1133256556381884/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 20200924
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-30T01:12:19+0000"
+    },
+    "copyright_check_status": {
+     "status": "in_progress"
+    }
+   },
+   "comment": {
+    "id": "1133256556381884_2002216604091399"
+   },
+   "status_errors": null,
+   "at": "2026-12-30T01:11:41Z"
+  }
  },
  {
   "id": "yos16_ig",
