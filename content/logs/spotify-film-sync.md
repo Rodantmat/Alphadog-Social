@@ -414,3 +414,23 @@
 - Yosemite full film 26DDUPfj3Nk is still private, so nothing is due for it yet.
 - COMPASS: I30 updated 12-28.
 - Commit attribution: Co-Authored-By Claude Haiku 5.5 (this session's model line).
+
+## 2026-12-29 (scheduled run, ~18:43Z; entry written 12-30)
+- Checked: full films on YouTube (content/metrics/latest.json, 12-29 22:56Z). Grand Canyon 58XEQ2pWgXo: public since 2026-12-17 20:00Z, about 12 days past its YouTube release, not on EN or ES. Zion ugASzW14E9s: public since 2026-11-21, EN Published 11-21 (run 44937536102), ES not posted. Yellowstone nEf7KCM5Ors: EN + ES done. Chiricahua LfoM0KAi8Yo: no video release folder, EN unconfirmed. Yosemite 26DDUPfj3Nk: still private. Parts excluded.
+- Spotify duplicate check: spotify-stats run 52588588753 (completed success). Both shows returned the Spotify Creators login page (/home and /episodes). No episode lists could be read.
+- Posted: NOTHING. spotify-upload not dispatched.
+- Blocker: Spotify session logged out since 2026-12-13. The 12-29 run could not write this entry or update COMPASS I30 (direct repo writes were refused by the proxy); its report was saved as content/logs/spotify-film-sync-2026-12-29.md.
+
+## 2026-12-30 (scheduled run, ~18:46Z)
+- Checked: full films on YouTube (content/metrics/latest.json, 12-29 22:56Z). Grand Canyon 58XEQ2pWgXo: public since 2026-12-17 20:00Z, about 13 days past its YouTube release, not on EN or ES. Zion ugASzW14E9s: public since 2026-11-21, EN Published 11-21, ES not posted. Yellowstone nEf7KCM5Ors: EN + ES done. Chiricahua LfoM0KAi8Yo: no video release folder on footage, EN unconfirmed. Yosemite 26DDUPfj3Nk: still private. Parts excluded. No new full film became public since the 12-17 Grand Canyon film.
+- No Spotify workflow was running (spotify-session group idle) before the check.
+- Spotify duplicate check: spotify-stats run 52816290379 (2026-12-30 18:46Z, completed success). Both shows (0Ylyy2y3qBkG0AUpAgGT7Q and 2KocfjPnhOYoSesUmFICRb, on /home and /episodes) returned the Spotify Creators login page ("Welcome back | Email | Continue"). The workflow saved a rolling copy of the session (earliest expiry 2026-12-30), which did not restore the login. No episode lists could be read, so duplicates cannot be ruled out.
+- Posted: NOTHING. spotify-upload was not dispatched. Posting without a verified duplicate check is not allowed. No ES files were built or committed because no upload can run.
+- Run ids: spotify-stats 52816290379 (success, logged out). No spotify-upload run.
+- Blockers:
+  1. SPOTIFY SESSION LOGGED OUT since 2026-12-13 (still out 2026-12-30 18:47Z). The owner must refresh the SPOTIFY_CREATORS_SESSION secret. No step in this task can fix it.
+  2. GRAND CANYON FULL FILM OVERDUE on Spotify EN and ES: about 13 days past its YouTube release (2026-12-17). Assets were verified on footage on 12-21 (not re-read today). Once the session works: spotify-upload base=grandcanyon-release film=film lang=en mode=publish; then lang=es es_title_file=content/grandcanyon/film_title_es.txt es_desc_file=content/grandcanyon/film_desc_es.txt mode=publish. Check for duplicates first.
+  3. ZION ES OVERDUE: public 2026-11-21 against the 2026-11-19 due date (about 39 days late). Assets are on footage. Once the session works: spotify-upload lang=es base=yellowstone-release film=zionfilm mode=publish es_title_file=content/zion/film_title_es.txt es_desc_file=content/zion/film_desc_es.txt.
+  4. CHIRICAHUA: no video release assets on footage; EN status unconfirmed. Owner decision needed.
+- COMPASS: I30 updated 12-30.
+- Commit attribution: Co-Authored-By Claude Sonnet 5.5 (per the scheduled prompt).
