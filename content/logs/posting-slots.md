@@ -763,3 +763,13 @@ Run ids: 52651537380
 - Non-fatal: artifact downloads "shorts" and "promo" reported not found; the post step still passed.
 - Log entry written to content/logs/posting-slots.md.
 Run ids: 52659936861
+
+## 2026-12-30 19:14 UTC OK
+OK - run 52819689603 (social-post, dispatched 19:05 UTC = 11:05 PT Stories slot) concluded success; Post step success.
+- Posted: yot16_ig (Instagram Story, media_id 17920989693487461); yot16_fb (Facebook Story, video_id 1542689357713754, post_id 2455340261951897, status Video is Processing).
+- V52 guard: ran, no HELD lines; no V52 holds. V47 DUPLICATE BLOCKED: none seen.
+- TikTok backlog -> Buffer: nothing to feed (no items due within 4 days).
+- Overdue unposted queue items (at <= now, no done, no hold): 0. Pending next: yos16 (Reels) 2026-12-30 20:00Z, yot17 2026-12-31 02:00Z.
+- Note (non-blocking): download-artifact steps logged "Artifact not found" for shorts and promo; the steps still concluded success and posting was unaffected.
+- Log write: queue log merged via merge_queue_log.py, post log committed.
+
