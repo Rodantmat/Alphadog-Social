@@ -11071,14 +11071,29 @@
   "platform": "instagram_story",
   "file": "yo_p3_yot16.mp4",
   "at": "2026-12-30T19:00:00Z",
-  "story_v2": "Nature's own firefall, every February | yosemite3"
+  "story_v2": "Nature's own firefall, every February | yosemite3",
+  "done": {
+   "media_id": "17920989693487461",
+   "story": true,
+   "at": "2026-12-30T19:12:46Z"
+  }
  },
  {
   "id": "yot16_fb",
   "platform": "facebook_story",
   "file": "yo_p3_yot16.mp4",
   "at": "2026-12-30T19:00:00Z",
-  "story_v2": "Nature's own firefall, every February | yosemite3"
+  "story_v2": "Nature's own firefall, every February | yosemite3",
+  "done": {
+   "video_id": "1542689357713754",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2455340261951897"
+   },
+   "story": true,
+   "at": "2026-12-30T19:12:46Z"
+  }
  },
  {
   "id": "yot17_ig",
