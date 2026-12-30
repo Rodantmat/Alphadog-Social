@@ -316,3 +316,12 @@
 - Strategies: no state/cap changes vs 12-28 (live_state_history latest 12-28). Red cap 0: A_wsteals_5flex (RED_STICKY 1, H1_z 2.07), B_demon_3flex/5flex (REQUAL HOLD 11-09). Yellow cap 1: A_core_3power, A_regular_5power, A_wrebounds_4flex. C_wstocks_4flex paper cap 2 (CLEAN 56). _ROTATION rotation cap 1 (steals cool 0.407, turnovers ok 0.518).
 - Edge monitors: PP look-60 z 1.36 UNDECIDED, look-0 z 1.33 RUNNING (65 slates); UD look-60 z 1.39 UNDECIDED, look-0 z 2.33 RUNNING (63 slates); no ALARM.
 - Boards 12-29 (9 games): prizepicks 1,951, underdog 782, sleeper 1,209, fliff 590. Betr 0 (P3 window only), sportsbooks 0 so far. No app empty except Betr (expected).
+
+## 2026-12-30 13:58 UTC ACTION
+- Market term: review revert. audit_market_coverage dispatched OK (run 52764017821), still queued/in_progress at report time (log 404), VERDICT pending. Last verdict 12-28 (run 52309162760) NOT READY: pooled 65 dates coverage 21.9%, depth 2.54, player match 6.3%. 12-29 window rungs 1,763, avg 2.59 books.
+- Pipelines: no failed/missing. P2A 12-29 / P2B 12-29 / P3 12-29 (13:16-13:49 PT) / P2A 12-30 (03:31-03:43 PT) all success. Scheduler tick 32s old. P3 12-29 soft-failed grep NOT done (run not located). Verifier not checked.
+- PP 12-29 (PLAY, k<100, $1 unit): 7 slips, 7u staked, 0 returned, net -7u, ROI -100%. Season PLAY: 301 slips, 301u, 377.65u, +76.65u, ROI +25.5%.
+- UD P5 12-29 (stake>0, shadow): 3 slips, 3u, 0 returned, -3u. Season P5 (stake>0, graded): 201 slips, 190.5u staked, +34.0u net (237.33u returned), ROI +17.9%.
+- Strategies CHANGE vs 12-28 history: A_regular_5power, A_wrebounds_4flex, A_core_3power yellow cap 1 -> RED cap 0 (H7 red, RED_STICKY 1). A_wsteals_5flex red cap 0 (unchanged). C_wstocks_4flex paper cap 2 (3 slips, -3u). B_demon_3flex/5flex red (REQUAL HOLD). _ROTATION rotation (steals cool 0.353, turnovers ok 0.533).
+- Edge monitors: PP look-60 z 1.36 UNDECIDED, look-0 z 1.14 RUNNING (66 slates); UD look-60 z 1.39 UNDECIDED, look-0 z 2.32 RUNNING (64 slates); no ALARM.
+- Boards 12-30 (6 games): 0 rows for every app and sportsbook at 05:53 PT - empty-board flag; same early-morning pattern as prior days (12-29 filled: PP 32,457, UD 20,550, Sleeper 14,980, Betr 6,135, Fliff 8,868, 11 sportsbooks).
