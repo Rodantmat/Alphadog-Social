@@ -1,5 +1,12 @@
 # Posting watchdog log
 
+## 2026-12-30 01:40 UTC ALERT
+- Missed posts: none. All 448 past-due queue items carry a done field; 0 holds (no V52 holds). Nothing posted by the watchdog this run.
+- TikTok backlog: 103 past-due items all have a scheduled buffer_id; none missing.
+- YouTube comments: 42 pending, none more than 30 min past due (next one, 4va5X3d9Cis, is due after 01:36Z). yt-followup not dispatched.
+- social-post: 3 runs in the latest 30, all success. 52651537380 (01:05Z) posted yos15_ig https://www.instagram.com/reel/DhjcVsCpGtC/ and yos15_fb https://www.facebook.com/reel/1133256556381884/. Non-fatal warning in that run: download-artifact steps "Artifact not found" for shorts and promo.
+- yt-link FAILING: 52650219930 (00:56Z) and 52631723814 (22:54Z), Link step, studio status "login" = YouTube Studio session expired. Owner must re-login and refresh content/private/yt_studio_session.enc. Backup dispatch is only for the 02:35Z run, so not dispatched.
+- Runs used: 52651537380, 52650219930, 52647718308, 52640554312, 52631723814, 52603180597.
 ## 2026-12-12 02:37 UTC OK
 - Posts missed: 0. social_queue.json: 368 items; every past-due item carries "done" (the 6 items in the last 12 h, st24_ig/fb, z7s1_ig/fb, z7t1_ig/fb, all posted); none has a "hold"; no past-due item without done or dry_run. Nothing posted by this run, no only= overrides, no forced posts, queue not edited. No V52 holds.
 - tiktok_backlog.json: 84 items; 0 past-due unscheduled, 0 held. Held per COMPASS, not re-verified here: zion_p5 z5s4 and z5s5.
@@ -489,62 +496,3 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - yt-link: no success in the last 12h (every run since 12-25 failed). Last failure run 52186535270 (2026-12-27 23:13Z), step "Link", exit code 2, log "status: login" (YouTube Studio session needs re-login). Backup dispatch done: run 52213048777 (in progress).
 - Stray scheduled reminder trig_01DhmcB6xmhZgkt98BHMVMsm (sent by mistake, text "placeholder") could not be deleted in this run; owner must remove it.
 
-## 2026-12-28 19:40 UTC ALERT
-- Missed posts found: 0. All 436 queue items with "at" in the past have a done record; none held, none dry-run. Nothing posted by this run.
-- TikTok backlog: 146 items, none past-due without a "scheduled" field.
-- V52 HELD: none among past-due items.
-- Failing: yt-link run 52293881481 (2026-12-28 12:21Z) failed at the "Link" step, exit 2, log "status: login" (YouTube Studio session rejected; rolling session copy from 2026-11-29). Needs manual YouTube Studio re-login by the owner. No Studio-session fix attempted.
-- Latest social-post runs: the API returned only the 30 most recent workflow runs, so only two social-post runs were visible: 52364978908 (2026-12-28 19:06Z) success and 52259158463 (08:43Z) success. No social-post failures among them. The four most recent could not be fully confirmed.
-- yt-followup: run 52364331102 (19:03Z) success. All 38 pending comment files were "not yet"; the earliest due is after 2026-12-28 20:06Z. None overdue, no dispatch.
-- yt-link backup dispatch: not applicable, this run is 11:35 PT, not the 18:35 PT slot. Not dispatched.
-- Old queue items with recorded errors (sh3_fb, sh2_ig, promo_ig, y1_ig, y2_ig, z7t9_ig) all carry a done record, so they are not counted as missed.
-- Next due: yos12_ig and yos12_fb at 2026-12-28 20:00Z.
-- Runs used: social_list_workflow_runs (per_page 100, 30 returned); social-post 52364978908, 52259158463; yt-followup 52364331102; yt-link 52293881481; comment-sweep 52295387462; spotify-stats 52362765936.
-
-## 2026-12-28 20:41 UTC ALERT
-- Posts missed: 0. social_queue.json: 616 items, 438 past-due; every past-due item carries "done" (no dry_run, no hold, none undone). Nothing posted by social-post this run; no only= overrides, queue not edited. No V52 holds.
-- tiktok_backlog.json: 146 items, 100 due in the past, all carry "scheduled" (0 unscheduled, unheld).
-- YouTube comments: 46 pending comment files; one overdue (CAjEj4T0HyY, after 2026-12-28 20:06Z). Dispatched yt-followup once: run 52380559755 success, log line "comment posted CAjEj4T0HyY 138 chars"; the rest "not yet".
-- yt-link FAILED: run 52293881481 (2026-12-28 12:21Z), job go, step "Link" exit code 2; log: "***studio*** status: login" with the rolling session from 2026-11-29. The YouTube Studio session has expired; the owner must refresh the Studio session. No backup dispatch (this run is 12:35 PT, not the 18:35 PT slot).
-- social-post latest 4 runs (52375256270, 52372645332, 52364978908, 52259158463): all success. No failure to explain.
-- Pages build runs: all success except 52363121695 (cancelled, 18:56Z).
-- Runs used: social-post 52375256270, 52372645332, 52364978908; yt-followup 52380559755, 52364331102; yt-link 52293881481; comment-sweep 52295387462.
-
-## 2026-12-29 01:38 UTC ALERT
-- Missed posts: none. Queue has 440 past-due items, all completed; tiktok_backlog: 101 due, all scheduled. Nothing posted by watchdog this run.
-- V52 holds: none.
-- yt-followup: dispatched once, run 52426437912 success; comment mTM4e--Eaxo posted (130 chars). Pending comments otherwise not yet due.
-- yt-link: run 52403244039 (2026-12-28 22:54Z) FAILED at step Link: studio status login, exit 2. YouTube Studio session expired, needs re-login. Backup dispatch not due (02:35Z run); not dispatched.
-- spotify-keepalive: run 52423392070 (01:13Z) FAILED at step spotify_session.py keepalive: NOT_LOGGED_IN. Spotify session needs re-login.
-- social-post: latest run 52422304487 success (01:05Z); no failed social-post run in last 30 runs.
-- Runs used: 52422304487, 52403244039, 52426437912, 52423392070.
-
-## 2026-12-29 02:37 UTC ALERT
-- Missed posts: none. Queue has 442 past-due items, all with a done record; no held items, no V52 holds. Nothing posted by watchdog this run.
-- tiktok_backlog: 101 due items, all scheduled; none missed.
-- yt-followup: run 52432869447 (02:24Z) success; 40 pending comments all not yet due (after 2027-01-03 etc.). Nothing overdue.
-- yt-link: run 52403244039 (2026-12-28 22:54Z) still FAILED at step Link: studio status login, exit 2. YouTube Studio session expired, needs re-login (YT_STUDIO_SESSION). Newer run 52434257750 (02:35Z) is in progress, so backup dispatch skipped; no successful yt-link in the last 12 h.
-- spotify-keepalive: run 52423392070 (01:13Z) FAILED earlier (NOT_LOGGED_IN); still not re-logged, outside this watchdog's scope.
-- social-post: latest runs 52430366249 (02:05Z) and 52422304487 (01:05Z) success; no failed social-post run visible in the last 30 runs.
-- Runs used: 52430366249, 52422304487, 52432869447, 52403244039, 52434257750, 52423392070.
-
-## 2026-12-29 19:36 UTC ALERT
-- Missed post found: yot14_fb (Facebook story, due 19:00Z, Yosemite part 2). Not posted by this run: it was already posted during this watchdog run by social-post run 52595028580 (ONLY=yot14_fb, DRY_RUN=0), OK at 19:35:52Z, FB story post_id 1914269370250623. Its sibling yot14_ig was posted at 19:27:11Z by run 52595020193 (media 18115498798933638). No watchdog dispatch was needed.
-- V52 holds: none in content/social_queue.json.
-- Failing run: social-post 52592611961 (19:05Z) conclusion failure. Step 'ffmpeg (needed by the V46 silent-audio guard)' timed out after 6 minutes; Post skipped, so nothing posted by it. Artifact-download errors 'Artifact not found for name: shorts/promo' in the same run were non-fatal. Later runs 52595020193 and 52595028580 succeeded with ffmpeg passing.
-- Other social-post runs in the last 10: 52583594477 (18:15Z) success, 52501771681 (10:32Z) success.
-- yt-followup: no due comments. All 44 pending comment_*.json have 'after' >= 2026-12-29T20:06Z. Last run 52590004394 (18:51Z) success. Not dispatched.
-- yt-link.yml: last run 52511871469 (2026-12-29 11:34Z) conclusion failure, step 'Link' exit code 2, status 'login' (YouTube Studio session expired; session saved from 2026-11-29). Owner must re-login to refresh content/private/yt_studio_session.enc. Backup dispatch applies only on the 02:35Z run; not dispatched now.
-- tiktok_backlog check skipped (only when no missed posts).
-- Runs used: 52595020193, 52595028580, 52592611961, 52590004394, 52511871469.
-
-
-## 2026-12-29 20:35 UTC ALERT
-- ALERT: no missed posts. All queue items due in the past carry done (no hold, no dry_run). TikTok backlog: 0 past-due unscheduled non-held items.
-- Failure (social-post, run 52592611961, 19:05 UTC): step "ffmpeg (needed by the V46 silent-audio guard)" timed out after 6 min; Post skipped. Items due 19:00 UTC (yot14_ig/fb) were posted by later runs (yot14_ig 19:27:11 UTC). Runs 52595020193, 52595028580, 52603180597 succeeded.
-- Failure (yt-link, run 52511871469, 11:34 UTC): step "Link" exit 2, status: login. YouTube Studio session expired (rolling copy from 2026-11-29). Manual re-login required.
-- yt-followup: content/pending has 40 comment_*.json; sampled 4 (after 2027-01-03 to 2027-01-16), none overdue. Last yt-followup run 52590004394 (18:51 UTC) success. No dispatch.
-- yt-link backup dispatch: not applicable (not the 18:35 PT run). Not dispatched.
-- V52 holds: none (no held items). No forced posts.
-- Posted by this run: none.
-- Runs used: 52603180597, 52595028580, 52595020193, 52592611961, 52590004394, 52511871469.
