@@ -726,6 +726,7 @@ V52 holds: none (guard log: nothing to hold). No DUPLICATE BLOCKED lines.
 TikTok backlog -> Buffer: nothing to feed (0 items scheduled this run).
 Not posted: none due. Next pending: yot14_ig/fb 2026-12-29 19:00Z, yos14 20:00Z.
 Logging: this entry written OK.
+
 ## 2026-12-29 19:36 UTC ALERT
 ALERT: social-post run 52592611961 (19:05Z) FAILED at step "ffmpeg (needed by the V46 silent-audio guard)": apt-get install timed out after 6 min; Post step skipped, nothing posted in that run.
 Retry run 52595020193 (only=yot14_ig): OK yot14_ig, Instagram story, media_id 18115498798933638 (permalink not returned by the log).
@@ -745,6 +746,7 @@ Runs used: 52592611961 (failed), 52595020193, 52595028580.
 - V52 HELD: none.
 - Still not posted: none due. Next queued: yos15 ig/fb 2026-12-30 01:00Z, yot15 ig/fb 2026-12-30 02:00Z.
 - Runs used: 52603180597.
+
 ## 2026-12-30 01:13 UTC OK
 - Run 52651537380 (social-post, dispatched 01:05 UTC): success. Publish guard ran: "GUARD ok: nothing to hold", so no V52 holds. Duplicate guard: no DUPLICATE BLOCKED lines.
 - Due at 01:00 UTC and posted: yos15_ig https://www.instagram.com/reel/DhjcVsCpGtC/ and yos15_fb https://www.facebook.com/reel/1133256556381884/ (both "OK").
@@ -772,4 +774,14 @@ OK - run 52819689603 (social-post, dispatched 19:05 UTC = 11:05 PT Stories slot)
 - Overdue unposted queue items (at <= now, no done, no hold): 0. Pending next: yos16 (Reels) 2026-12-30 20:00Z, yot17 2026-12-31 02:00Z.
 - Note (non-blocking): download-artifact steps logged "Artifact not found" for shorts and promo; the steps still concluded success and posting was unaffected.
 - Log write: queue log merged via merge_queue_log.py, post log committed.
+
+## 2026-12-30 20:16 UTC OK
+- Slot: 12:05 PT Reels (Wed Dec 30). Run 52829933385 (social-post, success; created 20:06:00Z, no inputs, ref main).
+- Posted: yos16_ig https://www.instagram.com/reel/DhlemGvBX1g/ and yos16_fb https://www.facebook.com/reel/1176058191977375/ (both OK).
+- Queue check (616 items): no past-due undone items without hold; earliest pending is yos17 due 2026-12-31 01:00Z. No retries or only= dispatches needed.
+- V52 guard ran: no HELD lines, no DUPLICATE BLOCKED lines; no hold entries in the queue. V52 HELD: none.
+- TikTok backlog -> Buffer: "nothing to feed" (0 items scheduled this run).
+- Non-fatal download-artifact "shorts"/"promo" not found again; footage-branch fallback succeeded.
+- Not touched: a second social-post run 52830686210 (created 20:10:26Z, not dispatched by this task) was still in progress at 20:14Z; its log was not yet readable.
+- Run ids used: 52829933385.
 
