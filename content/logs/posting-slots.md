@@ -754,3 +754,12 @@ Runs used: 52592611961 (failed), 52595020193, 52595028580.
 - Non-fatal: artifact downloads "shorts" and "promo" not found; the step still passed.
 - Log saved: queue commit "social: post log" pushed to main.
 Run ids: 52651537380
+
+## 2026-12-30 02:14 UTC OK
+- Run 52659936861 (social-post, 18:05 PT slot) finished success. Posted yot15_ig (Instagram story, media 18407373103205443) and yot15_fb (Facebook story, video 2073245456694429, post 1878948450083772).
+- Queue after run: no due item left unposted, no retries needed. 166 items still pending, next due 19:00Z (11:00 PT).
+- TikTok backlog step passed. Its feed result was not in the log I read, so the number scheduled into Buffer is unverified.
+- V52 HELD: none (no HOLD or V52 lines in the log, no held items in the queue).
+- Non-fatal: artifact downloads "shorts" and "promo" reported not found; the post step still passed.
+- Log entry written to content/logs/posting-slots.md.
+Run ids: 52659936861
