@@ -515,3 +515,13 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - Runs used: 52819689603, 52738039208, 52788010671.
 - Log write: this entry written with social_put_file.
 
+## 2026-12-30 20:38 UTC ALERT
+- ALERT: yt-link FAILING: run 52738039208 (11:12Z), step "Link" exit code 2; studio status: login (YouTube Studio session expired). Owner must log in to YouTube Studio and refresh content/private/yt_studio_session.enc. No related-video links were applied in this window.
+- Missed social posts: none. Queue: 454 past-due items all done, 0 held, 0 dry-run; no undone item due in the last 3h. TikTok backlog: 0 past-due unscheduled.
+- Posted now: none needed by social-post. yt-followup run 52835180719 (success): comment posted for m9xCpiOMfJk (138 chars); 31 other comment_*.json files are not due yet.
+- V52 holds: none in the queue (0 held items).
+- social-post last 4 runs: 52830686210, 52829933385, 52819689603, 52755563731: all success, none failed.
+- Backup yt-link dispatch: not due (the 02:35Z window); not dispatched.
+- Runs used: 52830686210, 52829933385, 52819689603, 52755563731, 52738039208, 52835180719.
+- Log write: this entry written with social_put_file.
+
