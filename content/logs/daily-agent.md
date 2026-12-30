@@ -249,3 +249,13 @@ RUN START 2026-12-28 21:23 PT (scheduled catch-up agent)
 LAST_OK_DATE=2026-12-09
 
 RUN START 2026-12-29 PT (scheduled catch-up agent, fired 12-30 21:35Z)
+
+### Daily agent run 2026-12-29 PT / 12-30 21:35-21:50Z (days 12-10..12-29 NOT marked OK)
+1. POSTS: nothing overdue. social_queue.json: 616 items, 162 not done, next 12-31T01:00Z, last 2027-01-20T01:00Z (lead well above 5 days). Done through 12-30 20:00Z (yos14-16 IG/FB reels with permalinks, yot15/yot16 IG/FB stories). social-post runs 12-30 19:05Z, 20:06Z, 20:10Z success. Latest public YT Short m9xCpiOMfJk 12-30 20:00Z. Per-platform live check not done (no browser session).
+2. SHORTS -> FILM LINKS: BLOCKED. connectedFolders empty; device_request_folder_access for D:\_Organizer refused ("can't be granted"). Last full pass 12-11 09:35 PT.
+3. AUDIO/SPOTIFY: not attempted (needs PC runner). Yosemite films 7DlePjGTv80, p2HPcGsLNyQ, 2dYBfdbyqs4 still have no film-map entry / ES+PT dubs. Spotify Creators session dead. Zion film PT still failed.
+4. METRICS (latest.json 12-30 20:18Z): subs 61; channel views 82,019; 144 videos; FB followers 151. Instagram metrics read still fails (token expired 12-24, OAuthException 190). TikTok listing returns 0 videos in metrics. Studio-only numbers (28d views/hours, qualified hours) and Spotify plays not collectable unattended.
+5. HEALTH: last ~8 h of runs all success/cancelled-superseded; no failures visible.
+- Owner action: 20th day pending; open Claude desktop app + interactive session with D:\_Organizer for link pass, Yosemite film map/dubs (3 films), Spotify re-login; refresh Instagram metrics token (use a long-lived one).
+
+LAST_OK_DATE=2026-12-09
