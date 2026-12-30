@@ -1,5 +1,14 @@
 # Posting watchdog log
 
+## 2026-12-30 02:38 UTC ALERT
+- Missed social posts: none. 450 past-due queue items all carry done; 0 holds; no V52 holds. Watchdog posted nothing from the queue this run.
+- TikTok backlog: every past-due item has a scheduled buffer_id; none missing.
+- social-post: latest 3 runs all success (52659936861 02:05Z, 52651537380 01:05Z, 52640554312 23:52Z). No failures.
+- YouTube comments: 4va5X3d9Cis (after 01:06Z, 90 min overdue) posted by yt-followup run 52664166725 (success, log: comment posted 4va5X3d9Cis 110 chars). Other pending comments not yet due. Not reviewed individually beyond the overdue one.
+- yt-link FAILING: runs 52631723814 (22:54Z), 52650219930 (00:56Z), backup dispatch 52664126046 (02:36Z). Link step exit 2, studio status login = YouTube Studio session expired. Owner must log in again and refresh content/private/yt_studio_session.enc. Backup dispatch made once this run; it failed the same way. No successful yt-link in the 30 latest runs (back to 12-29 20:50Z).
+- Runs used: 52664166725, 52664126046, 52659936861, 52651537380, 52640554312, 52650219930, 52631723814.
+- Log write: this entry written with social_put_file.
+
 ## 2026-12-30 01:40 UTC ALERT
 - Missed posts: none. All 448 past-due queue items carry a done field; 0 holds (no V52 holds). Nothing posted by the watchdog this run.
 - TikTok backlog: 103 past-due items all have a scheduled buffer_id; none missing.
