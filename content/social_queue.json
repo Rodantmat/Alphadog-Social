@@ -10731,7 +10731,14 @@
   "at": "2026-12-31T20:00:00Z",
   "caption": "The firefall began in the 1870s, started by hotel owner James McCauley; accounts disagree on the exact year. Every evening at nine o'clock the fire was pushed off Glacier Point and fell about three thousand feet in a long glowing stream while crowds cheered.\n\nPhoto: Unknown authorUnknown author (public domain). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/2dYBfdbyqs4",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "17921249079590998",
+   "permalink": "https://www.instagram.com/reel/DhoDkERNhd3/",
+   "posted": "2026-12-31T20:12:10+0000",
+   "via": "video_url",
+   "at": "2026-12-31T20:09:24Z"
+  }
  },
  {
   "id": "yos18_fb",
@@ -10739,7 +10746,40 @@
   "file": "yo_p3_yos18.mp4",
   "at": "2026-12-31T20:00:00Z",
   "caption": "The firefall began in the 1870s, started by hotel owner James McCauley; accounts disagree on the exact year. Every evening at nine o'clock the fire was pushed off Glacier Point and fell about three thousand feet in a long glowing stream while crowds cheered.\n\nPhoto: Unknown authorUnknown author (public domain). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/2dYBfdbyqs4"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/2dYBfdbyqs4",
+  "done": {
+   "video_id": "1723046319478941",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1168754332590225"
+   },
+   "permalink": "https://www.facebook.com/reel/1723046319478941/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 34587499
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-31T20:12:23+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1723046319478941_1724972729368865"
+   },
+   "status_errors": null,
+   "at": "2026-12-31T20:09:24Z"
+  }
  },
  {
   "id": "yos19_ig",
