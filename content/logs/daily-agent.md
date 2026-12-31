@@ -261,3 +261,14 @@ RUN START 2026-12-29 PT (scheduled catch-up agent, fired 12-30 21:35Z)
 LAST_OK_DATE=2026-12-09
 
 RUN START 2026-12-30 21:23 PT (scheduled catch-up agent)
+
+### Daily agent run 2026-12-30 PT / 12-31 05:23Z (days 12-10..12-30 NOT marked OK)
+1. POSTS: nothing overdue. social_queue.json: 616 items, 158 not done, next 12-31T19:00Z, last 2027-01-20T01:00Z (lead well above 5 days). social-post runs 12-31 01:05Z, 01:14Z, 02:05Z success. Latest public YT Short m9xCpiOMfJk 12-30 20:00Z; FB post 12-30 20:11Z present in latest.json. Per-platform live check not done (no browser session).
+2. SHORTS -> FILM LINKS: BLOCKED. connectedFolders empty; device_request_folder_access for D:\_Organizer refused ("can't be granted"). Last full pass 12-11 09:35 PT. Cloud yt-link runs 52857060415 (12-30 22:54Z), 52872112029 (12-31 00:38Z), 52887502096 (12-31 02:36Z) failed (Studio login dead).
+3. AUDIO/SPOTIFY: not attempted (needs PC runner). Yosemite films 7DlePjGTv80, p2HPcGsLNyQ, 2dYBfdbyqs4 still no film-map entry / ES+PT dubs. Spotify Creators session dead. Zion film PT still failed.
+4. METRICS (latest.json 12-30 20:18Z): subs 61; channel views 82,019; 144 videos; FB followers 151. Instagram metrics still fail (token expired 12-24, OAuthException 190). TikTok listing 0. Studio-only numbers and Spotify plays not collectable unattended.
+5. HEALTH: failures last ~8 h: yt-link x3 (login dead). Rest success/cancelled-superseded.
+- Note: appended via bridge file-text option (gh api write is blocked by proxy), no data lost.
+- Owner action: 21st day pending; connect D:\_Organizer in the Claude desktop app (interactive session) for link pass, Yosemite film map/dubs (3 films), Spotify re-login; refresh Instagram token (long-lived).
+
+LAST_OK_DATE=2026-12-09
