@@ -1476,7 +1476,12 @@
   "file": "ys_y2s2.mp4",
   "due": "2027-01-04T03:00:00Z",
   "service": "tiktok",
-  "text": "Thirty-five of the fort's buildings are still standing, and they're still the park's headquarters. If you've ever driven through Mammoth, you've driven through an old cavalry post.\\n\\nVideo: the channel's own footage from Yellowstone (October 2021). Photos and prints: National Park Service, Library of Congress, USGS, Internet Archive and Wikimedia Commons (public domain).\\n\\n▶ Full part on YouTube: search AlphaDog Studio, When the Cavalry Guarded the Geysers\\n\\n#Yellowstone #YellowstoneNationalPark #History #NationalParks"
+  "text": "Thirty-five of the fort's buildings are still standing, and they're still the park's headquarters. If you've ever driven through Mammoth, you've driven through an old cavalry post.\\n\\nVideo: the channel's own footage from Yellowstone (October 2021). Photos and prints: National Park Service, Library of Congress, USGS, Internet Archive and Wikimedia Commons (public domain).\\n\\n▶ Full part on YouTube: search AlphaDog Studio, When the Cavalry Guarded the Geysers\\n\\n#Yellowstone #YellowstoneNationalPark #History #NationalParks",
+  "scheduled": {
+   "buffer_id": "6b36116e0ddb17bb3e506661",
+   "at": "2026-12-31T08:25:14Z",
+   "due": "2027-01-04T03:00:00Z"
+  }
  },
  {
   "mode": "post",
