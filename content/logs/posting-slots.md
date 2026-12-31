@@ -728,3 +728,13 @@ OK - run 52819689603 (social-post, dispatched 19:05 UTC = 11:05 PT Stories slot)
 - Non-fatal: download-artifact "shorts"/"promo" not found (steps still succeeded; footage-branch fallback used).
 - Run ids used: 52875822165.
 - Log write: content/logs/posting-slots.md, trimmed to newest 150 entries.
+
+## 2026-12-31 02:13 UTC OK
+- Slot: 18:05 PT Stories (Wed Dec 30). Run 52883628629 (social-post, success; created 02:05:50Z, triggered with no inputs).
+- POSTED: yot17 instagram story media 18404508592160421 (OK 02:11Z); facebook story video 1460650636150754 (OK 02:12Z, processing). Stories return no permalink.
+- Queue check: only past-due undone item was yot17 (due 02:00Z), now posted. No retries needed.
+- TikTok backlog -> Buffer: nothing to feed (no unscheduled items due within 4 days).
+- V52 HOLDS: none. Guard: "GUARD ok: nothing to hold".
+- Non-fatal: download-artifact "shorts"/"promo" not found (steps still succeeded; footage-branch fallback used).
+- Run ids used: 52883628629.
+- Log write: content/logs/posting-slots.md, 76 entries (under the 150 cap).
