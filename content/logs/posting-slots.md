@@ -614,7 +614,7 @@ Runs used: 50378160780 (social-post), 50380201144, 50377937154 (for reference).
 - Next due: stories 18:05 PT (2026-12-29 02:05Z) run.
 - Run ids used: 52422304487.
 
-## ## 2026-12-29 02:10 UTC OK
+## 2026-12-29 02:10 UTC OK
 Run 52430366249 (social-post, dispatched 02:05Z = 18:05 PT Stories). Conclusion: success; V52 guard, V48 gate, TikTok backlog, Post all green.
 Posted (Stories): yot13_ig media 18120294815466090; yot13_fb video 2269078263992198 (post 1069820269510718, Page video processing).
 Due and not posted after run: none. Retries: none needed.
@@ -747,3 +747,13 @@ OK - run 52819689603 (social-post, dispatched 19:05 UTC = 11:05 PT Stories slot)
 - V52 HOLDS: none. Guard: "GUARD ok: nothing to hold".
 - Non-fatal: download-artifact "shorts"/"promo" not found (steps still concluded success; no post affected).
 - Log write: social_put_file on content/logs/posting-slots.md.
+
+## 2026-12-31 20:14 UTC OK
+- Slot: 12:05 PT Reels (social-post.yml dispatch). Run 53030383797 (success; all steps green; V52 guard ran with no HELD lines; no DUPLICATE BLOCKED lines).
+- Posted yos18_ig https://www.instagram.com/reel/DhoDkERNhd3/ (IG ProcessingFailedError on attempts 1 and 2; recovered via public video_url fallback); yos18_fb https://www.facebook.com/reel/1723046319478941/
+- TikTok backlog -> Buffer: nothing to feed (no items due within 4 days).
+- V52 HELD: none.
+- Due-check after run: no past-due unposted items, so no only= retries. Next pending: yos19 due 2027-01-01 01:00Z.
+- Non-fatal: download-artifact "shorts" and "promo" not found; footage-branch fallback ran and the post step succeeded.
+- Log written via social_put_file.
+- Run ids: 53030383797
