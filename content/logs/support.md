@@ -63,23 +63,8 @@ Idle runs (last list run 52812130456, items: []): no new messages, answered 0, e
 ## 2026-12-30 19:31 UTC to 2026-12-30 21:26 UTC OK (condensed)
 Idle runs (last list run 52842681993, items: []): no new messages, answered 0, escalated 0, spam 0. Slow runs (~4 min).
 
-## 2026-12-30 22:26 UTC OK
-No new messages (list run 52852225690, items: []): answered 0, escalated 0, spam 0. Slow run (~4 min).
+## 2026-12-30 22:26 UTC to 2026-12-31 04:27 UTC OK (condensed)
+Hourly idle runs (last list run 52900801073, items: []): no new messages, answered 0, escalated 0, spam 0. Slow runs (~4 min; one stuck at checkout step but completed).
 
-## 2026-12-30 23:30 UTC OK
-No new messages (list run 52861282521, items: []): answered 0, escalated 0, spam 0. Slow run (~4 min).
-
-## 2026-12-31 00:26 UTC OK
-No new messages (list run 52869826133, items: []): answered 0, escalated 0, spam 0. Slow run (~4 min).
-
-## 2026-12-31 01:27 UTC OK
-No new messages (list run 52878081589, items: []): answered 0, escalated 0, spam 0. Slow run (~4 min).
-
-## 2026-12-31 02:28 UTC OK
-No new messages (list run 52885766566, items: []): answered 0, escalated 0, spam 0. Slow run (~4 min).
-
-## 2026-12-31 03:27 UTC OK
-No new messages (list run 52893327632, items: []): answered 0, escalated 0, spam 0. Slow run (~4 min).
-
-## 2026-12-31 04:27 UTC OK
-No new messages (list run 52900801073, items: []): answered 0, escalated 0, spam 0. Slow run (~4 min, stuck at checkout step).
+## 2026-12-31 05:26 UTC OK
+No new messages (list run 52908018648, items: []): answered 0, escalated 0, spam 0. Slow run (~4 min).
