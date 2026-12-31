@@ -548,3 +548,10 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - Runs used: 52883628629, 52876999230, 52875822165, 52887499018, 52887502096, 52872112029, 52857060415.
 - Log write: this entry written with social_put_file.
 
+## 2026-12-31 19:35 UTC ALERT
+- ALERT: yt-link run 52956765091 (11:30Z) failed at step "Link" (exit code 2; studio status: login, i.e. the YouTube Studio session is not signed in; it used a rolling copy from 2026-11-29). Recurring: same failure as the last 3 runs. Backup dispatch not due (only on the 02:35Z run), so not dispatched. Needs a fresh YT_STUDIO_SESSION from the owner.
+- Missed posts: none. All 460 past-due items in social_queue.json have a done record; 0 holds, 0 V52 holds.
+- TikTok backlog: all 106 past-due items have a scheduled field; 0 unscheduled.
+- social-post runs seen: 53022419975 (19:06Z), 53001247901 (16:39Z), 52930960263 (08:24Z), all success. A 4th-latest run is not in the 30 runs returned; not checked.
+- yt-followup: no pending comment_*.json due (earliest after=2027-01-01T01:06Z); not dispatched.
+- Run ids used: 52956765091, 53022419975, 53001247901, 52930960263, 53019817987 (yt-followup, last success 18:47Z).
