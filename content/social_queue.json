@@ -11177,14 +11177,29 @@
   "platform": "instagram_story",
   "file": "yo_p3_yot17.mp4",
   "at": "2026-12-31T02:00:00Z",
-  "story_v2": "Nearly 3,600 feet of granite | yosemite3"
+  "story_v2": "Nearly 3,600 feet of granite | yosemite3",
+  "done": {
+   "media_id": "18404508592160421",
+   "story": true,
+   "at": "2026-12-31T02:11:19Z"
+  }
  },
  {
   "id": "yot17_fb",
   "platform": "facebook_story",
   "file": "yo_p3_yot17.mp4",
   "at": "2026-12-31T02:00:00Z",
-  "story_v2": "Nearly 3,600 feet of granite | yosemite3"
+  "story_v2": "Nearly 3,600 feet of granite | yosemite3",
+  "done": {
+   "video_id": "1460650636150754",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1190860279990693"
+   },
+   "story": true,
+   "at": "2026-12-31T02:11:19Z"
+  }
  },
  {
   "id": "yot18_ig",
