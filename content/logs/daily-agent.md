@@ -259,3 +259,5 @@ RUN START 2026-12-29 PT (scheduled catch-up agent, fired 12-30 21:35Z)
 - Owner action: 20th day pending; open Claude desktop app + interactive session with D:\_Organizer for link pass, Yosemite film map/dubs (3 films), Spotify re-login; refresh Instagram metrics token (use a long-lived one).
 
 LAST_OK_DATE=2026-12-09
+
+RUN START 2026-12-30 21:23 PT (scheduled catch-up agent)
