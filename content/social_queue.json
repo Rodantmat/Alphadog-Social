@@ -11206,14 +11206,29 @@
   "platform": "instagram_story",
   "file": "yo_p3_yot18.mp4",
   "at": "2026-12-31T19:00:00Z",
-  "story_v2": "47 days on The Nose | yosemite3"
+  "story_v2": "47 days on The Nose | yosemite3",
+  "done": {
+   "media_id": "18130443236058910",
+   "story": true,
+   "at": "2026-12-31T19:09:49Z"
+  }
  },
  {
   "id": "yot18_fb",
   "platform": "facebook_story",
   "file": "yo_p3_yot18.mp4",
   "at": "2026-12-31T19:00:00Z",
-  "story_v2": "47 days on The Nose | yosemite3"
+  "story_v2": "47 days on The Nose | yosemite3",
+  "done": {
+   "video_id": "1194773336581421",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "2644900365988361"
+   },
+   "story": true,
+   "at": "2026-12-31T19:09:49Z"
+  }
  },
  {
   "id": "yot19_ig",
