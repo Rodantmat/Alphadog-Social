@@ -525,3 +525,14 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - Runs used: 52830686210, 52829933385, 52819689603, 52755563731, 52738039208, 52835180719.
 - Log write: this entry written with social_put_file.
 
+## 2026-12-31 01:36 UTC ALERT
+- ALERT: yt-link FAILING again: run 52872112029 (2026-12-31 00:38Z) and run 52857060415 (2026-12-30 22:54Z), both step "Link" exit code 2; studio status: login (YouTube Studio session expired; rolling copy from 2026-11-29). Owner must log in to YouTube Studio and refresh content/private/yt_studio_session.enc. Related-video links are not being applied.
+- Missed social posts: none. Queue: 456 past-due items, all carry done; 0 undone past-due, 0 held (no hold field in queue), 0 dry-run. TikTok backlog: 0 past-due unscheduled.
+- Posted now: none needed.
+- V52 holds: none (no held items in queue).
+- social-post last 4 runs: 52876999230, 52875822165, 52830686210, 52829933385: all success, none failed.
+- yt-followup: 40 comment_*.json pending; 39 not due. 30uDPhsxaXk due at 2026-12-31 01:06Z, 29.7 min past at check time (threshold is more than 30 min), not dispatched; next run should pick it up.
+- Backup yt-link dispatch: not applicable (this run was 17:35 PT, not the 18:35 PT window); not dispatched.
+- Runs used: 52876999230, 52875822165, 52830686210, 52829933385, 52872112029, 52857060415, 52849679566, 52835180719.
+- Note: content/COMPASS.md returns 404; the file is content/channel/COMPASS.md (read it for the gates).
+- Log write: this entry written with social_put_file.
