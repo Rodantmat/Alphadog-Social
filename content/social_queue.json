@@ -10675,7 +10675,13 @@
   "at": "2026-12-31T01:00:00Z",
   "caption": "In 1927 the Ahwahnee Hotel opened in the valley, built from granite, timber, and concrete stained to look like redwood. In 1933 the Wawona Tunnel opened, 4,233 feet long. At its east end is the viewpoint called Tunnel View.\n\nPhoto: Mark James Miller (CC BY-SA 3.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/2dYBfdbyqs4",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "17958124308049054",
+   "permalink": "https://www.instagram.com/reel/DhmA9YCucb6/",
+   "posted": "2026-12-31T01:10:37+0000",
+   "at": "2026-12-31T01:10:09Z"
+  }
  },
  {
   "id": "yos17_fb",
@@ -10683,7 +10689,40 @@
   "file": "yo_p3_yos17.mp4",
   "at": "2026-12-31T01:00:00Z",
   "caption": "In 1927 the Ahwahnee Hotel opened in the valley, built from granite, timber, and concrete stained to look like redwood. In 1933 the Wawona Tunnel opened, 4,233 feet long. At its east end is the viewpoint called Tunnel View.\n\nPhoto: Mark James Miller (CC BY-SA 3.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/2dYBfdbyqs4"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/2dYBfdbyqs4",
+  "done": {
+   "video_id": "1654499323030330",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1167758409356484"
+   },
+   "permalink": "https://www.facebook.com/reel/1654499323030330/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 34319770
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2026-12-31T01:10:47+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1654499323030330_2808328902918168"
+   },
+   "status_errors": null,
+   "at": "2026-12-31T01:10:09Z"
+  }
  },
  {
   "id": "yos18_ig",
