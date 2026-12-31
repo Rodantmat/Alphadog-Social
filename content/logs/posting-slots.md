@@ -1,109 +1,5 @@
 # Posting slots report log
 
-## 2026-12-01 20:10 UTC ALERT
-- Slot: 12:05 PT Reels (Tue Dec 1). Run 46733883873 (social-post, success; created 20:06:17Z, triggered with no inputs).
-- ALERT (held, not missed by the bot): z5s4 ig/fb (due 2026-12-01 20:00Z) and z5s5 ig/fb (due 2026-12-02 01:00Z) are HELD by the publish guard: "HOLD 2026-11-30 owner: photos only, no own clips (rule I37/I40); rebuild with own D: clips before posting". The hold text does not say V52, but these are the known COMPASS holds. Not posted, not forced, not un-held. Needs own D: clips rebuild or owner decision.
-- Queue check: no past-due undone items without hold; z6s1-z6s3 not yet due. No retries needed.
-- TikTok backlog -> Buffer: "nothing to feed" (no unscheduled items due within 4 days).
-- Guard: "GUARD ok: nothing to hold" (publish_guard); no DUPLICATE BLOCKED lines; non-fatal download-artifact "shorts"/"promo" not found, footage-branch fallback succeeded.
-- V52 HELD: none reported as V52 by the guard this run.
-- Run ids used: 46733883873.
-
-## 2026-12-02 01:10 UTC ALERT
-- Slot: 17:05 PT Reels (Mon Dec 1). Run 46784451103 (social-post, success; created 01:06:01Z, triggered with no inputs). Nothing posted: the publish guard held the two due items, so Post had nothing to send.
-- ALERT, still missing: z5s4 ig/fb (due 2026-12-01 20:00Z) and z5s5 ig/fb (due 2026-12-02 01:00Z) are HELD with "HOLD 2026-11-30 owner: photos only, no own clips (rule I37/I40); rebuild with own D: clips before posting". The hold text does not contain "V52", but it is the same photos-only look-alike case the owner blocked, so they were not forced or un-held. Needs own D: clips rebuild or an owner decision.
-- V52 HELD: none tagged V52 in this run.
-- Queue check (queue fetched 01:06Z): 246 items, 10 undone; the only past-due undone items are the 4 held ones above; no retries needed; next pending z6s1-z6s3 (not yet due).
-- Non-fatal: download-artifact "shorts"/"promo" not found; footage-branch fallback succeeded. No DUPLICATE BLOCKED lines; no workflow step broken.
-- TikTok backlog -> Buffer: nothing to feed (no unscheduled items due within 4 days).
-- Run ids used: 46784451103.
-
-## 2026-12-02 02:12 UTC ALERT
-- Slot: 18:05 PT Stories (Mon Dec 1). Run 46792451724 (social-post, success; created 02:05:59Z, triggered with no inputs).
-- Nothing posted by the run: the Post step held the due items (z5s4, z5s5 below), so nothing was sent.
-- ALERT, still missing: z5s4 ig/fb (due 2026-12-01 20:00Z) and z5s5 ig/fb (due 2026-12-02 01:00Z) are HELD with "HOLD 2026-11-30 owner: photos only, no own clips (rule I37/I40); rebuild with own D: clips before posting". No "V52" text in the hold. Not forced, not un-held. Needs own D: clips rebuild or an owner decision.
-- V52 HELD: none tagged V52 in this run.
-- Queue check (queue fetched after the run): 246 items; the only past-due undone items are the 4 held ones; z6s1-z6s3 (due 2026-12-02 20:00Z onward) not yet due. No retries needed.
-- Non-fatal: download-artifact "shorts"/"promo" not found; footage-branch fallback succeeded. No DUPLICATE BLOCKED lines; no workflow step broken.
-- TikTok backlog -> Buffer: step succeeded; no scheduled item was reported in the run log.
-- Run ids used: 46792451724.
-
-## 2026-12-04 02:14 UTC OK
-- Slot: 11:05 PT Stories (Thu Dec 3). Run 47248982331 (social-post, success). Triggered run; log read after completion.
-- Posted st1_ig story (media_id 18120445337521267; stories have no permalink)
-- Posted st1_fb story (video_id 2125582561414384, post_id 1736085578220130)
-- V52 guard: GUARD ok, nothing to hold. No "V52 HELD" items. No DUPLICATE BLOCKED lines.
-- TikTok backlog -> Buffer: step ran, log shows "pending: 9"; no explicit scheduled-count line found in log, not confirmed.
-- Non-fatal: download-artifact "shorts" and "promo" not found (expired); job continued and concluded success.
-- Queue check: only st1 was due and unposted; nothing overdue left. Queue holds on gs11-14, st11-14, gs21-23, st21-24 are V53 health-monitor holds (not V52), not forced.
-- Next due: gs2 / st2 at 19:00-20:00Z Dec 4.
-
-## 2026-12-06 19:12 UTC OK
-- Slot: 11:05 PT Stories (Sun Dec 6). Run 47689297056 (social-post, success).
-- Posted st6_ig story (media_id 18071810165620012; stories have no permalink)
-- Posted st6_fb story (video_id 1899536737870367, post_id 1969990987499187)
-- V52 guard: ran, no HELD items, no "V52 HELD" lines. No DUPLICATE BLOCKED lines.
-- TikTok backlog -> Buffer: "nothing to feed" (no new items due within 4 days).
-- Non-fatal: download-artifact "shorts" and "promo" not found (expired); job continued and concluded success.
-- Queue check: no past-due unposted items; nothing to catch up. Next due: gs6_ig/gs6_fb at 20:00Z (12:00 PT Dec 6).
-
-## 2026-12-07 20:07 UTC OK
-- Slot: 12:05 PT Reels. Run 47907341322 (social-post, success). Guard: "GUARD ok: nothing to hold" (no V52 holds).
-- Due check: no past-due unposted items; "Anything due?" returned due=no, so Post step skipped. Nothing posted this run.
-- TikTok backlog -> Buffer: "nothing to feed" (no items due within 4 days needed feeding).
-- Queue check: no past-due unposted items, no holds. Next due: gs11_ig/gs11_fb and st11 at 01:00Z/02:00Z Dec 8; st11 Stories slot at 02:00Z.
-- Non-fatal: download-artifact "shorts" and "promo" steps skipped (no posts to make).
-- Note: social_get_file could not return this file in-session (51 KB, over output limit); appended via git commit to main instead of social_put_file.
-
-## 2026-12-08 01:13 UTC OK
-- Slot: 17:05 PT Reels (Mon Dec 7). Run 47959626396 (social-post, success). Trigger: social_trigger_workflow, no inputs.
-- V52 guard: ran, no HELD lines. Duplicate guard: no DUPLICATE BLOCKED lines.
-- Posted gs11_ig https://www.instagram.com/reel/DgqywMNRHZF/ (IG OK on first try)
-- Posted gs11_fb https://www.facebook.com/reel/1181886110902720/ (FB publish complete)
-- TikTok backlog -> Buffer: "nothing to feed" (no items due within 4 days needed scheduling).
-- Queue check: no past-due unposted, unheld items after run. Next due: st11_ig/st11_fb 02:00Z (18:00 PT Stories), gs12_ig/gs12_fb 20:00Z.
-- Non-fatal: none in post job; all steps success.
-- Note: social_get_file returns this file over the output limit; appended via git commit to main (same method as the prior run).
-
-## 2026-12-08 02:12 UTC OK
-- Slot: 18:05 PT Stories (Mon Dec 7, due 02:00Z). Run 47968018441 (social-post, success). Trigger: social_trigger_workflow, no inputs.
-- Posted st11_ig (IG story, media_id 18135665581775341, OK first try).
-- Posted st11_fb (FB story, video_id 1621123189327182, post_id 2583955055423345, processing).
-- V52 guard: ran, no HELD lines. Duplicate guard: no DUPLICATE BLOCKED lines. No V52 holds.
-- TikTok backlog -> Buffer: "nothing to feed" (no items due within 4 days needed scheduling).
-- Queue check: no past-due unposted items after run. Next due: gs12_ig/gs12_fb 20:00Z.
-- Non-fatal: download-artifact steps logged "Artifact not found for name: shorts/promo" but steps concluded success; post step success.
-- Log written by git append to origin/main (social_put_file not used: file exceeds tool size limit).
-
-## 2026-12-08 19:16 UTC OK
-- Slot: 11:05 PT Stories (Mon Dec 8, due 19:00Z). Run 48137994573 (social-post, success). Trigger: social_trigger_workflow, no inputs.
-- Posted st12_ig (IG story, media_id 18378542008214791).
-- Posted st12_fb (FB story, video_id 1858097495530280, post_id 1478295424282774, processing).
-- V52 guard: ran, no HELD lines. Duplicate guard: no DUPLICATE BLOCKED lines. No V52 holds.
-- TikTok backlog -> Buffer: "nothing to feed" (no items due within 4 days needed scheduling).
-- Queue check: no past-due unposted items after run. Next due: gs12_ig/gs12_fb 20:00Z (12:05 PT Reels), st13 02:00Z.
-- Non-fatal: download-artifact "shorts" and "promo" not found; steps concluded success; post step success.
-- Log written by git append to origin/main (social_put_file not used: file exceeds tool size limit).
-
-## 2026-12-09 01:20 UTC OK
-- OK: social-post run 48201885479 finished success. Nothing failed, nothing missing, no ALERT.
-- Posted on time (due 01:00Z): gs13 Grand Canyon P2 Reel. IG https://www.instagram.com/reel/DgtXqK_o-sG/ and FB https://www.facebook.com/reel/1855272588932569/ (Stories were not due this slot).
-- Due-check after run: no past-due unposted item, so no only= retries. Next pending: st13 02:00Z, st14 19:00Z, gs14 20:00Z, then GC P3 items to 12-11.
-- TikTok backlog: nothing new scheduled this run (items due within 4 days already have Buffer ids).
-- V52 holds: none. Guard ran with no HELD lines and no hold fields in the queue. Duplicate guard: no DUPLICATE BLOCKED lines.
-- Non-fatal: download-artifact "shorts" and "promo" not found (same as prior runs); the workflow steps still concluded success.
-- Log written by git append to origin/main (social_put_file not used: file is about 54K characters).
-- Run ids: 48201885479
-
-## 2026-12-09 19:15 UTC OK
-- Slot: 11:05 PT Stories (run dispatched by scheduled task). Run 48381760091 (social-post, success; all steps green).
-- Posted st14_ig https://www.instagram.com/ (IG story media 18144349198548140)
-- Posted st14_fb (FB story video 1561806922474104, status Processing)
-- Past-due and unposted: none. Next pending: gs14_ig/gs14_fb due 2026-12-09 20:00Z (12:00 PT), not yet due.
-- TikTok backlog -> Buffer step succeeded; no new TikTok lines in run log.
-- V52 HELD: none. V47 DUPLICATE BLOCKED: none.
-- No retries needed. Log written by git commit to main (social_put_file not used; file too large to round-trip).
-
 ## 2026-12-09 20:15 UTC OK
 - Slot: 12:05 PT Reels (social-post.yml dispatch). Run 48393671010 (success; all steps green; V52 guard ran with no HELD lines; no DUPLICATE BLOCKED lines).
 - Posted gs14_ig https://www.instagram.com/reel/DgvaAznhmeP/ (media 18006502844798406)
@@ -785,3 +681,50 @@ OK - run 52819689603 (social-post, dispatched 19:05 UTC = 11:05 PT Stories slot)
 - Not touched: a second social-post run 52830686210 (created 20:10:26Z, not dispatched by this task) was still in progress at 20:14Z; its log was not yet readable.
 - Run ids used: 52829933385.
 
+## 2026-12-30 01:13 UTC OK
+- Run 52651537380 (social-post, dispatched 01:05 UTC): success. Publish guard ran: "GUARD ok: nothing to hold", so no V52 holds. Duplicate guard: no DUPLICATE BLOCKED lines.
+- Due at 01:00 UTC and posted: yos15_ig https://www.instagram.com/reel/DhjcVsCpGtC/ and yos15_fb https://www.facebook.com/reel/1133256556381884/ (both "OK").
+- Retries: none needed. Nothing else due and unposted.
+- TikTok backlog -> Buffer: nothing to feed (no items due within 4 days).
+- V52 HELD: none.
+- Non-fatal: artifact downloads "shorts" and "promo" not found; the step still passed.
+- Log saved: queue commit "social: post log" pushed to main.
+Run ids: 52651537380
+
+## 2026-12-30 02:14 UTC OK
+- Run 52659936861 (social-post, 18:05 PT slot) finished success. Posted yot15_ig (Instagram story, media 18407373103205443) and yot15_fb (Facebook story, video 2073245456694429, post 1878948450083772).
+- Queue after run: no due item left unposted, no retries needed. 166 items still pending, next due 19:00Z (11:00 PT).
+- TikTok backlog step passed. Its feed result was not in the log I read, so the number scheduled into Buffer is unverified.
+- V52 HELD: none (no HOLD or V52 lines in the log, no held items in the queue).
+- Non-fatal: artifact downloads "shorts" and "promo" reported not found; the post step still passed.
+- Log entry written to content/logs/posting-slots.md.
+Run ids: 52659936861
+
+## 2026-12-30 19:14 UTC OK
+OK - run 52819689603 (social-post, dispatched 19:05 UTC = 11:05 PT Stories slot) concluded success; Post step success.
+- Posted: yot16_ig (Instagram Story, media_id 17920989693487461); yot16_fb (Facebook Story, video_id 1542689357713754, post_id 2455340261951897, status Video is Processing).
+- V52 guard: ran, no HELD lines; no V52 holds. V47 DUPLICATE BLOCKED: none seen.
+- TikTok backlog -> Buffer: nothing to feed (no items due within 4 days).
+- Overdue unposted queue items (at <= now, no done, no hold): 0. Pending next: yos16 (Reels) 2026-12-30 20:00Z, yot17 2026-12-31 02:00Z.
+- Note (non-blocking): download-artifact steps logged "Artifact not found" for shorts and promo; the steps still concluded success and posting was unaffected.
+- Log write: queue log merged via merge_queue_log.py, post log committed.
+
+## 2026-12-30 20:16 UTC OK
+- Slot: 12:05 PT Reels (Wed Dec 30). Run 52829933385 (social-post, success; created 20:06:00Z, no inputs, ref main).
+- Posted: yos16_ig https://www.instagram.com/reel/DhlemGvBX1g/ and yos16_fb https://www.facebook.com/reel/1176058191977375/ (both OK).
+- Queue check (616 items): no past-due undone items without hold; earliest pending is yos17 due 2026-12-31 01:00Z. No retries or only= dispatches needed.
+- V52 guard ran: no HELD lines, no DUPLICATE BLOCKED lines; no hold entries in the queue. V52 HELD: none.
+- TikTok backlog -> Buffer: "nothing to feed" (0 items scheduled this run).
+- Non-fatal download-artifact "shorts"/"promo" not found again; footage-branch fallback succeeded.
+- Not touched: a second social-post run 52830686210 (created 20:10:26Z, not dispatched by this task) was still in progress at 20:14Z; its log was not yet readable.
+- Run ids used: 52829933385.
+
+## 2026-12-31 01:12 UTC OK
+- Slot: 17:05 PT Reels (Wed Dec 30). Run 52875822165 (social-post, success; created 01:05:53Z, triggered with no inputs).
+- POSTED: yos17 instagram https://www.instagram.com/reel/DhmA9YCucb6/ and facebook https://www.facebook.com/reel/1654499323030330/ (both OK, published 01:10Z).
+- Queue check: no past-due undone items without hold (earliest undone yot17 due 2026-12-31 02:00Z). No retries needed.
+- TikTok backlog -> Buffer: scheduled ys_y3s1.mp4 (Buffer post 6b35aaa16fcef7f14c45da2a, due 2027-01-04); 33 pending in Buffer.
+- V52 HOLDS: none. Guard: "GUARD ok: nothing to hold".
+- Non-fatal: download-artifact "shorts"/"promo" not found (steps still succeeded; footage-branch fallback used).
+- Run ids used: 52875822165.
+- Log write: content/logs/posting-slots.md, trimmed to newest 150 entries.
