@@ -101,3 +101,10 @@
 - Studio session still rejected (I17, 35th report): yt-link cron did not run today; dispatched once 22:54Z (run 52857060415), failed at step "Link" (login); not retried. OWNER: re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION.
 - IG metrics token still expired (I51, 7th report); TikTok metrics still 0 videos (I52). Posting fine. All other runs green; 0 past due, 0 holds, 0 duplicates, lead ~20 d on all platforms (IG/FB Reels to 2027-01-20, Stories 01-19, TikTok 01-20).
 - Subs 61 (+4/7 d), views 82,019 (+13.1k/7 d), long-form ~122.8 h of 8,000 (~2 h/day vs ~22 needed). Shorts median 563; nothing newly >=3x. Details: content/metrics/health_2026-12-30.md.
+
+## 2026-12-31T23:00Z ALERT
+- Studio session still rejected (I17, 36th report): yt-link cron did not run today; dispatched once 22:55Z (run 53051759304), failed at step "Link" (status: login); not retried. OWNER: re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION.
+- NEW (I54): spotify-keepalive 22:49Z failed NOT_LOGGED_IN (SPOTIFY_CREATORS_SESSION); not retried. IG metrics token still expired (I51, 8th report); TikTok metrics still 0 videos (I52, 4th day).
+- Otherwise green: social-post, comment-sweep, metrics-daily (20:35Z), yt-followup. 0 past due, 0 holds (no V52/V53), lead ~20 d (IG/FB Reels to 2027-01-20, TikTok 01-20). Yosemite full film public 20:00Z today.
+- Subs 61 (+4/7 d), views 84,422 (+13.6k/7 d), long-form ~124 h of 8,000 (~2 h/day vs ~22 needed). Shorts median 733; nothing >=3x (2,199). Details: content/metrics/health_2026-12-31.md.
+
