@@ -546,3 +546,13 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - yt-followup: no content/pending comment_*.json has an after time more than 30 min past (earliest after 2027-01-01T01:06Z). Last run 53019817987 success.
 - yt-link FAILURE: run 52956765091 (2026-12-31 11:30Z), step Link failed with status login. The YouTube Studio session needs renewing; no success since. Not dispatched by this run (this is the 12:35 PT run; backup dispatch is for the 18:35 PT run).
 - Run ids used: 53030383797, 53022419975, 53001247901, 53019817987, 52956765091.
+## 2027-01-01 01:35 UTC ALERT
+- Posts missed: 0. social_queue.json: 616 items; no past-due item without "done" (or dry_run) and unheld; last 12 h all posted (yos15-yos19, yot15-yot19). Not yet due: yot19 (02:00Z), yos20 (20:00Z). No V52 holds in the past-due set. Nothing posted by this run; no only= overrides; queue not edited.
+- tiktok_backlog.json: 146 items; 0 past-due unscheduled, 0 held.
+- social-post latest: 53066656247 (01:05Z) success, 53048677465 (Dec 31 22:29Z) success. No failures in latest 4.
+- yt-followup: 40 pending comment files, earliest due 2027-01-02 01:06Z; none overdue. Not dispatched.
+- yt-link FAILED: 53065411414 (01:00Z Jan 1 run, 00:55Z) and 53051759304 (Dec 31 22:55Z). Both fail in the "Link" step, exit code 2, log "***studio*** status: login": the YouTube Studio session is rejected (rolling copy from 2026-11-29 23:11 UTC). No linking happened. Owner action: manual YouTube Studio re-login. Backup dispatch not applicable (this run is 01:35Z, not the 02:35Z slot), not dispatched.
+- Also failed in window: spotify-keepalive 53050997490 (Dec 31 22:49Z), not in scope of this check; not re-run.
+- Run ids used: 53066656247, 53048677465, 53065411414, 53051759304, 53050997490.
+- Log: this entry appended; older entries trimmed to keep the newest ~150.
+
