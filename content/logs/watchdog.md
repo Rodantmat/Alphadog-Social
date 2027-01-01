@@ -520,3 +520,14 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - yt-link backup dispatch: not applicable (this is not the 02:35 UTC run). Not dispatched.
 - TikTok backlog: every due item has a scheduled field.
 - Run ids used: 53188541854, 53185187827, 53133371845, 53134030127, 53173167043, 53182681831.
+
+## 2027-01-01 20:36 UTC ALERT
+- Missed posts found: 0 (no queue item past due without a done field; 0 past-due holds).
+- Posted now: none. No only= dispatches.
+- V52 holds: none among past-due items.
+- Queue check: 616 items, 470 past due, all done. Latest social-post runs 53192390538, 53188541854, 53185187827, 53133371845: all success.
+- TikTok backlog: 0 due items without a scheduled field.
+- YouTube comments: 40 pending files. 39 have after in the future. cVRqtP4a-DU has after 2027-01-01T20:06Z (29 min ago, under the 30-min trigger): yt-followup NOT dispatched this run.
+- yt-link: latest run 53134030127 (2027-01-01 11:47Z) FAILED at step Link (scripts/yt_studio_link.py, exit code 2): Studio status login, rolling session from 2026-11-29 no longer signed in. Owner must refresh the YouTube Studio session. No backup dispatch (this is the 12:35 PT run, not 18:35).
+- Run ids used: 53192390538, 53188541854, 53185187827, 53133371845, 53134030127, 53173167043, 53192390538 (log), queue sha d9a9b3d7, tiktok_backlog sha 2fea21c5.
+- Log write: OK.
