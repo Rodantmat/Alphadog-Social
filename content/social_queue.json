@@ -10788,7 +10788,13 @@
   "at": "2027-01-01T01:00:00Z",
   "caption": "In January 2015 Tommy Caldwell and Kevin Jorgeson free climbed the Dawn Wall with hands and feet only, spending 19 days on the wall. On 3 June 2017 Alex Honnold free soloed Freerider with no rope, in 3 hours and 56 minutes.\n\nPhoto: Charles Ng (CC BY 2.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/2dYBfdbyqs4",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18100268099167363",
+   "permalink": "https://www.instagram.com/reel/DholnyygvVw/",
+   "posted": "2027-01-01T01:09:28+0000",
+   "at": "2027-01-01T01:09:00Z"
+  }
  },
  {
   "id": "yos19_fb",
@@ -10796,7 +10802,40 @@
   "file": "yo_p3_yos19.mp4",
   "at": "2027-01-01T01:00:00Z",
   "caption": "In January 2015 Tommy Caldwell and Kevin Jorgeson free climbed the Dawn Wall with hands and feet only, spending 19 days on the wall. On 3 June 2017 Alex Honnold free soloed Freerider with no rope, in 3 hours and 56 minutes.\n\nPhoto: Charles Ng (CC BY 2.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/2dYBfdbyqs4"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/2dYBfdbyqs4",
+  "done": {
+   "video_id": "1424502422925172",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1168972705901721"
+   },
+   "permalink": "https://www.facebook.com/reel/1424502422925172/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 34468992
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2027-01-01T01:09:38+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1424502422925172_1935442161229786"
+   },
+   "status_errors": null,
+   "at": "2027-01-01T01:09:00Z"
+  }
  },
  {
   "id": "yos20_ig",
