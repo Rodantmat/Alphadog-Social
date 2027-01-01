@@ -57,5 +57,5 @@ Idle runs (last list run 53179902994, items: []): no new messages, answered 0, e
 ## 2027-01-01 19:27 UTC to 2027-01-01 21:28 UTC OK (condensed)
 Idle runs (last list run 53201619054, items: []): no new messages, answered 0, escalated 0, spam 0. All succeeded (~4-4.5 min). A redundant second list dispatch (run 53187742258) was made by mistake at 19:27; read-only, no effect.
 
-## 2027-01-01 22:31 UTC OK
-Idle run (list run 53208717621, items: []): no new messages, answered 0, escalated 0, spam 0. Succeeded (~3.5 min).
+## 2027-01-01 22:31 UTC to 2027-01-01 23:27 UTC OK (condensed)
+Idle runs (last list run 53215668660, items: []): no new messages, answered 0, escalated 0, spam 0. All succeeded (~3.5-4 min).
