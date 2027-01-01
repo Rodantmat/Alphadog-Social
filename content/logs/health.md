@@ -108,3 +108,7 @@
 - Otherwise green: social-post, comment-sweep, metrics-daily (20:35Z), yt-followup. 0 past due, 0 holds (no V52/V53), lead ~20 d (IG/FB Reels to 2027-01-20, TikTok 01-20). Yosemite full film public 20:00Z today.
 - Subs 61 (+4/7 d), views 84,422 (+13.6k/7 d), long-form ~124 h of 8,000 (~2 h/day vs ~22 needed). Shorts median 733; nothing >=3x (2,199). Details: content/metrics/health_2026-12-31.md.
 
+## 2027-01-01T23:00Z ALERT
+- Studio session still rejected (I17, 37th report): yt-link cron did not run today; dispatched once 22:53Z (run 53212367386), failed at step "Link" (login); not retried. OWNER: re-export YT_STUDIO_SESSION / YT_GOOGLE_SESSION. IG metrics token still expired (I51, 9th report); TikTok metrics still 0 videos (I52).
+- All other runs green in the last 24 h (social-post, comment-sweep, metrics-daily 20:54Z, yt-followup, trends-parks). 0 past due, 0 holds (no V52/V53), no duplicate files; lead ~19 d (IG/FB Reels to 2027-01-20, Stories 01-19, TikTok 01-20). I45 (13th report): no per-video composition file, V53 unverifiable.
+- YouTube 61 subs (flat vs 12-31), 85,895 views (+1.5k/d), long-form ~125 h of 8,000 (~1 h/day vs ~22 needed). Shorts median 734; none newly >=3x; lowest new: Bridalveil glacier Short 221. RELATED_VIDEO 506 views / 5,815 min, SHORTS 80.9k views. Details: content/metrics/health_2027-01-01.md.
