@@ -11343,14 +11343,29 @@
   "platform": "instagram_story",
   "file": "yo_p3_yot20.mp4",
   "at": "2027-01-01T19:00:00Z",
-  "story_v2": "The Rim Fire burned 250,000 acres | yosemite3"
+  "story_v2": "The Rim Fire burned 250,000 acres | yosemite3",
+  "done": {
+   "media_id": "18114296621215721",
+   "story": true,
+   "at": "2027-01-01T19:12:31Z"
+  }
  },
  {
   "id": "yot20_fb",
   "platform": "facebook_story",
   "file": "yo_p3_yot20.mp4",
   "at": "2027-01-01T19:00:00Z",
-  "story_v2": "The Rim Fire burned 250,000 acres | yosemite3"
+  "story_v2": "The Rim Fire burned 250,000 acres | yosemite3",
+  "done": {
+   "video_id": "1059861983839108",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1132346943219097"
+   },
+   "story": true,
+   "at": "2027-01-01T19:12:31Z"
+  }
  },
  {
   "id": "yot21_ig",
