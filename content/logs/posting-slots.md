@@ -784,3 +784,12 @@ OK - run 52819689603 (social-post, dispatched 19:05 UTC = 11:05 PT Stories slot)
 - V52 holds: none. No HELD or DUPLICATE BLOCKED lines in the run log; no queue item carries a hold.
 - Non-blocking: download-artifact steps logged "Artifact not found" for shorts and promo; the steps still concluded success and the posts went out.
 - Queue merge step succeeded.
+
+## 2027-01-01 20:15 UTC OK
+- Slot: 12:05 PT Reels (social-post.yml dispatch). Run 53192390538 (success; V52 publish guard, V48 gate, TikTok backlog, Post steps all green; no HELD or DUPLICATE BLOCKED lines).
+- Posted yos20_ig https://www.instagram.com/reel/Dhqoc5Zx1Z4/ (media 18135948802867313) and yos20_fb https://www.facebook.com/reel/2271947097529593/.
+- TikTok backlog -> Buffer step succeeded; no TikTok items in the log beyond step status.
+- V52 HELD: none.
+- Due-check: yos20 (due 20:00Z) was the only past-due unposted item; no only= retries needed. Next: yos21 01:00Z, yot21 02:00Z.
+- Non-fatal: download-artifact "shorts" and "promo" not found; footage-branch fallback ran and the post step succeeded.
+- Run ids: 53192390538
