@@ -768,3 +768,11 @@ OK - run 52819689603 (social-post, dispatched 19:05 UTC = 11:05 PT Stories slot)
 - Side note (not a posting slot, not touched): yt-link run 53065411414 (00:55 UTC) concluded failure.
 - Log written via social_put_file.
 - Run ids: 53066656247
+
+## 2027-01-01 02:13 UTC OK
+- Run 53073445548 (social-post, 18:05 PT story slot) conclusion success; all steps success. Posted: yot19_ig (story, media 18201227509354167), yot19_fb (story, video 1852327085977245, FB still processing).
+- Past-due queue items with no done and no hold: 0. Next undone: yot20_ig/yot20_fb at 2027-01-01 19:00 UTC.
+- V52 holds: none (queue has no hold fields; guard step success, no HELD lines seen).
+- TikTok backlog -> Buffer step success (item count not in log excerpt).
+- Watch: download-artifact steps logged 'Artifact not found' for shorts and promo; the run posted anyway via the footage branch.
+- Log step: posting log committed by run 53073445548.
