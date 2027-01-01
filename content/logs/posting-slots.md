@@ -757,3 +757,14 @@ OK - run 52819689603 (social-post, dispatched 19:05 UTC = 11:05 PT Stories slot)
 - Non-fatal: download-artifact "shorts" and "promo" not found; footage-branch fallback ran and the post step succeeded.
 - Log written via social_put_file.
 - Run ids: 53030383797
+
+## 2027-01-01 01:12 UTC OK
+- Slot 17:05 PT Reels (social-post run 53066656247, conclusion success).
+- Posted yos19_ig https://www.instagram.com/reel/DholnyygvVw/ ; yos19_fb https://www.facebook.com/reel/1424502422925172/
+- Due-check after run: no other past-due unposted items (no only= retries needed).
+- TikTok backlog -> Buffer: step succeeded; no pending TikTok items in the queue.
+- V52 HELD: none.
+- Not posted: none.
+- Side note (not a posting slot, not touched): yt-link run 53065411414 (00:55 UTC) concluded failure.
+- Log written via social_put_file.
+- Run ids: 53066656247
