@@ -1502,7 +1502,12 @@
   "file": "ys_y2s3.mp4",
   "due": "2027-01-05T03:00:00Z",
   "service": "tiktok",
-  "text": "Soldiers lived in small stations across the park, sixteen of them by the end. In summer they patrolled on horseback. In winter, they patrolled on skis, sometimes twenty miles a day, sleeping in small backcountry cabins and hunting for poachers' tracks in the snow.\\n\\nVideo: the channel's own footage from Yellowstone (October 2021). Photos and prints: National Park Service, Library of Congress, USGS, Internet Archive and Wikimedia Commons (public domain).\\n\\n▶ Full part on YouTube: search AlphaDog Studio, When the Cavalry Guarded the Geysers\\n\\n#Yellowstone #YellowstoneNationalPark #History #NationalParks"
+  "text": "Soldiers lived in small stations across the park, sixteen of them by the end. In summer they patrolled on horseback. In winter, they patrolled on skis, sometimes twenty miles a day, sleeping in small backcountry cabins and hunting for poachers' tracks in the snow.\\n\\nVideo: the channel's own footage from Yellowstone (October 2021). Photos and prints: National Park Service, Library of Congress, USGS, Internet Archive and Wikimedia Commons (public domain).\\n\\n▶ Full part on YouTube: search AlphaDog Studio, When the Cavalry Guarded the Geysers\\n\\n#Yellowstone #YellowstoneNationalPark #History #NationalParks",
+  "scheduled": {
+   "buffer_id": "6b3717fd57624d7ef787317b",
+   "at": "2027-01-01T03:05:30Z",
+   "due": "2027-01-05T03:00:00Z"
+  }
  },
  {
   "mode": "post",
