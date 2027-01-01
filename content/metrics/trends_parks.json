@@ -1,90 +1,90 @@
 {
  "Zion National Park": {
   "monthly_vs_yellowstone": [
-   0.06,
-   0.06,
-   0.06,
-   0.06,
+   0.062,
+   0.062,
+   0.062,
    0.065,
-   0.063,
-   0.06,
-   0.063,
-   0.06,
-   0.06,
-   0.06,
-   0.06
+   0.065,
+   0.062,
+   0.062,
+   0.067,
+   0.062,
+   0.062,
+   0.062,
+   0.062
   ],
-  "peak_month": 5,
-  "mean_vs_yellowstone": 0.061
+  "peak_month": 8,
+  "mean_vs_yellowstone": 0.063
  },
  "Grand Canyon": {
   "monthly_vs_yellowstone": [
-   0.269,
-   0.281,
-   0.351,
-   0.291,
-   0.294,
-   0.286,
-   0.305,
-   0.31,
-   0.265,
-   0.242,
-   0.234,
-   0.248
+   0.29,
+   0.3,
+   0.393,
+   0.315,
+   0.312,
+   0.298,
+   0.329,
+   0.326,
+   0.289,
+   0.264,
+   0.233,
+   0.247
   ],
   "peak_month": 3,
-  "mean_vs_yellowstone": 0.281
+  "mean_vs_yellowstone": 0.3
  },
  "Yosemite": {
   "monthly_vs_yellowstone": [
+   0.194,
+   0.232,
+   0.215,
+   0.236,
+   0.287,
+   0.298,
+   0.337,
+   0.278,
+   0.227,
    0.188,
-   0.219,
-   0.195,
-   0.222,
-   0.264,
-   0.272,
-   0.316,
-   0.264,
-   0.208,
-   0.174,
-   0.163,
-   0.158
+   0.169,
+   0.172
   ],
   "peak_month": 7,
-  "mean_vs_yellowstone": 0.22
+  "mean_vs_yellowstone": 0.236
  },
  "Glacier National Park": {
   "monthly_vs_yellowstone": [
-   0.06,
-   0.06,
-   0.06,
-   0.06,
-   0.071,
-   0.12,
-   0.12,
-   0.122,
-   0.063,
-   0.057,
-   0.057,
-   0.06
+   0.062,
+   0.062,
+   0.062,
+   0.062,
+   0.093,
+   0.124,
+   0.124,
+   0.129,
+   0.068,
+   0.062,
+   0.062,
+   0.062
   ],
   "peak_month": 8,
-  "mean_vs_yellowstone": 0.076
+  "mean_vs_yellowstone": 0.081
  },
  "Yellowstone": {
   "monthly_vs_yellowstone": [
-   1.315,
-   0.88,
-   0.742,
-   0.699,
-   0.808,
-   0.945,
-   0.887,
-   0.67,
-   0.687,
-   0.687,
-   2.039,
-   1.641
+   1.442,
+   0.965,
+   0.809,
+   0.757,
+   0.871,
+   1.009,
+   0.956,
+   0.722,
+   0.751,
+   0.694,
+   1.591,
+   1.433
   ],
   "peak_month": 11,
   "mean_vs_yellowstone": 1.0
@@ -93,10 +93,10 @@
   "monthly_vs_yellowstone": [
    0.0,
    0.0,
-   0.0,
-   0.006,
-   0.019,
-   0.0,
+   0.003,
+   0.009,
+   0.031,
+   0.003,
    0.003,
    0.0,
    0.0,
@@ -105,7 +105,7 @@
    0.0
   ],
   "peak_month": 5,
-  "mean_vs_yellowstone": 0.002
+  "mean_vs_yellowstone": 0.004
  },
  "Great Smoky Mountains": {
   "monthly_vs_yellowstone": [
@@ -116,168 +116,168 @@
    0.003,
    0.0,
    0.0,
-   0.174,
+   0.186,
    0.006,
    0.003,
    0.0,
    0.0
   ],
   "peak_month": 8,
-  "mean_vs_yellowstone": 0.016
+  "mean_vs_yellowstone": 0.017
  },
  "Death Valley": {
   "monthly_vs_yellowstone": [
-   0.06,
-   0.075,
-   0.068,
-   0.06,
-   0.06,
    0.065,
-   0.093,
-   0.071,
-   0.063,
+   0.077,
+   0.07,
    0.062,
-   0.06,
-   0.065
+   0.062,
+   0.067,
+   0.098,
+   0.076,
+   0.068,
+   0.062,
+   0.062,
+   0.07
   ],
   "peak_month": 7,
-  "mean_vs_yellowstone": 0.067
+  "mean_vs_yellowstone": 0.07
  },
  "Joshua Tree": {
   "monthly_vs_yellowstone": [
-   0.095,
-   0.111,
-   0.12,
-   0.08,
-   0.076,
-   0.06,
-   0.065,
-   0.068,
-   0.06,
+   0.11,
+   0.114,
+   0.124,
+   0.097,
+   0.087,
+   0.067,
+   0.067,
+   0.073,
    0.062,
    0.065,
-   0.093
+   0.084,
+   0.102
   ],
   "peak_month": 3,
-  "mean_vs_yellowstone": 0.08
+  "mean_vs_yellowstone": 0.088
  },
  "Bryce Canyon": {
   "monthly_vs_yellowstone": [
-   0.005,
-   0.039,
-   0.06,
-   0.06,
-   0.06,
-   0.06,
-   0.06,
-   0.06,
-   0.06,
-   0.039,
-   0.005,
-   0.016
+   0.022,
+   0.043,
+   0.062,
+   0.062,
+   0.062,
+   0.062,
+   0.062,
+   0.062,
+   0.062,
+   0.045,
+   0.006,
+   0.024
   ],
   "peak_month": 3,
-  "mean_vs_yellowstone": 0.044
+  "mean_vs_yellowstone": 0.048
  },
  "Rocky Mountain National Park": {
   "monthly_vs_yellowstone": [
    0.0,
    0.0,
    0.0,
-   0.011,
-   0.06,
-   0.06,
-   0.06,
-   0.06,
-   0.06,
    0.021,
+   0.062,
+   0.062,
+   0.062,
+   0.062,
+   0.062,
+   0.028,
    0.0,
    0.0
   ],
   "peak_month": 5,
-  "mean_vs_yellowstone": 0.028
+  "mean_vs_yellowstone": 0.03
  },
  "Grand Teton": {
   "monthly_vs_yellowstone": [
+   0.02,
+   0.022,
+   0.019,
+   0.029,
+   0.062,
+   0.062,
+   0.062,
+   0.062,
+   0.056,
    0.011,
-   0.018,
-   0.018,
-   0.026,
-   0.06,
-   0.06,
-   0.06,
-   0.06,
-   0.051,
-   0.01,
    0.0,
-   0.008
+   0.011
   ],
   "peak_month": 5,
-  "mean_vs_yellowstone": 0.032
+  "mean_vs_yellowstone": 0.035
  },
  "Acadia National Park": {
   "monthly_vs_yellowstone": [
    0.0,
    0.0,
    0.0,
-   0.046,
-   0.06,
-   0.06,
-   0.06,
-   0.076,
-   0.06,
-   0.026,
+   0.05,
+   0.062,
+   0.062,
+   0.062,
+   0.079,
+   0.062,
+   0.031,
    0.0,
    0.0
   ],
   "peak_month": 8,
-  "mean_vs_yellowstone": 0.032
+  "mean_vs_yellowstone": 0.034
  },
  "Olympic National Park": {
   "monthly_vs_yellowstone": [
    0.0,
-   0.0,
    0.003,
-   0.006,
-   0.044,
-   0.057,
-   0.06,
-   0.041,
+   0.003,
+   0.018,
+   0.051,
+   0.062,
+   0.062,
+   0.053,
    0.006,
    0.0,
    0.0,
    0.0
   ],
-  "peak_month": 7,
-  "mean_vs_yellowstone": 0.018
+  "peak_month": 6,
+  "mean_vs_yellowstone": 0.021
  },
  "Sequoia National Park": {
   "monthly_vs_yellowstone": [
-   0.016,
-   0.021,
-   0.042,
-   0.051,
-   0.06,
-   0.06,
-   0.06,
-   0.057,
-   0.031,
-   0.005,
+   0.025,
+   0.028,
+   0.043,
+   0.056,
+   0.062,
+   0.062,
+   0.062,
+   0.062,
+   0.041,
+   0.008,
    0.011,
-   0.022
+   0.027
   ],
   "peak_month": 5,
-  "mean_vs_yellowstone": 0.036
+  "mean_vs_yellowstone": 0.041
  },
  "Mesa Verde": {
   "monthly_vs_yellowstone": [
    0.0,
    0.0,
    0.0,
-   0.0,
-   0.003,
+   0.006,
    0.008,
-   0.0,
+   0.014,
+   0.003,
    0.0,
    0.0,
    0.0,
@@ -285,25 +285,25 @@
    0.0
   ],
   "peak_month": 6,
-  "mean_vs_yellowstone": 0.001
+  "mean_vs_yellowstone": 0.003
  },
  "Everglades": {
   "monthly_vs_yellowstone": [
+   0.079,
+   0.108,
+   0.105,
    0.071,
-   0.084,
-   0.078,
-   0.063,
-   0.071,
-   0.063,
-   0.06,
-   0.065,
-   0.06,
+   0.076,
+   0.067,
    0.062,
-   0.06,
-   0.073
+   0.067,
+   0.062,
+   0.062,
+   0.065,
+   0.083
   ],
   "peak_month": 2,
-  "mean_vs_yellowstone": 0.067
+  "mean_vs_yellowstone": 0.076
  },
  "Mount Rainier": {
   "monthly_vs_yellowstone": [
@@ -311,17 +311,17 @@
    0.0,
    0.0,
    0.0,
-   0.022,
-   0.044,
-   0.057,
-   0.049,
-   0.011,
+   0.025,
+   0.048,
+   0.062,
+   0.053,
+   0.012,
    0.003,
    0.0,
    0.0
   ],
   "peak_month": 7,
-  "mean_vs_yellowstone": 0.015
+  "mean_vs_yellowstone": 0.017
  },
  "Canyonlands": {
   "monthly_vs_yellowstone": [
@@ -343,20 +343,20 @@
  },
  "Big Bend": {
   "monthly_vs_yellowstone": [
-   0.06,
-   0.06,
    0.062,
-   0.06,
-   0.06,
-   0.063,
-   0.06,
-   0.079,
-   0.071,
-   0.06,
-   0.06,
-   0.06
+   0.065,
+   0.067,
+   0.062,
+   0.062,
+   0.065,
+   0.062,
+   0.082,
+   0.077,
+   0.062,
+   0.065,
+   0.07
   ],
   "peak_month": 8,
-  "mean_vs_yellowstone": 0.063
+  "mean_vs_yellowstone": 0.067
  }
 }
