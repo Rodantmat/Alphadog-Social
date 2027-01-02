@@ -11450,14 +11450,29 @@
   "platform": "instagram_story",
   "file": "yo_p3_yot21.mp4",
   "at": "2027-01-02T02:00:00Z",
-  "story_v2": "The granite was here 100 million years ago | yosemite3"
+  "story_v2": "The granite was here 100 million years ago | yosemite3",
+  "done": {
+   "media_id": "18497375842112523",
+   "story": true,
+   "at": "2027-01-02T02:11:12Z"
+  }
  },
  {
   "id": "yot21_fb",
   "platform": "facebook_story",
   "file": "yo_p3_yot21.mp4",
   "at": "2027-01-02T02:00:00Z",
-  "story_v2": "The granite was here 100 million years ago | yosemite3"
+  "story_v2": "The granite was here 100 million years ago | yosemite3",
+  "done": {
+   "video_id": "1536087011737588",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/page-stories-api.",
+    "post_id": "1739268674595454"
+   },
+   "story": true,
+   "at": "2027-01-02T02:11:12Z"
+  }
  },
  {
   "id": "yot22_ig",
