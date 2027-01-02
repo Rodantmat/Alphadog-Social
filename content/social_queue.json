@@ -10900,7 +10900,13 @@
   "at": "2027-01-02T01:00:00Z",
   "caption": "Yosemite now receives more than four million visits in a year, and in the summer the valley can feel like a small city. In 2020 the Park Service tried an entry reservation system, from 11 June to 1 November.\n\nPhoto: G. Edward Johnson (CC BY 4.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
   "comment": "▶ Full documentary on YouTube: https://youtu.be/2dYBfdbyqs4",
-  "thumb_ms": 1200
+  "thumb_ms": 1200,
+  "done": {
+   "media_id": "18134490830489581",
+   "permalink": "https://www.instagram.com/reel/DhrLS2QCWvP/",
+   "posted": "2027-01-02T01:17:10+0000",
+   "at": "2027-01-02T01:16:39Z"
+  }
  },
  {
   "id": "yos21_fb",
@@ -10908,7 +10914,40 @@
   "file": "yo_p3_yos21.mp4",
   "at": "2027-01-02T01:00:00Z",
   "caption": "Yosemite now receives more than four million visits in a year, and in the summer the valley can feel like a small city. In 2020 the Park Service tried an entry reservation system, from 11 June to 1 November.\n\nPhoto: G. Edward Johnson (CC BY 4.0). Video: the creator's own footage.\n\n▶ The full documentary is on YouTube: search AlphaDog Studio, Yosemite — link in the first comment 👇\n\n#Yosemite #YosemiteNationalPark #History #NationalParks",
-  "comment": "▶ Full documentary on YouTube: https://youtu.be/2dYBfdbyqs4"
+  "comment": "▶ Full documentary on YouTube: https://youtu.be/2dYBfdbyqs4",
+  "done": {
+   "video_id": "1730655722058448",
+   "finish": {
+    "success": true,
+    "message": "Video is Processing. To check the status of the video, please follow the instructions listed at https://developers.facebook.com/docs/video-api/guides/reels-publishing#get-the-upload-status.",
+    "post_id": "1170080942457564"
+   },
+   "permalink": "https://www.facebook.com/reel/1730655722058448/",
+   "status": {
+    "video_status": "ready",
+    "uploading_phase": {
+     "status": "complete",
+     "bytes_transferred": 28993690
+    },
+    "processing_phase": {
+     "status": "complete"
+    },
+    "publishing_phase": {
+     "status": "complete",
+     "publish_status": "published",
+     "publish_time": "2027-01-02T01:17:19+0000"
+    },
+    "copyright_check_status": {
+     "status": "complete",
+     "matches_found": false
+    }
+   },
+   "comment": {
+    "id": "1730655722058448_1182789911400537"
+   },
+   "status_errors": null,
+   "at": "2027-01-02T01:16:39Z"
+  }
  },
  {
   "id": "yos22_ig",
