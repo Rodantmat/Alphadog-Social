@@ -1,78 +1,5 @@
 # Posting slots report log
 
-## 2026-12-09 20:15 UTC OK
-- Slot: 12:05 PT Reels (social-post.yml dispatch). Run 48393671010 (success; all steps green; V52 guard ran with no HELD lines; no DUPLICATE BLOCKED lines).
-- Posted gs14_ig https://www.instagram.com/reel/DgvaAznhmeP/ (media 18006502844798406)
-- Posted gs14_fb https://www.facebook.com/reel/1988770555434699/ (post 1145102054955453)
-- TikTok backlog -> Buffer step succeeded; no new TikTok lines in the run log.
-- V52 HELD: none.
-- Due-check after run: no past-due unposted items, so no only= retries. Next pending: gs21 and st21 due 2026-12-10 01:00Z and 02:00Z.
-- Non-fatal: none in this run's log.
-- Log written by git commit to origin/main (social_put_file not used: file is about 56K characters).
-- Run ids: 48393671010
-
-## 2026-12-10 01:14 UTC OK
-- Slot: 17:05 PT Reels (Wed Dec 9). Run 48445521123 (social-post, success).
-- Posted gs21_ig https://www.instagram.com/reel/Dgv8iFjPiEC/ (IG ProcessingFailedError on attempt 1, recovered on retry); gs21_fb https://www.facebook.com/reel/1718289863244612/
-- TikTok backlog -> Buffer: nothing to feed (no new items due within 4 days).
-- V52 holds: none seen in this run's log. No DUPLICATE BLOCKED lines.
-- Not posted: nothing overdue. Next due: st21 stories 02:00Z (18:05 PT slot), then gs22 20:00Z.
-- Non-fatal: download-artifact "shorts" and "promo" not found (upstream artifacts missing); footage-branch fallback ran and the post step succeeded.
-- Run ids: 48445521123
-
-## 2026-12-10 19:28 UTC ALERT
-- ALERT: first run 48624048793 (dispatched 19:05Z, due slot st22 19:00Z) concluded failure. Failing step "ffmpeg (needed by the V46 silent-audio guard)" exit 100: `E: Failed to fetch mirror+file:/etc/apt/apt-mirrors.txt/pool/main/libs/libsndfile/libsndfile1_1.2.2-4ubuntu0.26.04.1_amd64v3.deb 404 Not Found`. Post step skipped, so st22_ig and st22_fb were NOT posted in that run.
-- Retry 1 (only=st22_ig), run 48625247549: success, ffmpeg installed. OK st22_ig media_id 18140074432678496 (Instagram story, no permalink).
-- Retry 2 (only=st22_fb), run 48626477453: success. OK st22_fb video_id 1492770208943380, post_id 29731080203170870 (Facebook story).
-- Overdue and unposted after the retries: none. Next due: gs22 ig/fb 20:00Z.
-- V52 holds: none (no hold entries in the queue); V52 guard step succeeded on every run. Per-item HELD lines were not visible in the fetched log tails.
-- TikTok backlog -> Buffer step succeeded on every run; no scheduled-item detail visible in the log tails.
-- Open risk: the apt ffmpeg install has no retry, so a mirror 404 can skip the Post step again. Workflow fix needed (apt-get update, or retry), not changed by this run.
-- Run ids: 48624048793 (failed), 48625247549 (ok), 48626477453 (ok).
-
-## 2026-12-11 19:15 UTC OK
-- Slot: 11:05 PT Stories (Fri Dec 11). Run 48854567759 (social-post, success; all steps green).
-- Posted st24_ig story (media_id 18116867531238795; stories have no permalink)
-- Posted st24_fb story (video_id 1891775911858782, post_id 1114248111617886)
-- Overdue check after run: no other past-due item without done or hold. Retries: none needed.
-- TikTok backlog -> Buffer step succeeded (count not in the log tail read).
-- V52 HELD: none seen in the run log.
-- Non-fatal: download-artifact "shorts" and "promo" not found; footage-branch step succeeded.
-- Next due: z7t1 stories 02:00Z (Sat Dec 12). Queue has pending z7 items only after this run.
-
-## 2026-12-13 02:12 UTC OK
-- Slot: 18:05 PT Stories (Sat Dec 12). Run 49054552975 (social-post, success).
-- Posted z7t3_ig story (media_id 17970059444984432; stories have no permalink).
-- Posted z7t3_fb story (video_id 1700345218285020, post_id 1784585145937783).
-- Retry not needed. Nothing overdue or missing after the run (only z7t3 was due).
-- TikTok backlog -> Buffer: nothing to feed (no items due within 4 days).
-- V52 HELD: none (guard step succeeded, no HELD lines in the run log).
-- Non-fatal: download-artifact "shorts" and "promo" not found; footage-branch step succeeded.
-- Next due: z7t4 ig/fb 2026-12-13T19:00Z (11:00 PT Stories).
-- Log write: social_put_file would need the full 59 KB file echoed; the entry was committed to content/logs/posting-slots.md on origin/main by git instead.
-
-## 2026-12-13 19:20 UTC OK
-- Slot: 11:05 PT Stories (Sun Dec 13). Run 49150986716 (social-post, success; dispatched 19:05:52Z, triggered with no inputs).
-- Posted z7t4_ig story (media_id 18222865219348845; stories have no permalink).
-- Posted z7t4_fb story (video_id 1681660093362990, post_id 2030885304275002; FB reports video still processing).
-- TikTok backlog -> Buffer: step succeeded; no TikTok scheduling lines in the run log.
-- Queue check: 0 past-due items without done/hold after the run; no retries needed. V52 HELD: none. No DUPLICATE BLOCKED lines.
-- Non-fatal: download-artifact "shorts"/"promo" not found (expired); footage-branch step succeeded.
-- Next due: z7s4 ig/fb 2026-12-13 20:00Z (12:00 PT Reels).
-- Log write: social_put_file cannot take the ~60 KB file, so this entry was appended to content/logs/posting-slots.md on origin/main via git.
-- Run ids used: 49150986716.
-
-## 2026-12-14 01:14 UTC OK
-- Slot: 17:05 PT Reels (Sun Dec 13). Run 49189349277 (social-post, success; V52 guard and V48 gate steps succeeded).
-- Posted z7s5_ig https://www.instagram.com/reel/Dg6PsGLTP94/ (media 17879142987593366)
-- Posted z7s5_fb https://www.facebook.com/reel/2308974056344056/ (video 2308974056344056, publish_status published)
-- TikTok backlog -> Buffer: step succeeded; no TikTok scheduling lines confirmed in the run log.
-- Queue check: 0 past-due items without done/hold after the run; no retries needed. V52 HELD: none (no hold fields in queue). No DUPLICATE BLOCKED lines seen.
-- Non-fatal: download-artifact "shorts"/"promo" not found (expired); footage-branch step succeeded.
-- Next due: z7s6 ig/fb (pending, not yet due).
-- Log write: social_put_file cannot take the ~60 KB file, so this entry was appended to content/logs/posting-slots.md on origin/main via git.
-- Run ids used: 49189349277.
-
 ## 2026-12-14 02:15 UTC OK
 - Slot: 18:05 PT Stories (Sun Dec 13). Run 49196045873 (social-post, success).
 - Posted z7t5_ig story (media_id 18255970354313600; stories have no permalink)
@@ -793,3 +720,11 @@ OK - run 52819689603 (social-post, dispatched 19:05 UTC = 11:05 PT Stories slot)
 - Due-check: yos20 (due 20:00Z) was the only past-due unposted item; no only= retries needed. Next: yos21 01:00Z, yot21 02:00Z.
 - Non-fatal: download-artifact "shorts" and "promo" not found; footage-branch fallback ran and the post step succeeded.
 - Run ids: 53192390538
+## 2027-01-02 01:20 UTC OK
+- OK: yos21_ig https://www.instagram.com/reel/DhrLS2QCWvP/ (posted 01:17 UTC, due 01:00 UTC)
+- OK: yos21_fb https://www.facebook.com/reel/1730655722058448/ (posted 01:17 UTC)
+- Queue: no other past-due undone items; no V52 holds (publish guard: "GUARD ok: nothing to hold").
+- TikTok backlog: ys_y3s3 scheduled in Buffer (due 2027-01-06 00:00 UTC), 29 pending.
+- Errors: none in the post step. Artifact download warnings ("shorts"/"promo" not found) were non-fatal.
+- Run ids: 53227101771 (completed, success); 53227159986 (a second social-post dispatch, still in_progress at 01:20 UTC, its log not yet readable; the duplicate guard should block re-posts).
+- Log save: trimmed oldest entries to stay under the 64 KB write limit.
