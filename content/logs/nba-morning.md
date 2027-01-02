@@ -343,3 +343,12 @@
 - Edge monitors: PP look-60 z 1.36 UNDECIDED (look-30 z 2.83 UNDECIDED); UD look-60 z 1.39 UNDECIDED (look-30 z 1.95 UNDECIDED); latest rows still 12-26/12-23 decided_at; no ALARM.
 - Market term: review revert (carried). audit_market_coverage dispatched OK (run 53147806246), queued at report time (log 404), VERDICT pending. Last verdict 12-28 NOT READY: pooled 65 dates coverage 21.9%, depth 2.54, player match 6.3%. 12-31 window rungs 1,839, avg 2.58 books (non-zero).
 - Boards 01-01 (5 games): 0 rows for every app and sportsbook at 05:52 PT - empty-board flag; same early-morning pattern as prior days (apps fill after P2B ~08:06 PT; Betr in P3 window).
+
+## 2027-01-02 13:58 UTC ACTION
+- MISSING GRADE: P2A 01-02 pipeline_runs = CANCELLED (claimed 03:31 PT, finished 03:48 PT). 01-01 slate (6 games) is UNGRADED: PP live_slips 01-01 = 6 placed + 7 placed_backup + 28 placed_shadow, 0 graded; UD 01-01 stake>0 = 6 live + 10 shadow, payout null. Cancel cause not pulled. No re-run done (read-only).
+- Other pipelines: P2A/P2B/P3 01-01 all success (P3 13:16-13:40 PT). Scheduler tick 29s old. P3 01-01 soft-failed grep NOT done. P2B 12-31 failure (logged 01-01) not re-pulled.
+- Results: none possible for 01-01 (ungraded). Last graded slate 12-31 (PP: 2 graded + 6 void, 0 returned, net -2u on graded; 43 shadow, not PLAY; UD 12-31: H live 7 slips, 7u, 4.34u payout; shadow 11 slips, 11u, 0 payout). Season totals carried from 01-01 entry: PP PLAY 314 slips, +63.65u, ROI +20.3%.
+- Strategies: no differences between live_strategy_state and latest live_state_history (diff empty).
+- Edge monitors: PP look-60 z 1.36 UNDECIDED, look-30 z 2.83 UNDECIDED; look-0 z 1.14 RUNNING (68 slates, info only); UD not re-queried; no ALARM.
+- Market term: review revert (carried). audit_market_coverage dispatched OK (nba-research-run.yml), result not awaited - VERDICT pending. Last verdict 12-28 NOT READY: pooled 65 dates coverage 21.9%, depth 2.54, player match 6.3%. 01-01 window rungs 1,112, avg 2.56 books (non-zero).
+- Boards 01-02 (10 games): 0 rows for every app and sportsbook at 05:52 PT - empty-board flag; same early-morning pattern as prior days (apps fill after P2B ~08:06 PT; Betr in P3 window).
