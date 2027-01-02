@@ -501,6 +501,7 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - yt-followup: no content/pending comment_*.json has an after time more than 30 min past (earliest after 2027-01-01T01:06Z). Last run 53019817987 success.
 - yt-link FAILURE: run 52956765091 (2026-12-31 11:30Z), step Link failed with status login. The YouTube Studio session needs renewing; no success since. Not dispatched by this run (this is the 12:35 PT run; backup dispatch is for the 18:35 PT run).
 - Run ids used: 53030383797, 53022419975, 53001247901, 53019817987, 52956765091.
+
 ## 2027-01-01 01:35 UTC ALERT
 - Posts missed: 0. social_queue.json: 616 items; no past-due item without "done" (or dry_run) and unheld; last 12 h all posted (yos15-yos19, yot15-yot19). Not yet due: yot19 (02:00Z), yos20 (20:00Z). No V52 holds in the past-due set. Nothing posted by this run; no only= overrides; queue not edited.
 - tiktok_backlog.json: 146 items; 0 past-due unscheduled, 0 held.
@@ -531,3 +532,14 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - yt-link: latest run 53134030127 (2027-01-01 11:47Z) FAILED at step Link (scripts/yt_studio_link.py, exit code 2): Studio status login, rolling session from 2026-11-29 no longer signed in. Owner must refresh the YouTube Studio session. No backup dispatch (this is the 12:35 PT run, not 18:35).
 - Run ids used: 53192390538, 53188541854, 53185187827, 53133371845, 53134030127, 53173167043, 53192390538 (log), queue sha d9a9b3d7, tiktok_backlog sha 2fea21c5.
 - Log write: OK.
+
+## 2027-01-02 01:41 UTC ALERT
+- ALERT: no missed posts, but yt-link is failing (YouTube Studio login expired, 2 runs).
+- Missed posts: 0. All 472 past-due queue items have done; 0 held past-due. yos21_ig/yos21_fb were due 01:00Z and posted 01:17Z by run 53227101771 (17 min late): https://www.instagram.com/reel/DhrLS2QCWvP/ and https://www.facebook.com/reel/1730655722058448/
+- Posted by watchdog now: none needed.
+- V52 HELD: none.
+- yt-followup dispatched 01:36Z (run 53230451037, success): comment posted a_s0IKL9Hfo. 37 other pending comments not yet due (next one after 2027-01-02 20:06Z).
+- social-post latest 4 (53227159986, 53227101771, 53192390538, 53188541854): all conclusion success. But 53227101771 and 53227159986 logged download-artifact errors ("Artifact not found: shorts", "promo"), and 53227159986 hit a git rebase conflict on content/tiktok_backlog.json at 01:19Z. Not a missed post; needs a look.
+- yt-link failures: 53225938668 (00:54Z) and 53212367386 (01-01 22:53Z), step Link exit 2, log "studio status: login" (rolling session copy from 2026-11-29). Owner must refresh the YouTube Studio session. No backup dispatch (not the 02:35Z run).
+- TikTok backlog: 109 past-due items checked, all have scheduled.
+- Run ids: 53227101771, 53227159986, 53230451037, 53225938668, 53212367386, 53192390538, 53188541854.
