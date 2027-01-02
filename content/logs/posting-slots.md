@@ -720,6 +720,7 @@ OK - run 52819689603 (social-post, dispatched 19:05 UTC = 11:05 PT Stories slot)
 - Due-check: yos20 (due 20:00Z) was the only past-due unposted item; no only= retries needed. Next: yos21 01:00Z, yot21 02:00Z.
 - Non-fatal: download-artifact "shorts" and "promo" not found; footage-branch fallback ran and the post step succeeded.
 - Run ids: 53192390538
+
 ## 2027-01-02 01:20 UTC OK
 - OK: yos21_ig https://www.instagram.com/reel/DhrLS2QCWvP/ (posted 01:17 UTC, due 01:00 UTC)
 - OK: yos21_fb https://www.facebook.com/reel/1730655722058448/ (posted 01:17 UTC)
@@ -728,3 +729,14 @@ OK - run 52819689603 (social-post, dispatched 19:05 UTC = 11:05 PT Stories slot)
 - Errors: none in the post step. Artifact download warnings ("shorts"/"promo" not found) were non-fatal.
 - Run ids: 53227101771 (completed, success); 53227159986 (a second social-post dispatch, still in_progress at 01:20 UTC, its log not yet readable; the duplicate guard should block re-posts).
 - Log save: trimmed oldest entries to stay under the 64 KB write limit.
+
+## 2027-01-02 02:13 UTC OK
+- Slot: 18:05 PT Stories (Fri Jan 1). Run 53233500419 (social-post, success).
+- Posted yot21_ig story (media_id 18497375842112523; stories have no permalink).
+- Posted yot21_fb story (video_id 1536087011737588, post_id 1739268674595454).
+- Past-due queue items without done/hold: none; no retries needed.
+- TikTok backlog -> Buffer: nothing to feed (no items due within 4 days).
+- V52 HELD: none (no hold fields in queue, no HELD lines in run).
+- Non-fatal: download-artifact "shorts"/"promo" not found (expired); footage-branch and post steps succeeded.
+- Next due: yos22 ig/fb 20:00Z (12:00 PT Reels), yot22 ig/fb 19:00Z (11:00 PT Stories).
+- Run ids used: 53233500419.
