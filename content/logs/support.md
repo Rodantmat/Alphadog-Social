@@ -69,5 +69,5 @@ Idle runs (last list run 53259612478, items: []): no new messages, answered 0, e
 ## 2027-01-02 07:27 UTC to 2027-01-02 10:31 UTC OK (condensed)
 Idle runs (last list run 53284091403, items: []): no new messages, answered 0, escalated 0, spam 0. All succeeded (~4 min).
 
-## 2027-01-02 11:25 UTC OK
-No new messages (list run 53290337144, items: []): answered 0, escalated 0, spam 0. Succeeded (~4 min).
+## 2027-01-02 11:25 UTC to 2027-01-02 12:28 UTC OK (condensed)
+Idle runs (last list run 53296762324, items: []): no new messages, answered 0, escalated 0, spam 0. All succeeded (~4-6 min).
