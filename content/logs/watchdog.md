@@ -543,3 +543,12 @@ Runs used: 50893620986 (yt-followup), 50787220338 (yt-link inspected).
 - yt-link failures: 53225938668 (00:54Z) and 53212367386 (01-01 22:53Z), step Link exit 2, log "studio status: login" (rolling session copy from 2026-11-29). Owner must refresh the YouTube Studio session. No backup dispatch (not the 02:35Z run).
 - TikTok backlog: 109 past-due items checked, all have scheduled.
 - Run ids: 53227101771, 53227159986, 53230451037, 53225938668, 53212367386, 53192390538, 53188541854.
+
+## 2027-01-02 02:37 UTC ALERT
+- Posts missed: 0. social_queue.json: 616 items, 474 past due, all have "done"; no holds; no dry_run. Nothing posted by this run; no only= overrides; queue not edited. V52 HELD: none.
+- social-post latest 3 runs (a 4th is outside the 30-run window): 53233500419 (02:05Z), 53227159986 (01:06Z), 53227101771 (01:05Z), all success.
+- yt-followup: 37 pending comment files, earliest after 2027-01-03 20:06Z, none overdue; not dispatched. Last yt-followup success 53230451037 (01:36Z).
+- yt-link FAILED twice: 53225938668 (2027-01-02 00:54Z) and 53212367386 (2027-01-01 22:53Z). Step "Link" exit code 2; log "***studio*** status: login" with rolling session copy from 2026-11-29. The YouTube Studio session has expired: owner must refresh content/private/yt_studio_session.enc.
+- Backup dispatch (02:35Z run): no yt-link success seen in the 30-run window (back to 2027-01-01 20:56Z); 19:37Z run not visible. yt-link dispatched once: run 53236788955 (queued). Expect the same login failure unless the session is refreshed.
+- TikTok backlog: 109 past-due items checked, all have scheduled.
+- Run ids: 53233500419, 53227159986, 53227101771, 53230451037, 53225938668, 53212367386, 53236788955.
